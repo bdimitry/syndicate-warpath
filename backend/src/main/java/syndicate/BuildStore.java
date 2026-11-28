@@ -4,6 +4,7 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.util.*;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.http.HttpStatus;
 import org.springframework.jdbc.core.JdbcTemplate;
@@ -18,9 +19,11 @@ class BuildStore {
     private final JdbcTemplate db;
     private final ObjectMapper json;
 
-    BuildStore(JdbcTemplate db, ObjectMapper json) throws IOException {
+    BuildStore(JdbcTemplate db, ObjectMapper json, @Value("${syndicate.initialize-schema:true}") boolean initializeSchema) throws IOException {
         this.db=db; this.json=json;
-        db.execute(new ClassPathResource("db/builds.sql").getContentAsString(StandardCharsets.UTF_8));
+        if (initializeSchema) {
+            db.execute(new ClassPathResource("db/builds.sql").getContentAsString(StandardCharsets.UTF_8));
+        }
     }
 
     @Transactional
