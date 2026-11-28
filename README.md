@@ -1,8 +1,8 @@
 # SyndiCate — Warpath Field Manual
 
-Every published page includes localized explanations beside its recommendations. `src/rationale.js` stores the reasoning in all six languages, and `src/Why.jsx` renders the shared explanation block. Coverage includes the homepage, all unit rules and coupon choices, each calendar day and Jurisdiction step, every parts section, and every research stage plus its three initial parallel tracks. `AGENTS.md` preserves this editorial requirement for future work. Explanations distinguish alliance strategy from game mechanics and avoid invented guarantees or savings.
+Every published page includes localized explanations beside its recommendations. `src/rationale.js` stores the reasoning in all seven languages, and `src/Why.jsx` renders the shared explanation block. Coverage includes the homepage, all unit rules and coupon choices, each calendar day and Jurisdiction step, every parts section, and every research stage plus its three initial parallel tracks. `AGENTS.md` preserves this editorial requirement for future work. Explanations distinguish alliance strategy from game mechanics and avoid invented guarantees or savings.
 
-React field guide in Russian, English, Arabic (RTL), Vietnamese, Polish and Portuguese. Uses the supplied PNG alliance banner; no SVG assets or icon libraries.
+React field guide in Russian, English, Arabic (RTL), Vietnamese, Polish, Portuguese and French. Uses the supplied PNG alliance banner; no SVG assets or icon libraries.
 
 ## Development
 
@@ -17,7 +17,7 @@ npm run build
 npm run preview
 ```
 
-Translations and topic descriptions live in `src/content.js`. Language selection is stored locally and can be shared using `?lang=ru`, `?lang=en`, `?lang=ar`, `?lang=vi`, `?lang=pl` or `?lang=pt`. These query URLs work without server rewrite rules on GitHub Pages. Browser language is used on the first visit, falling back to English. Storage-disabled browsers are supported.
+Translations and topic descriptions live in `src/content.js`. Language selection is stored locally and can be shared using `?lang=ru`, `?lang=en`, `?lang=ar`, `?lang=vi`, `?lang=pl`, `?lang=pt` or `?lang=fr`. These query URLs work without server rewrite rules on GitHub Pages. Browser language is used on the first visit, falling back to English. Storage-disabled browsers are supported.
 
 The army card opens the unit-upgrade guide at `?page=units&lang=ru` (also `en`, `ar`, `vi`). Other topic cards display a preparation notice. Guide translations and the alliance training content are in `src/units.js`, with rendering in `src/UnitsGuide.jsx`. The guide is based on the alliance's training letters of 27 October 2026; it preserves the rules on star tiers, identical copies, faction draws and coupons. Prices and rewards should be checked against the current game interface. Translations are editorial drafts; game-specific terminology should be reviewed by native-speaking alliance members.
 
@@ -85,6 +85,16 @@ Every specified gear item now has original raster artwork through `src/GearIcon.
 
 Fourteen tank/helicopter cards show gear progression from the supplied `Наземные_офицеры_навыки_единая_палитра_A (3).xlsx`. The first gear row offers suitable purple items; the second offers target items. The two main-row items are choices, not one item assigned per officer. Separate right-hand items are additional alternatives. Existing explicit loadouts remain intact. `src/workbookGear.js` records sheet names and row positions; original embedded PNGs and their hashes are in `public/guides/officers/gear/workbook/`. Item labels describe the images rather than claim official localized names. The new block and its explanation are translated into all four languages.
 
-Skill and gear labels in `src/officialLoadoutNames.json` come from the installed Warpath PC client's `assets/luacodebase/luatable/transtable_*.unity3d` text assets, read offline. Each entry records its translation key and the six client labels. Site Portuguese uses the client's Brazilian Portuguese table. Workbook icons 62, 79 and 135 match client sprites UI_Order_16_Skill_02, UI_Freedom_19_Skill_03 and UI_Freedom_30_Skill_02 respectively, linked to the skill keys by OfficerSkillDesc.lua.
+Skill and gear labels in `src/officialLoadoutNames.json` come from the installed Warpath PC client's `assets/luacodebase/luatable/transtable_*.unity3d` text assets, read offline. Each entry records its translation key and the seven client labels. Site Portuguese uses the client's Brazilian Portuguese table. Workbook icons 62, 79 and 135 match client sprites UI_Order_16_Skill_02, UI_Freedom_19_Skill_03 and UI_Freedom_30_Skill_02 respectively, linked to the skill keys by OfficerSkillDesc.lua.
 
 Production builds prerender the home page and guides in each language, with canonical links, language alternates and `sitemap.xml`. For example, `/ru/tanks/` replaces `?page=tanks&lang=ru`. Old query links redirect in the browser with their section fragments. GitHub Pages serves the generated directories directly. Use `npm run preview` to verify a production build under its configured base path. If a verified custom domain is connected to GitHub Pages, set the repository variable `SYNDICATE_SITE_URL` to its HTTPS URL with a trailing slash before rebuilding.
+
+## Тесты игроков и вход администратора
+
+Локальный запуск — `npm ci`, затем `npm run dev`. На главной и в меню разделов есть ссылка на тест. Маршрут `/ru/quiz/` открывает выбор темы, `/ru/admin/` — форму общей админской учётной записи. При размещении на GitHub Pages оба маршрута начинаются с базового пути сайта.
+
+Банк тестов использует исходные снимки разделов «Юниты» и «Детали», координаты меток и переведённые пояснения. Попытка хранится в памяти вкладки. Публичные разделы работают без конфигурации Supabase.
+
+Для входа задайте `VITE_SUPABASE_URL` и `VITE_SUPABASE_PUBLISHABLE_KEY` в локальном окружении Vite или в переменных репозитория для сборки Pages. Используйте публичный ключ проекта. Общую учётную запись создают в Supabase Auth. После входа открывается главная, выход доступен внизу сайта.
+
+Для браузерной проверки выполните `npm run build`, запустите `npm run preview` и из второго терминала выполните `npx playwright install chromium`, затем `node scripts/check-player-flows.mjs`. Переменная `TEST_SITE_URL` позволяет указать другой адрес локального сайта с завершающей косой чертой.

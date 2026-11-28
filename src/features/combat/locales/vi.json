@@ -1,0 +1,65 @@
+{
+  "title": "Cơ chế chiến đấu",
+  "back": "Sổ tay",
+  "intro": "Xuất pháo, chọn mục tiêu của căn cứ và tiêu hao quân dự bị: cách làm, lý do và kiểm chứng.",
+  "caution": "Thuật toán máy chủ đầy đủ chưa được công bố. Đây là lý thuyết từ cuộc trò chuyện được cung cấp, không phải phương án tối ưu đã được chứng minh của SyndiCate. Thời điểm cũ và giả thuyết cần kiểm tra trong phiên bản hiện tại.",
+  "test": "Cần kiểm tra",
+  "source": "Nguồn và giới hạn",
+  "sourceLink": "Cuộc trò chuyện gốc về cơ chế chiến đấu",
+  "sourceNote": "Biên tập từ cuộc trò chuyện được cung cấp. Hướng dẫn cũ được nhắc đến không xác nhận cơ chế ẩn hiện tại; các mốc số chưa kiểm chứng không phải quy tắc.",
+  "sections": [
+    [
+      "Chu trình và hiệu quả",
+      [
+        "Mô hình khái niệm: ra lệnh → kiểm tra mục tiêu và tầm bắn → tiếp cận, chuẩn bị → tấn công, xử lý sát thương → hành động tiếp theo. Đây không phải trình tự máy chủ đã xác nhận.",
+        "Xét đồng thời sát thương mỗi phát, tần suất, thời gian thực sự khai hỏa và khả năng sống sót."
+      ],
+      "Di chuyển và chờ làm giảm thời gian gây sát thương. Đơn vị che chắn có thể giúp pháo kịp bắn; sát thương cao không giúp gì nếu pháo bị diệt trước phát đầu.",
+      "Giữ nguyên đội hình và điều kiện; ghi thời điểm ra lệnh, phát đầu, các phát sau và rút lui."
+    ],
+    [
+      "Xuất pháo ngắn",
+      [
+        "Giữ pháo trong căn cứ đến lúc thích hợp. Chọn mục tiêu nguy hiểm hoặc dễ bị tổn thương, kiểm tra tầm, ra lệnh và theo dõi cả phát bắn lẫn hỏa lực đáp trả. Sau khi bắn hoặc khi bị đe dọa, đánh giá việc quay về.",
+        "Khi có xe tăng nhẹ sẵn sàng tấn công, cần khoảng cách và che chắn. Không dùng pháo chậm đuổi mục tiêu đang rút."
+      ],
+      "Xuất ngắn giảm thời gian lộ diện nhưng về quá sớm có thể làm gián đoạn đòn đánh. Mục tiêu xa buộc phải di chuyển; ở gần căn cứ không bảo đảm thoát an toàn.",
+      "Không mặc định quay về sẽ hủy đạn đang bay hay kỹ năng. Quay lại diễn biến sau khi vào đồn trú."
+    ],
+    [
+      "Nạp đạn và tầm bắn",
+      [
+        "So sánh bắn liên tục ngoài căn cứ; xuất → bắn → về; và xuất lại trước lúc dự kiến nạp xong. Giữ tiến độ nạp trong căn cứ vẫn là giả thuyết.",
+        "Nguồn nhắc chiến thuật cũ với tầm năm ô nhờ Antonina. Kiểm tra mô tả kỹ năng và tầm thực tế hiện tại. Người phòng thủ đang hoạt động có thể xuất pháo phản công."
+      ],
+      "Nếu vẫn nạp bên trong, xuất ngắn có thể giảm lộ diện giữa các phát. Nếu nạp bị đặt lại, về thường xuyên làm giảm nhịp bắn. Lợi thế tầm phụ thuộc khả năng thật của đối thủ.",
+      "Đo khoảng cách thời gian giữa các phát trong ba trường hợp với cùng sĩ quan và điều kiện; kiểm tra di chuyển riêng."
+    ],
+    [
+      "Công căn cứ và chọn mục tiêu",
+      [
+        "Cho tăng chịu đòn đánh trước → quan sát mục tiêu hỏa lực phòng thủ → đưa pháo vào → theo dõi chuyển mục tiêu và đường rút. Dựa vào hỏa lực nhìn thấy thay vì độ trễ cố định.",
+        "Đánh kẻ vào trước, kẻ gần nhất, giữ mục tiêu, đánh giá lại nguy cơ hay đổi theo sự kiện chỉ là các mô hình giả định; có thể kết hợp."
+      ],
+      "Vào lần lượt giúp kiểm tra tăng có chịu hỏa lực trước khi mạo hiểm pháo. Nếu căn cứ đổi mục tiêu, thứ tự ban đầu không còn bảo đảm che chắn.",
+      "Đảo thứ tự tấn công, rồi chỉ đổi khoảng cách. Thử riêng việc mục tiêu đầu rút, bị diệt hoặc về căn cứ. Lặp lại và ghi hình; một trận chưa chứng minh quy luật."
+    ],
+    [
+      "Tiêu hao dự bị",
+      [
+        "Phân biệt thiệt hại trong trận, phục hồi đơn vị và giảm dự bị. Không quy đổi số tiêu diệt thành tiêu hao dự bị theo tỷ lệ một đổi một.",
+        "Chọn mục tiêu phù hợp, giao tranh ngắn, rút quân bị thương và đánh giá trước khi lặp lại. Xét tổn thất hai bên, dự bị của mình và khả năng đánh tiếp; dự trữ và tốc độ phục hồi đối thủ có thể chưa biết."
+      ],
+      "Nhiều tiêu diệt không bảo đảm có lợi nếu tổn thất khiến bạn hết khả năng chiến đấu trước. Dừng các lượt bất lợi; đánh căn cứ mạnh để lấy thành tích có thể làm cạn quân mình.",
+      "Ghi dự bị trước và sau phục hồi. Ví dụ số trong nguồn chỉ minh họa, không phải hệ số quy đổi."
+    ],
+    [
+      "Thử nghiệm tiếp theo",
+      [
+        "Nghiên cứu riêng xuyên giáp, giáp, chuẩn bị kỹ năng, tập trung hay chia hỏa lực, hủy hành động bằng lệnh tay, chọn mục tiêu sau khi về, đo tầm, thời điểm loạt bắn, vị trí căn cứ và tương tác hiệu ứng sĩ quan."
+      ],
+      "Đổi nhiều yếu tố cùng lúc che khuất nguyên nhân. Video và điều kiện lặp lại giúp tách quan sát khỏi giả định trước khi đưa khuyến nghị cho liên minh.",
+      "Mỗi lần chỉ đổi một yếu tố. Lưu phiên bản, đội hình, sĩ quan, kỹ năng, vị trí và video có thời gian; quay tăng mở màn, pháo xuất và căn cứ giữ hoặc đổi mục tiêu."
+    ]
+  ]
+}

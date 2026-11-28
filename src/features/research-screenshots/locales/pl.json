@@ -1,0 +1,31 @@
+{
+  "deferTitle": "Elastyczna obrona i Precyzyjne uderzenie mogą poczekać",
+  "defer": "Elastyczna obrona i Precyzyjne uderzenie nie są wymagane do uzyskania dostępu do badań limitu poziomu 200. Najpierw odblokuj limit dla frakcji głównej jednostki, aby wydatki na boczne węzły nie opóźniały celu. Wróć do nich po otwarciu limitu pierwszej frakcji lub później, zależnie od potrzeb składu.",
+  "industry": [
+    "Przemysł",
+    "Początek drzewa przemysłu z kilkoma węzłami na maksymalnym poziomie.",
+    "Sprawdź poziomy w całym drzewie. Zrzut pokazuje jego początek."
+  ],
+  "advanced": [
+    "Zaawansowany przemysł",
+    "Dalsza część drzewa z węzłami 4/5 i 3/4.",
+    "Węzeł logistyki materiałów ma jeszcze 3/4. Jeśli chcesz ukończyć całą gałąź, takie węzły wciąż wymagają pracy."
+  ],
+  "city": [
+    "Honory Miasta: droga do Liberator",
+    "Końcowa część drzewa z kartą Liberator i węzłami 6/10 po lewej.",
+    "Liberator wyznacza koniec drogi. Po dotarciu do niego wróć do węzłów poniżej maksimum, takich jak pokazane 6/10."
+  ],
+  "military": [
+    "Drzewo wojskowe: karty frakcji w drodze do 120",
+    "Trzy karty frakcji w drzewie wojskowym.",
+    "Znajdź kolumnę emblematów i otwórz kartę swojej frakcji. Przed rozpoczęciem badania sprawdź limit w opisie."
+  ],
+  "level200": [
+    "Drzewo wojskowe: boczne węzły i karty frakcji",
+    "Elastyczna obrona i Precyzyjne uderzenie obok trzech kart frakcji.",
+    "Elastyczna obrona. 2/10 to postęp konta ze zrzutu.",
+    "Precyzyjne uderzenie. 7/10 to postęp konta ze zrzutu.",
+    "Karty frakcji są po prawej. Aby otworzyć pierwszy limit 200, wybierz kartę frakcji głównej jednostki."
+  ]
+}

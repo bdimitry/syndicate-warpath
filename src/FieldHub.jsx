@@ -1,3 +1,4 @@
+import {loadLocales} from './loadLocales';
 import {pageUrl} from './siteRoutes';
 import React from 'react';
 import {content, languages} from './content';
@@ -5,18 +6,11 @@ import {rationale} from './rationale';
 import Why from './Why';
 import {calculatorTitle} from './BuildingCalculator';
 
-const labels = {
-  ru: ['Полевой штаб','Офицерские сборки','Развитие и ресурсы','Инструменты','Стоимость улучшений и нехватка ресурсов','Раздел готовится'],
-  en: ['Field headquarters','Officer builds','Progression and resources','Tools','Upgrade costs and resource shortages','In preparation'],
-  pl: ["Sztab polowy","Zestawy oficerów","Postęp i zasoby","Narzędzia","Koszty aktualizacji i niedobory zasobów","W przygotowaniu"],
-  pt: ["Quartel-general de campo","Formações de oficiais","Progressão e recursos","Ferramentas","Custos de atualização e escassez de recursos","Em preparação"],
-  vi: ['Sở chỉ huy','Đội hình sĩ quan','Phát triển và tài nguyên','Công cụ','Chi phí nâng cấp và tài nguyên còn thiếu','Đang chuẩn bị'],
-  ar: ['المقر الميداني','تشكيلات الضباط','التطوير والموارد','الأدوات','تكاليف الترقية والموارد الناقصة','قيد الإعداد'],
-};
+const labels = loadLocales(import.meta.glob('./features/field-hub/locales/*.json', {eager:true, import:'default'}));
 const officerRoutes = [
   ['tanks','mbt'], ['infantry','infantry'], ['artillery','howitzer'], ['aircraft','fighter'], ['naval','carrier'],
 ];
-const guideRoutes = ['construction','units','research','parts','events','combat'];
+const guideRoutes = ['officers','builds','recommendations','construction','units','research','parts','events','combat','quiz'];
 
 export default function FieldHub({lang, setLang, guides}) {
   const t = content[lang];

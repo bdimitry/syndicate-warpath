@@ -1,0 +1,53 @@
+{
+  "freezeTitle": "O que pausar temporariamente",
+  "freezeIntro": "Durante a correria, preserve tábuas, tijolos, concreto, vigas de aço e asfalto para o próximo objetivo. Uma pausa adia atualizações opcionais sem interromper o funcionamento de uma Base.",
+  "speedTitle": "Como progredir mais rápido",
+  "speedIntro": "Visar o gargalo: produção de materiais necessários, pesquisa e atualizações úteis. Primeiro verifique quais ações e cronômetros estão realmente disponíveis no jogo.",
+  "exceptionLabel": "Quando abrir uma exceção",
+  "freeze": [
+    {
+      "title": "Não destrua todos os cinco quartéis igualmente",
+      "text": "Concentre os materiais em um ou dois quartéis relevantes e com requisitos obrigatórios de CC. Adie os outros; desenvolva níveis de unidades, peças e pesquisas para seu exército principal.",
+      "why": "Isso evita gastos de materiais de construção em formações não utilizadas. Os níveis dos quartéis afetam a capacidade e a velocidade de treinamento, peças que não substituem. Tratar o Quartel como quase inútil após o desbloqueio de um nível não é uma regra universal.",
+      "exception": "Atualize um quartel necessário quando isso limitar sua formação principal, treinamento, reabastecimento ou uma atualização necessária."
+    },
+    {
+      "title": "Produtores de recursos: mire em torno de 15–20 e depois faça uma pausa",
+      "text": "De acordo com o plano urgente de SyndiCate, os edifícios de tesouraria/fundos, petróleo e produção de aço podem pausar em torno dos níveis 15–20. Complemente os recursos comuns por meio da coleta de mapas, caminhões em funcionamento e recompensas de eventos.",
+      "why": "Os produtores opcionais competem com o CC e com a produção de materiais. Os níveis 15–20 são uma meta de planejamento, não um ótimo calculado. Um retorno de meses de investimento necessita de custos, ganhos de produção e frequência de cobrança para apoiá-lo; os recursos comuns também não substituem os materiais de construção acabados.",
+      "exception": "Retome quando necessário, quando for útil para o Build Index ou quando a atualização resolver uma escassez real de recursos. Considere sua atividade no mapa."
+    },
+    {
+      "title": "Armazenamento e Radar: atualize por um motivo",
+      "text": "Se a sua versão tiver edifícios/funções de armazenamento ou radar atualizáveis, adie os níveis opcionais. Verifique as condições reais do CC e da parede e os recursos desbloqueados.",
+      "why": "Uma atualização sem propósito de curto prazo retira materiais de sua rota. Um nome ou um guia para outra versão não estabelece uma construção obrigatória.",
+      "exception": "Atualize para um requisito exibido ou um desbloqueio útil necessário agora; não bloqueie uma função crítica apenas para manter os níveis baixos."
+    }
+  ],
+  "speed": [
+    {
+      "title": "Priorize a indústria desde o início",
+      "text": "Siga o plano de pesquisa para Indústria e Indústria Avançada. Leia os bônus reais de produção de materiais e recursos; contar a velocidade de construção apenas quando explicitamente declarado e aplicável.",
+      "why": "Os bônus econômicos iniciais beneficiam os ciclos posteriores e a preparação de materiais. A economia exata depende de pesquisas e filas desbloqueadas; centenas de horas nos níveis 28–32 exigem um cálculo, não uma suposição.",
+      "exception": "A produção de materiais e a própria modernização do edifício são ações diferentes. Combine cada efeito tecnológico com seu gargalo real."
+    },
+    {
+      "title": "Engenharia: produza um passo à frente",
+      "text": "Mantenha as linhas disponíveis ocupadas com os pedidos necessários. Enquanto prepara o próximo CC, produza vigas/perfis de aço desbloqueados, asfalto, concreto e outros materiais de acordo com os custos reais do próximo objetivo, incluindo o Muro.",
+      "why": "A produção antecipada elimina a espera que, de outra forma, só começaria após a descoberta de uma escassez. Preencher slots com materiais desnecessários pode atrasar o pedido necessário.",
+      "exception": "Mude a fila quando os requisitos ou o estoque mudarem. Verifique os nomes dos materiais e a disponibilidade no nível do seu Centro de Engenharia."
+    },
+    {
+      "title": "Aliança, território e ajuda: verifique o efeito",
+      "text": "Antes de correr, verifique a pesquisa da aliança ativa, as habilidades, os bônus territoriais e suas condições. Se o cronômetro relevante tiver um botão de ajuda, solicite ajuda e use as respostas disponíveis dos aliados antes de acelerar.",
+      "why": "Bônus gratuitos aplicáveis ou ajudam a reduzir a necessidade restante de acelerações. Estar perto do QG da Aliança não é, por si só, um bônus, e ajuda por um tempo não significa ajuda para todas as ações.",
+      "exception": "Se não existir nenhum bônus, cronômetro ou ajuda relevante, prossiga sem esperar por um mecânico indisponível. Não exija construção apenas territorial sem condição real."
+    },
+    {
+      "title": "Alinhe atualizações úteis com eventos",
+      "text": "Antes de gastar, verifique Battle Honors/Arms Race e o estágio Jurisdiction atual. Combine ganhos de potência de construção com tarefas de potência e acelerações de produção com tarefas para esse tipo de aceleração. Escolha um limite de recompensa alcançável.",
+      "why": "Uma ação útil pode progredir em vários eventos correspondentes. Concluir uma construção e acelerar os gastos são condições diferentes. Ouro ou acelerações retornam apenas se incluídos na recompensa que você alcança, e não automaticamente a cada gasto.",
+      "exception": "Se a espera bloquear um desbloqueio ou produção importante, avalie o atraso. O calendário do site é uma orientação; verifique as tarefas atuais e redefina os tempos do jogo."
+    }
+  ]
+}

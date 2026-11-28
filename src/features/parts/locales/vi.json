@@ -1,0 +1,206 @@
+{
+  "title": "Linh kiện: từ đồng đến bộ trang bị mạnh",
+  "intro": "Duy trì nguồn vật liệu, đổi bản vẽ dư và chọn linh kiện đúng vai trò cho đơn vị chủ lực.",
+  "tag": "TRANG BỊ / PHÁT TRIỂN",
+  "back": "Về trang chủ",
+  "toc": "Trong hướng dẫn này",
+  "ready": "Đọc hướng dẫn",
+  "sourceLabel": "Đọc thêm",
+  "summary": [
+    "Bật tự tháo linh kiện đồng trong chiến dịch.",
+    "Kiểm tra rồi chuyển đổi bản vẽ bạc và bản vẽ không cần.",
+    "Hoàn thiện bộ trang bị hữu ích trước khi săn kết quả hoàn hảo."
+  ],
+  "sections": [
+    {
+      "id": "materials",
+      "title": "Bản vẽ, vật liệu và linh kiện",
+      "paragraphs": [
+        "Bản vẽ xác định linh kiện có thể chế tạo. Vật liệu dùng để chế tạo. Linh kiện hoàn chỉnh được lắp cho đơn vị để tăng chỉ số. Có bản vẽ không đồng nghĩa đủ vật liệu cho cả bộ.",
+        "Không nhầm vật liệu linh kiện với bánh răng cải tiến đơn vị hoặc vật liệu xây dựng. Có thể tổng hợp vật liệu cấp thấp lên cấp cao; kiểm tra tỉ lệ và chi phí bổ sung trong cửa sổ xác nhận."
+      ],
+      "bullets": [
+        "Mở rương tự chọn để bù đúng loại đang thiếu.",
+        "Giữ vật liệu đa dụng cho loại còn thiếu.",
+        "Không tổng hợp toàn bộ kho khi chưa có kế hoạch chế tạo."
+      ]
+    },
+    {
+      "id": "campaign",
+      "title": "Ô tự tháo linh kiện đồng trong chiến dịch",
+      "paragraphs": [
+        "Ở màn hình chiến dịch chính, bật “Автоматически разбирать детали уровня Медь” ở góc dưới trái. “Медь” là đồng, tức bậc bronze trong hướng dẫn. Tùy chọn tái chế linh kiện mới phù hợp thành vật liệu thay vì tích trang bị; không tăng chất lượng đồ rơi.",
+        "Khi đã dùng trang bị tốt hơn, đây là thói quen hữu ích hằng ngày. Nếu không bật, vật liệu không mất đi mà vẫn nằm trong linh kiện chưa tháo."
+      ],
+      "bullets": [
+        "Mở màn hình chiến dịch chính.",
+        "Bật tự tháo linh kiện Đồng ở góc dưới trái.",
+        "Nhận thưởng hiện có rồi kiểm tra vật liệu và việc lưu tùy chọn.",
+        "Kiểm tra đồng cũ riêng; đừng mặc định ô này dọn toàn bộ kho."
+      ],
+      "callout": "Lúc mới chơi, ưu tiên lấp ô trang bị trống. Giữ đồ đồng còn cần trước khi bật tự tháo."
+    },
+    {
+      "id": "blueprints",
+      "title": "Chuyển đổi bản vẽ dư",
+      "paragraphs": [
+        "Khi bộ đội chủ lực không còn cần đồ bạc, chuyển đổi bản vẽ bạc dư. Làm tương tự với các loại quân ngoài kế hoạch phát triển.",
+        "Đường đi: căn cứ → Xưởng linh kiện → Conversion / Blueprint Conversion. Nút có thể ở trên công trình hoặc trong menu. Bản vẽ đổi thành điểm nghiên cứu bản vẽ; dùng điểm tại cửa hàng chuyển đổi, không phải đổi trực tiếp một bản vẽ lấy một bản khác."
+      ],
+      "bullets": [
+        "Mở chuyển đổi bản vẽ trong xưởng.",
+        "Lọc theo phe và loại quân. Ảnh này không có bộ lọc chất lượng riêng; kiểm tra chất lượng bạc trên thẻ bản vẽ.",
+        "Chọn bản vẽ không cần, xem từng món hiếm và điểm sẽ nhận.",
+        "Xác nhận rồi vào cửa hàng chuyển đổi.",
+        "Mua bản vẽ hoặc vật liệu cần. Phân biệt rương ngẫu nhiên và rương tự chọn."
+      ],
+      "example": {
+        "title": "Ví dụ: tập trung pháo binh",
+        "text": "Đổi bản vẽ bạc dư và loại quân không dùng để đầu tư vào pháo. Giữ bản vẽ cần cho đội thứ hai hoặc chuyển đổi hiện đại. Xem riêng từng bản vẽ vàng + và ++."
+      },
+      "callout": "Không chọn toàn bộ bản vẽ vàng một cách máy móc. Kiểm tra đơn vị hiện tại, tương lai, ô đa dụng và chuyển đổi hiện đại.",
+      "sources": [
+        "conversion",
+        "workshop"
+      ]
+    },
+    {
+      "id": "perfect",
+      "title": "Hiểu kết quả “perfect”",
+      "paragraphs": [
+        "“Perfect” là cách cộng đồng gọi một kết quả chế tạo tốt. Phân biệt bậc vàng, vàng +, vàng ++ với giá trị chỉ số trong khoảng cho phép. Cùng màu không có nghĩa cùng chỉ số.",
+        "Với linh kiện cổ điển, kết quả tốt có thể là vàng + từ bản vẽ vàng, hoặc vàng ++ từ bản vẽ vàng +. Đây là khả năng, không phải công thức nâng chắc chắn món đang lắp. Chỉ số tối đa trong một bậc khác với tăng lên bậc tiếp theo.",
+        "Chế tạo có thể cho kết quả nâng cao, nên bản vẽ vàng thường phù hợp vẫn có thể dùng cho lần thử tiếp theo. Không bảo đảm tăng bậc; xem xác suất và điều kiện hiện tại trong game. Không có cơ sở để hứa thất bại đủ lần sẽ chắc chắn thành công.",
+        "Hoàn thiện bộ trang bị trước. Sau đó chọn linh kiện quan trọng, so sánh giá lần thử và vật liệu trả lại khi tháo. Nhận bản vẽ tốt hơn và chế tạo ra kết quả tốt hơn là hai kết quả riêng, không phải chuỗi bảo đảm."
+      ],
+      "example": {
+        "title": "Ví dụ không bịa xác suất",
+        "text": "Nếu đã có pháo vàng tốt, hãy so sánh chế tạo thêm với việc làm giáp hoặc động cơ còn thiếu. Đừng săn perfect khiến đơn vị chủ lực thiếu bộ trang bị hoạt động."
+      },
+      "callout": "Dấu + chất lượng không phải cấp Thợ máy. Đồ vàng ++ vẫn phải đúng loại và đúng chỉ số.",
+      "sources": [
+        "perfect"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "Chọn theo vai trò đơn vị",
+      "paragraphs": [
+        "Xét vai trò trước, sau đó là chỉ số, tương thích, phe và chi phí. Tổng lực chiến và chấm đỏ chỉ là gợi ý. So sánh trên cùng đơn vị, sĩ quan và hiệu ứng.",
+        "Đọc mọi dòng chỉ số. Cộng thẳng và phần trăm khác nhau. Tốc độ nạp, độ chính xác, xuyên giáp, tầm bắn, tốc độ và kháng chỉ có ích khi linh kiện thực sự cung cấp và đơn vị sử dụng được."
+      ],
+      "rows": [
+        [
+          "Pháo / gây sát thương",
+          "Ưu tiên tấn công hữu ích, nhưng vẫn cần sống sót và đổi vị trí."
+        ],
+        [
+          "Xe tăng / tuyến đầu",
+          "HP, giáp và kháng phù hợp với đòn đánh thực tế phải chịu."
+        ],
+        [
+          "Đơn vị cơ động",
+          "Cân bằng sát thương, tốc độ và sống sót theo nhiệm vụ."
+        ],
+        [
+          "Không quân và hải quân",
+          "Dùng linh kiện đúng lớp; không sao chép nguyên bộ của lục quân."
+        ]
+      ],
+      "callout": "Kiểm tra thưởng cùng phe và giới hạn ô. Không chọn chỉ theo màu.",
+      "sources": [
+        "workshop"
+      ]
+    },
+    {
+      "id": "mechanic",
+      "title": "Thợ máy: hỏa lực và HP",
+      "paragraphs": [
+        "Thợ máy tăng thưởng hỏa lực và HP từ linh kiện. Không vì thế mà tăng xuyên giáp, độ dày giáp, tầm bắn, chính xác, tốc độ di chuyển hay nạp đạn.",
+        "Hỏa lực không phải sát thương cuối báo cáo: mục tiêu, kháng và các hệ số khác vẫn ảnh hưởng. Nói “sát thương và HP” là cách nói tắt; chính xác hơn là Firepower và HP.",
+        "Ưu tiên cờ lê cho đơn vị chủ lực. Phát triển áp dụng cho đơn vị đó, không tự động cho toàn quân. Đơn vị hiện đại có hệ tấn công và phòng thủ riêng; đừng nhầm chỉ số trực tiếp và thưởng linh kiện với bậc chất lượng món đồ."
+      ],
+      "example": {
+        "title": "Đọc hiệu ứng đúng",
+        "text": "Nếu linh kiện có hỏa lực và xuyên giáp, Thợ máy tăng phần hỏa lực áp dụng, không nhân xuyên giáp cùng phần trăm. Nếu có HP và tốc độ, HP tăng nhưng tốc độ không tăng theo."
+      },
+      "sources": [
+        "mechanic",
+        "modern"
+      ]
+    },
+    {
+      "id": "dismantle",
+      "title": "Tháo và tái sử dụng vật liệu",
+      "paragraphs": [
+        "Tháo hủy linh kiện và trả những tài nguyên hiển thị trong xem trước. Cách này giải phóng vật liệu khỏi đồ cũ, bản sao dư và kết quả không cần. Chuyển đổi bản vẽ, tháo linh kiện và hoàn nguyên đơn vị là ba thao tác khác nhau.",
+        "Vào Xưởng linh kiện hoặc nhà máy tháo, chọn tháo linh kiện, lọc và chọn đồ không cần. Kiểm tra đơn vị khác có dùng không, tháo khỏi đơn vị nếu cần rồi đọc toàn bộ tài nguyên hoàn lại trước khi xác nhận.",
+        "Ảnh giao diện do người chơi cung cấp ghi rõ: tháo vàng ++ hoàn 50% vật liệu đã dùng; linh kiện khác hoàn toàn bộ vật liệu. Không hoàn bản vẽ. Vì vậy chế tạo lại vẫn cần bản vẽ mới ngay cả khi hoàn đủ vật liệu. Xem trước riêng các chi phí khác."
+      ],
+      "bullets": [
+        "Đồng không cần là nguồn nguyên liệu thường xuyên.",
+        "Thay đồ đang dùng trước rồi xử lý đồ cũ.",
+        "Loại vàng + / ++ hiếm và bản sao hữu ích khỏi chọn hàng loạt.",
+        "So giá lần chế tạo tiếp theo với lượng hoàn thực tế."
+      ],
+      "sources": [
+        "recycling",
+        "workshop"
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Nguồn bản vẽ và vật liệu",
+      "paragraphs": [
+        "Phân biệt linh kiện hoàn chỉnh, bản vẽ, mảnh bản vẽ và vật liệu. Hàng bán, giới hạn và điều kiện mở phụ thuộc tiến độ và sự kiện."
+      ],
+      "rows": [
+        [
+          "Cửa hàng liên minh",
+          "Mua bản vẽ, rương phù hợp; một số hàng cần nghiên cứu liên minh."
+        ],
+        [
+          "Cửa hàng đấu trường",
+          "Kiểm tra bản vẽ và rương hiện có, cân nhắc các nhu cầu khác dùng cùng tiền."
+        ],
+        [
+          "Cửa hàng chuyển đổi",
+          "Đổi bản vẽ dư lấy điểm rồi mua đúng nhu cầu; mỗi chất lượng có thể có điều kiện riêng."
+        ],
+        [
+          "Chiến dịch",
+          "Vượt màn, nhận thưởng và tái chế đồng không cần để có nguồn vật liệu đều đặn."
+        ],
+        [
+          "Lính dù / Paratrooper Invasion",
+          "SyndiCate ưu tiên sự kiện này cho bản vẽ và vật liệu. Có mặt đúng giờ, hỗ trợ phòng thủ đồng đội và nhận thưởng cá nhân, liên minh. Đây là ưu tiên của liên minh, không phải phép tính lợi nhuận chung."
+        ],
+        [
+          "Sự kiện và cửa hàng khác",
+          "Đổi thưởng mùa, sự kiện bản vẽ; Jurisdiction và thưởng tuần cho vật liệu. Xem hàng hiện tại ở chiến dịch, VIP và chợ đen."
+        ]
+      ],
+      "callout": "Đừng bỏ lỡ lính dù vì chờ đồ rơi hoàn hảo. Kiểm tra thưởng độ khó và cùng phòng thủ.",
+      "sources": [
+        "invasion",
+        "workshop",
+        "conversion"
+      ]
+    },
+    {
+      "id": "routine",
+      "title": "Danh sách SyndiCate",
+      "bullets": [
+        "Nhận thưởng chiến dịch và kiểm tra tự tháo đồng.",
+        "Chọn đơn vị và linh kiện trước khi mở rương tự chọn.",
+        "Kiểm tra rồi đổi bản vẽ bạc dư và loại quân không cần.",
+        "Vai trò và bộ trang bị hữu ích quan trọng hơn màu và lực chiến.",
+        "Đọc tài nguyên trả lại, đặc biệt vàng ++.",
+        "Tích trữ có mục tiêu, tham gia lính dù, kiểm tra cửa hàng.",
+        "Kết hợp lịch sự kiện khi có điểm chế tạo hoặc tháo; không làm đồ vô ích chỉ để lấy điểm."
+      ],
+      "callout": "Kiểm tra linh kiện đầu ra trước chuyển đổi hiện đại. Lên kế hoạch trước thao tác không thể hoàn tác."
+    }
+  ],
+  "evidence": "Vị trí công trình, tự tháo chiến dịch, chuyển đổi, tháo và cửa hàng dùng ảnh người chơi. Thợ máy đối chiếu bài Lilith; perfect theo nguồn cộng đồng. Ảnh AK-190 cho thấy kết quả chế tạo hoàn hảo. Giá và tồn kho chỉ là ví dụ tài khoản, không phải điều kiện cố định."
+}

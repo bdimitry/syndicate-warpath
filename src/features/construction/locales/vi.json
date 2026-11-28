@@ -1,0 +1,59 @@
+{
+  "title": "Ưu tiên xây dựng",
+  "intro": "Kế hoạch SyndiCate: Trung tâm chỉ huy → Trung tâm công binh → phòng thủ bắt buộc → doanh trại cần thiết. Mỗi chu kỳ hướng tới cấp chỉ huy tiếp theo, không nâng đều toàn căn cứ.",
+  "tag": "CĂN CỨ / XÂY DỰNG",
+  "back": "Trang chủ",
+  "toc": "Kế hoạch phát triển",
+  "ready": "Mở hướng dẫn",
+  "headings": [
+    "Chỉ nâng thứ phục vụ kế hoạch",
+    "01 · Trung tâm chỉ huy",
+    "02 · Trung tâm công binh",
+    "03 · Tường và phòng thủ",
+    "04 · Doanh trại cần thiết",
+    "Lặp lại chu kỳ",
+    "Kiểm tra điều kiện"
+  ],
+  "principle": "Mở điều kiện cấp tiếp theo của Trung tâm chỉ huy. Nâng các công trình đáp ứng điều kiện đó và duy trì sản xuất vật liệu. Không nâng đều toàn căn cứ chỉ để cùng cấp.",
+  "principleWhy": "Mỗi nâng cấp không cần thiết lấy vật liệu khỏi mục tiêu kế tiếp. Kế hoạch tập trung giảm lãng phí, nhưng vẫn cần nâng để sản xuất, nghiên cứu và quân chủ lực tiếp tục phát triển.",
+  "stages": [
+    {
+      "title": "Trung tâm chỉ huy là mục tiêu chính",
+      "text": "Nâng ngay khi đủ điều kiện hiển thị và vật liệu. Nếu chưa thể nâng, giải quyết đúng điều kiện còn thiếu thay vì nâng công trình ngẫu nhiên.",
+      "why": "Trung tâm chỉ huy định hướng phát triển căn cứ và mở thêm khả năng. Không trì hoãn nâng cấp đã sẵn sàng chỉ để đưa công trình phụ lên cùng cấp.",
+      "check": "Trước khi chi: xem điều kiện và giá của đúng cấp chỉ huy tiếp theo."
+    },
+    {
+      "title": "Phát triển công binh cùng cấp chỉ huy",
+      "text": "Phát triển Trung tâm công binh, nơi sản xuất vật liệu xây dựng, theo Trung tâm chỉ huy. Chuẩn bị vật liệu cho chu kỳ sau và dùng các dây chuyền có sẵn. “Song song” nghĩa là lập kế hoạch cả hai hướng cùng nhau.",
+      "why": "Vật liệu chế tạo cần thời gian: kho tài nguyên thông thường không thay vật liệu thành phẩm còn thiếu. Ở cấp trung và cao, sản xuất vật liệu phức tạp có thể thành nút thắt. Sản xuất đúng thứ nâng cấp tiếp theo thiếu, không chia đều mọi loại.",
+      "check": "Trước khi chi: so kho và hàng đợi sản xuất với nhu cầu giai đoạn sau."
+    },
+    {
+      "title": "Tường, tháp pháo và phòng thủ",
+      "text": "Kiểm tra màn hình nâng tường và yêu cầu chỉ huy. Nếu trò chơi yêu cầu tháp pháo, tháp canh hay công trình phòng thủ khác, nâng đúng công trình đến cấp hiển thị. Không coi “Trung tâm phòng thủ” là bắt buộc ở mọi bước khi trò chơi không yêu cầu.",
+      "why": "Phải hoàn tất điều kiện liên quan mới tiến tới nâng cấp mục tiêu. Tuy nhiên chưa xác nhận chuỗi cố định tường → tháp pháo → Trung tâm phòng thủ cho mọi cấp; nâng thừa có thể chỉ tốn vật liệu.",
+      "check": "Trước khi chi: làm theo điều kiện hiển thị, không theo danh sách công trình chung."
+    },
+    {
+      "title": "Doanh trại theo nhiệm vụ hiện tại",
+      "text": "Nâng doanh trại cần cho giai đoạn hoặc quân chủ lực. Có thể tập trung một đến hai doanh trại phù hợp; không tự nâng đều phần còn lại. Nâng sân bay và Trung tâm nghiên cứu khi trò chơi hoặc kế hoạch phát triển yêu cầu.",
+      "why": "Nâng tất cả doanh trại chia vật liệu cho các hướng chưa dùng. “Tối thiểu” không được chặn nghiên cứu, đơn vị hay bổ sung quân cần thiết: nâng cấp có thể hợp lý vì công dụng dù không trực tiếp là điều kiện chỉ huy.",
+      "check": "Trước khi chi: chỉ rõ điều kiện hoặc chức năng được mở."
+    }
+  ],
+  "checkLabel": "Kiểm tra trước nâng cấp",
+  "cycleTitle": "Một chu kỳ, một mục tiêu tiếp theo",
+  "cycle": [
+    "Xem cấp chỉ huy tiếp theo và ghi điều kiện còn thiếu.",
+    "So vật liệu yêu cầu với kho và đặt sản xuất phần thiếu.",
+    "Hoàn tất phòng thủ, doanh trại hoặc công trình khác nếu trò chơi yêu cầu.",
+    "Nâng chỉ huy rồi kiểm tra lại điều kiện và sản xuất."
+  ],
+  "cycleWhy": "Kiểm tra sau mỗi cấp tránh chi theo danh sách cũ. Nếu cần ngưỡng chỉ số xây dựng thay vì công trình cụ thể, đạt ngưỡng hiển thị bằng nâng cấp hữu ích, không tự đặt công trình bắt buộc.",
+  "verification": "Đây là ưu tiên SyndiCate, không phải bảng điều kiện mọi phiên bản và cấp. Bài Lilith về thiết kế lại căn cứ thuộc bản 3.0, cung cấp bối cảnh lịch sử. Kiểm tra điều kiện, chỉ số xây dựng, tên và giá trong bản trò chơi hiện tại.",
+  "verificationWhy": "Cơ chế và tên đã thay đổi; hướng dẫn cũ không chứng minh tháp pháo, doanh trại hay sân bay cụ thể bắt buộc ở cấp của bạn. Màn hình nâng cấp hiển thị điều kiện cần hoàn thành hiện tại.",
+  "sourceLabel": "Tài liệu kiểm tra",
+  "researchLink": "Thứ tự nghiên cứu →",
+  "eventsLink": "Lịch tài nguyên →"
+}

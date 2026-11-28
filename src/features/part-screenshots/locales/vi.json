@@ -1,0 +1,91 @@
+{
+  "zoom": "Phóng to ảnh",
+  "close": "Đóng",
+  "original": "Mở ảnh gốc",
+  "note": "Ảnh do người chơi cung cấp. Giao diện tiếng Nga; giá, số lượng và giảm giá là ví dụ của tài khoản này, không phải điều kiện cố định.",
+  "items": {
+    "perfect-ak190": {
+      "title": "Kết quả chế tạo hoàn hảo: AK-190",
+      "alt": "Cửa sổ linh kiện nâng cấp với dấu Perfect và chỉ số AK-190.",
+      "points": [
+        "Dấu Perfect và chất lượng Vàng++ cho biết kết quả chế tạo.",
+        "Kiểm tra ô, loại đơn vị và chỉ số để biết linh kiện có hợp với đơn vị chủ lực không.",
+        "Ghi chú bên dưới cho biết thưởng của phe Martyrs’ Watch. Kiểm tra phe của đơn vị khi đánh giá linh kiện."
+      ]
+    },
+    "conversion-filter": {
+      "title": "Bước 2. Lọc bản vẽ không cần",
+      "alt": "Bộ lọc chuyển đổi bản vẽ đang chọn mọi phe và loại quân hiển thị.",
+      "points": [
+        "Nút bộ lọc. Cửa sổ này đổi danh sách hiển thị, chưa chuyển đổi bản vẽ nào.",
+        "Phe và nhóm đa dụng. Kiểm tra riêng bản vẽ đa dụng; đa dụng không có nghĩa là thừa.",
+        "Loại quân. Hiện mọi loại đều được chọn. Ví dụ muốn giữ lựu pháo, chỉ hiển thị loại không cần và bỏ chọn “Гаубицы”. Kiểm tra chất lượng bạc trên thẻ; màn hình này không có bộ lọc chất lượng riêng.",
+        "Nhấn “ОК”, quay lại thẻ và kiểm tra lựa chọn thực tế trước khi xác nhận. Bộ lọc hiển thị không bảo vệ khỏi chọn hàng loạt sai."
+      ]
+    },
+    "conversion-store": {
+      "title": "Bước 3. Dùng điểm ở cửa hàng chuyển đổi",
+      "alt": "Cửa hàng chuyển đổi có hai số dư riêng 650 và 2000, rương và cờ lê.",
+      "points": [
+        "Sau chuyển đổi, mở “Магазин конверсии” bên trái để chọn thưởng, không phải chọn bản vẽ đem đổi.",
+        "Hai tiền tệ tách biệt: ví dụ 650 điểm xanh và 2000 điểm nâu. Không cộng chung; so đúng biểu tượng giá và số dư.",
+        "Rương vật liệu giá 800 điểm xanh, rương bản vẽ cạnh đó giá 1800. Có 650 thì chưa đủ. Đọc mô tả vì rương không bảo đảm được chọn linh kiện cụ thể.",
+        "Rương bản vẽ tăng hạng trung giá 6000 điểm nâu; 2000 chưa đủ. Chọn đúng quân, xem giá và giới hạn. Cờ lê ở đây dùng cho Thợ máy, không phải chìa khóa trang bị trong lịch sự kiện."
+      ]
+    },
+    "dismantling": {
+      "title": "Tháo: hoàn lại và mất đi",
+      "alt": "Nhà máy tháo, mục tháo linh kiện và quy tắc hoàn vật liệu, bản vẽ.",
+      "points": [
+        "Vào nhà máy tháo → “Разборка детали”. Khác với tháo đơn vị, đặt lại và tab “Улучшенный разбор”.",
+        "Quy tắc trong game: vàng ++ hoàn 50% vật liệu đã dùng; linh kiện khác hoàn toàn bộ vật liệu. Không hoàn bản vẽ.",
+        "Ở đây có ba linh kiện hiển thị. Có trong danh sách không có nghĩa đều là đồ thừa. Xem lại chọn nhanh, nhất là món hiếm và bản sao cần giữ.",
+        "“Разобрать” xác nhận hủy. Ví dụ dùng 100 vật liệu cho vàng ++ thì nhận lại 50; chế tạo lại cần bù vật liệu và bản vẽ mới. Đây là phép tính minh họa, không phải xem trước hoàn đồ có trong ảnh."
+      ]
+    },
+    "alliance-store": {
+      "title": "Cửa hàng liên minh: mua theo đội hình",
+      "alt": "Cửa hàng dùng xu đóng góp và rương bản vẽ các loại quân.",
+      "points": [
+        "Xu đóng góp dùng để mua ở đây. Ví dụ đang có 173; so với giá rương.",
+        "Rương bản vẽ lựu pháo trong ảnh giá 2360, nhiều loại khác 4720. Đây là giá của đề nghị này. Đừng mua loại quân ngoài kế hoạch chỉ vì có hàng.",
+        "Rương vật liệu và rương bản vẽ giải quyết hai nhu cầu khác nhau. “Распродано” nghĩa là hết hàng; theo dõi giờ làm mới."
+      ]
+    },
+    "arena-store": {
+      "title": "Cửa hàng đấu trường: bản vẽ, vật liệu, Thợ máy",
+      "alt": "Cửa hàng đấu trường có rương, cờ lê, giá và nhãn hết hàng.",
+      "points": [
+        "Nhiều rương có tên gần giống. Mở mô tả để biết bản vẽ hay vật liệu, chất lượng, ngẫu nhiên hay tự chọn.",
+        "Cờ lê tăng Thợ máy, không trực tiếp chế tạo linh kiện. Bánh răng phía dưới là phụ tùng đơn vị, không phải vật liệu chế tạo linh kiện.",
+        "Giảm giá, tồn kho và bộ đếm thuộc lượt cửa hàng hiện tại. Ưu tiên quân chủ lực thay vì mua mọi món giảm giá."
+      ]
+    },
+    "base-workshop": {
+      "title": "Vị trí xưởng linh kiện và nhà máy tháo",
+      "alt": "Căn cứ có xưởng linh kiện gần giữa và nhà máy tháo phía trên bên trái.",
+      "points": [
+        "Công trình “Мастерская запчастей” là xưởng linh kiện. Tìm chế tạo và lối vào chuyển đổi bản vẽ ở đây.",
+        "“Разборочный комплекс” là nhà máy tháo riêng, có tab tháo linh kiện đã minh họa. Đừng nhầm hai công trình và hai thao tác."
+      ]
+    },
+    "campaign-auto-disassembly": {
+      "title": "Chiến dịch: bật tự tháo linh kiện Đồng",
+      "alt": "Màn hình chiến dịch với ô tự tháo linh kiện Đồng đã bật ở góc dưới trái.",
+      "points": [
+        "Ô ở ngay góc dưới trái màn hình chiến dịch chính: “Автоматически разбирать детали уровня Медь”. Trong ảnh đã bật. “Медь” là đồng, tức bậc bronze của hướng dẫn.",
+        "Khu nhận thưởng tích lũy nằm bên phải giữa, hiện báo đã nhận hết. Ô này tái chế đồ rơi phù hợp; không đổi thành vàng, tăng chất lượng đồ rơi hay mua năng lượng."
+      ]
+    },
+    "conversion-selection": {
+      "title": "Bước 1. Mở chuyển đổi và kiểm tra thẻ",
+      "alt": "Màn hình chuyển đổi chính có hai thẻ bản vẽ, bộ lọc và nút xác nhận.",
+      "points": [
+        "Mở “Конвертировать”. Mô tả bên trái cho biết bản vẽ đổi thành điểm nghiên cứu hoặc nghiên cứu nâng cao dùng tại cửa hàng chuyển đổi.",
+        "Có bản vẽ pháo máy bay NS-37 và bệ phóng 48 ống. Đây chỉ là ví dụ giao diện, không phải yêu cầu hủy hai món này. So từng món với kế hoạch đơn vị.",
+        "Mở “Фильтр” để lọc phe và loại quân. Ảnh tiếp theo giải thích bộ lọc.",
+        "Chỉ nhấn “Конвертировать” sau khi kiểm tra lựa chọn thực tế. Xem bản vẽ tiêu hao và loại điểm nhận trước xác nhận; sau đó mới sang cửa hàng."
+      ]
+    }
+  }
+}

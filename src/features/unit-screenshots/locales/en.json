@@ -1,0 +1,32 @@
+{
+  "assembly": [
+    "Assembly: faction tab and stars on a unit card",
+    "Assembly screen with the Martyrs’ Watch faction selected.",
+    "Use the faction tab above the list to find units from the right camp. Check the model name on the card when looking for an identical copy.",
+    "Stars appear at the bottom of the card. For example, the Kit-class submarine has two gold stars without stripes: tier 7.0."
+  ],
+  "faction": [
+    "Crates: a locked faction crate",
+    "The locked Vanguard Division crate is selected in the crate list.",
+    "The padlock shows that the faction crate is currently unavailable. Check that the selected faction matches your roster plan before opening it.",
+    "The timer and the early unlock price are below the progress bar. If there’s no reason to rush, wait for the timer; check the price in your game."
+  ],
+  "progress": [
+    "Crates: coupon progress and reward overview",
+    "Ground and naval forces crate with a progress bar at 43 out of 100.",
+    "The bar shows current progress on the crates screen. Here it reads 43 out of 100 as an in-game example.",
+    "Use the reward overview to check what the selected crate contains before spending coupons."
+  ],
+  "disassembly": [
+    "Where to get prototype pieces",
+    "Disassembly Plant with a selected ship and the return preview.",
+    "Open Advanced Unit Disassembly in the Disassembly Plant.",
+    "Check the faction of the pieces in the return preview before confirming."
+  ],
+  "prototypes": [
+    "How to recognize the prototype research screen",
+    "Prototype research screen with faction and universal blueprints.",
+    "The blueprints and the universal prototype research label distinguish this screen from the faction crates.",
+    "Avoid Prototype Research as your main source of prototype pieces. Save coupons for your main faction’s crates."
+  ]
+}

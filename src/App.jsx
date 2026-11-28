@@ -30,8 +30,17 @@ import CombatGuide from './CombatGuide';
 import {combat} from './combat';
 import './fieldHub.css';
 import {pageUrl} from './siteRoutes';
+import Quiz, {quizCopy} from './features/quiz/Quiz';
+import OfficerCatalog, {catalogCopy} from './features/builds/OfficerCatalog';
+import {Community, Recommendations, communityCopy, recommendedCopy} from './features/builds/BuildPages';
+import Admin, {AccountAction, adminCopy} from './features/admin/Admin';
 
 const pages = {
+  officers: [OfficerCatalog, catalogCopy],
+  builds: [Community, communityCopy],
+  recommendations: [Recommendations, recommendedCopy],
+  admin: [Admin, adminCopy],
+  quiz: [Quiz, quizCopy],
   sponsors: [Sponsors, sponsors],
   combat: [CombatGuide, combat],
   construction: [ConstructionGuide, construction], units: [UnitsGuide, units],
@@ -95,7 +104,7 @@ export default function App({initialLanguage, page}) {
       </nav>
       <SiteNavigation lang={lang} page={page} homeLabels={t.nav} guides={guides}/>
       <div className="language"><span aria-hidden="true">文 / A</span>
-        <select aria-label="Language / Язык / اللغة / Ngôn ngữ / Język / Idioma" value={lang} onChange={event => changeLanguage(event.target.value)}>
+        <select aria-label="Language / Язык / اللغة / Ngôn ngữ / Język / Idioma / Langue" value={lang} onChange={event => changeLanguage(event.target.value)}>
           {Object.entries(languages).map(([code,name]) => <option key={code} value={code} lang={code}>{name}</option>)}
         </select>
       </div>
@@ -106,6 +115,7 @@ export default function App({initialLanguage, page}) {
       <p>{t.footer}</p>
       <a className="footer-sponsors" href={pageUrl(lang, 'sponsors')} aria-current={page === 'sponsors' ? 'page' : undefined}>{sponsors[lang].title}</a>
       <span>© {new Date().getFullYear()} SyndiCate</span>
+      <AccountAction lang={lang}/>
     </footer>
   </>;
 }

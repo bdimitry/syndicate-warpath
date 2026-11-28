@@ -1,0 +1,65 @@
+{
+  "title": "Mechanika walki",
+  "back": "Podręcznik",
+  "intro": "Wypady artylerii, wybór celu przez bazę i wyczerpywanie rezerw: działania, powody i testy.",
+  "caution": "Pełne algorytmy serwera nie są publiczne. To teoria z przekazanej rozmowy, a nie udowodniona uniwersalna strategia optymalna SyndiCate. Dawne czasy i hipotezy wymagają testów w obecnej wersji.",
+  "test": "Co sprawdzić",
+  "source": "Źródło i ograniczenia",
+  "sourceLink": "Oryginalna rozmowa o mechanice walki",
+  "sourceNote": "Opracowano na podstawie przekazanej rozmowy. Wzmianki o starych poradnikach nie potwierdzają obecnych ukrytych mechanik; niezweryfikowane liczby nie są regułami.",
+  "sections": [
+    [
+      "Cykl walki i skuteczność",
+      [
+        "Model pojęciowy: rozkaz → sprawdzenie celu i zasięgu → podejście i przygotowanie → atak i obrażenia → kolejna czynność. To niepotwierdzona kolejność operacji serwera.",
+        "Oceniaj łącznie obrażenia strzału, częstotliwość, rzeczywisty czas ostrzału i przeżywalność."
+      ],
+      "Podejście i przestoje skracają czas zadawania obrażeń. Wytrzymała osłona może dać artylerii czas na strzał; duże obrażenia nie pomogą, gdy zginie przed nim.",
+      "Przy stałych składach i warunkach zapisz rozkaz, pierwszy strzał, kolejne ataki i odwrót."
+    ],
+    [
+      "Krótkie wypady artylerii",
+      [
+        "Trzymaj artylerię w bazie do odpowiedniej chwili. Wybierz groźny lub podatny cel, sprawdź zasięg, rozkaż atak i obserwuj strzał oraz odpowiedź. Po ataku lub pojawieniu się zagrożenia oceń powrót.",
+        "Przy gotowym do ataku lekkim czołgu dbaj o dystans i osłonę. Nie ścigaj uciekającego przeciwnika wolną artylerią."
+      ],
+      "Krótki wypad ogranicza ekspozycję, ale zbyt szybki powrót może przerwać atak. Odległy cel wymusza ruch; bliskość bazy nie gwarantuje ratunku.",
+      "Nie zakładaj, że powrót anuluje lecące pociski lub umiejętności. Nagraj ich zachowanie po wejściu do garnizonu."
+    ],
+    [
+      "Przeładowanie i zasięg",
+      [
+        "Porównaj ciągły ostrzał na zewnątrz, wyjście → strzał → powrót oraz ponowne wyjście przed oczekiwanym końcem przeładowania. Zachowanie postępu w garnizonie jest hipotezą.",
+        "Źródło wspomina dawną taktykę zasięgu pięciu pól z Antoniną. Sprawdź obecny opis umiejętności i rzeczywisty zasięg; aktywny obrońca może wyprowadzić artylerię."
+      ],
+      "Jeśli przeładowanie trwa wewnątrz, wypady mogą skrócić ekspozycję. Jeśli się resetuje, częste powroty zmniejszą tempo ognia. Przewaga zasięgu zależy od możliwości obrońcy.",
+      "Zmierz odstępy między strzałami w trzech wariantach przy tych samych oficerach i warunkach. Ruch testuj osobno."
+    ],
+    [
+      "Szturm i wybór celu",
+      [
+        "Najpierw atakuje wytrzymały czołg → obserwuj cel obrony → dołącz artylerię → kontroluj zmianę celu i odwrót. Kieruj się widocznym ogniem, nie stałym opóźnieniem.",
+        "Pierwszy atakujący, najbliższy cel, zachowanie celu, ponowna ocena zagrożenia i zmiana po zdarzeniu to możliwe modele, nie potwierdzone reguły; mogą się łączyć."
+      ],
+      "Kolejne wejścia pozwalają sprawdzić, czy czołg przyjmuje ogień przed narażeniem artylerii. Po zmianie celu kolejność nie gwarantuje już osłony.",
+      "Odwróć kolejność ataków, potem zmień tylko dystans. Osobno sprawdź odwrót, zniszczenie i powrót pierwszego celu do garnizonu. Powtarzaj i nagrywaj; jedna walka nie dowodzi reguły."
+    ],
+    [
+      "Wyczerpywanie rezerw",
+      [
+        "Oddziel obrażenia bojowe, odtwarzanie jednostek i zużycie rezerw. Licznik zabitych nie oznacza zużycia rezerw jeden do jednego.",
+        "Wybierz dopuszczalny cel, walcz krótko, wycofaj uszkodzone jednostki i oceń przed powtórką. Porównaj straty obu stron, własne rezerwy i możliwość dalszej walki; zapas i tempo odnowy wroga mogą być nieznane."
+      ],
+      "Dużo zabitych nie gwarantuje korzystnej wymiany, gdy własne straty wcześniej kończą walkę. Przerwij niekorzystne powtórki; ataki na silną bazę dla statystyk mogą wyczerpać ciebie.",
+      "Zapisuj rezerwy przed odtworzeniem i po nim. Liczby w źródle to ilustracja, nie współczynnik przeliczenia strat."
+    ],
+    [
+      "Dalsze testy",
+      [
+        "Osobno badaj penetrację, pancerz, przygotowanie umiejętności, skupienie lub podział ognia, anulowanie ręcznym rozkazem, celowanie po powrocie, pomiar zasięgu, salwy, pozycję bazy i efekty oficerów."
+      ],
+      "Zmiana wielu czynników utrudnia wskazanie przyczyny. Nagrania i powtarzalne warunki oddzielają obserwacje od założeń przed wydaniem zaleceń sojuszowi.",
+      "Zmieniaj jeden czynnik. Zapisz wersję, skład, oficerów, umiejętności, pozycje i film z czasem; pokaż początek ataku czołgu, wyjście artylerii i zachowanie celu bazy."
+    ]
+  ]
+}

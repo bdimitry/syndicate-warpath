@@ -1,0 +1,18 @@
+.build-page{max-width:72rem;margin-inline:auto;padding-block:3rem;color:#eeeae1;overflow-wrap:anywhere}
+.build-page h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;margin-bottom:1rem}
+.build-page h2{margin-block:1.5rem .6rem}.build-page p{line-height:1.55}
+.build-page label,.build-form,.build-page fieldset{display:grid;gap:.45rem;min-width:0}
+.build-page button,.build-page select,.build-page input:not([type=checkbox]),.build-action{font:inherit;color:#f1e6d2;background:#27231e;border:1px solid #766751;border-radius:.4rem;padding:.65rem;max-width:100%}
+.build-page button,.build-action{cursor:pointer}.build-page button:disabled{opacity:.55}
+.build-page fieldset,.published-build,.build-form,#officer-detail{border:1px solid #51483c;border-radius:.65rem;padding:1rem}
+.build-page legend{padding-inline:.4rem;font-weight:bold}.build-page label:has(input[type=checkbox]){display:flex;align-items:center;gap:.5rem}
+.build-form,.build-filters,.published-build,.build-tools,#officer-detail{margin-block:1.3rem}
+.build-filters,.build-roles{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))}
+.build-tools{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}.build-tools a,.build-page h2 a{color:#e3c18c}
+.build-form{gap:1rem}.build-form>button{justify-self:start}.published-build .build-portrait{width:5rem;height:6rem;object-fit:contain}
+.officer-roster{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(7rem,1fr))}
+.officer-roster button{display:grid;align-content:start;justify-items:center;gap:.45rem}
+.officer-roster img{width:4rem;height:5rem;object-fit:contain}.officer-roster button[aria-pressed=true]{border-color:#f1c56e}
+.skill-detail{display:flex;gap:1rem;align-items:flex-start;padding-block:1rem;border-bottom:1px solid #4d4436}
+.skill-detail img{width:3.5rem;height:3.5rem}.skill-detail p{white-space:pre-line}
+.build-page details{margin-block:1rem}.build-page summary{cursor:pointer}

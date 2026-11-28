@@ -1,0 +1,1143 @@
+{
+  "uncle-ivankov": {
+    "name": "Wujek Iwanow",
+    "fullName": "Rusłan Iwankow",
+    "biography": "Zapytaj dowolnego żołnierza o Rusłana Iwankowa, a dowiesz się, że to skąpiec i oszust, ale wszyscy i tak zwracają się do niego, gdy czegoś potrzebują. Dlaczego? Bo każdy wie, że Rusłan potrafi załatwić dosłownie wszystko… o ile jesteś w stanie za to zapłacić.\n  Często krążą plotki, że na wojnie tak naprawdę zarabiają tylko ludzie pokroju Rusłana, ale ten na to tylko się uśmiecha i wzrusza ramionami.",
+    "labels": [
+      "Czołg",
+      "Garnizon",
+      "Obrona"
+    ],
+    "career": "Czarny rynek",
+    "country": "Francja"
+  },
+  "serzhant-spaner": {
+    "name": "Sierżant Spanner",
+    "fullName": "Jack Spanner",
+    "biography": "Doświadczony inżynier powołany do służby po wybuchu wojny, aby szkolić młodych żołnierzy dopiero zdobywających umiejętności bojowe.\nNie walczy na linii frontu, jednak cała armia czuje się bezpieczniej, wiedząc, że jest w pobliżu.",
+    "labels": [
+      "Czołg",
+      "Oblężenie",
+      "Obrona"
+    ],
+    "career": "Inżynier",
+    "country": "USA"
+  },
+  "steel-angel": {
+    "name": "Stalowy Anioł",
+    "fullName": "Elif Demir",
+    "biography": "Żołnierze często zastanawiają się, co taka cicha dziewczyna jak Elif robi na linii frontu, ale ona pozostaje skupiona na pracy – zajęta tworzeniem swoich „cudów”.\nGdy kończy i pakuje swoje rzeczy, jakby właśnie dokręciła poluzowaną śrubę, wątpliwości i niedowierzanie tych, którzy w nią wątpili, po cichu znikają. Jej obecność staje się symbolem nadziei, gdy pojawiają się problemy mechaniczne.\nJej umiejętności utrzymują pełną moc artylerii, chroniąc sojuszników przy każdym grzmiącym wystrzale.",
+    "labels": [
+      "Artyleria",
+      "Garnizon",
+      "Zdolności"
+    ],
+    "career": "Mechanik artylerii",
+    "country": "Turcja"
+  },
+  "miss-persi": {
+    "name": "Panna Percy",
+    "fullName": "Percy",
+    "biography": "Świetnie wykształcona i niezwykle drobiazgowa, słowem prawdziwa profesjonalistka.\nMarzy, aby zostać słynną pisarką, ale przede wszystkim chce dopilnować całkowitego pokonania Frakcji Kruków.",
+    "labels": [
+      "Uniwersalność",
+      "Garnizon",
+      "Pomoc"
+    ],
+    "career": "Adiutant",
+    "country": "Wielka Brytania"
+  },
+  "champion-of-the-people": {
+    "name": "Zbawczyni Ludu",
+    "fullName": "Antonina Szewczenko",
+    "biography": "Największym marzeniem Antoniny Szewczenko jest przekazywać wiedzę i pomysły zwykłym ludziom.\nJej praca obejmuje pisanie i rozpowszechnianie literatury. Choć niektórzy postrzegają taką pracę jako mozolną, ona ma do niej niezaprzeczalny talent.\nNiepiśmienni żołnierze zbierają się wokół niej i słuchają historii oraz poznają prawdę o otaczającym ich świecie.",
+    "labels": [
+      "Artyleria",
+      "Garnizon",
+      "Zdolności"
+    ],
+    "career": "Komisarz",
+    "country": "ZSRR"
+  },
+  "stinger-fist": {
+    "name": "Kąsająca Pięść",
+    "fullName": "Michel Louis",
+    "biography": "Michel Louis to imię, które wzbudza strach w sercach bokserów na całym świecie. Niektórzy twierdzą, że wystarczy jego nieprzejednany wzrok, a dłonie przeciwników zaczynają się pocić.\nMichel szlifował swoje zdolności w tysiącach brutalnych walk podziemnych. Czasami nawet członkowie jego drużyny podświadomie unikają z nim kontaktu wzrokowego.",
+    "labels": [
+      "Artyleria",
+      "Garnizon",
+      "Atak"
+    ],
+    "career": "Bokser",
+    "country": "Francja"
+  },
+  "lady-shadow": {
+    "name": "Zjawa",
+    "fullName": "Mulian",
+    "biography": "Mulian należy do sekretnej jednostki zwanej Zmierzchem i ukrywa się pod kryptonimem Agentka M. Do jej obowiązków jako tajnej śledczej należy tropienie przypadków korupcji i nadużyć w organizacjach sojuszniczych, co często jest źródłem konfliktów z innymi.\nMimo to Mulian nie przejmuje się swoją popularnością. Ma jasną misję: ujawnić nieuchwytnego agenta Frakcji Kruków, który zagraża przyszłości sił sprzymierzonych.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Śledcza",
+    "country": "Chiny"
+  },
+  "haymaker": {
+    "name": "Żniwiarz",
+    "fullName": "Jackson Hays",
+    "biography": "Jackson Hays pochodzi z przemysłowego miasta. Wychował się przy odgłosach ciężkich maszyn i wybuchów w kopalniach. Ten inżynier mechanik został zwerbowany przez armię do pracy nad projektem uzbrojenia nowej generacji.\nPodczas pracy nad projektem Jackson przypadkowo odkrył, że jego własne projekty były przemycane do Frakcji Kruków. Oburzony przekazał dowody swoim przełożonym, oczekując śledztwa. Zamiast tego został przeniesiony, a następnie wysłano za nim oddział zabójców. Używając prowizorycznego ładunku wybuchowego, Jackson utorował sobie drogę ucieczki i zbiegł. Niedługo potem siły sprzymierzone znalazły go i ocaliły.\nZ wdzięczności i potrzeby naprawienia błędów Jackson postanowił wspomóc siły sprzymierzone. Jego niepowtarzalne doświadczenie szybko zapewniło mu stanowisko inżyniera odpowiedzialnego za opracowywanie specjalnej amunicji. Teraz jest gotowy, aby dokonać zemsty. Jeden wybuch po drugim.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Specjalista od amunicji",
+    "country": "Australia"
+  },
+  "golos-istiny": {
+    "name": "Głos Prawdy",
+    "fullName": "Ana Garcia",
+    "biography": "Przed wojną Ana Garcia była fotografką. Pewnego wieczoru podczas robienia zdjęć przypadkowo sfotografowała okrucieństwa Frakcji Kruków.\nUciekając przed agentami tej organizacji, którzy mieli ją zlikwidować, straciła swojego asystenta.\nOd tamtej pory zaangażowała się w odkrywanie niezliczonych zbrodni siepaczy Frakcji Kruków, co zapewniło jej miejsce na ich czarnej liście.",
+    "labels": [
+      "Uniwersalność",
+      "Garnizon",
+      "Pomoc"
+    ],
+    "career": "Fotograf wojenny",
+    "country": "Hiszpania"
+  },
+  "belaya-volchitsa": {
+    "name": "Biała Wilczyca",
+    "fullName": "Mira Wołkowa",
+    "biography": "Niewiele wiadomo o tajemniczej przeszłości Miry Wołkowej.\nWielu chciałoby poznać okoliczności, w jakich narodziła się ta bezlitosna i zaprawiona w bojach wojowniczka.\nChoć uchodzi za bezwzględną, to wrodzone poczucie obowiązku i odpowiedzialności pozwoliło jej zdobyć zaufanie żołnierzy, którymi dowodzi.",
+    "labels": [
+      "Piechota",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Kapitanka komandosów",
+    "country": "ZSRR"
+  },
+  "krovavaya-meri": {
+    "name": "Krwawa Mary",
+    "fullName": "Dorothy Rodriguez",
+    "biography": "Krwawa Mary to pseudonim legendarnej agentki centrum operacji specjalnych. Jedynie garstka osób zna ją jako Dorothy Rodriguez, jednak jej prawdziwe imię i nazwisko pozostaje tajemnicą.\nKrwawa Mary to weteranka tej organizacji i głęboko zakonspirowana agentka Aliantów, która zbiera kluczowe informacje na temat programów zbrojeniowych Frakcji Kruków. Cieszy się niemal mitycznym statusem zarówno wśród sojuszników, jak i wrogów.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Mobilność"
+    ],
+    "career": "Tajny agent",
+    "country": "Hiszpania"
+  },
+  "mashina-voyny": {
+    "name": "Machina wojenna",
+    "fullName": "Randall Miller",
+    "biography": "Randall Miller ma szczególny talent do posługiwania się bronią i nieustannie rwie się do walki. Nie okazuje swoim wrogom żadnej litości, a w jego żyłach płynie czysta adrenalina.\nW rękach dzierży swój ukochany karabin Maxim, który znalazł na polu bitwy. Starsi oficerowie z sił sprzymierzonych określają go mianem najprawdziwszej Machiny Wojennej.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Starszy sierżant sztabowy",
+    "country": "USA"
+  },
+  "vulkan": {
+    "name": "Wulkan",
+    "fullName": "Walery Aleksiej",
+    "biography": "Niezwykła siła Walerego Aleksieja zapewniła mu szacunek w armii ceniącej sobie silne jednostki.\nDowodzona przez niego artyleria dysponuje niewiarygodną siłą ognia, która zmiata pozycje wroga z powierzchni ziemi.\nGdziekolwiek nie pójdzie, Wulkan zostawia po sobie śmierć i pożogę.",
+    "labels": [
+      "Artyleria",
+      "Oblężenie",
+      "Atak"
+    ],
+    "career": "Dowódca artylerii",
+    "country": "ZSRR"
+  },
+  "dawn-anthem": {
+    "name": "Hymn Brzasku",
+    "fullName": "Aminah Zanduni",
+    "biography": "Aminah Zanduni kiedyś marzyła o karierze akademickiej lub medycznej. Ale Frakcja Kruków sprawiła, że marzenia legły w gruzach. Straciła dom, rodzinę i wszystko, co było jej drogie. Jej plemię stanęło na krawędzi wyginięcia – potrzebuje teraz przywódcy bardziej niż kiedykolwiek. Dlatego pogrzebała swoją przeszłość, odnalazła w sobie siłę i przeobraziła się w mądrą i nieustraszoną przywódczynię swojego ludu.\nOd tego czasu wierzy, że znalazła swoją drogę. Jest gotowa, by zabezpieczyć przyszłość dla siebie i swojego plemienia.",
+    "labels": [
+      "Czołg",
+      "Oblężenie",
+      "Obrona"
+    ],
+    "career": "Królowa plemienia",
+    "country": "Wschodnioafrykańska sawanna"
+  },
+  "ostrie-kopya": {
+    "name": "Grot",
+    "fullName": "John Reilly",
+    "biography": "Starszy sierżant John Reilly to urodzony przywódca, który biegle posługuje się zarówno bronią lekko, jak i ciężką. Sokoli wzrok i bystry umysł pozwalają mu wykorzystywać okazje nawet w chaosie panującym na polu bitwy. \nPoprowadził swój oddział do wielu wspaniałych zwycięstw, co zapewniło mu przydomek „Grot”.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Pomoc"
+    ],
+    "career": "Starszy sierżant",
+    "country": "USA"
+  },
+  "tigr-maroder": {
+    "name": "Tygrysi Maruder",
+    "fullName": "Yang Feng",
+    "biography": "Pułk komandosów znany jako Tygrysi Maruderzy wyrobił sobie reputację na skutek udziału w operacji Półwysep, wyjątkowo udanej misji polegającej na uratowaniu zakładników. To niezwykle wytrzymali i nieustraszeni żołnierze, którzy pojawiają się nagle, pokonują wszelkie przeciwności i równie szybko znikają.\nKu zaskoczeniu wielu osób ich przywódca Yang Feng jest uprzejmy i elokwentny. Po dłuższej rozmowie okazuje się jednak, że pod tym wyluzowanym sposobem bycia kryje się człowiek o nieugiętej woli.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Kapitan Tygrysich Maruderów",
+    "country": "Chiny"
+  },
+  "angel-of-light": {
+    "name": "Anioł Światłości",
+    "fullName": "Florence Borden",
+    "biography": "Florence Borden to utalentowana i niezwykle religijna pielęgniarka, która wspiera duchowo niezliczonych rannych żołnierzy, którymi się zajmuje.\nJej doskonała opieka i dobre słowa leczą nie tylko rany cielesne, ale także duchowe.\nW międzyczasie pani Borden wciąż modli się o koniec wojny. Jej zdaniem nadal są ludzie, których warto ocalić.",
+    "labels": [
+      "Piechota",
+      "Pole",
+      "Obrona"
+    ],
+    "career": "Pielęgniarka",
+    "country": "USA"
+  },
+  "zimniy-okhotnik": {
+    "name": "Arktyczny Łowca",
+    "fullName": "Iwan Wołkow",
+    "biography": "Zarówno Iwan Wołkow, jak i jego wierny pies Szemiaka zdobyli medale za służbę.\nNa widok Arktycznego Łowcy i jego ogara wrogów ogarnia paniczny strach, bo wiedzą wówczas, że ich los jest już przesądzony.\nNawet najdzikszy Lis nie ucieknie z paszczy wilka.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Myśliwy",
+    "country": "ZSRR"
+  },
+  "smertonosnyy-aspid": {
+    "name": "Siewca Śmierci",
+    "fullName": "Erwin Schmitz",
+    "biography": "Erwin Schmitz cieszy się specjalnym statusem wśród sił sprzymierzonych.\nJego znaczący wkład w walkę spowodował, że jest traktowany jak sojusznik, a nie wrogi nacjonalista. Bierze nawet udział w podejmowaniu ważnych decyzji.\nMimo wszystko jako dawny wysokiej rangi oficer Frakcji Kruków często spotyka się w najlepszym wypadku z nieufnością, a w najgorszym – z nienawiścią ze strony wielu swoich nowych sojuszników.\nJednak dla Schmitza liczy się tylko to, że wreszcie będzie mógł walczyć o to, w co naprawdę wierzy.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Doradca wojskowy",
+    "country": "Niemcy"
+  },
+  "krylatyy-plennik": {
+    "name": "Uwięziony Ptak",
+    "fullName": "Mateo Rossi",
+    "biography": "Mateo Rossi w dzieciństwie organizował napady z grupą ulicznych sierot, nie dając się złapać – aż do pewnej nocy, gdy jego załoga nieskutecznie napadła na skład broni Frakcji Kruków. Oficer Kruków dał im dwa wyjścia: dołączyć do karnej jednostki zwiadowczej albo zginąć na miejscu. Mateo i jego przyjaciel zaciągnęli się i stali się oczami Frakcji Kruków na terenie wroga.\nZ czasem nadeszła porażka. Dowództwo porzuciło chłopców, zostawiając całą jednostkę na pastwę losu. Ci zostali schwytani. Przyjaciel Matea – ranny w brzuch – powoli się wykrwawił. Uzbrojony jedynie w gorejącą nienawiść Mateo przeszedł na drugą stronę. Przekazał każdy znany mu sekret siłom sprzymierzonym, w tym informacje, które doprowadziły do zniszczenia całego pułku Frakcji Kruków.\nTeraz zgłasza się na ochotnika do każdej misji zwiadowczej, oznaczając najtrudniejsze cele jak człowiek, który nie ma już nic do stracenia. Dowództwo wciąż trzyma przy nim stałą „straż”, smycz dla więźnia, który nigdy nie nosi kajdanek. Nocą Mateo wpatruje się w pogniecionego papierowego ptaka, którego jego przyjaciel złożył w noc przed śmiercią – to powód, dla którego żołnierze nazywają go „Uwięzionym Ptakiem”. Nikt nie wie, co tak naprawdę go motywuje – zemsta, poczucie winy czy coś jeszcze okropniejszego.",
+    "labels": [
+      "Artyleria",
+      "Oblężenie",
+      "Zdolności"
+    ],
+    "career": "Wysunięty obserwator artylerii",
+    "country": "Włochy"
+  },
+  "eye-of-providence": {
+    "name": "Oko Opatrzności",
+    "fullName": "Aaron Matthews",
+    "biography": "Obserwatorzy są oczami jednostek artylerii. Z pomocą dobrego obserwatora artyleria może zasypać zupełnie inny rejon gradem pocisków.\nZe względu na swą wszechwiedzę Aaron Matthews doczekał się przydomka Oko Opatrzności. Potrafi dostrzec nawet najdrobniejsze słabości we wrogiej formacji.",
+    "labels": [
+      "Artyleria",
+      "Oblężenie",
+      "Zdolności"
+    ],
+    "career": "Obserwator",
+    "country": "USA"
+  },
+  "terrain-tactician": {
+    "name": "Terenowa Taktyczka",
+    "fullName": "Alicia Fels",
+    "biography": "Alicia Fels to sławna na cały świat meteorolożka z doktoratem w dziedzinie struktur geologicznych i mikroklimatologii.\nPodczas ekspedycji naukowej wykorzystała swą wiedzę, aby dokonać niemożliwego i zniszczyć umocnione stanowiska artyleryjskie Frakcji Kruków. Następnie została mianowana majorem i objęła dowództwo nad batalionem artylerii terenowej sił oporu.",
+    "labels": [
+      "Artyleria",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Meteorolożka",
+    "country": "Niemcy"
+  },
+  "gridlock-architect": {
+    "name": "Architektka Pola Bitwy",
+    "fullName": "Victoria Thorne",
+    "biography": "Przed wojną Victoria Thorne była wschodzącą gwiazdą architektury współczesnej.\nWszystko zmieniło się, gdy Frakcja Kruków próbowała przejąć jeden z jej metropolitalnych projektów i przekształcić go w symbol swojej potęgi. Odmówiwszy współpracy, Victoria dołączyła do sił sprzymierzonych i w zaledwie trzy dni pomogła zniszczyć plan wroga od środka.\nOd tamtej pory poświęca swój geniusz na rzecz umocnień obronnych. Wdrażając pionierskie projekty urbanistyczne skupione na czołgach, Victoria zmienia każde miasto, którego dotknie, w niezniszczalny bastion – koszmar dla sił Frakcji Kruków i promyk nadziei dla tych, którzy stawiają opór.",
+    "labels": [
+      "Czołg",
+      "Garnizon",
+      "Obrona"
+    ],
+    "career": "Architektka",
+    "country": "USA"
+  },
+  "strazh-istiny": {
+    "name": "Strażnik prawdy",
+    "fullName": "Wilhelm von Zeppelin",
+    "biography": "Pewien batalion czołgów z sił partyzanckich wzbudza zdziwienie wielu osób, najwyraźniej dlatego, że jego członkowie żywią nostalgię za dawnymi czasami.\nZupełnie jak średniowieczni rycerze mają swój etos i wyznają wartości takie jak honor i posłuszeństwo.\nTego rodzaju surowe tradycje były pomysłem legendarnego dowódcy czołgów Wilhelma von Zeppelina.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Obrona"
+    ],
+    "career": "Dowódca czołgów",
+    "country": "Niemcy"
+  },
+  "frostfire": {
+    "name": "Płomień Mrozu",
+    "fullName": "Wiktor Iwanowicz",
+    "biography": "Lekkomyślne działania Wiktora Iwanowicza kosztowały życie całej jego rodziny, która zginęła w ataku rebeliantów. Dręczony poczuciem winy, znalazł się na skraju załamania. Rozpoczęła się wojna.\nGdy odkrył, że za atakiem stała frakcja Kruków, jego gniew przerodził się w nienasycone pragnienie zemsty.\nTeraz pragnie zniszczyć wszystkich, którzy przyczynili się do jego cierpienia.",
+    "labels": [
+      "Artyleria",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Artyleria",
+    "country": "Rosja"
+  },
+  "valkiriya": {
+    "name": "Bogini Wojny",
+    "fullName": "Kate Douglas",
+    "biography": "Kate Douglas to jedna z nielicznych kobiet, która wstąpiła do elitarnej jednostki sił specjalnych zwanej Trójzębem. Według plotek jest następna w kolejce do zostania jej oficerką wykonawczą.\nChoć nie wypowiada się na ten temat, wszyscy widzą, że pragnie tego stanowiska. Nie po to, by sięgnąć po władzę, a raczej, żeby móc w pełni wykorzystać swój wielki talent.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Siły specjalne",
+    "country": "USA"
+  },
+  "argent-flame": {
+    "name": "Srebrzysty Płomień",
+    "fullName": "Steven Hammer",
+    "biography": "Największym marzeniem Stevena Hammera było zostać żołnierzem, ale w armii Frakcji Kruków skończył jako kolejna ofiara polityki.\nGdy próbował wywalczyć zasiłki dla wdów poległych towarzyszy, a następnie poniósł porażkę, gorzko rozczarował się Frakcją Kruków i dostrzegł jej okrucieństwo oraz bezwzględność.\nPóźniej potajemnie opuścił tę organizację i wstąpił w szeregi Rewolucjonistów, gdzie stworzył grupę zwaną Karmazynowe Rękawiczki, której celem było wywarcie zemsty na Frakcji Kruków.",
+    "labels": [
+      "Artyleria",
+      "Garnizon",
+      "Zdolności"
+    ],
+    "career": "Doradca wojskowy",
+    "country": "Niemcy"
+  },
+  "futurus-venturer": {
+    "name": "Łowca Przygód Futurus",
+    "fullName": "Gavrilo Jolic",
+    "biography": "Gavrilo Jolic to niesamowity mechanik znany z tego, że stanął na czele programu modernizacji sprzętu wojskowego.\nDla wielu Gavrilo to chłodny pragmatyk, człowiek wyzbyty emocji i zafiksowany na czymś, co uważa za „maksymalną wydajność”.",
+    "labels": [
+      "Artyleria",
+      "Oblężenie",
+      "Zdolności"
+    ],
+    "career": "Mechaniczka",
+    "country": "Chorwacja"
+  },
+  "iron-cavalier": {
+    "name": "Żelazny Kawalerzysta",
+    "fullName": "Michaił Baturin",
+    "biography": "Michaił Baturin to potężny koczownik o surowej aparycji. Dąży do pokonania swoich wrogów z taką samą zaciekłością jak jego przodkowie, którzy niegdyś władali stepami.\nWraz ze swoim czołgiem, „Żelaznym Rumakiem”, zmiażdżył niezliczonych przeciwników na polu bitwy.\nMichaił jest pewien, że czeka go jedynie chwała.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Obrona"
+    ],
+    "career": "Dowódca czołgów",
+    "country": "Kozacy"
+  },
+  "maestro": {
+    "name": "Maestro",
+    "fullName": "Emilio Solari",
+    "biography": "Emilio Solarito to były malarz, który zupełnym przypadkiem zaciągnął się do armii. Starając się chronić swoich studentów, przekonał rozgromioną jednostkę sojuszniczą do dalszej walki i poprowadził jej żołnierzy do zwycięstwa przeciwko napastnikom.\nJego wysiłki przyciągnęły uwagę starszego oficera, który zaproponował mu stanowisko oficera w sojuszniczym ruchu oporu. Emilio przyjął propozycję, żeby w imieniu swoich ukochanych studentów pomóc w zakończeniu wojny.",
+    "labels": [
+      "Artyleria",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Dowódca batalionu artylerii",
+    "country": "Argentyna"
+  },
+  "madame-havoc": {
+    "name": "Madame Chaos",
+    "fullName": "Kyra Adler",
+    "biography": "Kyra słynie ze stosowania bezwzględnej taktyki, a zysk jest dla niej ważniejszy niż lojalność.\nPowiadają, że podjęłaby się każdego zlecenia – nawet gdyby miała zdradzić kogoś, kto chwilę wcześniej walczył u jej boku.\nUtarczki Kyry z wysoko postawionymi oficjelami Frakcji Kruków sprawiły, że stała się ona ich celem. Nie miała wyjścia – w trwającym konflikcie musiała stanąć po stronie sił sprzymierzonych.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Najemnik",
+    "country": "Polska"
+  },
+  "zheleznyy-bastion": {
+    "name": "Żelazny Bastion",
+    "fullName": "Sierioża Brozak",
+    "biography": "Sergiej „Sierioża” Brozak ma wręcz nadludzki talent do budowania, ale pojawienie się Frakcji Kruków zmusiło go do porzucenia pasji i przyłączenia się do obrońców ojczyzny.\nPodczas brutalnych walk miejskich szybko zauważył, że rozległa wiedza o umocnieniach to nieoceniona zdolność.\nPod jego dowództwem żołnierze Armii Czerwonej odnosili zwycięstwo za zwycięstwem w okrutnych walkach toczonych wśród zabudowań.",
+    "labels": [
+      "Piechota",
+      "Oblężenie",
+      "Zdolności"
+    ],
+    "career": "Inżynier",
+    "country": "ZSRR"
+  },
+  "svalinn": {
+    "name": "Tarcza Mrozu",
+    "fullName": "Viktor Theodorsen",
+    "biography": "Viktor Theodorsen jest synem drwala i dorastał blisko koła podbiegunowego, dzięki czemu może pochwalić się imponującą budową ciała i silną osobowością. Gdy Frakcja Kruków najechała jego kraj i ograbiła go z zasobów, Viktor stanął na czele wymierzonego w nią buntu drwali. W dzieciństwie żywo interesował się wikińskim dziedzictwem swoich przodków, które ukształtowało jego agresywny styl walki i kodeks honorowy.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Obrona"
+    ],
+    "career": "Dowódca czołgów",
+    "country": "Norweskie"
+  },
+  "femida": {
+    "name": "Iustitia",
+    "fullName": "Weronika Brown",
+    "biography": "Weronika zaczęła jako zastępczyni swojego starego wuja szeryfa Browna. Wraz z kilkoma mieszkańcami chronili swoje miasteczko przed różnej maści awanturnikami i przestępcami.\nPodczas pracy kryje twarz pod maską. Nie chce przecież, żeby przestępcy popełnili śmiertelny błąd i ją zlekceważyli ze względu na jej młodzieńczy wygląd.\nGdy Brown zrezygnował ze stanowiska ze względu na podeszły wiek i odniesiony uraz, Weronika objęła stanowisko szeryfa, czym zasłużyła sobie na przydomek Iustitia.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Szeryf",
+    "country": "USA"
+  },
+  "herald-of-peace": {
+    "name": "Zwiastun Pokoju",
+    "fullName": "Pokój",
+    "biography": "Po tym, jak Pokój stracił matkę, wzięła go w opiekę mała jednostka wojskowa, a on szybko stał się cenionym towarzyszem wszystkich tworzących ją żołnierzy.\nW miarę dorastania w obozie wojskowym, Pokój przestał być tylko maskotką. Został wytrwałym, nieustraszonym i nieustępliwym oficerem logistycznym, a za swoje niezwykłe wyczyny otrzymał medal.",
+    "labels": [
+      "Piechota",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Oficer logistyczny",
+    "country": "Polska"
+  },
+  "medved-berserk": {
+    "name": "Szalony Niedźwiedź",
+    "fullName": "Andriej Kurbski",
+    "biography": "Andriej Kurbski to wspaniały żołnierz, który zazwyczaj daje doskonały przykład swoim podkomendnym.\nJednak pod swoją wesołą powierzchownością skrywa głęboki smutek. Nigdy nie zapomni, jak Frakcja Kruków zamordowała jego narzeczoną.\nAby jakoś radzić sobie z bólem, gniewem i nienawiścią, zaczął topić te emocje w kieliszku.\nGdy kilkukrotnie złamał prawo, postanowił stawić czoła dręczącym go demonom i wyruszył w długą drogę do wyzdrowienia.",
+    "labels": [
+      "Artyleria",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Dowódca artylerii",
+    "country": "Rosja"
+  },
+  "everbloom": {
+    "name": "Orchidea",
+    "fullName": "Nguyen Thu Suong",
+    "biography": "Choć niewielka posturą, Nguyen Thu Suong wykazuje się odwagą i determinacją.\nWygląda delikatnie niczym orchidea kwitnąca na górskiej przełęczy, ale nie ma na świecie takiej siły, która mogłaby pozbawić ją płatków.",
+    "labels": [
+      "Piechota",
+      "Pole",
+      "Obrona"
+    ],
+    "career": "Partyzant",
+    "country": "Wietnam"
+  },
+  "rapier": {
+    "name": "Rapier",
+    "fullName": "Ye Qiming",
+    "biography": "Ye Qiming dorobił się kryptonimu Rapier ze względu na swą elastyczność i umiejętność znajdowania słabych punktów u przeciwników. To weteran niezliczonych nocnych szturmów, którego niektórzy zwą czerwonookim, bo zdaje się nie przejmować czymś takim jak sen.\nJego osiągnięcia w połączeniu z zuchwałością i skłonnością do ignorowania rozkazów powodują, że przyprawia swoich przełożonych o spory ból głowy.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Siły specjalne",
+    "country": "Chiny"
+  },
+  "scavenger": {
+    "name": "Padlinożerca",
+    "fullName": "Bruno Stahl",
+    "biography": "Bruno był kiedyś porywczym, ale świetnym dowódcą czołgu. Podczas bitwy o obronę miasta, chcąc osłonić sojuszniczą piechotę, którą dowództwo porzuciło jako „przynętę”, otwarcie sprzeciwił się rozkazom. Gołymi rękami oderwał zamontowany na pojeździe wielolufowy ciężki karabin maszynowy i w pojedynkę, pośród ruin, powstrzymał natarcie Frakcji Kruków.\nUratowany przez Ruch Oporu znienawidził wąskie pole widzenia czołgu i odmówił ponownego wejścia do pojazdu opancerzonego. Założył ważący 100 kilogramów ciężki kombinezon pirotechniczny przerobiony z pancerza, chwycił ciężki karabin maszynowy i stał się ogarniętym szałem „ludzkim czołgiem”. Podczas oblężeń ten porywczy „staruszek” zaciekle chroni innych i zawsze walczy na pierwszej linii. Jego potężna, opancerzona sylwetka to najbardziej niezawodna mobilna osłona piechoty, a rycząca metalowa nawałnica w jego rękach jest jak brutalna miotła, która zmiata każde umocnienie miasta i wrogi punkt ostrzału.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Obrona"
+    ],
+    "career": "Ciężki szturmowiec",
+    "country": "Niemcy"
+  },
+  "ternovaya-grafinya": {
+    "name": "Hrabina Cierni",
+    "fullName": "Sofia de Moretti",
+    "biography": "Piękna hrabina Sofia de Moretti jest przywódczynią, która ma równie dużo adoratorów, co żołnierzy.\nChoć współpracowała z Frakcją Kruków, to postanowiła przejść na drugą stronę i dołączyć do Rewolucjonistów. Jej gorliwość w walce przeciwko Frakcji Kruków wywołuje zdumienie nawet wśród jej sojuszników.\nWielu podejrzewa, że ta zmiana stron to tylko zagrywka Hrabiny Cierni dla utrzymania władzy. Jeśli jednak chcemy stworzyć zjednoczony front, musimy pogodzić się z faktem, że będziemy mieć kilku osobliwych sojuszników…",
+    "labels": [
+      "Czołg",
+      "Garnizon",
+      "Obrona"
+    ],
+    "career": "Watażka",
+    "country": "Włochy"
+  },
+  "golden-eagle": {
+    "name": "Złoty Orzeł",
+    "fullName": "Jake Barnes",
+    "biography": "Pokonywanie strachu jest równie ważne jak walka z wrogami. Tym, którzy znają teraz Jake’a Barnesa, nie przyszłoby nawet do głowy, jak okropnie trzęsły mu się nogi przed jego pierwszym skokiem.\nW ich świadomości jest Złotym Orłem, człowiekiem o niezrównanej odwadze i zuchwałości, który za pomocą swojej wyrzutni rakietowej zniszczył kilkadziesiąt czołgów Frakcji Kruków. Jake nie ucieka, gdy wróg ma ogromną przewagę liczebną, tylko rusza w jego kierunku.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Spadochroniarz",
+    "country": "USA"
+  },
+  "rogue-edge": {
+    "name": "Zbuntowane Ostrze",
+    "fullName": "Mason Walker",
+    "biography": "Mason Walker przemawia do swoich wrogów językiem stali i okrucieństwa. Niestety jego brutalne metody nie spodobały się jego sojusznikom. Po otrzymaniu licznych skarg jego przełożony nie miał wyboru – musiał zwolnić go ze stanowiska instruktora.\nWtedy pojawiła się Frakcja Kruków, siejąc chaos i zniszczenie. Okrucieństwo Masona znalazło swoje miejsce w tym szaleństwie. Teraz, wolny, by podążać własną ścieżką, porusza się jak strzaskane ostrze – nieskrępowany, nieokiełznany i nie do powstrzymania.",
+    "labels": [
+      "Piechota",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Siły specjalne",
+    "country": "Poufne"
+  },
+  "stalnoy-boets": {
+    "name": "Stalowy Wojownik",
+    "fullName": "Galina Kowalczuk",
+    "biography": "Galina Kowalczuk wstąpiła do armii z prostego powodu: chciała wytropić swojego męża, który zaginął w akcji podczas walki na linii frontu.\nJej wrodzony talent do walk czołgowych zdziwił nawet ją samą.",
+    "labels": [
+      "Czołg",
+      "Garnizon",
+      "Obrona"
+    ],
+    "career": "Pilot",
+    "country": "Azja Wschodnia"
+  },
+  "pogonshchitsa": {
+    "name": "Biczowniczka",
+    "fullName": "Albina Karanović",
+    "biography": "Albina Karanović ma reputację najtwardszej instruktorki wojskowej, a załogi czołgowe, które szkoli, nie mają sobie równych.\nTo prowadzi do pewnej sprzeczności: każdy potencjalny czołgista pragnie jej aprobaty, ale wizja prowadzonego przez nią szkolenia wywołuje u niego paniczny strach.\nAlbina jest świetna w tym, co robi, jednak nie może doczekać się dnia, w którym wróci na linię frontu.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Obrona"
+    ],
+    "career": "Instruktorka wojskowa",
+    "country": "Jugosławia"
+  },
+  "pesn-triumfa": {
+    "name": "Pieśń Triumfu",
+    "fullName": "Vivian Moore",
+    "biography": "Przed wojną Vivian Moore była wielką gwiazdą jazzowej trąbki. Gdy wybuchła wojna, poprowadziła swój zespół na linię frontu, by zabawiać oddziały, stając się „Pinup girl z pola bitwy” z odważnie czerwonymi ustami i szaloną muzyką.\nPodczas kluczowej bitwy jej jednostka została otoczona i pozbawiona łączności. W desperacji wspięła się na porzucony czołg i zagrała na trąbce buntowniczą melodię pod ostrzałem wroga. Melodia ta stała się okrzykiem bojowym, rozpalając ducha walki i prowadząc ocalałych do przełamania linii wroga.\nDla sił sprzymierzonych jest niezłomnym symbolem nadziei. Dla Frakcji Kruków zuchwały dźwięk jej trąbki na polu bitwy oznacza, że wróg, z którym się mierzą, zaraz stanie się nieustraszoną, niepowstrzymaną siłą.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Wokalistka",
+    "country": "USA"
+  },
+  "odinokaya-zvezda": {
+    "name": "Samotna Gwiazda",
+    "fullName": "Mikołaj Ścibor",
+    "biography": "Po śmierci swojego syna Mikołaj Ścibor stał się surowym człowiekiem: ponurym, sztywnym i zamkniętym w sobie. \nW trakcie jednej z misji uratował młodego pilota Ilię, który do złudzenia przypominał mu własnego syna. Jednak ratując Ilię, stracił władzę w lewej ręce.",
+    "labels": [
+      "Piechota",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Inżynier",
+    "country": "Hiszpania"
+  },
+  "margarita": {
+    "name": "Margarita",
+    "fullName": "Matilde Sanchez",
+    "biography": "Nie wiadomo, czy jest tego świadoma, ale, Margarita nie może powstrzymać się od naśladowania swojej mentorki, legendarnej szpieżki Krwawej Mary.\nAle to właśnie martwi Mary najbardziej. Mary uważa, że Margarita musi znaleźć własny styl i tożsamość w walce. Jeśli tego nie zrobi, napotka na swojej drodze jedynie niekończące się niebezpieczeństwa.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Tajny agent",
+    "country": "Meksyk"
+  },
+  "catseye": {
+    "name": "Kocie Oko",
+    "fullName": "Elena Loch",
+    "biography": "Spokojne życie Eleny Loch skończyło się w dniu, w którym dowiedziała się o śmierci swoich rodziców. Przytłoczeni niewyjaśnionym długiem i naciskami mafii zmarli, zanim prawda wyszła na jaw.\nZdeterminowana, by ją poznać, Elena odkryła, że za wszystkim stała Frakcja Kruków. Zamiast walczyć o sprawiedliwość, wykorzystała swoje mocne strony, przenikając do wewnętrznych kręgów Kruków i wykradając ich sekrety. Od ekskluzywnych gal po tajne kryjówki – pozbawiała ich zarówno informacji, jak i brudnych pieniędzy, pozostawiając jedynie wizytówkę oznaczoną kocim okiem. „Kocie Oko” stało się imieniem, którego Frakcja Kruków nie mogła ignorować.\nTeraz, jako oficerka sił sprzymierzonych, zamieniła drobne kradzieże na taktyczny sabotaż. Już nie tylko okrada wroga – wykorzystuje jego własną siłę przeciwko niemu, aby już nikt inny nie musiał zapłacić ceny, którą zapłaciła jej rodzina.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Złodziejka",
+    "country": "USA"
+  },
+  "gospozha-svoboda": {
+    "name": "Lady Liberté",
+    "fullName": "Sophie Lepetit",
+    "biography": "Sophie Petit należała niegdyś do straży republikańskiej – reprezentacyjnej grupy żołnierzy, których zadaniem było paradować w pięknych mundurach podczas wizyt dyplomatycznych i innych specjalnych okazji. Sophie, jako prawdziwa patriotka, nie była zainteresowana życiem na pokaz i marzyła o walce za ojczyznę na froncie.\nInwazja Kruków, choć tragiczna w skutkach, okazała się wyjątkową okazją. Ponieważ armia poniosła ciężkie straty, na front wysłano także straż republikańską, w tym Sophie.\nCzy Sophie udowodni, że jest bohaterką, jaką się czuję?",
+    "labels": [
+      "Artyleria",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Straż republikańska",
+    "country": "Francja"
+  },
+  "red-heat": {
+    "name": "Iskra",
+    "fullName": "Fiona Kelly",
+    "biography": "Znakiem rozpoznawczym Fiony Kelly są rude włosy i osobowość, która powoduje, że łatwo jej zaufać.\nWedług jednej z legend, zanim zaciągnęła się do służby, sama zlikwidowała pluton Frakcji Kruków.\nGdy ktoś ją o to pyta, jedynie wybucha śmiechem.",
+    "labels": [
+      "Artyleria",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Artyleria",
+    "country": "Irlandzkie"
+  },
+  "lovkach": {
+    "name": "Biegły Wojownik",
+    "fullName": "Marco Rossi",
+    "biography": "Doskonała postawa Marco Rossiego w wielu operacjach zapewniła mu znakomitą reputację. Mianowano go też przywódcą kompanii uderzeniowej Sokoły Wędrowne.\nMarco zna się na komputerach i jest ekspertem od nowoczesnego sprzętu. Pokrzyżował nikczemne plany Generała Moderna niezliczoną ilość razy, więc teraz stawia czoła nowemu zagrożeniu w postaci Frakcji Kruków.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Dowódca Sokołów Wędrownych",
+    "country": "USA"
+  },
+  "printsessa-bomb": {
+    "name": "Bombowa Księżniczka",
+    "fullName": "Eri Kasamoto",
+    "biography": "Eri Kasamoto została porzucona przez rodziców, więc w młodym wieku dołączyła do gangu ulicznego, a potem zwerbowano ją do służby szpiegowskiej.\nPo serii incydentów doszła do wniosku, że ma inne powołanie i została żołnierką w jednostce specjalnej W.R.Ó.B.L.E.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Sierżantka W.R.Ó.B.L.I.",
+    "country": "Japonia"
+  },
+  "wings-of-wanderlust": {
+    "name": "Globtroter",
+    "fullName": "Ethan Brown",
+    "biography": "Gdy Ethan Brown usłyszał, że jego siostra została szeryfką, niepostrzeżenie wrócił do miasta.\nPrześladowało go poczucie winy za to, że zostawił Weronikę ze swoimi problemami.\nTym razem jednak nie zamierza dać za wygraną. Jest przygotowany, żeby pokonać wszelkie wyzwania, które postawią przed nim Kruki lub ktokolwiek inny.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Szeryf",
+    "country": "USA"
+  },
+  "the-arbitrator": {
+    "name": "Arbiter",
+    "fullName": "Robert Brown",
+    "biography": "Chcąc stawić czoła zagrożeniu ze strony Frakcji Kruków, Robert Brown potajemnie zebrał zespół rebeliantów, przekazawszy odznakę szeryfa swojej siostrzenicy Veronice.\nChociaż z wiekiem stał się wolniejszy, doświadczenie i odwaga Roberta sprawiają, że nadal trzeba się z nim liczyć.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Obrona"
+    ],
+    "career": "Były szeryf",
+    "country": "USA"
+  },
+  "silent-thunder": {
+    "name": "Milczący Grzmot",
+    "fullName": "Dai Gong",
+    "biography": "Dai Gong dorastał w górach, gdzie burze szalały bezlitośnie, a przetrwanie wymagało bystrego oka i pewnej ręki.\nStał się jednym z najlepszych oficerów artylerii sił sprzymierzonych, zdolnym do prowadzenia ostrzału z chirurgiczną precyzją, zarówno pod palącym pustynnym słońcem, jak i w ulewnym deszczu.\nTo właśnie dzięki tym operacjom zyskał przydomek Milczący Grzmot. Bez ostrzeżenia, bez zbędnych ruchów – słychać jedynie spokój człowieka wydającego rozkazy, a następnie nagły ryk artylerii rozdzierającej pole bitwy.",
+    "labels": [
+      "Artyleria",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Dowódca artylerii",
+    "country": "Chiny"
+  },
+  "fighting-falcon": {
+    "name": "Waleczny Sokół",
+    "fullName": "Alija Jumagułowa",
+    "biography": "Alija Jumagułowa jest wybitnie uzdolnioną łuczniczką z plemienia ze śnieżnych równin. Gdy artyleria Czarnego Kruka zniszczyła jej ojczyznę, bez wahania dołączyła do Ruchu Oporu wraz ze swoim sokołem, Kuranem.\nŁączy tradycyjne łucznictwo przodków z technologią taktyczną. Jej zmodyfikowany łuk bloczkowy wystrzeliwuje laserowe znaczniki, co pozwala jej dowodzić oddziałami w walce nawet w ekstremalnych warunkach pogodowych.\nPrzedzierając się przez wiatr i śnieg, Alija używa strzał ze znacznikami, aby wskazywać cele dla ciężkiej artylerii. Staje się wtedy „Sokołem Wędrownym”, który budzi grozę w szeregach wroga.",
+    "labels": [
+      "Artyleria",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Oficerka artylerii",
+    "country": "Rosja"
+  },
+  "sablya-natsii": {
+    "name": "Ostrze Narodu",
+    "fullName": "Gustaw Ukkonen",
+    "biography": "Dzielny Gustaw Ukkonen daje swym ludziom wiele powodów do radości, bo nigdy nie zawodzi i zawsze prowadzi ich do zwycięstwa.\nDoskonale rozumie strategie ofensywne, a jego bystry wzrok potrafi wypatrzeć nawet najmniejsze ślady obecności samolotów wroga.\nWydaje się, że nigdy nie schodzi z pola bitwy, na którym aktywnie działa na rzecz zwycięstwa.",
+    "labels": [
+      "Artyleria",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Dowódca artylerii",
+    "country": "Finlandia"
+  },
+  "professor-peyn": {
+    "name": "Profesor Ból",
+    "fullName": "Marcus Koch",
+    "biography": "Marcus Koch był przede wszystkim uczonym, który kosztem wszystkiego poświęcał się swoim badaniom medycznym.\nGdy Frakcja Kruków zniszczyła jego laboratorium z jakiegoś błahego powodu, zabrała nie tylko dzieło jego życia, ale też zabiła jego studentów.\nTo zdarzenie go odmieniło. Koch zdał sobie sprawę, że nie może dłużej siedzieć z założonymi rękami. Bitwa przeciwko Frakcji Kruków to obowiązek każdego.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Profesor",
+    "country": "Austria"
+  },
+  "povelitel-poryadka": {
+    "name": "Strażnik Porządku",
+    "fullName": "Bekoe Yeboah",
+    "biography": "Po wielu latach spędzonych z dala od domu Bekoe Yeboah powrócił na czele małej armii najemników.\nW odróżnieniu od pozostałych wiedział nie tylko, jak strzelać, ale też rozumiał swój kraj i jego mieszkańców. Wiedza o miejscowych zwyczajach i tradycjach pozwoliła mu zdobyć zaufanie i szacunek cywilów.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Najemnik",
+    "country": "Ghana"
+  },
+  "steel-phoenix": {
+    "name": "Stalowy Feniks",
+    "fullName": "Klaudia Nowak",
+    "biography": "Nazywasz się Klaudia Nowak i byłaś w śpiączce, od kiedy wydostaliśmy cię z wraku czołgu – tymi słowami pielęgniarka powitała Klaudię, która po przebudzeniu doznała amnezji.\nStraciła prawie wszystkie wspomnienia, ale pamięta o jednym: o zemście. Musi znaleźć i zniszczyć wrogi czołg, który zmasakrował jej jednostkę i sprowadził na nią całe to cierpienie – Białego Ducha.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Dowódca czołgów",
+    "country": "Polska"
+  },
+  "madame-vindicta": {
+    "name": "Madame Wendeta",
+    "fullName": "Carolyn Heller",
+    "biography": "Ludzie nie przestają mówić o urodzie Carolyn Heller i o tym, jak zdobyła niezachwiane oddanie swoich żołnierzy.\nPotrafi zachować równowagę między surowością a empatią, wiedząc, kiedy nagradzać, a kiedy karać.\nW końcu nie każdy przywódca potrafi zwracać się do każdego ze swoich żołnierzy po imieniu.",
+    "labels": [
+      "Artyleria",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Oficer artylerii",
+    "country": "Niemcy"
+  },
+  "desert-jaeger": {
+    "name": "Pustynny Łowca",
+    "fullName": "Hans Seckler",
+    "biography": "Hans Seckler to dziecko pustyni. Wychowany przez ojca, nauczył się wszystkiego o czołgach i przetrwaniu na polu bitwy. Znajomi często nazywali Hansa „cieniem Siewcy Śmierci”.\nJednak nagłe zniknięcie jego ojca i zdrada Frakcji Kruków sprawiły, że ta wizja runęła, a Hans porzucił dawne życie. Teraz powrócił jako „Pustynny Łowca”, gotowy bronić swego domu i zmiażdżyć każdego, kto ośmieli się stanąć mu na drodze.",
+    "labels": [
+      "Czołg",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Dowódca czołgów",
+    "country": "Niemcy"
+  },
+  "ol-stache": {
+    "name": "Wąsacz",
+    "fullName": "Duke Baird",
+    "biography": "Legendy o czasach Duke'a Bairda w akcji wciąż krążą — jeśli nie o jego lotach, to z pewnością o słynnym wąsie. Umiejętności szlifował w niezliczonych bitwach, ale zaszczyty i wyróżnienia nigdy nie przysłoniły mu trudności, z jakimi mierzą się młodzi lotnicy.\nWidział zbyt wiele załóg, które zawiodły w obliczu prawdziwych sytuacji kryzysowych — takich, do których żaden dowódca nie może ich w pełni przygotować. Dlatego zdecydował się odejść z pierwszej linii i stanąć przy tablicy, aby podzielić się wiedzą, którą dać może tylko doświadczenie.\nDuke chce, aby jego podopieczni uczyli się nie tylko zasad, ale także tego, jak przetrwać, gdy sprawy nie idą zgodnie z planem. Dba o to, by po zapaleniu świateł na pasie startowym każdy młody lotnik czuł się pewniej, wiedząc, że Wąsacz kiedyś był na jego miejscu.",
+    "labels": [
+      "Bombowiec",
+      "Unieruchomienie"
+    ],
+    "career": "Instruktor lotnictwa",
+    "country": "USA"
+  },
+  "lone-eagle": {
+    "name": "Samotny Orzeł",
+    "fullName": "Tyler Mitchell",
+    "biography": "Tyler Mitchell to zapomniana legenda, która teraz pośrodku niczego pracuje jako instruktor pilotażu.\nW obliczu pełnoskalowego konfliktu z siłami Frakcji Kruków zaczęły krążyć plotki o tym, że jeden z najzdolniejszych uczniów Tylera został najlepszym pilotem Frakcji Kruków i sprawia poważne problemy siłom sprzymierzonym.\nPo dokładnym rozważeniu sprawy Tyler postanowił przyłączyć się do walki i naprawić problem, który stworzył.",
+    "labels": [
+      "Bombowiec",
+      "Wszechstronność"
+    ],
+    "career": "Instruktor lotnictwa",
+    "country": "Kanada"
+  },
+  "nagarani": {
+    "name": "Nagarani",
+    "fullName": "Manasa Mitra",
+    "biography": "Frakcja Kruków zniszczyła wszystko, co Manasa Mitra uważała za drogie – jej dom, rodzinę, a nawet twarz.\nPrzetrwała, jednak nie jest już taka jak dawniej: stała się bezwzględna i podejrzliwa, a jej wściekła dusza pragnie zemsty.\nFrakcja Kruków sporo jej zabrała, ale Manasa zamierza wszystko odzyskać.",
+    "labels": [
+      "Myśliwiec",
+      "Kontra"
+    ],
+    "career": "Partyzant",
+    "country": "Indie"
+  },
+  "polar-phantom": {
+    "name": "Polarny Upiór",
+    "fullName": "Pekka Toivonen",
+    "biography": "Pekka Toivonen pochodzi z zimnej północy, krainy skutej lodem, która ledwo nadaje się do zamieszkania przez ludzi.\nSurowy klimat znacząco wyostrzył jego instynkt przetrwania, dzięki czemu nabrał charakterystycznej pewności siebie i stanowczości nawet w najbardziej ekstremalnych sytuacjach.\nTo niezwykłe, bo mroźny północny wiatr potrafi doprowadzić do obłędu każdego… chyba że już wcześniej był odrobinę szalony.",
+    "labels": [
+      "Myśliwiec",
+      "Kontra"
+    ],
+    "career": "Pilot",
+    "country": "Finlandia"
+  },
+  "nighthawk": {
+    "name": "Nocny Jastrząb",
+    "fullName": "Felix Fogel",
+    "biography": "Niektórzy po prostu rodzą się po to, by latać, a Felix Fogel jest jednym z nich.\nGdy był młodym chłopakiem, pewien legendarny pilot dostrzegł jego wrodzony talent. Weteran wziął go pod skrzydła, aby poddać go intensywnemu szkoleniu. Ta ścieżka była wyczerpująca, ale Felix nie poddawał się dzięki wytrwałości, którą w dzieciństwie wpajała mu matka. Dzięki czystej determinacji pokonał każdą przeszkodę, ostatecznie zasługując na miano asa lotnictwa.\nFelix posiada niemal nadludzko wyostrzone zmysły, dar, który czyni go niezrównanym pilotem w nocy. Jego brawurowe nocne akcje niejednokrotnie zmieniały przebieg bitwy – to cichy dowód jego umiejętności, precyzji i niezachwianej determinacji.",
+    "labels": [
+      "Myśliwiec",
+      "Zdolności"
+    ],
+    "career": "Pilot myśliwca",
+    "country": "Niemcy"
+  },
+  "bladewing": {
+    "name": "Brzytwoskrzydły",
+    "fullName": "Wasilij Sokołow",
+    "biography": "Skrzydła myśliwca należącego do Wasilija Sokołowa specjalnie zmodyfikowano, zaostrzając ich krawędzie.\nWasilij lubi walkę bezpośrednią, w której z łatwością przecina skrzydła i kadłuby samolotów wroga.\nWystarczy powiedzieć, że nawet najodważniejsi piloci nie chcą z nim zadzierać.",
+    "labels": [
+      "Myśliwiec",
+      "Spowolnienie"
+    ],
+    "career": "Pilot myśliwca",
+    "country": "Rosja"
+  },
+  "the-witcher": {
+    "name": "Wiedźma",
+    "fullName": "Lidia Skworcowa",
+    "biography": "Lidia Skworcowa zrezygnowała z ciepłej posadki załatwionej przez ojca i zamieniła ją na niebezpieczne stanowisko w legendarnej eskadrze Nocnych Lotników.\nW niej dobrze wykorzystała swą odwagę i zdolność pilotażu i teraz z nocnego nieba niespodziewanie zsyła śmierć na wrogów.\nDzięki temu zaczęto nazywać ją Wiedźmą, a samo wspomnienie o niej wywołuje strach w sercach nawet najwyższych oficerów Frakcji Kruków.",
+    "labels": [
+      "Uniwersalność",
+      "Unik"
+    ],
+    "career": "Pilot",
+    "country": "ZSRR"
+  },
+  "brisk-eagle": {
+    "name": "Żwawa Orlica",
+    "fullName": "Nara",
+    "biography": "Nara nie planowała wstąpić do lotnictwa, ale gdy wzięła udział w szkoleniu wojskowym i na teście wypadła znacznie lepiej niż inni kandydaci, postanowiła spróbować swoich sił.\nSiły lotnicze bez wahania przyjęły ją pod swoje skrzydła, ale reszta żołnierzy wypominała jej brak doświadczenia. Uważali, że geniusz matematyczny Nary nie zapewnia jej żadnej faktycznej przewagi, więc postanowiła wziąć udział w rygorystycznym szkoleniu, aby dowieść wszystkim swojej wartości.",
+    "labels": [
+      "Uniwersalność",
+      "Uderzenie krytyczne"
+    ],
+    "career": "Pilot",
+    "country": "Azja Wschodnia"
+  },
+  "heaven-s-savior": {
+    "name": "Niebiański Zbawca",
+    "fullName": "Edward Freeman",
+    "biography": "Pewnego wieczoru Edward Freeman schował się w muzeum pełnym zabytkowych samolotów, gdzie przeżył coś, co odmieniło jego życie.\nTej nocy nie zmrużył nawet oka, wpatrując się w zdobiony i noszący ślady walki samolot wojskowy i robiąc dla niego szczególne miejsce w swoim sercu.\nGdy sam został pilotem, w końcu zyskał okazję, żeby stworzyć własną legendę.",
+    "labels": [
+      "Myśliwiec",
+      "Wabik"
+    ],
+    "career": "Pilot",
+    "country": "Azja Wschodnia"
+  },
+  "silver-comet": {
+    "name": "Srebrna kometa",
+    "fullName": "Pete Reilly",
+    "biography": "Pete Reilly różni się od swojego obowiązkowego brata Johna i woli żyć według własnych zasad.\nKilka lat od momentu wstąpienia do sił powietrznych uchodził już za asa przestworzy.\nChoć ma niezaprzeczalny talent, to jego lekkomyślność i skłonność do ryzyka sprawiły, że nie raz i nie dwa znalazł się w niebezpieczeństwie.",
+    "labels": [
+      "Myśliwiec",
+      "Unik"
+    ],
+    "career": "Pilot",
+    "country": "USA"
+  },
+  "golden-pixie": {
+    "name": "Blond Wróżka",
+    "fullName": "Doris Morgenstern",
+    "biography": "Słodka i młodzieńcza Doris Morgenstern wydaje się nie pasować do lotników, jednak mało kto może jej dorównać w walce. Choć brakuje jej doświadczenia bojowego, to sprawnie wymierza sprawiedliwość żołnierzom Frakcji Kruków, więc nikt nie ma jej tego za złe.",
+    "labels": [
+      "Bombowiec",
+      "Szybkie bombardowanie"
+    ],
+    "career": "Pilot testowy",
+    "country": "Austria"
+  },
+  "wings-of-glory": {
+    "name": "As Lotnictwa",
+    "fullName": "Jean Dufort",
+    "biography": "Przystojny i czarujący pilot francuskich sił powietrznych, za którym wszyscy przepadają.\nUwielbia latać, jest utalentowany i odważny oraz wierzy, że zwycięży w każdej bitwie.",
+    "labels": [
+      "Myśliwiec",
+      "Pilot doskonały"
+    ],
+    "career": "Pilot",
+    "country": "Francja"
+  },
+  "rising-star": {
+    "name": "Wschodząca Gwiazda",
+    "fullName": "Ilia Popow",
+    "biography": "Ilia Popow ma dziecięcą twarz, więc trudno uwierzyć, że to doświadczony pilot, jednak jego zdolności pilotażu mówią same za siebie.\nSzybko został wschodzącą gwiazdą w swojej eskadrze, ale skrywa mroczny sekret: nie jest tym, za kogo się podaje.",
+    "labels": [
+      "Bombowiec",
+      "Szybkie bombardowanie"
+    ],
+    "career": "Pilot bombowca",
+    "country": "ZSRR"
+  },
+  "dawn-striker": {
+    "name": "Uderzająca o Świcie",
+    "fullName": "Katerina Pavlova",
+    "biography": "Katerina Pavlova, utalentowana młoda pilotka, zyskała sławę po brawurowym przymusowym lądowaniu, gdy wróg zaatakował jej samolot. Dzięki szybkiemu myśleniu i umiejętnościom zdołała uratować wszystkich na pokładzie, w tym pewnego tajemniczego pasażera. Ten pasażer – z wdzięczności i wrażenia– ułatwił jej w późniejszym czasie przyjęcie do sił lotniczych.",
+    "labels": [
+      "Bombowiec",
+      "Zdolności"
+    ],
+    "career": "Pilot bombowca",
+    "country": "Rosja"
+  },
+  "el-cartero": {
+    "name": "El Cartero",
+    "fullName": "Sebastian Saavedra",
+    "biography": "W przeszłości Sebastian Saavedra pracował jako listonosz, ale gdy miejscowy watażka połączył siły z Frakcją Kruków, postanowił przyłączyć się do rebeliantów.\nTeraz przemierza przestworza niczym błędny rycerz, dosiadając swojego zaufanego podniebnego ogiera, i jako El Cartero chroni ludzi przed czyhającymi zagrożeniami.",
+    "labels": [
+      "Bombowiec",
+      "Unieruchomienie",
+      "Podpalenie"
+    ],
+    "career": "El Cartero",
+    "country": "Ameryka Południowa"
+  },
+  "sky-jockey": {
+    "name": "Podniebna Dżokejka",
+    "fullName": "Isabel Gómez",
+    "biography": "W bazie co rusz słychać śmiech Isabeli Gómez.\nWeterani uwielbiają wypytywać ją o wskazówki na temat konserwacji sprzętu, a nowi rekruci zawsze chętnie posłuchają o Klindze – jej wymarzonym myśliwcu, który projektuje. Ma niesamowite osiągi i siłę ognia, dzięki czemu jest w stanie pokonać każdego wroga i zapewnić dominację w powietrzu.",
+    "labels": [
+      "Myśliwiec",
+      "Uderzenie krytyczne"
+    ],
+    "career": "Mechaniczka",
+    "country": "Meksyk"
+  },
+  "shadow-chaser": {
+    "name": "Łowczyni Cieni",
+    "fullName": "Valentina Cruz",
+    "biography": "Przed wojną Valentina Cruz była najlepsza wśród kobiet-kierowców w Mistrzostwach Świata Rajdów Samochodowych.\nGdy flota Frakcji Kruków ustanowiła blokadę mórz, wezwano Valentinę. Prowadząc starego Chevroleta, wyprzedziła wszystkie śmigłowce szturmowe i dostarczyła teczkę powierzoną jej przez oficera sił sprzymierzonych, powstrzymując wystrzelenie wrogiej rakiety.\nPo tym wydarzeniu na ziemi nie było już niczego, co byłoby dla niej wystarczająco szybkie. Przyjęła ją akademia lotnictwa sił sprzymierzonych Co nie dziwi, jej zdolności za wolantem okazały się równie niesamowite jak za kierownicą.",
+    "labels": [
+      "Myśliwiec",
+      "Obrona"
+    ],
+    "career": "Kierowca wyścigowy",
+    "country": "Kuba"
+  },
+  "inferno": {
+    "name": "Inferno",
+    "fullName": "Andrés Ávila",
+    "biography": "Sebastian Saavedra ocalił kiedyś życie Andrésowi Ávili i od tamtej pory obaj są towarzyszami broni. Miasto rodzinne Andrésa, tak jak miasto rodzinne Sebastiana, zostało zaatakowane przez Frakcję Kruków. W odróżnieniu jednak od swego optymistycznie usposobionego przyjaciela Andrés nigdy nie zdołał uwolnić się od gniewu.\nMimo to ciągłe towarzystwo kogoś tak pogodnego powoduje, że Andrés zaczyna powoli otwierać swe serce, choć z całych sił się temu opiera.",
+    "labels": [
+      "Bombowiec",
+      "Podpalenie"
+    ],
+    "career": "Pilot bombowca",
+    "country": "Ameryka Południowa"
+  },
+  "silver-fox": {
+    "name": "Srebrny Lis",
+    "fullName": "Nicolás Acosta",
+    "biography": "Gdy generał Ávila został zamordowany przez Frakcję Kruków, Nicolás Acosta nie miał wyboru – musiał się ukryć.\nJako prawa ręka generała Ávili nigdy nie zapomniał o obowiązku odbudowy armii. Kiedy jego drogi skrzyżowały się w Siłach Sprzymierzonych z synem Ávili, Andrésem, Nicolás pomyślał, że wreszcie nadszedł czas na powrót. Ale Andrés nie chciał kontynuować dzieła ojca, ku frustracji Nicolása.",
+    "labels": [
+      "Myśliwiec",
+      "Obrona"
+    ],
+    "career": "Doradztwo",
+    "country": "Argentyna"
+  },
+  "fleeting-arrow": {
+    "name": "Ulotna Strzała",
+    "fullName": "Isabella Romano",
+    "biography": "Isabella Romano dorobiła się tytułu wiceprzywódcy zespołu pilotów pokazowych „Trzy Gwiazdy” dzięki wyjątkowym umiejętnością. Zamiast honorów i uznania spotkała się jednak z zawiścią i krytyką. Mimo trudności nie poddała się i powróciła do drużyny silniejsza niż kiedykolwiek.",
+    "labels": [
+      "Myśliwiec",
+      "Unik"
+    ],
+    "career": "Pilotka pokazowa",
+    "country": "Włochy"
+  },
+  "rictus-reaper": {
+    "name": "Wyszczerzony Żniwiarz",
+    "fullName": "Leone Conti",
+    "biography": "Leone Conti dołączył do Frakcji Kruków w poszukiwaniu zemsty, aż dowiedział się, że osoba, którą chciał dopaść, też dołączyła do tej organizacji.\nZimny i wyrachowany Conti uknuł swoją zemstę. Podczas ćwiczeń wojskowych za jednym zamachem wysadził własnego oficera przełożonego i swoją nemezis.\nTo, jak uciekł i wstąpił w szeregi Rewolucjonistów, w których kontynuuje swoją walkę, to już zupełnie inna historia.",
+    "labels": [
+      "Bombowiec",
+      "Bombardowanie dywanowe"
+    ],
+    "career": "Pilot",
+    "country": "Włochy"
+  },
+  "cloud-buster": {
+    "name": "Pogromczyni Chmur",
+    "fullName": "Alina Lebed",
+    "biography": "Na papierze Alina Lebed jest świetną pilotką i specjalistką od awioniki. Nieoficjalnie jest duchem, który w pojedynkę sparaliżował sieci Frakcji Kruków ze swojego zagraconego mieszkania.\nGdy Frakcja Kruków wytropiła kogoś bliskiego Alinie i zagroziła, że coś mu zrobi, ta była gotowa się poddać, aby uratować przyjaciela. W ostatniej chwili sprzymierzone dowództwo przejęło ją i złożyło lepszą propozycję: miała latać dla nich.\nTeraz pilotuje swój niestandardowy samolot bojowy wyposażony w zmodyfikowany kontroler do gier w kokpicie, którego używa do przeprowadzania chirurgicznych uderzeń. Jej hakerskie zdolności dały również sprzymierzonemu dowództwu przewagę: Alina odwróciła losy wojny na własnych warunkach.",
+    "labels": [
+      "Myśliwiec",
+      "Zdolności"
+    ],
+    "career": "Operator systemu uzbrojenia",
+    "country": "Rosja"
+  },
+  "mischief-maker": {
+    "name": "Siewczyni Chaosu",
+    "fullName": "Maya Douglas",
+    "biography": "Maya Douglas spędziła życie w cieniu starszej siostry, Kate – Bogini Wojny. Kate urodziła się, by przewodzić w chwale. Ale Maya? Ona nigdy nie podążała utartą ścieżką.\nBuntowniczka z natury. Odrzuciła tradycję i opracowała własny styl walki.\nTeraz, gdy Kate zaginęła w akcji, Maya wkroczyła na niezbadane terytorium. Przyszłość jest niejasna, a jej miejsce w tym nowym świecie niepewne. Czy stawi czoła nadchodzącym wyzwaniom?",
+    "labels": [
+      "Bombowiec",
+      "Zdolności"
+    ],
+    "career": "Pilot bombowca",
+    "country": "USA"
+  },
+  "darkwing": {
+    "name": "Skrzydło Mroku",
+    "fullName": "Connor Lawrence",
+    "biography": "Gniew definiuje życie Connora Lawrence'a. Nie chodzi o gniew na konkretną osobę lub rzecz, a o głęboki, wręcz niepohamowany gniew na cały świat.\nConnor uwielbia różne gatunki głośnej muzyki, choć jest raczej typem, który równie chętnie zagra na swojej ulubionej gitarze, jak i ją rozwali.\nJego podejście do życia nie zaskarbiło mu sympatii zbyt wielu osób, ale ma to gdzieś.",
+    "labels": [
+      "Myśliwiec",
+      "Uderzenie krytyczne"
+    ],
+    "career": "Instruktor lotnictwa",
+    "country": "Kanada"
+  },
+  "skiptide": {
+    "name": "Goniec z Głębin",
+    "fullName": "Leon Del Rio",
+    "biography": "Gdy niemal cała jego rodzina zmarła, Leon Del Rio narodził się na nowo pod skrzydłami swej zdeterminowanej siostry Esmeraldy.\nDzięki wrodzonej miłości do wody i niezachwianej precyzji szybko wyrósł na morskiego wojownika, który sieje strach w sercach wrogów.",
+    "labels": [
+      "Niszczyciel rakietowy",
+      "Oblężenie",
+      "Zdolności"
+    ],
+    "career": "Awanturnik",
+    "country": "Ameryka Południowa"
+  },
+  "tidal-fang": {
+    "name": "Kieł Przypływu",
+    "fullName": "Esmeralda Del Rio",
+    "biography": "Esmeralda Del Rio to znana w każdym porcie piratka, postrach siedmiu mórz. Jest porywcza i lekkomyślna, zawsze wszczyna awantury.\nGdy marynarka Frakcji Kruków wpadła na jej trop, Esmeralda nie miała wyboru i musiała uciec na otwarte morze. Jej bezwzględna przebiegłość i zaciekły styl walki szybko uczyniły z niej jednego z najgroźniejszych wrogów marynarki Frakcji Kruków.",
+    "labels": [
+      "Niszczyciel rakietowy",
+      "Oblężenie",
+      "Zdolności"
+    ],
+    "career": "Awanturnik",
+    "country": "Ameryka Południowa"
+  },
+  "liberty-blaze": {
+    "name": "Mściwa Pożoga",
+    "fullName": "Lucas Oliveira",
+    "biography": "Lucas miał dość słuchania w mediach o wojnie pustoszącej resztę świata.\nDołączył do sił ekspedycyjnych, aby podążać za swoimi marzeniami i walczyć o wolność ludzi, którzy znaleźli się w środku bitewnego zgiełku.\nWkrótce jednak na własne oczy zobaczy surową rzeczywistość, o której nie piszą gazety...",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Kapitan statku",
+    "country": "USA"
+  },
+  "la-sirena": {
+    "name": "La Sirena",
+    "fullName": "Camila Morales",
+    "biography": "Camila Morales dorastała w ciepłych wodach u wybrzeży Hawany jako dziewczyna, która potrafiła wstrzymać oddech dłużej, niż większość dorosłych potrafiła utrzymać się na powierzchni. Jej życie było pełne słońca, plaży i czasu z bliskimi, dopóki Frakcja Kruków nie zatruła wybrzeża na potrzeby eksperymentów. Kiedy jej ojciec, rybak, głośno wyraził sprzeciw, zginął w dogodnym „wypadku łodzi”.\nKierowana żądzą zemsty Camila zaplanowała odwet, który tylko ona mogła przeprowadzić. Sama przemknęła przez całe kilometry sieci sonarowych i patroli, podłożyła ładunki wybuchowe na kadłubie najbardziej zaawansowanego okrętu flagowego Frakcji Kruków i zniknęła w głębinach. O świcie statek spoczywał już na dnie oceanu. W kręgach marynarki Frakcji Kruków stała się legendarną La Sireną.\nWieść dotarła do kapitan Victorii Taylor, „Komandor Stal” z floty sił sprzymierzonych. Dostrzegła samotną wilczycę, którą mogła przemienić w myśliwego polującego w grupie, więc zaproponowała Camili miejsce w swojej drużynie. Camila wiedziała, że jednoosobowa wojna ma swoje granice. Zaciągnęła się, wymieniając osobistą zemstę na mundur i szansę zatopienia reszty drani, którzy zabili jej ojca.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Nurek",
+    "country": "Kuba"
+  },
+  "captain-unbeaten": {
+    "name": "Kapitan Niepokonany",
+    "fullName": "James Patrick",
+    "biography": "Po spokojnym przebiegu połowy kariery nieoczekiwanie awansował na dowódcę floty ze względu na nienaganną historię służby. Ten obrót wydarzeń sprawił, że poczuł niepokój – nie był pewny, czy podoła temu zadaniu. Ale w głębi duszy miał nadzieję, że to jego szansa, by wreszcie się wykazać...",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Obrona"
+    ],
+    "career": "Porucznik",
+    "country": "Wielka Brytania"
+  },
+  "tidewatcher": {
+    "name": "Morski Obserwator",
+    "fullName": "Sergiej Petrowicz",
+    "biography": "Sergiej Petrowicz był świadkiem wzlotu i upadku potężnej floty swojej ojczyzny.\nJego kariera mocno ucierpiała, gdy flota poniosła druzgocące straty. Mimo to Sergiej nigdy się nie poddał. Niestrudzenie dążył do odbudowy floty, wykorzystując każdą okazję, aby wzmacniać ją kawałek po kawałku.\nSergiej ponad wszystko pragnie odzyskać utraconą chwałę, dlatego jest gotów do największych poświęceń.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Atak"
+    ],
+    "career": "Porucznik",
+    "country": "Wielka Brytania"
+  },
+  "ripcurrent": {
+    "name": "Falogrom",
+    "fullName": "Loic Messier",
+    "biography": "Loic Messier to idealne połączenie cech swoich rodziców – skrupulatnego rzemiosła ojca i romantycznego optymizmu matki – z rodzinną więzią z morzem.\nDorastając w Saint-Malo, wędrował po dokach, zafascynowany oceanem i jego tajemnicami. To życie jednak się skończyło, gdy pojawiła się Frakcja Kruków.\nLekkomyślny eksperyment Kruków odebrał Loicowi rodziców i pokazał mu, czym jest nienawiść. Teraz Loic przekuwa tę stratę w bezwzględną skuteczność na polu bitwy. Łącząc doskonałą znajomość mórz ze zdolnościami taktycznymi, Loic stał się czołowym specjalistą od działań desantowych w siłach sprzymierzonych.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Piechota morska",
+    "country": "Francja"
+  },
+  "surf-strider": {
+    "name": "Poskramiacz Fal",
+    "fullName": "David Knight",
+    "biography": "Po latach służby David powrócił na swoją ulubioną plażę. Dołączył do miejscowych ratowników, aby cieszyć się słońcem i spokojem, o który walczył.\nJednak jego spokój zakłóciły ponure wieści – dowiedział się, że jego dawna flota została zniszczona w bitwie.\nGdy wojna rozlała się na morza, jego kraj ogłosił stan wyjątkowy i powołał wszystkich rezerwistów. David bez wahania ponownie zaciągnął się do wojska, zdecydowany jeszcze raz bronić swojej ojczyzny.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Obrona"
+    ],
+    "career": "Ratownik",
+    "country": "Australia"
+  },
+  "dame-sombra": {
+    "name": "Dama Sombra",
+    "fullName": "Elena Casar",
+    "biography": "Elena Casar była kiedyś wybitną oficerką w siłach Frakcji Kruków.\nPo tym, jak była świadkiem ich brutalność, nie mogła milczeć. Sfingowała własną śmierć, aby uciec z Frakcji Kruków, i dołączyła do aliantów.\nOd tego czasu używała fałszywych tożsamości, aby ukryć swoją przeszłość. Ostatecznie awansowała i obecnie niepostrzeżenie dowodzi załogą niszczyciela. Ale jej misja pozostaje taka sama – zapewnienie sprawiedliwości tym, których skrzywdziła Frakcja Kruków.",
+    "labels": [
+      "Lotniskowiec",
+      "Garnizon",
+      "Zdolności"
+    ],
+    "career": "Podkomendant",
+    "country": "Hiszpania"
+  },
+  "black-jack": {
+    "name": "Black Jack",
+    "fullName": "Jack Callahan",
+    "biography": "Black Jack był kiedyś sławnym czarnorynkowym głębinowym łowcą skarbów. Traktował miażdżące ciśnienie morskiej toni jak plac zabaw, przeprowadzając jedną zuchwałą podwodną grabież za drugą, tuż pod nosem elitarnych flot z całego świata.\nPodczas zlecenia wydobycia nuklearnego okrętu podwodnego Jack odkrył, że kupiec, „Frakcja Kruków”, miał na celu przechwycenie broni biologicznej. To przekroczyło jego granice w kwestii krzywdzenia niewinnych. Zdetonował ładunki, aby zerwać umowę, uciekł z bronią i ostatecznie został uratowany przez Zbrojny Opór. W obliczu kary więzienia podpisał umowę o zaciągu pod warunkiem, że „zatrzyma wszystkie podwodne łupy”.\nTeraz ten głębinowy pirat stał się najbardziej zabójczym oficerem okrętów podwodnych Ruchu Oporu. Dzięki niezrównanemu podwodnemu instynktowi i mistrzowskiemu opanowaniu sonaru może przeprowadzać precyzyjne uderzenia na okręty podwodne spoza zasięgu wzroku oraz dokonywać likwidacji z bliska na ekstremalnych głębokościach. Jest koszmarem, którego Frakcja Kruków nie może się pozbyć.",
+    "labels": [
+      "Okręt podwodny i fregata przeciwpodwodna",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Ekspert od operacji podwodnych",
+    "country": "USA"
+  },
+  "steel-commodore": {
+    "name": "Komandor Stal",
+    "fullName": "Victoria Taylor",
+    "biography": "Choć Victoria Taylor nie ma formalnego przeszkolenia wojskowego, jej osiągnięcia mówią same za siebie. Jej twarda ręka i praktyczny styl dowodzenia przyniosły jej uznanie i sprawiły, że na ścieżce kariery przegoniła rówieśników. Wszystko ma jednak swoją cenę. W obliczu ogromnej presji wydaje się idealną osobą, która może objąć rolę dowódczyni nowej gałęzi wojska.",
+    "labels": [
+      "Uniwersalność",
+      "Pole",
+      "Zdolności"
+    ],
+    "career": "Kapitan statku",
+    "country": "Wielka Brytania"
+  }
+}

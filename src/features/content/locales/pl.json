@@ -1,0 +1,53 @@
+{
+  "nav": [
+    "Baza wiedzy",
+    "Nasze podejście",
+    "O sojuszu"
+  ],
+  "label": "PODRĘCZNIK POLOWY • WARPATH",
+  "title": [
+    "Siła w wiedzy.",
+    "Zwycięstwo w jedności."
+  ],
+  "intro": "Wiedza jednego gracza jest przewagą sojuszu. Poradniki Warpath dla członków SyndiCate i wszystkich, którzy chcą grać celowo.",
+  "cta": "Zapoznaj się z instrukcją",
+  "secondary": "Sposób myślenia SyndiCate",
+  "strip": [
+    "Jeden sojusz",
+    "Siedem języków",
+    "Wspólny cel"
+  ],
+  "eyebrow": "TWOJ NASTĘPNY RUCH",
+  "heading": "Przygotuj się na następną bitwę",
+  "desc": "Od pierwszych decyzji po skoordynowane działania. Wybierz to, co jest dla Ciebie teraz ważne.",
+  "soon": "Wracając do instrukcji",
+  "cards": [
+    [
+      "01",
+      "Rozwój bazy",
+      "Zbuduj fundamenty silnej armii.",
+      "Budowanie priorytetów, badania i przemyślane zarządzanie zasobami."
+    ],
+    [
+      "02",
+      "Armia i oficerowie",
+      "Zbuduj siłę dla swojego celu.",
+      "Rodzaje jednostek, role oficerskie i zasady skutecznych kombinacji."
+    ],
+    [
+      "03",
+      "Walka i taktyka",
+      "Zamień przygotowanie na rezultaty.",
+      "Pozycjonowanie, wybór celu i skoordynowane działanie na polu walki."
+    ]
+  ],
+  "principle": "SIŁA · STRATEGIA · JEDNOŚĆ",
+  "manifest": "Silny gracz wygrywa bitwę. Silny sojusz zmienia wynik wojny.",
+  "body": "Budujemy wspólny dom dla doświadczenia SyndiCate: jasne wyjaśnienia, praktyczne decyzje i wiedza, którą warto się dzielić. W siedmiu językach. Mając jeden cel: razem rosnąć w siłę.",
+  "about": "Zbudowany dla SyndiCate. Otwarte dla wszystkich.",
+  "footer": "Nieoficjalny projekt fanowski. Nie powiązany z twórcami Warpath.",
+  "close": "Zamknij",
+  "notice": "Ta sekcja jest w przygotowaniu. Możesz przeglądać tematy na stronie głównej; poradniki zostaną dodane po przejrzeniu materiału.",
+  "dialog": "Sekcja w przygotowaniu",
+  "skip": "Przejdź do treści"
+}

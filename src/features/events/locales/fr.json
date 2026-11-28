@@ -1,0 +1,93 @@
+{
+  "title": "Calendrier des ressources et juridiction",
+  "intro": "Économisez avec un but. Dépensez le bon jour et le bon niveau pour gagner plus de récompenses grâce à la même action.",
+  "tag": "ÉCONOMIE / ÉVÉNEMENTS",
+  "back": "Retour à la maison",
+  "toc": "Dans ce guide",
+  "ready": "Lire le guide",
+  "headings": [
+    "Calendrier hebdomadaire",
+    "Comment fonctionne la juridiction",
+    "Pourquoi les honneurs de bataille",
+    "Avant de dépenser",
+    "Sources"
+  ],
+  "note": "Une référence de planification pour le cycle hebdomadaire normal, et non un planning spécifique au serveur. Les jours suivent la réinitialisation du jeu. Vérifiez l'événement actif avant de dépenser ; les nouvelles villes et les mises à jour peuvent avoir des tâches différentes.",
+  "columns": [
+    "Jour",
+    "Planifiez vos dépenses",
+    "Juridiction d'enregistrement"
+  ],
+  "days": [
+    [
+      "Lundi",
+      "Rassemblez des fonds, de l'acier et du pétrole sur la carte. Gardez les camions occupés.",
+      "Rassemblement de points. Ne présumez pas que l’ouverture d’éléments de ressources compte comme une collecte."
+    ],
+    [
+      "mardi",
+      "La construction de puissance et la production de matériaux s’empressent. Clés de vitesse uniquement pour une tâche correspondante.",
+      "Renforcement de la puissance, précipitation de la production ou utilisation des clés. Vérifiez la première étape, mais n'ouvrez jamais les clés en fonction du seul calendrier."
+    ],
+    [
+      "mercredi",
+      "Compléter les technologies et utiliser les rushes de recherche.",
+      "La puissance technologique et les minutes de pointe sont des conditions de notation distinctes."
+    ],
+    [
+      "jeudi",
+      "Coupons universels et de faction ; fragments unitaires universels éligibles.",
+      "Vérifiez le coupon exact ou la tâche d'assemblage. Continuez à investir dans votre faction principale."
+    ],
+    [
+      "vendredi",
+      "Puissance du bâtiment et de la technologie : terminez les améliorations utiles.",
+      "Adaptez l'étape à l'augmentation de puissance que vous avez prévue."
+    ],
+    [
+      "samedi",
+      "La production matérielle et la recherche se précipitent.",
+      "Le bon type de précipitation. La production matérielle ne construit pas le pouvoir."
+    ],
+    [
+      "dimanche",
+      "Journée mixte : améliorations utiles, collecte et butin Raven comme indiqué.",
+      "Adaptez votre action à la scène. Toutes les tâches hebdomadaires ne comptent pas à chaque étape."
+    ]
+  ],
+  "definition": "La juridiction est un événement distinct avec des étapes de quatre heures. Chacun a ses propres actions de notation et trois seuils de récompense. Les tâches, points et récompenses sont réinitialisés à l'étape suivante ; les points ne sont pas reportés.",
+  "clock": "Limites de la scène",
+  "utc": "UTC",
+  "local": "Votre heure locale",
+  "timeNote": "Converti en utilisant le fuseau horaire de votre navigateur pour aujourd'hui. Les heures locales peuvent changer avec l'heure d'été. Le chronomètre du jeu est prioritaire.",
+  "steps": [
+    [
+      "Vérifiez les deux événements",
+      "Lisez le thème des honneurs de bataille ou de la course aux armements quotidienne et la liste des scores des juridictions actives. Des noms similaires ne garantissent pas la correspondance des tâches."
+    ],
+    [
+      "Choisissez une récompense abordable",
+      "Calculez combien de points votre stock peut gagner. Visez un seuil spécifique."
+    ],
+    [
+      "Aligner la notation",
+      "Par exemple, terminer une technologie mercredi lors d'une étape qui rapporte de la puissance de recherche. Si les minutes de pointe comptent également, les rushes éligibles rapportent également des points."
+    ],
+    [
+      "Arrêtez-vous et gardez le reste",
+      "Après votre récompense cible, évaluez le coût pour aller plus loin. Répartissez les fournitures entre les étapes de correspondance ultérieures au lieu de dépenser trop en une seule."
+    ]
+  ],
+  "why": "Avec des approvisionnements limités, les dépenses importantes planifiées sont généralement mieux réservées aux honneurs de bataille : contrairement à la course aux armements quotidienne normale, elle ajoute des statues d'officier aux étapes de récompense pertinentes. Ceux-ci aident à développer des officiers sans achat séparé.",
+  "overlap": "Une dépense utile → progression du compte + points d'honneurs de bataille + points de juridiction correspondants.",
+  "whyMore": "Cela fonctionne lorsque l'action marque dans les deux événements actifs et que votre stock atteint les récompenses souhaitées. Ne considérez pas les honneurs de bataille et la course hebdomadaire ordinaire comme deux niveaux de récompense simultanés. Vérifiez les montants des statues, les points et l'accès aux récompenses dans le jeu ; Les règles de recherche et d'événement des City Honors peuvent les affecter.",
+  "exception": "Ne retardez pas la progression de la base critique, la recherche des City Honors ou les opérations d'alliance juste pour le calendrier. Continuez à vous rassembler quotidiennement. Donnez la priorité à l’épargne des fournitures contrôlables : coupons, clés et rushes.",
+  "checks": [
+    "J'ai un objectif de développement utile, pas seulement un objectif de points.",
+    "L'événement hebdomadaire actif marque mon action.",
+    "La juridiction actuelle obtient la même ressource ou le même résultat.",
+    "Je peux atteindre la récompense que j'ai choisie et conserver le reste."
+  ],
+  "caution": "Il n’existe pas de règle universelle selon laquelle il faut toujours dépenser 80 coupons ou toujours prendre la troisième caisse. Utilisez vos seuils actuels et vos bonus de compte.",
+  "sources": "Vérifié le 29 octobre 2026. Sources communautaires ; certains horaires sont anciens et conflictuels. Ce guide ne promet pas une rotation horaire exacte des tâches ni une récompense totale garantie."
+}

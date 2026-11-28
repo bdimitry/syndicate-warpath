@@ -1,0 +1,93 @@
+{
+  "title": "Lịch tài nguyên & Jurisdiction",
+  "intro": "Tích trữ có mục tiêu. Dùng đúng ngày, đúng giai đoạn để nhận thêm thưởng từ cùng một hành động.",
+  "tag": "KINH TẾ / SỰ KIỆN",
+  "back": "Về trang chủ",
+  "toc": "Trong hướng dẫn này",
+  "ready": "Đọc hướng dẫn",
+  "headings": [
+    "Lịch tuần",
+    "Cách Jurisdiction hoạt động",
+    "Vì sao chọn Battle Honors",
+    "Trước khi sử dụng",
+    "Nguồn"
+  ],
+  "note": "Lịch tham khảo cho chu kỳ tuần thông thường, không phải lịch riêng của máy chủ. Ngày tính theo giờ đặt lại trong game. Kiểm tra nhiệm vụ đang chạy trước khi dùng; thành phố mới và bản cập nhật có thể khác.",
+  "columns": [
+    "Ngày",
+    "Kế hoạch",
+    "Kiểm tra trong Jurisdiction"
+  ],
+  "days": [
+    [
+      "Thứ Hai",
+      "Thu thập tiền quân sự, thép và dầu trên bản đồ. Duy trì xe thu thập.",
+      "Điểm thu thập. Đừng mặc định mở vật phẩm tài nguyên cũng được tính."
+    ],
+    [
+      "Thứ Ba",
+      "Sức mạnh công trình và tăng tốc sản xuất vật liệu. Chìa khóa trang bị chỉ dùng khi có nhiệm vụ phù hợp.",
+      "Sức mạnh công trình, tăng tốc sản xuất hoặc dùng chìa khóa. Kiểm tra giai đoạn đầu ngày, không mở chỉ vì lịch."
+    ],
+    [
+      "Thứ Tư",
+      "Hoàn thành công nghệ và dùng tăng tốc nghiên cứu.",
+      "Sức mạnh công nghệ và số phút tăng tốc là hai điều kiện khác nhau."
+    ],
+    [
+      "Thứ Năm",
+      "Phiếu phổ thông, phiếu phe và mảnh đơn vị phổ thông phù hợp.",
+      "Kiểm tra đúng loại phiếu hoặc nhiệm vụ ghép. Vẫn tập trung vào phe chủ lực."
+    ],
+    [
+      "Thứ Sáu",
+      "Tăng sức mạnh công trình và công nghệ bằng nâng cấp cần thiết.",
+      "Chọn giai đoạn tính đúng loại sức mạnh dự định tăng."
+    ],
+    [
+      "Thứ Bảy",
+      "Tăng tốc sản xuất vật liệu và nghiên cứu.",
+      "Đúng loại tăng tốc. Sản xuất vật liệu không phải sức mạnh công trình."
+    ],
+    [
+      "Chủ Nhật",
+      "Ngày tổng hợp: nâng cấp, thu thập và chiến lợi phẩm Raven theo nhiệm vụ.",
+      "Chọn giai đoạn phù hợp. Không phải mọi nhiệm vụ tuần đều tính trong mọi giai đoạn."
+    ]
+  ],
+  "definition": "Jurisdiction là sự kiện riêng với các giai đoạn bốn giờ. Mỗi giai đoạn có hành động tính điểm và ba mốc thưởng. Nhiệm vụ, điểm và phần thưởng đặt lại khi đổi giai đoạn; điểm không được chuyển tiếp.",
+  "clock": "Giờ chuyển giai đoạn",
+  "utc": "UTC",
+  "local": "Giờ địa phương",
+  "timeNote": "Chuyển đổi theo múi giờ trình duyệt cho hôm nay. Giờ địa phương có thể đổi theo giờ mùa hè. Ưu tiên bộ đếm trong game.",
+  "steps": [
+    [
+      "Kiểm tra cả hai sự kiện",
+      "Đọc chủ đề Battle Honors hoặc Daily Arms Race và danh sách tính điểm Jurisdiction hiện tại. Tên giống nhau không bảo đảm nhiệm vụ trùng nhau."
+    ],
+    [
+      "Chọn mốc thưởng vừa sức",
+      "Tính số điểm từ lượng tài nguyên đang có. Nhắm một mốc cụ thể."
+    ],
+    [
+      "Kết hợp tính điểm",
+      "Ví dụ, hoàn thành công nghệ vào thứ Tư trong giai đoạn tính sức mạnh nghiên cứu. Nếu tính cả phút tăng tốc, tăng tốc phù hợp cũng đem lại điểm."
+    ],
+    [
+      "Dừng và giữ phần còn lại",
+      "Sau mốc đã chọn, xem chi phí để đi tiếp. Chia tài nguyên cho các giai đoạn phù hợp thay vì dùng quá nhiều một lần."
+    ]
+  ],
+  "why": "Khi tài nguyên hạn chế, nên dành các khoản lớn đã lên kế hoạch cho Battle Honors: khác với Daily Arms Race thông thường, sự kiện có thêm tượng sĩ quan ở các mốc thưởng tương ứng. Chúng giúp phát triển sĩ quan mà không cần mua riêng.",
+  "overlap": "Một lần dùng hữu ích → phát triển tài khoản + điểm Battle Honors + điểm Jurisdiction phù hợp.",
+  "whyMore": "Lợi ích có khi hành động tính điểm trong cả hai sự kiện đang chạy và đủ để đạt thưởng. Không coi Battle Honors và cuộc đua tuần thông thường là hai lớp thưởng đồng thời. Kiểm tra số tượng, điểm và điều kiện mở thưởng trong game; nghiên cứu City Honors và luật sự kiện có thể ảnh hưởng.",
+  "exception": "Đừng trì hoãn nâng cấp quan trọng, nghiên cứu City Honors hay hoạt động liên minh chỉ vì lịch. Vẫn thu thập hằng ngày. Ưu tiên giữ phiếu, chìa khóa và tăng tốc.",
+  "checks": [
+    "Tôi có mục tiêu phát triển hữu ích, không chỉ chạy điểm.",
+    "Sự kiện tuần hiện tại tính hành động này.",
+    "Jurisdiction hiện tại tính cùng tài nguyên hoặc kết quả.",
+    "Tôi đủ đạt mốc thưởng đã chọn và giữ phần còn lại."
+  ],
+  "caution": "Không có quy tắc luôn dùng 80 phiếu hay luôn lấy rương thứ ba. Hãy tính theo mốc và thưởng cộng của tài khoản hiện tại.",
+  "sources": "Kiểm tra ngày 29 tháng 10 năm 2026. Nguồn cộng đồng; một số lịch đã cũ và mâu thuẫn. Không cam kết thứ tự nhiệm vụ theo giờ hay tổng thưởng cố định."
+}

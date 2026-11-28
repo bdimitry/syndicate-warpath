@@ -1,0 +1,53 @@
+{
+  "freezeTitle": "Tạm dừng nâng những gì",
+  "freezeIntro": "Khi đẩy cấp nhanh, giữ ván, gạch, bê tông, dầm thép và nhựa đường cho mục tiêu sau. Tạm dừng là hoãn nâng không cần thiết, không làm căn cứ ngừng hoạt động.",
+  "speedTitle": "Cách phát triển nhanh hơn",
+  "speedIntro": "Xử lý nút thắt: sản xuất vật liệu cần thiết, nghiên cứu và nâng cấp hữu ích. Trước hết kiểm tra hành động và bộ đếm thực sự có trong trò chơi.",
+  "exceptionLabel": "Khi nào nên ngoại lệ",
+  "freeze": [
+    {
+      "title": "Không nâng đều cả năm doanh trại",
+      "text": "Tập trung vật liệu vào một đến hai doanh trại cần dùng và điều kiện chỉ huy. Hoãn phần còn lại; phát triển cấp đơn vị, phụ tùng và nghiên cứu cho quân chủ lực.",
+      "why": "Tránh dùng vật liệu xây dựng cho đội hình chưa dùng. Cấp doanh trại ảnh hưởng sức chứa và tốc độ huấn luyện, phụ tùng không thay thế được. Không thể coi doanh trại gần như vô ích sau khi mở bậc quân.",
+      "exception": "Nâng doanh trại nếu đang hạn chế đội chủ lực, huấn luyện, bổ sung quân hoặc nâng cấp bắt buộc."
+    },
+    {
+      "title": "Nhà sản xuất tài nguyên: mốc khoảng 15–20",
+      "text": "Theo kế hoạch đẩy cấp SyndiCate, có thể tạm dừng kho bạc/sản xuất ngân quỹ, dầu và thép khoảng cấp 15–20. Bổ sung tài nguyên thường bằng thu thập bản đồ, xe tải và thưởng sự kiện.",
+      "why": "Nhà sản xuất tùy chọn tranh vật liệu với chỉ huy và sản xuất vật liệu. Mốc 15–20 là định hướng, không phải tối ưu đã tính. Hoàn vốn nhiều tháng cần dữ liệu giá, sản lượng tăng và tần suất thu; tài nguyên thường cũng không thay vật liệu thành phẩm.",
+      "exception": "Nâng lại khi là điều kiện, giúp đủ chỉ số xây dựng hoặc giải quyết thiếu tài nguyên thực tế. Xét mức hoạt động trên bản đồ."
+    },
+    {
+      "title": "Kho và Radar: nâng khi có mục đích",
+      "text": "Nếu phiên bản của bạn có Kho hoặc Radar có thể nâng, hoãn cấp không cần thiết. Kiểm tra điều kiện chỉ huy, tường và chức năng được mở.",
+      "why": "Nâng không có mục đích gần lấy vật liệu khỏi lộ trình. Tên công trình hoặc hướng dẫn phiên bản khác không chứng minh điều kiện bắt buộc.",
+      "exception": "Nâng khi có yêu cầu hiển thị hoặc mở chức năng cần ngay; không chặn chức năng quan trọng chỉ để giữ cấp thấp."
+    }
+  ],
+  "speed": [
+    {
+      "title": "Ưu tiên Công nghiệp sớm",
+      "text": "Theo kế hoạch Công nghiệp và Công nghiệp nâng cao. Đọc thưởng sản xuất vật liệu và tài nguyên thực tế; chỉ tính tốc độ xây dựng khi ghi rõ và áp dụng được.",
+      "why": "Thưởng kinh tế sớm có ích cho các chu kỳ sau và chuẩn bị vật liệu. Tiết kiệm chính xác phụ thuộc nghiên cứu và hàng đợi; hàng trăm giờ ở cấp 28–32 cần phép tính, không phải giả định.",
+      "exception": "Sản xuất vật liệu và nâng công trình là hai hành động khác nhau. Ghép hiệu ứng công nghệ với nút thắt thực tế."
+    },
+    {
+      "title": "Công binh: sản xuất trước một bước",
+      "text": "Giữ dây chuyền có sẵn bận với đơn cần thiết. Khi chuẩn bị cấp chỉ huy sau, sản xuất dầm/thanh thép, nhựa đường, bê tông và vật liệu đã mở theo giá mục tiêu tiếp theo, kể cả tường.",
+      "why": "Sản xuất trước loại bỏ thời gian chờ chỉ bắt đầu khi phát hiện thiếu. Lấp ô bằng vật liệu không cần có thể làm chậm đơn cần thiết.",
+      "exception": "Đổi hàng đợi khi yêu cầu hoặc kho thay đổi. Kiểm tra tên và khả năng sản xuất theo cấp công binh."
+    },
+    {
+      "title": "Liên minh, lãnh thổ và trợ giúp: xem hiệu ứng",
+      "text": "Trước tăng tốc, xem nghiên cứu, kỹ năng liên minh, thưởng lãnh thổ đang hoạt động và điều kiện. Nếu bộ đếm cần dùng có nút trợ giúp, yêu cầu và nhận trợ giúp có sẵn trước khi dùng tăng tốc.",
+      "why": "Thưởng miễn phí hoặc trợ giúp áp dụng được giảm nhu cầu tăng tốc còn lại. Ở gần tổng bộ không tự chứng minh có thưởng; trợ giúp cho một bộ đếm không có nghĩa cho mọi hành động.",
+      "exception": "Nếu không có thưởng, bộ đếm hoặc trợ giúp phù hợp, tiếp tục mà không chờ cơ chế không có. Không bắt buộc chỉ xây trên lãnh thổ khi không có điều kiện đó."
+    },
+    {
+      "title": "Ghép nâng cấp hữu ích với sự kiện",
+      "text": "Trước khi chi, xem Battle Honors/Arms Race và giai đoạn Jurisdiction. Ghép tăng sức mạnh công trình với nhiệm vụ sức mạnh, tăng tốc sản xuất với đúng loại tăng tốc. Chọn mốc thưởng đạt được.",
+      "why": "Một hành động hữu ích có thể tiến nhiều sự kiện phù hợp. Hoàn thành công trình và dùng tăng tốc là điều kiện khác nhau. Chỉ nhận lại vàng hoặc tăng tốc nếu mốc đạt được có thưởng đó, không tự động theo mọi lần chi.",
+      "exception": "Nếu chờ chặn mở khóa hay sản xuất quan trọng, cân nhắc giá trì hoãn. Lịch trang là tham khảo; xem nhiệm vụ và giờ đặt lại trong trò chơi."
+    }
+  ]
+}

@@ -1,0 +1,1143 @@
+{
+  "uncle-ivankov": {
+    "name": "Ông Chú Ivankov",
+    "fullName": "Ruslan Ivankov",
+    "biography": "Hãy hỏi bất kỳ người lính nào và họ sẽ đều trả lời rằng Ruslan Ivankov là một tên du côn bặm trợn. Tuy vậy, điều đó không khiến bất kỳ ai chùn bước khi có việc cần nhờ đến ông. Vì sao ư? Bởi vì ai cũng biết rằng bạn cần cái gì thì Ruslan đều sẽ kiếm được cái đó - miễn là bạn sẵn sàng trả tiền.\n  Có tin đồn rằng người như Ruslan mới thực sự là những kẻ hưởng lợi từ chiến tranh. Tuy nhiên, Ruslan thường chỉ cười và nhún vai trước những lời đồn đại như vậy.",
+    "labels": [
+      "Xe Tăng",
+      "Đồn Trú",
+      "Phòng Thủ"
+    ],
+    "career": "Thị Trường",
+    "country": "Pháp"
+  },
+  "serzhant-spaner": {
+    "name": "Trung Sĩ Spanner",
+    "fullName": "Jack Spanner",
+    "biography": "Người lính công binh dày dạn kinh nghiệm được triệu tập trở lại khi chiến tranh nổ ra để huấn luyện lực lượng tân binh thiếu kỹ năng chiến đấu.\nDù không còn trực tiếp tham chiến ở tiền tuyến nữa nhưng chỉ cần có ông là cả quân đội đều cảm thấy an toàn hơn.",
+    "labels": [
+      "Xe Tăng",
+      "C.Thành",
+      "Phòng Thủ"
+    ],
+    "career": "Công Binh",
+    "country": "Hoa Kỳ"
+  },
+  "steel-angel": {
+    "name": "Thiên Thần Sắt Thép",
+    "fullName": "Elif Demir",
+    "biography": "Binh sĩ thường tự hỏi tại sao một cô gái trầm lặng như Elif lại ở tiền tuyến, tuy nhiên, cô vẫn tập trung vào công việc của mình—bận rộn tạo ra những \"phép màu\".\nKhi hoàn thành một phép màu, và cô thu dọn như thể chỉ vừa siết chặt một chiếc bu lông bị lỏng, những hoài nghi và ngờ vực của người từng chất vấn cô cũng lặng lẽ tan biến. Sự hiện diện vững vàng của cô trở thành biểu tượng hy vọng mỗi khi máy móc lại gặp vấn đề.\nKỹ năng cơ khí của cô giúp pháo binh hoạt động hết công suất, bảo vệ đồng đội với mỗi tiếng nổ như sấm.",
+    "labels": [
+      "Pháo Binh",
+      "Đồn Trú",
+      "Kỹ Năng"
+    ],
+    "career": "Thợ Máy Pháo Binh",
+    "country": "Gà Tây"
+  },
+  "miss-persi": {
+    "name": "Tiểu Thư Percy",
+    "fullName": "Percy",
+    "biography": "Cực kỳ chuyên nghiệp, được ăn học đầy đủ và vô cùng tỉ mỉ.\nƯớc mơ của cô là trở thành một tác gia nổi tiếng, tuy nhiên, cô biết rằng, để thực hiện được ước mơ đó, việc cần làm trước hết là đánh bại hoàn toàn Hắc Quạ.",
+    "labels": [
+      "Linh Hoạt",
+      "Đồn Trú",
+      "Hỗ Trợ"
+    ],
+    "career": "Phụ Tá",
+    "country": "Vương Quốc Anh"
+  },
+  "champion-of-the-people": {
+    "name": "Anh Hùng Nhân Dân",
+    "fullName": "Antonina Shevchenko",
+    "biography": "Mong ước lớn nhất cuộc đời của Antonina Shevchenko là truyền thụ kiến thức cho tầng lớp lao động.\nCông việc của cô xoay quanh vô số tài liệu và tác phẩm văn học. Dù nhiều người khác thấy nhàm chán, không ai có thể chối bỏ rằng Shevchenko sở hữu tài năng thiên bẩm cho công việc này.\nNhững người lính không biết chữ sẽ tập hợp quanh cô, lắng nghe chuyện cô kể và học hỏi kiến thức về thế giới xung quanh họ.",
+    "labels": [
+      "Pháo Binh",
+      "Đồn Trú",
+      "Kỹ Năng"
+    ],
+    "career": "Chính Ủy",
+    "country": "Liên Bang Xô Viết"
+  },
+  "stinger-fist": {
+    "name": "Nắm Đấm Ong Chích",
+    "fullName": "Michel Louis",
+    "biography": "Michel Louis là cái tên gieo rắc nỗi khiếp đảm vào tâm trí võ sĩ đấm bốc khắp nơi. Những người còn thề rằng, chỉ ánh nhìn đe dọa của anh thôi cũng đã đủ để làm đối thủ phải chảy hết cả mồ hôi tay.\nMichel đã rèn giũa kỹ năng chết người của mình qua hàng nghìn trận đấu ngầm tàn bạo. Đôi khi, ngay cả đồng đội cũng vô thức tránh tiếp xúc bằng mắt với anh.",
+    "labels": [
+      "Pháo Binh",
+      "Đồn Trú",
+      "Tấn Công"
+    ],
+    "career": "Võ Sĩ Đấm Bốc",
+    "country": "Pháp"
+  },
+  "lady-shadow": {
+    "name": "Dạ Oanh",
+    "fullName": "Mộc Lan",
+    "biography": "Mộc Lan thuộc biên chế một đơn vị bí mật có tên là \"Bình Minh\", hoạt động bằng mật danh \"Đặc Vụ M\". Vai trò bí mật của cô là điều tra viên chuyên điều tra các vụ án tham nhũng và hành vi sai trái trong nội bộ các tổ chức Đồng Mình, thường đặt cô vào thế đối mặt với người khác.\nTuy nhiên, Mộc Lan không quan tâm đến sự nổi tiếng của mình. Cô có nhiệm vụ rõ ràng: phơi bày tên đặc vụ Hắc Quạ giỏi lẩn tránh đang gây nguy hại đến tương lai của Lực Lượng Đồng Minh.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Điều Tra Viên",
+    "country": "Trung Quốc"
+  },
+  "haymaker": {
+    "name": "Mưa Thép",
+    "fullName": "Jackson Hays",
+    "biography": "Jackson Hays xuất thân từ một thị trấn công nghiệp, lớn lên giữa tiếng gầm của máy móc hạng nặng và tiếng nổ từ mìn khai mỏ. Trưởng thành, anh trở thành kỹ sư cơ khí và được quân đội tuyển mổ để tham gia dự án vũ khí thế hệ mới.\nTrong quá trình làm việc cho dự án, Jackson vô tình phát hiện ra rằng thiết kế của chính mình đang bị tuồn cho Hắc Quạ. Phẫn nộ, anh giao nộp bằng chứng cho cấp trên, mong đợi một cuộc điều tra. Tuy nhiên, thay vào đó, anh nhận được lệnh chuyển công tác, kèm theo một đội ám sát. Sử dụng thiết bị nổ tự chế, Jackson đã phá vòng vây, mở đường thoát thân và trốn thoát. Không lâu sau đó, Liên Quân đã tìm thấy và cứu anh.\nVì lòng biết ơn cùng với mong muốn sửa chữa sai lầm, Jackson đã gia nhập hàng ngũ của họ. Kinh nghiệm có một không hai của anh nhanh chóng đưa anh lên vị trí phụ trách phát triển đạn dược đặc chủng. Giờ đây, anh đã sẵn sàng trả thù, từng vụ nổ một.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Chuyên Gia Đạn Dược",
+    "country": "Úc"
+  },
+  "golos-istiny": {
+    "name": "Tiếng Nói Sự Thật",
+    "fullName": "Ana Garcia",
+    "biography": "Trước chiến tranh, Ana Garcia hành nghề nhiếp ảnh gia thiên nhiên. Một đêm nọ, khi đang ở ngoài chụp ảnh, cô tình cờ chộp được bằng chứng về tội ác của Hắc Quạ.\nTrong quá trình trốn thoát khỏi đám đặc vụ Hắc Quạ được phái đi để săn lùng cô, trợ lý của cô đã bỏ mạng.\nKể từ đó, cô dành hết tâm huyết của mình cho việc phơi bày vô số tội ác của Hắc Quạ, khiến cô được đặt vào vị trí số một trong danh sách thủ tiêu của Hắc Quạ.",
+    "labels": [
+      "Linh Hoạt",
+      "Đồn Trú",
+      "Hỗ Trợ"
+    ],
+    "career": "Nhiếp Ảnh Gia Chiến Tranh",
+    "country": "Tây Ban Nha"
+  },
+  "belaya-volchitsa": {
+    "name": "Bạch Lang",
+    "fullName": "Mira Volkova",
+    "biography": "Rất ít người được biết về quá khứ bí ẩn của Mira Volkova.\nNhiều người rất muốn biết hoàn cảnh nào đã sản sinh ra một chiến binh có trái tim băng giá và tác phong nghiêm túc đến vậy.\nBất kể tính cách bạo tàn, tinh thần nghĩa vụ và trách nghiệm của cô đã tạo lập được lòng trung thành tuyệt đối nơi những người lính dưới quyền cô.",
+    "labels": [
+      "Bộ Binh",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Đội Trưởng Biệt Kích",
+    "country": "Liên Bang Xô Viết"
+  },
+  "krovavaya-meri": {
+    "name": "Đặc Vụ Mary",
+    "fullName": "Dorothy Rodriguez",
+    "biography": "\"Đặc Vụ Mary\" là bí danh của một đặc vụ huyền thoại thuộc Lực Lượng Tác Chiến Bí Mật (Clandestine Operations Service). Chỉ có một số ít người được biết tên khác của cô là Dorothy Rodriguez nhưng không ai biết tên thật của cô.\nLà đặc vụ dày dạn kinh nghiệm của COS, Đặc Vụ Mary là đặc vụ hai mang của phe Đồng Minh đã thâm nhập vào sâu trong hàng ngũ quân địch, thu thập thông tin tối quan trọng về các chương trình vũ khí của Hắc Quạ. Cả đồng minh lẫn quân địch đều xem cô gần như là nhân vật trong truyền thuyết.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Độ Cơ Động"
+    ],
+    "career": "Điệp Viên Ngầm",
+    "country": "Tây Ban Nha"
+  },
+  "mashina-voyny": {
+    "name": "Cỗ Máy Chiến Tranh",
+    "fullName": "Randall Miller",
+    "biography": "Randall Miller có biệt tài sử dụng vũ khí và luôn ngứa ngáy muốn xông pha chiến đấu. Trong người ông luôn sục sôi bầu máu nóng và ông không hề khoan nhượng kẻ thù.\nÔng luôn đem theo bên mình khẩu súng máy Maxim ông thu được từ chiến trường. Các Tướng Cấp Cao từ Liên Quân gọi ông là Cỗ Máy Chiến Tranh dũng mãnh.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Thượng Sĩ",
+    "country": "Hoa Kỳ"
+  },
+  "vulkan": {
+    "name": "Thần Công Sấm Sét",
+    "fullName": "Valery Alexey",
+    "biography": "Sức mạnh kinh người của Valery Alexey đã đem lại cho ông sự kính nể trong đội quân coi trọng kẻ mạnh.\nPháo binh dưới trướng của ông có khả năng tuôn mưa bom bão đạn hỏa lực kinh hoàng xuống đầu các trận địa quân địch không may.\nNơi nào đi qua, Thần Công Sấm Sét cũng để lại lửa cháy và sự chết chóc phía sau.",
+    "labels": [
+      "Pháo Binh",
+      "C.Thành",
+      "Tấn Công"
+    ],
+    "career": "Chỉ Huy Pháo Binh",
+    "country": "Liên Bang Xô Viết"
+  },
+  "dawn-anthem": {
+    "name": "Hùng Ca Bình Minh",
+    "fullName": "Aminah Zanduni",
+    "biography": "Aminah Zanduni từng mơ ước một cuộc sống trong giới học thuật hoặc y khoa. Thế nhưng, Hắc Quạ đã phá tan tất cả những giấc mơ đó. Quê hương, gia đình và mọi thứ cô trân quý đều đã mất. Bộ tộc của cô đang trên bờ vực tuyệt chủng, cần một thủ lĩnh hơn bao giờ hết. Vì vậy, cô đã chôn vùi quá khứ, tìm thấy sức mạnh của bản thân và trở thành một vị thủ lĩnh khôn ngoan và quả cảm cho dân tộc mình.\nKể từ đó, cô tin rằng mình đã tìm thấy con đường phía trước - và cô đã sẵn sàng giành lấy tương lai cho cả bản thân lẫn bộ tộc của mình.",
+    "labels": [
+      "Xe Tăng",
+      "C.Thành",
+      "Phòng Thủ"
+    ],
+    "career": "Nữ Hoàng Bộ Lạc",
+    "country": "Thảo Nguyên Đông Phi"
+  },
+  "ostrie-kopya": {
+    "name": "Mũi Giáo Thần",
+    "fullName": "John Reilly",
+    "biography": "Trung Sĩ Kỹ Thuật John Reilly là một nhà lãnh đạo bẩm sinh, sử dụng thành thạo cả vũ khí hạng nhẹ lẫn hạng nặng. Đôi mắt chim ưng và óc tư duy sắc sảo đã giúp John Reilly giành được nhiều cơ hội ngay cả giữa chiến trường bão lửa. \nJohn Reilly đã dẫn dắt tiểu đội của mình giành hết chiến thắng vinh quang này đến chiến thắng vinh quang khác nên được đặt biệt danh là \"Mũi Giáo Thần\".",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Hỗ Trợ"
+    ],
+    "career": "Trung Sĩ Kỹ Thuật",
+    "country": "Hoa Kỳ"
+  },
+  "tigr-maroder": {
+    "name": "Mãnh Hổ Đạo Tặc",
+    "fullName": "Dương Phong",
+    "biography": "Đội đặc nhiệm \"Mãnh Hổ Đạo Tặc\" làm nên uy danh của mình từ Chiến Dịch Bán Đảo, một nhiệm vụ giải cứu con tin thành công mỹ mãn. Họ nổi danh với thành tích vượt qua mọi nghịch cảnh, hành tung xuất quỷ nhập thần, cực kỳ kiên vững và bạo gan phi thường.\nRất nhiều người ngạc nhiên khi thấy chỉ huy Dương Phong của họ lại là người rất lễ độ và ăn nói nhỏ nhẹ. Tuy nhiên, phải tiếp xúc nhiều thì mới nhận ra ẩn sâu bên dưới vẻ ngoài thoải mái và phóng khoáng lại là một ý chí sắt đá.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Thủ Lĩnh Mãnh Hổ Đạo Tặc",
+    "country": "Trung Quốc"
+  },
+  "angel-of-light": {
+    "name": "Thiên Sứ Ánh Sáng",
+    "fullName": "Florence Borden",
+    "biography": "Là một con chiên ngoan đạo và y tá tài năng, Florence Borden đóng vai trò trụ cột tinh thần cho vô số thương binh cô đã chữa trị.\nBàn tay chăm sóc xuất sắc cùng những lời an ủi động viên chân thành của cô không chỉ xoa dịu cơn đau thể xác mà còn chữa lành vết thương tâm hồn.\nTrong khi vẫn hoàn thành nghĩa vụ của mình, Florence vẫn ngày đêm cầu nguyện mong cho chiến tranh chấm dứt. Suy cho cùng thì mạng nào cũng đáng cứu cả.",
+    "labels": [
+      "Bộ Binh",
+      "Dã Chiến",
+      "Phòng Thủ"
+    ],
+    "career": "Y Tá",
+    "country": "Hoa Kỳ"
+  },
+  "zimniy-okhotnik": {
+    "name": "Thợ Săn Mùa Đông",
+    "fullName": "Ivan Volkov",
+    "biography": "Cả Ivan Volkov lẫn chú chó trung thành Shemyaka của Ivan đều đã được tặng thưởng huy chương cho thành tích của họ.\nMỗi lần nhác thấy bóng dáng của người Thợ Săn Mùa Đông và con chó sói theo chân là quân địch rùng mình khiếp sợ vì biết rằng số phận của chúng đã an bài.\nNgay cả con cáo gian manh nhất cũng không thoát khỏi hàm răng của chú sói.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Thợ Săn",
+    "country": "Liên Bang Xô Viết"
+  },
+  "smertonosnyy-aspid": {
+    "name": "Tử Xà Úc Châu",
+    "fullName": "Erwin Schmitz",
+    "biography": "Erwin Schmitz có địa vị đặc biệt trong hàng ngũ các lực lượng Đồng Minh.\nVì những đóng góp đáng kể cho lý tưởng của phe Đồng Minh, ông được xem là đồng minh hơn là kẻ thù quốc gia, thậm chí còn được phép tham qua vào quá trình đưa ra các quyết định cấp cao.\nTuy vậy, do từng là sĩ quan cấp cao của Hắc Quạ, ông thấy mình tốt thì không được tin tưởng, còn tệ thì bị nhiều đồng minh mới thù ghét.\nTuy nhiên, đối với Schmitz, thứ quan trọng duy nhất là cuối cùng ông cũng được chiến đấu cho thứ mà ông tin tưởng.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Cố Vấn Quân Sự",
+    "country": "Đức"
+  },
+  "krylatyy-plennik": {
+    "name": "Chú Chim Trong Lồng",
+    "fullName": "Mateo Rossi",
+    "biography": "Mateo Rossi lớn lên bằng nghề trộm cắp cùng một băng trẻ mồ côi đường phố, chưa từng bị bắt – cho đến đêm cả nhóm đột nhập kho vũ khí Hắc Quạ và mọi chuyện đổ bể. Một viên Tướng Hắc Quạ cho họ hai lựa chọn: gia nhập đơn vị trinh sát tù nhân hay án tử tại chỗ. Mateo và người bạn thân nhất nhập ngũ và trở thành tai mắt sau chiến tuyến địch của Hắc Quạ.\nThất bại nặng nề ập đến. Bộ chỉ huy Hắc Quạ cắt đứt liên hệ, bỏ mặc đơn vị tự sinh tồn. Họ bị bắt. Bạn của Mateo bị vết thương xuyên bụng, chết dần vì mất máu. Chỉ còn nỗi căm hận cháy bỏng, Mateo đổi phe – trao đổi mọi bí mật anh biết cho Liên Quân và cung cấp tin tình báo đủ xóa sổ cả trung đoàn Hắc Quạ.\nTừ đó, anh tình nguyện tham gia mọi nhiệm vụ trinh sát, đánh dấu những mục tiêu khó nhất như thể không còn gì để mất. Bộ Tư Lệnh Liên Quân vẫn thường xuyên giám sát, giống như sợi xích vô hình cho tù nhân không đeo còng. Mỗi lúc suy tư, anh nhìn con hạc giấy nhàu nát người bạn gấp vào đêm trước khi chết, khiến binh sĩ Liên Quân gọi anh là \"Chú Chim Trong Lồng\". Không ai biết anh tiếp tục vì điều gì: trả thù, dằn vặt, hay điều gì đó tăm tối hơn.",
+    "labels": [
+      "Pháo Binh",
+      "C.Thành",
+      "Kỹ Năng"
+    ],
+    "career": "Quan Sát Viên Tiền Tuyến Pháo Binh",
+    "country": "Ý"
+  },
+  "eye-of-providence": {
+    "name": "Thiên Lý Nhãn",
+    "fullName": "Aaron Matthews",
+    "biography": "Người chỉ điểm là đôi mắt của đơn vị pháo binh. Người chỉ điểm giỏi sẽ giúp pháo binh dội mưa bom bão đạn chính xác xuống đầu quân địch ở vị trí khác.\nĐược đặt biệt danh là \"Thiên Lý Nhãn\" vì khả năng gần như thông suốt mọi sự, Aaron Matthews có thể phát hiện ngay cả những điểm yếu nhỏ nhất trong đội hình địch.",
+    "labels": [
+      "Pháo Binh",
+      "C.Thành",
+      "Kỹ Năng"
+    ],
+    "career": "Người Chỉ Điểm",
+    "country": "Hoa Kỳ"
+  },
+  "terrain-tactician": {
+    "name": "Quân Sư Địa Hình",
+    "fullName": "Alicia Fels",
+    "biography": "Alicia Fels là một nhà khí tượng học hàng đầu thế giới với tấm bằng Tiến Sĩ về cấu trúc địa chất và vi khí hậu học.\nTrong một chuyến thám hiểm khoa học, cô đã sử dụng chuyên môn khí tượng học của mình để phá hủy Công Sự Pháo Binh Hắc Quạ bất chấp mọi bất lợi. Sau đó, cô được bổ nhiệm làm thiếu tá và chỉ huy tiểu đoàn Pháo Binh Mọi Địa Hình của lực lượng kháng chiến.",
+    "labels": [
+      "Pháo Binh",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Nhà Khí Tượng Học",
+    "country": "Đức"
+  },
+  "gridlock-architect": {
+    "name": "Kiến Trúc Sư Hoa Hồng Gai",
+    "fullName": "Victoria Thorne",
+    "biography": "Trước chiến tranh, Victoria Thorne là một ngôi sao đang lên trong lĩnh vực kiến trúc hiện đại.\nMọi thứ thay đổi khi Hắc Quạ cố chiếm đoạt một trong những thiết kế đô thị của cô và biến thành biểu tượng sức mạnh của chúng. Từ chối tuân phục, cô đã gia nhập Liên Quân và, chỉ trong ba ngày, đã giúp phá hủy kế hoạch của chúng từ bên trong.\nKể từ đó, cô đã dành tài năng thiên bẩm của mình cho công sự phòng thủ. Là người tiên phong trong thiết kế đô thị tập trung vào xe tăng, Victoria biến mỗi thành phố cô chạm vào thành một pháo đài bất khả xâm phạm—cơn ác mộng đối với lực lượng Hắc Quạ và một ngọn hải đăng hy vọng cho những người dám đứng lên chống trả.",
+    "labels": [
+      "Xe Tăng",
+      "Đồn Trú",
+      "Phòng Thủ"
+    ],
+    "career": "Kiến Trúc Sư",
+    "country": "Hoa Kỳ"
+  },
+  "strazh-istiny": {
+    "name": "Thủ Hộ Sự Thật",
+    "fullName": "Wilhelm von Zeppelin",
+    "biography": "Có một tiểu đoàn xe tăng giữa các lực lượng dân quân đã khiến nhiều người nhướng mày vì những đặc điểm có vẻ lạc hậu của họ.\nCũng giống như các hiệp sĩ thời trung cổ xa xưa, họ tuân thủ các tiêu chuẩn danh dự, thượng võ và kỷ luật ở mức cao nhất.\nTruyền thống khắc khổ này do Chỉ Huy của họ là chỉ huy kíp tăng huyền thoạt Wilhelm von Zeppelin truyền cảm hứng cho họ.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Phòng Thủ"
+    ],
+    "career": "Chỉ Huy Kíp Tăng",
+    "country": "Đức"
+  },
+  "frostfire": {
+    "name": "Băng Hỏa",
+    "fullName": "Viktor Ivanovich",
+    "biography": "Những hành động liều lĩnh của Viktor Ivanovich đã khiến cả gia đình mình thiệt mạng trong một vụ tấn công của quân nổi dậy. Bị mặc cảm tội lỗi ám ảnh, anh gần như phát điên cho đến khi cuộc chiến nổ ra.\nKhi phát hiện ra rằng Hắc Quạ chính là thế lực đứng sau vụ tấn công, cơn giận của anh đã biến thành ngọn lửa khao khát trả thù không thể dập tắt.\nGiờ đây, anh tập trung vào việc tiêu diệt tất cả những kẻ có liên quan đến mất mát của mình.",
+    "labels": [
+      "Pháo Binh",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Pháo Binh",
+    "country": "Nga"
+  },
+  "valkiriya": {
+    "name": "Nữ Thần Chiến Tranh",
+    "fullName": "Kate Douglas",
+    "biography": "Là một trong số ít những người phụ nữ được tham gia lực lượng đặc nhiệm tinh nhuệ mang tên \"Đinh Ba\", Kate Douglas được kỳ vọng sẽ trở thành người kế nhiệm chức vụ Chỉ Huy Phó của đơn vị.\nDù vẫn không nói gì về chủ đề này, ai cũng thấy mong muốn được bổ nhiệm vào vị trí này của cô. Không phải là vì quyền lực cá nhân mà là vì cơ hội phát huy tối đa tài năng hơn người của cô.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Lực Lượng Đặc Nhiệm",
+    "country": "Hoa Kỳ"
+  },
+  "argent-flame": {
+    "name": "Ngọn Lửa Bạch Kim",
+    "fullName": "Steven Hammer",
+    "biography": "Trong cuộc đời mình, Steven Hammer không mong muốn gì hơn là được trở thành người lính, tuy nhiên, trong Quân Đội Hắc Quạ, Steven rốt cuộc lại biến thành quân cờ thí trên bàn cờ chính trị.\nSau khi cố gắng xin và bị từ chối phúc lợi liệt sĩ cho góa phụ của các đồng đội đã hy sinh, Steven đã vỡ mộng trong cay đắng về Hắc Quạ và nhận ra sự tàn bạo và giả tạo của chúng.\nVề sau, Steven bí mật đào ngũ, rời bỏ Hắc Quạ để gia nhập Sư Đoàn Tiên Phong, nơi Steven lập nên một đội lấy tên là \"Găng Tay Đỏ Thắm\" để giúp bản thân thực hiện công cuộc trả thù Hắc Quạ.",
+    "labels": [
+      "Pháo Binh",
+      "Đồn Trú",
+      "Kỹ Năng"
+    ],
+    "career": "Cố Vấn Quân Sự",
+    "country": "Đức"
+  },
+  "futurus-venturer": {
+    "name": "Lãng Khách Tương Lai",
+    "fullName": "Gavrilo Jolic",
+    "biography": "Gavrilo Jolic là một người thợ máy xuất sắc, nổi tiếng với việc dẫn đầu chương trình hiện đại hóa trang thiết bị của quân đội.\nĐối với nhiều người, Gavrilo trông có vẻ vừa thực dụng vừa lạnh lùng, không thể hiện chút cảm xúc nào và chuyên tâm hoàn toàn vào thứ mà anh ta tin là \"hiệu quả tối đa\".",
+    "labels": [
+      "Pháo Binh",
+      "C.Thành",
+      "Kỹ Năng"
+    ],
+    "career": "Thợ Máy",
+    "country": "Croatia"
+  },
+  "iron-cavalier": {
+    "name": "Thủ Vệ Thiết Thành",
+    "fullName": "Mikhail Baturin",
+    "biography": "Mikhail Baturin là một người du mục cao lớn và rắn rỏi. Anh ta nhắm đến mục tiêu chinh phục kẻ thù của mình bằng sự dữ dội giống như tổ tiên của anh, những người từng thống trị các thảo nguyên.\nCùng với chiếc xe tăng của mình, biệt danh \"Chiến Mã Sắt\", anh đã phá tan vô số kẻ địch trên chiến trường.\nMikhail tin chắc rằng thứ đang đón chờ anh phía trước chẳng có gì ngoài vinh quang.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Phòng Thủ"
+    ],
+    "career": "Chỉ Huy Kíp Tăng",
+    "country": "Cossack"
+  },
+  "maestro": {
+    "name": "Họa Sĩ Đại Tài",
+    "fullName": "Emilio Solari",
+    "biography": "Emilio Solari, trước đây là một họa sĩ, đăng ký nhập ngũ hoàn toàn do trùng hợp ngẫu nhiên. Trong nỗ lực bảo vệ học sinh của mình, Emilio đã thuyết phục một đơn vị tàn quân Đồng Minh tiếp tục chiến đấu và rồi sau đó đích thân chỉ họ đến chiến thắng trước quân địch truy đuổi.\nNỗ lực của Emilio đã thu hút sự chú ý và kính nể của một viên tướng cấp cao, người đã đề nghị Emilio một vị trí tướng trong lực lượng kháng chiến của quân Đồng Minh. Emilio nhận lời, chỉ vì muốn thay mặt cho các học sinh yêu quý của mình giúp kết thúc cuộc chiến.",
+    "labels": [
+      "Pháo Binh",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Chỉ Huy Tiểu Đoàn Pháo Binh",
+    "country": "Argentina"
+  },
+  "madame-havoc": {
+    "name": "Quý Cô Đoạt Mạng",
+    "fullName": "Kyra Adler",
+    "biography": "Kyra là nữ phi công tai tiếng vì chiến thuật đầy nhẫn tâm của mình, luôn đặt lợi nhuận lên trước lòng trung thành.\nCó tin đồn rằng cô sẽ nhận phi vụ ngay cả khi chuyện đó đồng nghĩa với việc cô phải quay lưng lại với những người vừa kề vai sát cánh chiến đấu bên cạnh cô vài giây trước.\nRắc rối mà Kyra gặp phải với các tướng lĩnh cấp cao của Hắc Quạ đã biến cô thành mục tiêu cần tiêu diệt, buộc cô phải về phe Liên Quân trong cuộc xung đột đang diễn ra.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Lính Đánh Thuê",
+    "country": "Ba Lan"
+  },
+  "zheleznyy-bastion": {
+    "name": "Pháo Đài Thép",
+    "fullName": "Seryozha Brozak",
+    "biography": "Sergei Brozak, biệt danh \"Seryozha\", sở hữu năng khiếu xây dựng thiên tài, tuy nhiên, với sự xuất hiện của Hắc Quạ, Seryozha bị buộc phải gạt niềm đam mê của bản thân qua một bên mà cầm súng bảo vệ quê hương.\nGiữa sự tàn bạo của chiến tranh nơi thành thị, Seryozha đã sớm phát hiện ra rằng kiến thức sâu rộng về thiết kế công trình phòng thủ của bản thân đã trở thành kỹ năng vô giá.\nDưới sự lãnh đạo của Seryozha, binh lính Hồng Quân đã giành được hết chiến thắng này đến chiến thắng khác trong các trận chiến từ nhà này sang nhà khác.",
+    "labels": [
+      "Bộ Binh",
+      "C.Thành",
+      "Kỹ Năng"
+    ],
+    "career": "Công Binh",
+    "country": "Liên Bang Xô Viết"
+  },
+  "svalinn": {
+    "name": "Svalinn",
+    "fullName": "Viktor Theodorsen",
+    "biography": "Là con của một người tiều phu, Viktor Theodorsen đã rèn luyện được một cơ thể cường tráng và cá tính mạnh mẽ trong quá trình trưởng thành ở nơi rất gần vùng Vòng Bắc Cực. Khi Hắc Quạ xâm lược quê nhà và cướp bóc tài nguyên nơi đây, Viktor đã dẫn đầu các anh em tiều phu của mình nổi dậy chống lại Hắc Quạ. Lớn lên trong những huyền thoại của người Viking, Viktor đã định hình phong cách chiến đấu và võ đạo của mình theo tổ tiên.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Phòng Thủ"
+    ],
+    "career": "Chỉ Huy Kíp Tăng",
+    "country": "Na Uy"
+  },
+  "femida": {
+    "name": "Nữ Thần Công Lý",
+    "fullName": "Veronica Brown",
+    "biography": "Veronica có xuất thân là phó cảnh sát trưởng dưới quyền người chú của cô là Cảnh Sát Trưởng Brown lớn tuổi. Cùng với một vài người dân của mình, họ giữ cho thị trấn nhỏ được an toàn khỏi đủ mọi loại thành phần gây rối và liều lĩnh.\nKhi làm việc, Veronica Brown giấu gương mặt mình sau lớp mặt nạ. Suy cho cùng thì cô không muốn đám tội phạm thấy được những đường nét trẻ trung của cô rồi từ đó phạm sai lầm chết người là đánh giá thấp cô.\nSau khi người chú Brown già nghỉ hưu do tuổi tác và thương tích, Veronica tiếp quản vị trí Cảnh Sát Trưởng và được đặt biệt danh là \"Nữ Thần Công Lý\".",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Cảnh Sát Trưởng",
+    "country": "Hoa Kỳ"
+  },
+  "herald-of-peace": {
+    "name": "Sứ Giả Hòa Bình",
+    "fullName": "Harmonix",
+    "biography": "Sau khi mất mẹ, Harmonix được một đơn vị quân sự nhỏ tình cờ nhận nuôi và nhanh chóng trở thành người bạn đồng hành rất được những người lính yêu quý.\nTheo quá trình trưởng thành trong doanh trại quân sự, Harmonix đã phát triển vượt quá vai trò linh vật đơn thuần của mình. Chú nổi lên như một vị Tướng Hậu Cần dũng cảm, kiên cường và bền chí. Thành tích phi thường thậm chí còn đem lại cho chú một tấm huy chương.",
+    "labels": [
+      "Bộ Binh",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Tướng Hậu Cần",
+    "country": "Ba Lan"
+  },
+  "medved-berserk": {
+    "name": "Gấu Điên",
+    "fullName": "Andrey Kurbsky",
+    "biography": "Andrey Kurbsky là một người quân nhân xuất sắc và trở thành hình mẫu tuyệt vời cho đồng đội của mình trong gần như suốt binh nghiệp.\nTuy nhiên, bên dưới vẻ ngoài tươi vui lại ẩn giấu nỗi đau buồn sâu sắc. Andrey chưa từng quên được cảnh tượng Hắc Quạ sát hại người vợ chưa cưới của mình.\nAndrey tìm đến rượu để quên đi nỗi đau mất vợ, nhấn chìm sự căm ghét và cơn cuồng nộ của bản thân trong men say.\nSau nhiều lần va chạm luật pháp, Andrey quyết tâm trực tiếp đối mặt với con quỷ bên trong bản thân và bắt đầu hành trình hồi phục dài dặc.",
+    "labels": [
+      "Pháo Binh",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Chỉ Huy Pháo Binh",
+    "country": "Nga"
+  },
+  "everbloom": {
+    "name": "Phong Lan Rừng Xanh",
+    "fullName": "Nguyễn Thu Sương",
+    "biography": "Tuy Nguyễn Thu Sương không có lợi thế về hình thể, cô bù lại bằng lòng dũng cảm và quyết tâm.\nGiống như bông hoa phong lan nở trên con đèo lưng chừng núi, trông cô có vẻ mảnh dẻ nhưng chẳng gì trên thế gian này làm cánh hoa ấy héo úa được.",
+    "labels": [
+      "Bộ Binh",
+      "Dã Chiến",
+      "Phòng Thủ"
+    ],
+    "career": "Chiến Binh Du Kích",
+    "country": "Việt Nam"
+  },
+  "rapier": {
+    "name": "Kiếm Mảnh Cạnh Sắc",
+    "fullName": "Diệp Khải Minh",
+    "biography": "Diệp Khải Minh được đặt biệt danh là \"Kiếm Mảnh Cạnh Sắc\" vì sự linh hoạt và thiên khiếu tìm ra điểm yếu của địch thủ. Đã từng kinh qua vô số trận đánh vào ban đêm, một số người còn đặt cho anh biệt danh khác là \"Mắt Đỏ\" bởi vì hình như chẳng lúc nào anh chợp mắt cả.\nBất chấp thành tích đạt được, sự bạo gan và khuynh hướng bất tuân lệnh khiến anh trở thành cơn đau đầu không dứt cho cấp trên.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Lực Lượng Đặc Nhiệm",
+    "country": "Trung Quốc"
+  },
+  "scavenger": {
+    "name": "Chuyên Gia Dọn Dẹp",
+    "fullName": "Bruno Stahl",
+    "biography": "Bruno từng là một chỉ huy Xe Tăng cực kỳ xuất sắc nhưng nóng tính. Trong một trận chiến phòng thủ thành phố, để yểm hộ Bộ Binh đồng đội bị cấp trên bỏ lại làm \"mồi nhử\", anh đã công khai chống lệnh, dùng tay không tháo tung khẩu súng máy hạng nặng nhiều nòng gắn trên xe xuống, và đơn thương độc mã giữa đống đổ nát, cầm chân Hắc Quạ.\nSau khi được quân Kháng Chiến giải cứu, vì ngày càng căm ghét tầm nhìn hạn chế của Xe Tăng, anh thề không bao giờ bước vào phương tiện thiết giáp nào nữa. Khoác lên mình bộ đồ chống nổ hạng nặng 100 kg cải tiến từ giáp, anh vác theo khẩu súng máy hạng nặng và trở thành \"chiếc xe tăng sống\" cuồng bạo. Trong các trận công thành, \"ông già\" nóng nảy nhưng hết lòng bảo vệ đồng đội này luôn xông pha tuyến đầu. Thân hình đồ sộ bọc giáp của anh trở thành công sự di động đáng tin cậy nhất cho bộ binh, còn cơn bão kim loại gầm rú trong tay giống như cây chổi bạo tàn quét sạch mọi công trình phòng thủ thành phố và điểm hỏa lực địch.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Phòng Thủ"
+    ],
+    "career": "Lính Xung Kích Hạng Nặng",
+    "country": "Đức"
+  },
+  "ternovaya-grafinya": {
+    "name": "Nữ Bá Tước Gai",
+    "fullName": "Sofia de Moretti",
+    "biography": "Nữ Bá Tước Sofia de Moretti xinh đẹp là vị thống soái có số lượng người theo đuổi đông đảo như binh lính dưới quyền.\nDù đã từng hợp tác với Hắc Quạ, từ khi đổi phe và gia nhập Sư Đoàn Tiên Phong, sự nhiệt tình trong hoạt động chống Hắc Quạ của Sofia khiến ngay cả Đồng Minh cũng phải nhướng mày.\nNhiều người nghi ngờ việc thay đổi liên minh chỉ là nước cờ chính trị của Nữ Bá Tước Gai vốn được xem là kẻ cơ hội, tuy nhiên, vì lợi ích của việc thành lập mặt trận thống nhất, chấp nhận một ít đồng minh \"đặc biệt\" là việc bất đắc dĩ...",
+    "labels": [
+      "Xe Tăng",
+      "Đồn Trú",
+      "Phòng Thủ"
+    ],
+    "career": "Thống Soái",
+    "country": "Ý"
+  },
+  "golden-eagle": {
+    "name": "Hoàng Kim Thần Ưng",
+    "fullName": "Jake Barnes",
+    "biography": "Chinh phục nỗi sợ hãi cũng quan trọng như chinh phạt quân địch. Những người quen biết Jake Barnes giờ đây gần như không tưởng tượng được đôi chân Jake run mạnh đến cỡ nào trước lần nhảy đầu tiên của Jake.\nHọ chỉ biết đến người mà họ đặt cho biệt danh là \"Hoàng Kim Thần Ưng\", một người đàn ông có lòng dũng cảm và gan dạ không ai sánh bằng, vũ trang bằng một khẩu súng phóng tên lửa đã phá hủy hàng tá chiếc xe tăng của Hắc Quạ. Jack không chạy trốn trước khó khăn chồng chất mà chạy thẳng về phía chúng.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Lính Dù",
+    "country": "Hoa Kỳ"
+  },
+  "rogue-edge": {
+    "name": "Lưỡi Kiếm Nổi Loạn",
+    "fullName": "Mason Walker",
+    "biography": "Mason Walker nói chuyện với kẻ thù bằng ngôn ngữ của thép lạnh và sự tàn nhẫn. Những phương pháp tàn bạo của anh ta không được chính đồng đội chấp nhận. Sau khi bị lượng lớn khiếu nại, chỉ huy không còn lựa chọn nào khác ngoài việc bãi nhiệm anh khỏi vị trí huấn luyện viên chiến đấu.\nThế rồi, Hắc Quạ xuất hiện, mang theo sự hỗn loạn và phá hủy. Đột nhiên, sự tàn nhẫn của Mason tìm được chỗ đứng trong cơn điên loạn. Giờ đây, được đi theo con đường của riêng mình, anh ta di chuyển như một lưỡi kiếm vỡ - không bị ràng buộc, không bị thuần phục và không thể ngăn cản.",
+    "labels": [
+      "Bộ Binh",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Lực Lượng Đặc Nhiệm",
+    "country": "Bí Mật"
+  },
+  "stalnoy-boets": {
+    "name": "Chiến Binh Thiết Giáp",
+    "fullName": "Galina Kovalchuk",
+    "biography": "Galina Kovalchuk gia nhập quân ngũ chỉ vì một lý do đơn giản: tìm kiếm chồng cô, người đã mất tích khi làm nhiệm vụ chiến đấu nơi tiền tuyến.\nNgay cả cô cũng bất ngờ với tài năng thiên bẩm về tác chiến trên xe tăng của mình.",
+    "labels": [
+      "Xe Tăng",
+      "Đồn Trú",
+      "Phòng Thủ"
+    ],
+    "career": "Phi Công",
+    "country": "Đông Á"
+  },
+  "pogonshchitsa": {
+    "name": "Giảng Viên Thét Ra Lửa",
+    "fullName": "Albina Karanovic",
+    "biography": "Albina Karanovic vốn đã nổi danh là vị sĩ quan huấn luyện khó tính nhất doanh trại nhưng các kíp xe tăng cô đào tạo nên thì không đâu sánh bằng.\nHai yếu tố này khiến sự tình khá tréo ngoe: mọi kíp tăng đều thèm muốn được cô công nhận nhưng mỗi khi nghĩ đến viễn cảnh được cô huấn luyện lại sợ chết khiếp.\nTuy vẫn tài giỏi với công việc hiện tại, cô vẫn mong ngóng đến ngày được phái trở lại tiền tuyến.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Phòng Thủ"
+    ],
+    "career": "Sĩ Quan Huấn Luyện",
+    "country": "Nam Tư"
+  },
+  "pesn-triumfa": {
+    "name": "Khúc Ca Chiến Thắng",
+    "fullName": "Vivian Moore",
+    "biography": "Trước chiến tranh, Vivian Moore là một ngôi sao kèn trumpet nhạc jazz đầy nhiệt huyết. Khi chiến tranh nổ ra, cô đã dẫn dắt ban nhạc của mình ra tiền tuyến để biểu diễn phục vụ binh sĩ, trở thành \"Cô Gái Pinup Chiến Trường\" với đôi môi đỏ rực táo bạo và thứ âm nhạc cuồng nhiệt. \nTrong một trận chiến đột phá, đơn vị của cô bị bao vây và cắt đứt liên lạc. Trong lúc tuyệt vọng, cô trèo vào một chiếc xe tăng bị bỏ lại và thổi một bản nhạc trumpet đầy thách thức dưới làn đạn địch. Khúc nhạc bất khuất đó đã trở thành hiệu lệnh tập hợp, thổi bùng ý chí chiến đấu và dẫn dắt những người còn sống sót phá vỡ hàng ngũ địch. \nĐối với Liên Quân, cô đã trở thành biểu tượng hy vọng bất diệt. Còn đối với Hắc Quạ, tiếng kèn trumpet ngạo nghễ vang lên trên chiến trường trở thành dấu hiệu báo trước kẻ địch chúng sắp phải đối mặt đã trở thành lực lượng dũng cảm, không thể cản bước.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Ca Sĩ",
+    "country": "Hoa Kỳ"
+  },
+  "odinokaya-zvezda": {
+    "name": "Ngôi Sao Cô Đơn",
+    "fullName": "Mikołaj Ścibor",
+    "biography": "Sau cái chết của con trai, Mikołaj Ścibor trở thành người khó gần: rầu rĩ, cứng nhắc và tách biệt. \nTuy nhiên, trong một nhiệm vụ, ông đã giải cứu một chàng phi công trẻ tên là Ilya, người có ngoại hình giống hệt đứa con đã mất. Trong quá trình giải cứu Ilya, ông đã mất khả năng sử dụng cánh tay trái của mình.",
+    "labels": [
+      "Bộ Binh",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Công Binh",
+    "country": "Tây Ban Nha"
+  },
+  "margarita": {
+    "name": "Margarita",
+    "fullName": "Matilde Sanchez",
+    "biography": "Không rõ bản thân có nhận ra hay không nhưng Margarita thường nhận thấy mình tự động bắt chước mọi thứ từ người thầy của cô: nữ điệp viên huyền thoại Đặc Vụ Mary.\nNhưng đó chính là điều khiến Mary lo lắng nhất. Cô tin rằng Margarita cần tìm ra phong cách riêng và tạo dựng bản sắc của mình trong chiến đấu. Nếu không làm được điều đó, nguy hiểm bủa vây sẽ là thứ duy nhất chờ đợi cô trên con đường này.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Điệp Viên Ngầm",
+    "country": "Mexico"
+  },
+  "catseye": {
+    "name": "Siêu Trộm Mắt Mèo",
+    "fullName": "Elena Loch",
+    "biography": "Cuộc sống yên bình của Elena Loch kết thúc vào ngày cô biết cha mẹ mình đã chết. Chìm trong những khoản nợ không rõ nguồn gốc và bị một tổ chức tội phạm gây áp lực, họ ra đi mang theo sự thật vẫn chưa được làm sáng tỏ.\nQuyết tâm tìm ra câu trả lời, Elena đã phát hiện ra rằng Hắc Quạ đứng sau tất cả. Thay vì đối đầu trực tiếp để tìm kiếm công lý, cô tận dụng thế mạnh của mình, xâm nhập hàng ngũ nội bộ của chúng và đánh cắp bí mật. Từ những buổi dạ tiệc sang trọng đến các điểm trú ẩn bí mật, cô đã tước của chúng cả thông tin tình báo lẫn tiền bẩn, chỉ để lại một tấm danh thiếp mang dấu mắt mèo. \"Siêu Trộm Mắt Mèo\" trở thành cái tên mà Hắc Quạ không thể phớt lờ.\nHiện tại, với tư cách là một vị tướng của Lực lượng Đồng minh, cô đã chuyển từ trộm cắp vặt sang phá hoại chiến thuật. Cô không chỉ đơn thuần là lấy cắp từ địch—mà còn dùng \"gậy ông đập lưng ông\" để đảm bảo không ai khác phải trả giá như gia đình cô trước đây.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Siêu Trộm",
+    "country": "Hoa Kỳ"
+  },
+  "gospozha-svoboda": {
+    "name": "Nữ Thần Tự Do",
+    "fullName": "Sophie Lepetit",
+    "biography": "Sophie Lepetit là Nữ Kiếm Vệ Cộng Hòa. Là một người lính kiểu mẫu, mục đích của họ là trưng ra bộ quân phục đường bệ của mình trong các chuyến thăm ngoại giao và các dịp quan trọng khác. Cô gái Sophie yêu nước không dành nhiều tình cảm cho lối sống nghiêm túc và cứng nhắc đó, luôn mong ngóng một ngày được chiến đấu vì nền Cộng Hòa trên tiền tuyến.\nCuộc xâm lăng của Hắc Quạ vừa là bi kịch vừa là cơ hội. Khi đội quân chính quy chịu thương vong nặng nề, đội Vệ Binh Cộng Hòa, trong đó có cả Sophie, được điều đi bổ sung quân lực.\nLiệu Sophie có chứng tỏ được bản thân chính là người anh hùng mà bấy lâu bản thân vẫn tin tưởng?",
+    "labels": [
+      "Pháo Binh",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Vệ Binh Cộng Hòa",
+    "country": "Pháp"
+  },
+  "red-heat": {
+    "name": "Ngọn Lửa Rực Đỏ",
+    "fullName": "Fiona Kelly",
+    "biography": "Fiona Kelly nổi tiếng nhờ mái tóc đỏ rực như lửa cháy và cá tính thẳng thắn.\nNghe đồn trước cả khi nhập ngũ, cô đã từng đơn thương độc mã tiêu diệt cả một trung đội Hắc Quạ.\nKhi được yêu cầu xác nhận chuyện này, Fiona chỉ nở nụ cười.",
+    "labels": [
+      "Pháo Binh",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Pháo Binh",
+    "country": "Ireland"
+  },
+  "lovkach": {
+    "name": "Chiến Binh Siêu Tốc",
+    "fullName": "Marco Rossi",
+    "biography": "Marco Rossi làm nên tên tuổi cho bản thân từ thành tích xuất sắc trong một số chiến dịch và được bổ nhiệm làm thủ lĩnh đội biệt kích Peregrine Falcon.\nAnh là người rành vi tính và là chuyên gia sử dụng trang thiết bị công nghệ cao. Đã từng phá hỏng kế hoạch xấu xa của Tướng Morden vô số lần, nay Marco phải đối mặt với hiểm họa mới là Hắc Quạ.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Chỉ Huy Đội Peregrine Falcon",
+    "country": "Hoa Kỳ"
+  },
+  "printsessa-bomb": {
+    "name": "Công Chúa Tạc Đạn",
+    "fullName": "Eri Kasamoto",
+    "biography": "Bị cha mẹ bỏ rơi, Eri Kasamoto tham gia một băng đảng đường phố khi còn nhỏ và về sau được tuyển trạch làm trinh sát.\nSau một loại vụ việc, cô nhận ra tiếng gọi thực sự của mình ở nơi khác và tham gia đội S.P.A.R.R.O.W.S. trong vai trò chiến binh.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Trung Sĩ Đội S.P.A.R.R.O.W.S.",
+    "country": "Nhật Bản"
+  },
+  "wings-of-wanderlust": {
+    "name": "Lãng Tử Phiêu Bạt",
+    "fullName": "Ethan Brown",
+    "biography": "Ethan Brown lẻn trốn về thị trấn khi nghe tin em gái đã được bổ nhiệm làm cảnh sát trưởng.\nEthan bị ám ảnh bởi cảm giác tội lỗi vì đã bỏ mặc Veronica gánh lấy thứ đáng ra là gánh nặng của mình.\nLần này, Ethan không lùi bước nữa. Anh đã chuẩn bị sẵn sàng để đối mặt với bất kỳ thử thách nào trên đường, bất kể là quân Hắc Quạ hay bất kỳ kẻ nào khác dám ngáng đường anh.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Cảnh Sát Trưởng",
+    "country": "Hoa Kỳ"
+  },
+  "the-arbitrator": {
+    "name": "Trọng Tài Thiên Tài",
+    "fullName": "Robert Brown",
+    "biography": "Để đối phó với mối đe dọa từ Hắc Quạ, Robert Brown đã bí mật tập hợp một đội quân nổi dậy sau khi trao huy hiệu cảnh sát trưởng cho cháu gái mình là Veronica.\nTuy tuổi tác đã làm ông không còn nhanh nhẹn như trước, nhưng kinh nghiệm và lòng dũng cảm của Robert vẫn giúp ông trở thành một thế lực đáng gờm.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Phòng Thủ"
+    ],
+    "career": "Cựu Cảnh Sát Trưởng",
+    "country": "Hoa Kỳ"
+  },
+  "silent-thunder": {
+    "name": "Sấm Thần Vô Thanh",
+    "fullName": "Đới Cương",
+    "biography": "Đới Cương sinh trưởng ở vùng núi non khắc nghiệt, nơi những cơn bão tràn đến không thương tiếc và sự sống còn đòi hỏi đôi mắt tinh anh cùng đôi tay vững vàng.\nTrong chiến trận, anh trở thành một trong những vị tướng pháo binh hàng đầu của quân Đồng Minh, có khả năng dội hỏa lực với độ chính xác tuyệt đối, dù dưới ánh mặt trời sa mạc thiêu đốt hay mưa tuôn xối xả.\nChính từ các chiến dịch này mà anh được đặt biệt danh Sấm Thần Vô Thanh. Không lời cảnh báo, không động tác thừa - chỉ có sự điềm tĩnh của một người đàn ông ra lệnh cho quân của mình vào vị trí, tiếp theo là tiếng gầm thét đột ngột của pháo binh xé toạc chiến trường.",
+    "labels": [
+      "Pháo Binh",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Chỉ Huy Pháo Binh",
+    "country": "Trung Quốc"
+  },
+  "fighting-falcon": {
+    "name": "Chim Ưng Chiến Đấu",
+    "fullName": "Aliya Yumagulova",
+    "biography": "Aliya Yumagulova là thần đồng bắn cung của một bộ tộc xứ đồng tuyết. Sau khi pháo binh Hắc Quạ phá hủy quê hương, cô kiên quyết gia nhập Kháng Chiến cùng Kuran, chú chim ưng của mình.\nCô kết hợp cung thuật tổ truyền với công nghệ chiến thuật. Cây cung trợ lực đã được cải tiến của cô có thể bắn ra tín hiệu laser, giúp cô chỉ huy binh lính tác chiến ngay cả trong điều kiện thời tiết khắc nghiệt.\nVượt gió dầm tuyết, Aliya dùng tên dẫn đường để chỉ thị mục tiêu cho Pháo Binh Hạng Nặng, trở thành \"Chim Ưng Chiến Trường\" gieo rắc nối khiếp sợ cho địch.",
+    "labels": [
+      "Pháo Binh",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Tướng Pháo Binh",
+    "country": "Nga"
+  },
+  "sablya-natsii": {
+    "name": "Thần Kiếm Quốc Gia",
+    "fullName": "Gustav Ukkonen",
+    "biography": "Gustav Ukkonen anh dũng đã từ lâu trở thành nguồn động lực tinh thần cho đồng đội của mình vì chưa từng thất bại trong việc đưa họ đến với chiến thắng.\nBên cạnh khả năng nắm bắt chiến thuật tấn công phi thường, Ukkonen còn sở hữu đôi mắt chim ưng có khả năng nhận diện ngay cả bóng dáng nhỏ nhất của máy bay địch.\nNgười lính già này luôn xuất hiện nơi chiến trận diễn ra ác liệt nhất, dọn đường cho quân đồng minh giành chiến thắng.",
+    "labels": [
+      "Pháo Binh",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Chỉ Huy Pháo Binh",
+    "country": "Phần Lan"
+  },
+  "professor-peyn": {
+    "name": "Giáo Sư Đau Đớn",
+    "fullName": "Marcus Koch",
+    "biography": "Bản chất của Marcus Koch là một học giả, người chuyên vùi đầu vào nghiên cứu y khoa, bỏ mặc hết tất cả mọi thứ khác trên đời.\nKhi Hắc Quạ phá hủy phòng thí nghiệm của ông vì xung đột vặt vãnh, bọn chúng không chỉ cướp đi công trình cả đời của ông mà còn cả mạng sống của các học viên của ông.\nĐược tái sinh thành con người mới, Koch nhận ra rằng bản thân không còn có thể khoanh tay đứng nhìn được nữa. Cuộc chiến chống Hắc Quạ là nghĩa vụ mà tất cả phải gánh vác chung.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Giáo Sư",
+    "country": "Áo"
+  },
+  "povelitel-poryadka": {
+    "name": "Chúa Tể Trật Tự",
+    "fullName": "Bekoe Yeboah",
+    "biography": "Sau nhiều năm xa nhà, Bekoe Yeboah trở về với tư cách người đứng đầu một đội quân lính đánh thuê nhỏ.\nKhông giống như những người đồng đội chiến đấu vì tiền của mình, Bekoe nắm rõ con người và địa hình chứ không chỉ biết cách bắn súng. Kiến thức về phong tục tập quán và truyền thống địa phương đã giúp Bekoe chiếm được lòng tin và tôn trọng của người dân địa phương.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Lính Đánh Thuê",
+    "country": "Ghana"
+  },
+  "steel-phoenix": {
+    "name": "Phượng Hoàng Thép",
+    "fullName": "Klaudia Nowak",
+    "biography": "\"Tên cô là Klaudia Nowak. Cô đã rơi vào hôn mê kể từ khi chúng tôi cứu cô ra khỏi xác một chiếc xe tăng.\" Đó là những gì y tá đã nói với Klaudia, khi cô tỉnh lại nhưng trong đầu không còn nhớ gì.\nCô đã mất đi gần hết ký ức của mình, nhưng chỉ còn duy nhất một thứ lưu lại trong tâm trí cô: trả thù. Cô phải tìm cho ra và phá hủy chiếc xe tăng địch đã tàn sát đơn vị của cô và gây ra cho cô tất cả những sự thống khổ này: chiếc Bóng Ma Trắng.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Chỉ Huy Kíp Tăng",
+    "country": "Ba Lan"
+  },
+  "madame-vindicta": {
+    "name": "Hắc Quản Gia",
+    "fullName": "Carolyn Heller",
+    "biography": "Mọi người không ngừng bàn tán về vẻ đẹp của Carolyn Heller và cách cô ấy đã giành được lòng trung thành tuyệt đối từ binh sĩ của mình.\nCô ấy cân bằng hợp lý giữa sự cứng rắn và lòng trắc ẩn, biết khi nào nên thưởng và khi nào nên kỷ luật.\nSuy cho cùng, không phải người thủ lĩnh nào cũng có thể nhớ tên từng người lính của mình.",
+    "labels": [
+      "Pháo Binh",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Tướng Pháo Binh",
+    "country": "Đức"
+  },
+  "desert-jaeger": {
+    "name": "Thợ Săn Sa Mạc",
+    "fullName": "Hans Seckler",
+    "biography": "Hans Seckler là người sinh ra để dành cho sa mạc. Lớn lên bên cạnh cha mình, anh đã học được tất cả những gì cần biết về xe tăng và cách sống sót trên chiến trường. Mọi người thường gọi Hans là \"Cái Bóng của Tử Xà Úc Châu\".\nTuy nhiên, sự biến mất đột ngột của cha anh và sự phản bội của Hắc Quạ đã phá tan lý tưởng đó. Và Hans đã rời bỏ cuộc sống cũ của mình. Giờ đây, anh đã trở lại với tư cách \"Thợ Săn Sa Mạc\", sẵn sàng bảo vệ quê hương và nghiền nát bất kỳ kẻ nào dám cản đường.",
+    "labels": [
+      "Xe Tăng",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Chỉ Huy Kíp Tăng",
+    "country": "Đức"
+  },
+  "ol-stache": {
+    "name": "Lão Tướng Ria Mép",
+    "fullName": "Duke Baird",
+    "biography": "Nhiều giai thoại về thời Duke Baird còn tham chiến vẫn được lưu truyền — nếu không phải về kỹ năng bay của ông, thì chắc chắn là về bộ ria mép đã trở thành biểu tượng. Ông đã giành được vị trí của mình qua vô số trận chiến, tuy nhiên, danh hiệu và vinh dự chưa bao giờ khiến ông quên đi những khó khăn mà các phi công trẻ phải đối mặt.\nÔng đã chứng kiến quá nhiều kíp bay gặp khó khăn khi đối mặt với tình huống khẩn cấp thực sự — những tình huống mà không có cuốn cẩm nang nào có thể chuẩn bị đầy đủ cho họ. Đó là lý do tại sao ông chọn rời khỏi tiền tuyến và bước vào lớp học, chia sẻ những bài học quý giá mà chỉ có kinh nghiệm mới có thể dạy được.\nDuke muốn học viên của mình không chỉ học các quy tắc, mà còn biết cách sống sót khi mọi thứ không diễn ra theo kịch bản. Ông đảm bảo rằng khi đèn đường băng bật sáng, mỗi phi công trẻ đều cảm thấy an tâm khi biết rằng Lão Tướng Ria Mép từng đứng ở vị trí của họ.",
+    "labels": [
+      "Máy Bay Ném Bom",
+      "Giam Cầm"
+    ],
+    "career": "Hướng Dẫn Viên Bay",
+    "country": "Hoa Kỳ"
+  },
+  "lone-eagle": {
+    "name": "Đại Bàng Độc Hành",
+    "fullName": "Tyler Mitchell",
+    "biography": "Tyler Mitchell, vốn là một huyền thoại bị lãng quên, nay đóng vai trò phi công hướng dẫn ở một nơi khỉ ho cò gáy.\nGiữa cuộc xung đột trên toàn bộ các mặt trận với các lực lượng Hắc Quạ, nhiều tin đồn xuất hiện rằng một trong những học trò xuất sắc nhất của Tyler đã trở thành phi công giỏi nhất của Hắc Quạ, gây khó khăn đáng kể cho phe Đồng Minh.\nSau khi cân nhắc kỹ lưỡng, Tyler đã quyết định tái xuất tham chiến để đối đầu \"vấn đề\" mà bản thân ông đã tạo ra.",
+    "labels": [
+      "Máy Bay Ném Bom",
+      "Đơn Vị Toàn Năng"
+    ],
+    "career": "Hướng Dẫn Viên Bay",
+    "country": "Canada"
+  },
+  "nagarani": {
+    "name": "Xà Nữ Vương",
+    "fullName": "Manasa Mitra",
+    "biography": "Lũ Hắc Quạ đã phá hủy tất cả những thứ thân thương với Manasa Mitra: ngôi nhà của cô, gia đình của cô và thậm chí là cả gương mặt của cô.\nDù vẫn sống sót, cô hoàn toàn trở thành con người khác: \"linh hồn\" báo thù tàn bạo, cuồng nộ và nghi hoặc.\nLũ Hắc Quạ đã lấy đi của cô rất nhiều và cô muốn lấy lại từng thứ một từ chúng.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Khắc Chế"
+    ],
+    "career": "Chiến Binh Du Kích",
+    "country": "Ấn Độ"
+  },
+  "polar-phantom": {
+    "name": "Bóng Ma Địa Cực",
+    "fullName": "Pekka Toivonen",
+    "biography": "Pekka Toivonen xuất thân từ miền bắc băng giá, miền đất lạnh giá hoàn toàn không thích hợp để con người sinh sống.\nMôi trường khắc nghiệt đã rèn giũa bản năng sinh tồn đến mức sắc bén như dao cạo, cho phép Pekka duy trì sự tự tin và quyết đoán đặc trưng của bản thân trong những tình huống hiểm nghèo nhất.\nDù vậy, những gió lạnh buốt có khả năng đẩy bất kỳ ai đến bờ vực điên loạn... trừ khi vốn trong họ đã có sẵn mầm mống điên cuồng.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Khắc Chế"
+    ],
+    "career": "Phi Công",
+    "country": "Phần Lan"
+  },
+  "nighthawk": {
+    "name": "Dạ Ưng",
+    "fullName": "Felix Fogel",
+    "biography": "Có một số người sinh ra là để bay, và Felix Fogel là một trong số đó.\nĐược phát hiện từ khi còn nhỏ bởi một phi công huyền thoại, người đã nhận ra tài năng bẩm sinh của anh, Felix đã được người phi công kỳ cựu này đích thân dạy dỗ và huấn luyện chuyên sâu. Con đường đó thật khắc nghiệt, nhưng anh vẫn quyết tâm tuân theo những bài học về sự kiên trì mà mẹ anh đã dạy từ khi còn nhỏ. Bằng sự kiên định thuần túy, anh đã vượt qua mọi trở ngại, cuối cùng giành được vị trí của mình như một phi công Ace thực thụ.\nFelix sở hữu độ nhạy cảm giác đạt đến mức gần như siêu nhiên, tài năng giúp anh trở nên vô song trong đêm tối. Hết lần này đến lần khác, những cuộc đột kích ban đêm táo bạo của anh đã thay đổi cục diện trận chiến - minh chứng thầm lặng cho kỹ năng, sự chính xác và quyết tâm không gì lay chuyển được của anh.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Kỹ Năng"
+    ],
+    "career": "Phi Công Máy Bay Chiến Đấu",
+    "country": "Đức"
+  },
+  "bladewing": {
+    "name": "Cánh Kiếm",
+    "fullName": "Vasily Sokolov",
+    "biography": "Đôi cánh chiếc máy bay phản lực của Vasily Sokolov đã được cải tiến để có mép sắc như dao cạo.\nVasily thích giao tranh cận chiến, cắt xuyên qua đôi cánh và thân máy bay của máy bay địch như lấy dao chém bùn.\nCó thể nói rằng đến cả các phi công \"ách\" cũng sợ phải đối đầu Vasily.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Làm Chậm"
+    ],
+    "career": "Phi Công Máy Bay Chiến Đấu",
+    "country": "Nga"
+  },
+  "the-witcher": {
+    "name": "Phù Thủy",
+    "fullName": "Lydia Skvortsova",
+    "biography": "Lydia Skvortsova từ bỏ chức vụ sĩ quan đầy thoải mái do cha cô sắp xếp để đổi lấy vị trí đầy nguy hiểm trong phi đoàn Dạ Phi huyền thoại.\nKỹ năng bay lượn cùng với sự gan dạ hơn người của cô đã được tận dụng tối đa để tuôn đổ cái chết xuống đầu kẻ địch từ trên bầu trời đêm.\nChỉ cần nhắc đến cái tên của kẻ được gọi là \"Phù Thủy\" cũng đủ để gieo rắc nỗi kinh hoàng vào sâu thẳm bên trong trái tim của ngay cả những tên tướng lĩnh cấp cao của Hắc Quạ.",
+    "labels": [
+      "Linh Hoạt",
+      "Né Tránh"
+    ],
+    "career": "Phi Công",
+    "country": "Liên Bang Xô Viết"
+  },
+  "brisk-eagle": {
+    "name": "Chim Ưng Thần Tốc",
+    "fullName": "Nara",
+    "biography": "Nara vốn không định tham gia Không Quân, tuy nhiên, sau khi thực hiện bài kiểm tra quân sự và thu được thành tích vượt trội so với tất cả các ứng viên khác, cô quyết định sẽ nhận lời đề nghị.\nKhông Quân tiếp nhận cô mà không hề do dự, tuy nhiên, đồng đội của cô lại khinh thường vì cô thiếu kinh nghiệm. Họ cho rằng khả năng tính toán thiên tài của cô chẳng đem lại cho cô chút lợi thế thực tế nào. Do đó, cô quyết định tham gia chương trình huấn luyện khắc nghiệt để có thể chứng tỏ bản thân với tất cả bọn họ.",
+    "labels": [
+      "Linh Hoạt",
+      "Đòn Trí Mạng"
+    ],
+    "career": "Phi Công",
+    "country": "Đông Á"
+  },
+  "heaven-s-savior": {
+    "name": "Cứu Tinh Bầu Trời",
+    "fullName": "Edward Freeman",
+    "biography": "Edward Freeman trải qua một sự kiện làm thay đổi cuộc đời khi phải trốn trong một viện bảo tàng đầy những chiếc máy bay cổ vào một đêm nọ.\nĐêm đó, Edward không tài nào chợp mắt được vì cứ đôi mắt cứ bị hút vào chiếc máy bay chiến đấu được trưng bày mang trên mình nhiều vết thương từ chiến trận, thứ đã khắc sâu vào trái tim Edward một vị trí đặc biệt cho chiếc máy bay phi thường này.\nBản thân trở thành một người phi công, cuối cùng Edward cũng có cơ hội viết nên huyền thoại về chính mình.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Mồi Nhử"
+    ],
+    "career": "Phi Công",
+    "country": "Đông Á"
+  },
+  "silver-comet": {
+    "name": "Sao Chổi Kim Ngân",
+    "fullName": "Pete Reilly",
+    "biography": "So với John, người luôn trung thành với nghĩa vụ của mình, Pete Reilly thích được tự do sống theo cách của mình hơn.\nChỉ trong vài năm sau khi gia nhập Không Quân, Pete đã nổi tiếng với danh xưng phi công \"ách\".\nDù sở hữu tài năng không thể chối cãi, sự liều lĩnh và cái tôi quá lớn đã khiến Pete rơi vào nguy hiểm không dưới một lần.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Né Tránh"
+    ],
+    "career": "Phi Công",
+    "country": "Hoa Kỳ"
+  },
+  "golden-pixie": {
+    "name": "Tiểu Tiên Vàng",
+    "fullName": "Doris Morgenstern",
+    "biography": "Vẻ ngoài ngọt ngào và tươi trẻ của cô gái Doris Morgenstern có vẻ không hợp với Không Quân nhưng sự thật cô làm chủ bầu trời bằng bàn tay sắt là không thể chối cãi. Cô có thể thiếu kinh nghiệm chiến đấu nhưng đối với lũ binh lính Hắc Quạ phải hứng chịu sự phán xét chính đáng của cô thì điều đó cũng không tạo ra khác biệt gì mấy.",
+    "labels": [
+      "Máy Bay Ném Bom",
+      "Ném Bom Cấp Tập"
+    ],
+    "career": "Phi Công Thử Nghiệm",
+    "country": "Áo"
+  },
+  "wings-of-glory": {
+    "name": "Đôi Cánh Tự Do",
+    "fullName": "Jean Dufort",
+    "biography": "Người phi công Không Quân Pháp đẹp trai và quyến rũ được tất cả mọi người yêu mến.\nTài năng, lãng mạn, yêu thích bay lượn, gan dạ và cũng không kém phần tự tin rằng bản thân sẽ giành được phần thắng trong mọi cuộc chiến.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Át Chủ Bài Máy Bay Chiến Đấu"
+    ],
+    "career": "Phi Công",
+    "country": "Pháp"
+  },
+  "rising-star": {
+    "name": "Ngôi Sao Đang Lên",
+    "fullName": "Ilya Popov",
+    "biography": "Không ai tin được chàng trai Ilya Popov có gương mặt như trẻ thơ lại là một phi công dày dạn kinh nghiệm, tuy nhiên, thành tích trên không trung của anh đã nói lên tất cả.\nTuy nhanh chóng trở thành ngôi sao trong phi đoàn, Ilya vẫn che giấu một bí mật đen tối: anh không phải là người mà mọi người vẫn nghĩ.",
+    "labels": [
+      "Máy Bay Ném Bom",
+      "Ném Bom Cấp Tập"
+    ],
+    "career": "Phi Công Máy Bay Ném Bom",
+    "country": "Liên Bang Xô Viết"
+  },
+  "dawn-striker": {
+    "name": "Tiên Binh Bình Minh",
+    "fullName": "Katerina Pavlova",
+    "biography": "Katerina Pavlova, một phi công trẻ tài năng, đã nổi tiếng sau một cú hạ cánh bắt buộc đầy táo bạo khi máy bay của cô bị tấn công. Sự nhanh trí và kỹ năng của cô đã cứu sống tất cả mọi người trên máy bay, trong đó có một vị hành khách bí ẩn. Người hành khách này, cảm thấy biết ơn và ấn tượng, sau đó đã tạo điều kiện cho cô được tuyển mộ riêng vào lực lượng Không Quân.",
+    "labels": [
+      "Máy Bay Ném Bom",
+      "Kỹ Năng"
+    ],
+    "career": "Phi Công Máy Bay Ném Bom",
+    "country": "Nga"
+  },
+  "el-cartero": {
+    "name": "El Cartero",
+    "fullName": "Sebastian Saavedra",
+    "biography": "Từng là một người đưa thư bình thường, Sebastian Saavedra tham gia phong trào nổi dậy địa phương sau khi tên cầm đầu ở địa phương về phe Hắc Quạ.\nLang thang khắp bầu trời như một người hiệp sĩ giang hồ cưỡi \"chiến mã sắt bay\" đáng tin cậy của mình, \"El Cartero\" bảo vệ người dân của mình khỏi bất kỳ kẻ nào dám đe dọa họ.",
+    "labels": [
+      "Máy Bay Ném Bom",
+      "Giam Cầm",
+      "Thiêu Đốt"
+    ],
+    "career": "El Cartero",
+    "country": "Nam Mỹ"
+  },
+  "sky-jockey": {
+    "name": "Nài Ngựa Không Trung",
+    "fullName": "Isabel Gómez",
+    "biography": "Tiếng cười của Isabel Gómez lúc nào cũng vang vọng khắp căn cứ.\nNhững người lính dày dặn trận mạc rất thích hỏi xin cô mẹo bảo dưỡng trang thiết bị, còn đám tân binh lúc nào cũng háo hức muốn được nghe kể về \"Thần Kiếm\", chiếc máy bay chiến đấu trong mơ mà cô đang thiết kế. Chiếc máy bay này sở hữu hỏa lực mạnh và hiệu năng cao, sẵn sàng đánh bại bất kỳ kẻ địch nào để giành quyền thống trị không trung.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Đòn Trí Mạng"
+    ],
+    "career": "Thợ Máy",
+    "country": "Mexico"
+  },
+  "shadow-chaser": {
+    "name": "Bóng Ma Săn Mồi",
+    "fullName": "Valentina Cruz",
+    "biography": "Trước chiến tranh, Valentina Cruz là nữ tay đua thống trị tuyệt đối Giải Vô Địch Đua Xe Rally Thế Giới.\nKhi hạm đội Hắc Quạ phong tỏa các vùng biển, Valentina được triệu tập. Lái một chiếc Chevrolet cũ, cô đã cắt đuôi toàn bộ trực thăng tấn công và vận chuyển thành công chiếc cặp được một vị tướng Liên Quân giao phó đến đích, ngăn chặn quân địch phóng tên lửa.\nSau nhiệm vụ đó, không còn cỗ máy nào trên mặt đất đủ nhanh để thỏa mãn cô. Học Viện Không Quân Liên Quân mời cô gia nhập, và không có gì ngạc nhiên, khả năng lái máy bay của cô cũng điên cuồng chẳng kém kỹ năng cầm vô lăng.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Phòng Thủ"
+    ],
+    "career": "Tay Đua",
+    "country": "Cuba"
+  },
+  "inferno": {
+    "name": "Hỏa Ngục",
+    "fullName": "Andrés Ávila",
+    "biography": "Andrés Ávila đã từng được Sebastian Saavedra cứu mạng và cả hai đã trở thành chiến hữu kể từ đó. Giống như Sebastian, quê hương của Andrés đã bị Hắc Quạ tấn công. Tuy nhiên, so với thái độ tích cực của Sebastian, Andrés chưa từng từ bỏ cơn giận của mình.\nTuy vậy, với một người bạn vui tươi như thế luôn đồng hành, Andrés thấy trái tim mình vẫn khép lại dù đã nỗ lực hết sức để mở ra.",
+    "labels": [
+      "Máy Bay Ném Bom",
+      "Thiêu Đốt"
+    ],
+    "career": "Phi Công Máy Bay Ném Bom",
+    "country": "Nam Mỹ"
+  },
+  "silver-fox": {
+    "name": "Cáo Bạc",
+    "fullName": "Nicolás Acosta",
+    "biography": "Sau khi Tướng Ávila bị Hắc Quạ ám sát, Nicolás Acosta không còn lựa chọn nào khác ngoài việc phải lẩn trốn.\nLà cánh tay phải của Tướng Ávila, ông không bao giờ quên nhiệm vụ tái thiết quân đội của Ávila. Vì vậy, khi tình cờ gặp Andrés, con trai của Ávila, trong Lực Lượng Đồng Minh, Nicolás nghĩ rằng cuối cùng đã đến lúc thực hiện nhiệm vụ của mình. Tuy nhiên, Andrés không hề háo hức tiếp tục công trình dang dở của cha mình, khiến Nicolás vô cùng thất vọng.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Phòng Thủ"
+    ],
+    "career": "Cố Vấn",
+    "country": "Argentina"
+  },
+  "fleeting-arrow": {
+    "name": "Mũi Tên Thần Thánh",
+    "fullName": "Isabella Romano",
+    "biography": "Isabella Romano giành được vị trí phó thủ lĩnh của đội bay biểu diễn \"Tam Tinh\" bằng kỹ năng phi thường của mình. Tuy nhiên, thay vì huy chương và bằng khen, thành tựu này lại biến cô thành mục tiêu bị ghen tị và dò xét. Bất chấp các thử thách này, cô vẫn kiên cường và trở lại đội với phong độ cao hơn bao giờ hết.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Né Tránh"
+    ],
+    "career": "Phi công biểu diễn",
+    "country": "Ý"
+  },
+  "rictus-reaper": {
+    "name": "Thần Chết Mỉm Cười",
+    "fullName": "Leone Conti",
+    "biography": "Leone Conti gia nhập Hắc Quạ để báo thù, cho đến khi nghe được tin kẻ mình muốn trả thù cũng đã gia nhập Hắc Quạ.\nVốn là người lúc nào cũng điềm tĩnh, máu lạnh và tính toán, Conti lên kế hoạch trả thù. Trong một cuộc diễn tập quân sự, Conti đã cho nổ tung cả kẻ thù lẫn viên tướng cấp trên của kẻ đó, một mũi tên trúng hai con chim.\nLàm thế nào mà Conti trốn thoát được và gia nhập Sư Đoàn Tiên Phong để tiếp tục chiến đấu - là chuyện xin được kể sau.",
+    "labels": [
+      "Máy Bay Ném Bom",
+      "Máy Bay Ném Bom Trải Thảm"
+    ],
+    "career": "Phi Công",
+    "country": "Ý"
+  },
+  "cloud-buster": {
+    "name": "Hacker Trên Mây",
+    "fullName": "Alina Lebed",
+    "biography": "Trên giấy tờ, Alina Lebed là một phi công xuất sắc cũng như bậc thầy về điện tử hàng không. Ngoài vòng kiểm soát, cô là bóng ma đã một mình làm tê liệt các mạng lưới Hắc Quạ từ căn hộ bừa bộn của mình.\nKhi Hắc Quạ lần ra tung tích và đe dọa một người thân thiết với Alina, cô đã sẵn sàng đầu hàng để cứu bạn mình. Vào khoảnh khắc cuối cùng, Bộ Tư Lệnh Liên Quân đã ra tay, giải cứu cô và đưa ra đề nghị tốt hơn: làm phi công cho họ.\nHiện tại, cô lái chiếc chiến đấu cơ \"độ\" riêng của mình, được trang bị tay cầm chơi game \"độ\" trong buồng lái mà cô sử dụng để thực hiện các đòn oanh kích chính xác. Kỹ năng hacker của cô cũng đã mang đến cho Bộ Tư Lệnh Liên Quân lợi thế hoàn toàn mới, giúp xoay chuyển cục diện cho Liên Quân theo cách của riêng mình.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Kỹ Năng"
+    ],
+    "career": "Chuyên Viên Vận Hành Hệ Thống Vũ Khí",
+    "country": "Nga"
+  },
+  "mischief-maker": {
+    "name": "Chuyên Gia Phá Phách",
+    "fullName": "Maya Douglas",
+    "biography": "Maya Douglas đã sống cả cuộc đời trong cái bóng của chị gái Kate, biệt danh \"Nữ Thần Chiến Tranh\". Kate sinh ra để lãnh đạo, định mệnh giành lấy vinh quang. Còn Maya? Cô chưa bao giờ đi theo lối mòn.\nMáu nổi loạn tuôn chảy trong tim, cô từ chối truyền thống và tạo ra phong cách chiến đấu của riêng mình.\nGiờ đây, khi Kate mất tích trong lúc làm nhiệm vụ, Maya đứng giữa một ngã rẽ chưa từng có. Tương lai phía trước thì mờ mịt, còn vị trí của cô trong thế giới mới này vẫn chưa chắc chắn. Liệu cô có vươn lên được để đối mặt với thử thách phía trước không?",
+    "labels": [
+      "Máy Bay Ném Bom",
+      "Kỹ Năng"
+    ],
+    "career": "Phi Công Máy Bay Ném Bom",
+    "country": "Hoa Kỳ"
+  },
+  "darkwing": {
+    "name": "Đôi Cánh Hắc Sắc",
+    "fullName": "Connor Lawrence",
+    "biography": "Sự giận dữ làm nên cuộc đời của Connor Lawrence; không phải cơn giận đối với bất kỳ con người hay sự vật sự việc cụ thể nào mà chỉ là cơn giận dữ sâu thẳm đầy khó chịu đối với cả thế giới.\nThích âm nhạc to thuộc đủ mọi thể loại dù thuộc loại người nhiều khả năng sẽ đập vỡ cây đàn guitar ưa thích ngay khi đang chơi.\nKhông có nhiều bạn bè do thái độ nhưng Connor cũng không thèm quan tâm.",
+    "labels": [
+      "Máy Bay Chiến Đấu",
+      "Đòn Trí Mạng"
+    ],
+    "career": "Hướng Dẫn Viên Bay",
+    "country": "Canada"
+  },
+  "skiptide": {
+    "name": "Cá Bay Cưỡi Sóng",
+    "fullName": "Leon Del Rio",
+    "biography": "Sau khi gia đình bị thảm sát, Leon Del Rio được tái sinh dưới sự che chở và động lực không ngừng nghỉ của người chị gái Esmeralda.\nVới năng khiếu thiên bẩm về đại dương kết hợp với khả năng Ngắm Chuẩn Mục Tiêu Chính Xác, anh nhanh chóng trở thành chiến binh hải quân khiến kẻ địch phải khiếp sợ.",
+    "labels": [
+      "Tàu Khu Trục Tên Lửa Dẫn Đường",
+      "C.Thành",
+      "Kỹ Năng"
+    ],
+    "career": "Anh Hùng Trượng Nghĩa",
+    "country": "Nam Mỹ"
+  },
+  "tidal-fang": {
+    "name": "Nanh Sóng Dữ",
+    "fullName": "Esmeralda Del Rio",
+    "biography": "Esmeralda Del Rio là một tên cướp biển khét tiếng. Nóng nảy và liều lĩnh, cô lúc nào cũng gây ra rắc rối.\nKhi Hải Quân Hắc Quạ biết được tin về cô, cô không còn lựa chọn nào khác ngoài việc ra khơi. Sự xảo quyệt tàn nhẫn và phong cách chiến đấu dữ dội của cô nhanh chóng biến cô trở thành một trong những kẻ thù nguy hiểm nhất của Hải Quân Hắc Quạ.",
+    "labels": [
+      "Tàu Khu Trục Tên Lửa Dẫn Đường",
+      "C.Thành",
+      "Kỹ Năng"
+    ],
+    "career": "Anh Hùng Trượng Nghĩa",
+    "country": "Nam Mỹ"
+  },
+  "liberty-blaze": {
+    "name": "Ngọn Lửa Dâng Cao",
+    "fullName": "Lucas Oliveira",
+    "biography": "Lucas trở nên chán chường khi nghe tin cuộc chiến đang tàn phá phần còn lại của thế giới.\nVì vậy, anh đã gia nhập lực lượng viễn chinh để theo đuổi ước mơ và chiến đấu cho tự do của những người bị cuốn vào cơn hỗn loạn.\nTuy nhiên, sớm thôi, anh sẽ được chứng kiến tận mắt thực tế khắc nghiệt đằng sau các dòng tin vắn...",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Thuyền Trưởng Tàu",
+    "country": "Hoa Kỳ"
+  },
+  "la-sirena": {
+    "name": "Quái Biển Tử Thần",
+    "fullName": "Camila Morales",
+    "biography": "Camila Morales lớn lên trong vùng biển ấm áp ngoài khơi Havana, một cô gái có thể nín thở trong thời gian lâu hơn cả thời gian hầu hết người lớn có thể bơi. Cuộc sống của cô chỉ có nắng, biển và gia đình cho đến khi Hắc Quạ đầu độc vùng biển để làm thí nghiệm. Khi cha cô, một ngư dân, lên tiếng phản đối họ, ông đã thiệt mạng trong một \"tai nạn đi thuyền\" rất đúng lúc.\nBị khao khát báo thù thúc đẩy, cô lên kế hoạch trả đũa mà chỉ mình cô có thể thực hiện. Một mình, cô lẻn qua hàng dặm lưới máy dò sonar và quân tuần tra, gắn thuốc nổ vào thân chiếc tàu chiến chủ lực tiên tiến nhất của Hắc Quạ, rồi biến mất vào vùng nước sâu. Đến bình minh, con tàu đã nằm dưới đáy đại dương. Trong giới hải quân Hắc Quạ, cô trở thành một câu chuyện ma: \"Quái Biển Tử Thần\".\nTin tức đến tai Thuyền Trưởng Victoria Taylor, \"Nữ Vương Sư Tử\" của hạm đội Liên Quân. Bà nhìn thấy một con sói đơn độc mà bà có thể biến thành thợ săn theo bầy đàn, nên đã đề nghị Camila một vị trí trong đội của mình. Camila biết rằng một cuộc chiến một mình có giới hạn không thể vượt qua. Cô đồng ý, đánh đổi sự trả thù cá nhân lấy đồng phục và cơ hội để đánh chìm nốt lũ khốn đã giết cha mình.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Thợ Lặn",
+    "country": "Cuba"
+  },
+  "captain-unbeaten": {
+    "name": "Thuyền Trưởng Bất Bại",
+    "fullName": "James Patrick",
+    "biography": "Sau khi đã vượt qua nửa chặng đường sự nghiệp, anh bất ngờ được thăng cấp lên chỉ huy một hạm đội vì hồ sơ không tỳ vết của mình. Sự kiện này khiến anh lo lắng, không chắc liệu bản thân có thể đảm đương được trọng trách này hay không. Tuy nhiên, sâu thẳm bên trong tâm hồn, anh hy vọng đây là cơ hội để cuối cùng cũng chứng minh được bản thân...",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Phòng Thủ"
+    ],
+    "career": "Thuyền Phó",
+    "country": "Vương Quốc Anh"
+  },
+  "tidewatcher": {
+    "name": "Người Gác Thủy Triều",
+    "fullName": "Sergey Petrovich",
+    "biography": "Sergey Petrovich đã chứng kiến sự thăng trầm của hạm đội hùng mạnh của quốc gia mình.\nSự nghiệp của ông bị ảnh hưởng nặng nề khi hạm đội chịu tổn thất thảm khốc. Tuy nhiên, Sergey không bao giờ bỏ cuộc. Ông làm việc không ngừng nghỉ để tái thiết, nắm bắt mọi cơ hội để củng cố hạm đội, từng chút một.\nThúc đẩy bởi quyết tâm mãnh liệt khôi phục lại vinh quang đã mất, ông sẵn sàng dâng hiến tất cả những gì mình có để đạt được mục tiêu đó.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Tấn Công"
+    ],
+    "career": "Thuyền Phó",
+    "country": "Vương Quốc Anh"
+  },
+  "ripcurrent": {
+    "name": "Đứa Con Thủy Triều",
+    "fullName": "Loic Messier",
+    "biography": "Loic Messier là sự kết hợp hoàn hảo từ cha mẹ anh: sự tỉ mỉ trong tay nghề của cha và chủ nghĩa lạc quan lãng mạn của mẹ - cùng với mối liên kết suốt đời của gia đình với biển cả.\nSinh trưởng ở Saint-Malo, anh lang thang trên các bến cảng, bị ám ảnh bởi đại dương và những bí mật biển xanh. Cuộc sống đó kết thúc khi Hắc Quạ xuất hiện.\nThử nghiệm liều lĩnh của Hắc Quạ đã cướp đi cha mẹ anh và buộc Loic trẻ tuổi phải trực tiếp học cách căm thù. Giờ đây, anh biến nỗi mất mát đó thành hiệu quả tàn nhẫn trên chiến trường. Kết hợp kiến thức sâu sắc về biển cả với kỹ năng chiến thuật, Loic đã trở thành chuyên gia hàng đầu về chiến tranh lưỡng cư trong lực lượng Liên Quân.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Thủy Quân Lục Chiến",
+    "country": "Pháp"
+  },
+  "surf-strider": {
+    "name": "Thủ Vệ Đại Dương",
+    "fullName": "David Knight",
+    "biography": "Sau nhiều năm phục vụ, David trở về bãi biển yêu thích của mình, gia nhập đội cứu hộ địa phương để đắm mình trong ánh nắng mặt trời và sự bình yên mà anh đã chiến đấu để bảo vệ.\nThế nhưng, cuộc sống yên bình của anh bị phá vỡ bởi tin tức rằng hạm đội cũ của anh đã bị xóa sổ trong một trận chiến.\nKhi chiến tranh lan rộng ra khắp các đại dương, đất nước của anh tuyên bố tình trạng khẩn cấp và kêu gọi toàn bộ quân dự bị tham chiến. Không chút do dự, David tái nhập ngũ, quyết tâm bảo vệ quê hương một lần nữa.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Phòng Thủ"
+    ],
+    "career": "Cứu Hộ",
+    "country": "Úc"
+  },
+  "dame-sombra": {
+    "name": "Nữ Tướng Hắc Ám",
+    "fullName": "Elena Casar",
+    "biography": "Elena Casar đã từng là một vị tướng ngôi sao trong lực lượng Hắc Quạ.\nSau khi chứng kiến những hành động bạo tàn của chúng, cô không thể im lặng được nữa. Cô đã giả chết để trốn thoát khỏi lực lượng Hắc Quạ và gia nhập phe Đồng Minh trong cuộc chiến.\nKể từ đó, cô đã sử dụng nhiều cái tên giả để che giấu quá khứ của mình và cuối cùng đã vươn lên đến vị trí có khả năng chỉ huy trong bí mật trên một chiếc tàu khu trục. Tuy nhiên, nhiệm vụ của cô vẫn không thay đổi: đem đến công lý cho những người bị Hắc Quạ làm hại.",
+    "labels": [
+      "Tàu Sân Bay",
+      "Đồn Trú",
+      "Kỹ Năng"
+    ],
+    "career": "Phó Chỉ Huy",
+    "country": "Tây Ban Nha"
+  },
+  "black-jack": {
+    "name": "Black Jack",
+    "fullName": "Jack Callahan",
+    "biography": "Black Jack từng là thợ săn kho báu dưới biển sâu khét tiếng trên thị trường chợ đen. Anh xem thứ áp suất khủng khiếp của đáy biển chẳng khác gì sân chơi, hết lần này đến lần khác thực hiện các phi vụ trộm báu vật dưới nước táo bạo ngay trước mũi các hạm đội tinh nhuệ trên khắp thế giới.\nTrong một lần được thuê trục vớt một chiếc Tàu Ngầm hạt nhân, Jack phát hiện ra rằng bên mua, tên là \"Hắc Quạ\", có ý định chiếm đoạt vũ khí sinh học. Điều này đã vượt qua giới hạn của anh về việc không làm hại người vô tội. Anh dứt khoát kích nổ các khối thuốc nổ để phá vỡ thỏa thuận, mang theo số vũ khí bỏ trốn, và cuối cùng được lực lượng Kháng Chiến Vũ Trang giải cứu. Trước nguy cơ phải ngồi tù, anh đã ký thỏa thuận nhập ngũ với một điều kiện: \"tất cả chiến lợi phẩm dưới nước thuộc về anh\".\nGiờ đây, tên cướp biển sâu này đã trở thành vị tướng Tàu Ngầm nguy hiểm nhất của quân Kháng Chiến. Với trực giác tác chiến dưới nước vô song và khả năng kiểm soát sonar bậc thầy, anh có thể tiến hành các cuộc tấn công chống ngầm chính xác từ ngoài tầm quan sát, đồng thời, hạ mục tiêu ở cự ly cực gần ngay cả ở độ sâu cực lớn, trở thành cơn ác mộng mà Hắc Quạ không thể thoát khỏi.",
+    "labels": [
+      "Tàu Ngầm Và Khinh Hạm Chống Tàu Ngầm",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Chuyên Gia Trục Vớt Dưới Nước",
+    "country": "Hoa Kỳ"
+  },
+  "steel-commodore": {
+    "name": "Nữ Vương Sư Tử",
+    "fullName": "Victoria Taylor",
+    "biography": "Tuy không có nền tảng quân sự chính thức, nhưng các thành tựu của Victoria Taylor tự nói lên tất cả. Phong cách lãnh đạo nghiêm khắc và thực tế của cô đã giúp cô nhận được nhiều sự công nhận và thúc đẩy sự nghiệp của cô vượt xa các đồng nghiệp. Tuy nhiên, điều đó không phải tự nhiên mà đến mà không có cái giá phải trả. Đối mặt với áp lực to lớn, việc thuyên chuyển sang vị trí lãnh đạo một nhánh quân đội mới dường như rất phù hợp với cô.",
+    "labels": [
+      "Linh Hoạt",
+      "Dã Chiến",
+      "Kỹ Năng"
+    ],
+    "career": "Thuyền Trưởng Tàu",
+    "country": "Vương Quốc Anh"
+  }
+}

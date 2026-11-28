@@ -1,0 +1,29 @@
+{
+  "title": "Mission Rewind in Jurisdiction",
+  "intro": "Mission Rewind lets you resume an unfinished stage from the available list. Only one Jurisdiction stage can be active at a time. Choose it to match the action you plan to take now.",
+  "steps": [
+    [
+      "1. Check the current stage",
+      "Jurisdiction screen with the rewind button, reward track and tasks.",
+      "Open Mission Rewind on the left to see the unfinished stages available to resume.",
+      "Compare your points with your target chest. The screenshot shows 119,000 points, the first two chests marked and a third threshold of 600,000. If the first two were your goal, consider another stage.",
+      "Read the current stage rules. The example accepts the listed speedups, computing cards and chips. Check this stage before switching if you plan to use them."
+    ],
+    [
+      "2. Compare cards and select a stage",
+      "Rewind menu with the current stage, an available Raven stage and a notification setting.",
+      "The Normal card marked In Progress is your current stage. Check its timer and the reward you want to reach.",
+      "On the rewind card, check the tasks, deadline and points already earned. The Raven example has 7,600 out of 10,000 toward the first chest, so 2,400 remain. If you plan to do eligible tasks, press Select and verify that the intended stage opens.",
+      "The trash icon belongs to the listed card. If you want to remove it, read the game prompt before confirming. You may still need the stage.",
+      "The checkbox controls unfinished Jurisdiction notifications. Keep it on for reminders or clear it if you check the list manually."
+    ],
+    [
+      "3. Check the weekly event",
+      "Battle Honors overview showing the daily themes.",
+      "Open the daily theme to check which actions earn points in the active event.",
+      "The overview shows the theme and daily boost. To earn rewards from both events, the same action must qualify for both the daily theme and the selected Jurisdiction."
+    ]
+  ],
+  "check": "Before spending heavily, verify the active card and timer. If a low-cost action qualifies, try it and check that your score rises. Once you reach the target chest, check the next threshold before spending more.",
+  "source": "Source: SyndiCate game screenshots. The points and times are examples. Check the in-game help for the rewind deadline and switching rules."
+}

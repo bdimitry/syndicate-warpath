@@ -1,0 +1,53 @@
+{
+  "nav": [
+    "Base de connaissances",
+    "Notre approche",
+    "À propos de l'alliance"
+  ],
+  "label": "MANUEL DE TERRAIN • WARPATH",
+  "title": [
+    "Le savoir fait notre force.",
+    "L’union fait la victoire."
+  ],
+  "intro": "Le savoir de chaque joueur fait progresser toute l’alliance. Retrouvez les guides Warpath de SyndiCate pour développer votre base, former vos officiers et préparer vos combats.",
+  "cta": "Explorez le manuel",
+  "secondary": "L’état d’esprit SyndiCate",
+  "strip": [
+    "Une alliance",
+    "Sept langues",
+    "Un objectif partagé"
+  ],
+  "eyebrow": "VOTRE PROCHAINE ÉTAPE",
+  "heading": "Préparez-vous pour la prochaine bataille",
+  "desc": "De vos premières décisions aux opérations coordonnées. Choisissez ce qui compte pour vous maintenant.",
+  "soon": "À venir dans le guide",
+  "cards": [
+    [
+      "01",
+      "Développement de base",
+      "Construisez les bases d’une armée forte.",
+      "Établissement de priorités, recherche et gestion réfléchie des ressources."
+    ],
+    [
+      "02",
+      "Armée et officiers",
+      "Construisez une force pour votre objectif.",
+      "Types d'unités, rôles des officiers et principes de combinaisons efficaces."
+    ],
+    [
+      "03",
+      "Combats et tactiques",
+      "Transformez la préparation en résultats.",
+      "Positionnement, sélection des cibles et action coordonnée sur le champ de bataille."
+    ]
+  ],
+  "principle": "FORCE · STRATÉGIE · UNITÉ",
+  "manifest": "Un joueur fort gagne une bataille. Une alliance forte change l’issue de la guerre.",
+  "body": "Nous construisons une maison commune pour l’expérience de SyndiCate : des explications claires, des décisions pratiques et des connaissances qui méritent d’être partagées. En sept langues. Avec un objectif : devenir plus forts ensemble.",
+  "about": "Conçu pour SyndiCate. Ouvert à tous.",
+  "footer": "Projet de fan non officiel. Non affilié aux développeurs de Warpath.",
+  "close": "Fermer",
+  "notice": "Cette rubrique est en cours de préparation. Vous pouvez explorer les sujets sur la page d'accueil ; des guides seront ajoutés après la révision du matériel.",
+  "dialog": "Rubrique en développement",
+  "skip": "Passer au contenu"
+}

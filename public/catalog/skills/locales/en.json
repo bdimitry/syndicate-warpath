@@ -1,0 +1,3495 @@
+{
+  "21610": {
+    "name": "Unauthorized Extensions",
+    "description": "Prep Time: ${skill_display_num_1}s\nGrants this Officer's Troop a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s. If this Officer is in a Tank or Helicopter Troop, increases its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "21620": {
+    "name": "Underworld Protection",
+    "description": "Increases the <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> of this Officer's Troop by ${skill_preview_num_1}. When the Troop is garrisoned in the Base, increases <wiki|param=normal_attack_resilience_base>Base Normal Attack Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Resilience Buff",
+      "skill_preview_num_2": "Normal Attack Resilience Buff"
+    }
+  },
+  "21630": {
+    "name": "Bottomless Arsenal",
+    "description": "Increases the Firepower of this Officer's Tanks and Helicopters by ${skill_preview_num_1} and their HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "21640": {
+    "name": "Lucky Coin",
+    "description": "Whenever this Officer's Troop attacks, he flips a coin every ${skill_display_num_1}s. If the coin lands facing up, increases the Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_1} and <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}. This effect can stack up to ${skill_display_num_2} times and expires after leaving combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "21650": {
+    "name": "Smuggler King",
+    "description": "When this Officer's Troop is garrisoned in your Base, increases <wiki|param=officerskill_resilience_base>Base Officer Skill Resilience</wiki> by ${skill_display_num_1} and the Base HP Recovery Rate by ${skill_display_num_2}.",
+    "levelLabels": {}
+  },
+  "10110": {
+    "name": "Emergency Repair",
+    "description": "Prep Time: ${skill_display_num_1}s\nInitiates rapid repairs, healing their Troop (Healing Coefficient ${skill_preview_num_1}). If this Officer is in a Tank or Helicopter Troop, this Skill also increases its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Healing Coefficient",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "10120": {
+    "name": "Building Blaster",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when attacking <wiki|param=fortification>Fortifications</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "10130": {
+    "name": "Tank Mods",
+    "description": "Increases the HP of this Officer's Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "10140": {
+    "name": "Damage Control",
+    "description": "This Officer's troop automatically recovers ${skill_preview_num_1} HP per second while <wiki|param=field_deployment>deployed in the field</wiki> and not in combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "Field Recovery"
+    }
+  },
+  "10150": {
+    "name": "Indomitable",
+    "description": "Prep Time: ${skill_display_num_1}s\nInitiates rapid repairs, healing their Troop (Healing Coefficient ${skill_display_num_2}). If this Officer is in a Tank or Helicopter Troop, this Skill also increases its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_3} for ${skill_display_num_4}s and heals additional HP (Healing Coefficient ${skill_display_num_5} per second) for the next ${skill_display_num_6}s.",
+    "levelLabels": {}
+  },
+  "13210": {
+    "name": "Bracketing Fire",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer's Artillery Troop is garrisoned, this Dmg Coefficient is increased by ${skill_display_num_2}, and the boosted skill Dmg will be <wiki|param=officer_dmg_share>shared</wiki> with 1 enemy Troop within ${skill_display_num_3} map grids. If no enemy Troops are present within that range, the Dmg will not be shared.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "13220": {
+    "name": "Calibrated Fire",
+    "description": "When in an Artillery Troop, increases the Troop's Firepower by ${skill_preview_num_1} and HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13230": {
+    "name": "Bore Reinforce",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. If their Troop is garrisoned in your Base, its <wiki|param=amplify_dmg>Dmg Intensity</wiki> is further increased by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "13240": {
+    "name": "Breach Shot",
+    "description": "When this Officer's Troop attacks an enemy, reduces the enemy's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_1} for ${skill_display_num_1}s. If this Officer's Troop is garrisoned in the Base, the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> reduction is further increased by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Reduction",
+      "skill_preview_num_2": "Dmg Resist Reduction"
+    }
+  },
+  "13250": {
+    "name": "Miracle Round",
+    "description": "When this Officer's Artillery Troop attacks a Shielded enemy, deals skill Dmg that ignores the enemy's Shield (Dmg Coefficient ${skill_display_num_1}). Can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {}
+  },
+  "20310": {
+    "name": "Battle Command",
+    "description": "Prep Time: ${skill_display_num_1}s\nPercy inspires her Troop, dealing Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}) and increasing her Troop's Firepower by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "20320": {
+    "name": "Fortified",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when it is garrisoned in your Base.\nYou can claim ${skill_preview_num_2} min of Building Material Rush items for free each day.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Daily Building Materials Rush"
+    }
+  },
+  "20330": {
+    "name": "Charmer",
+    "description": "Increases the HP of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "20340": {
+    "name": "Supply Line",
+    "description": "Increases the <wiki|param=blast_guard>Blast Mitigation</wiki> of this Officer's troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Blast Mitigation Buff"
+    }
+  },
+  "20350": {
+    "name": "Frontline Fire",
+    "description": "Prep Time: ${skill_display_num_1}s\nPercy inspires her Troop, dealing Dmg to an enemy (Dmg Coefficient ${skill_display_num_2}) and increasing the Firepower of all your Troops within ${skill_display_num_3} Map Grids by ${skill_display_num_4} for ${skill_display_num_5}s.",
+    "levelLabels": {}
+  },
+  "20210": {
+    "name": "Assassination",
+    "description": "Prep Time: ${skill_display_num_1}s\nTargets the enemy with a precision bombardment, dealing Dmg to an enemy Troop (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Artillery Troop, increases the skill's Dmg Coefficient by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient Buff"
+    }
+  },
+  "20220": {
+    "name": "Counterattack",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when it is garrisoned in your Base.\nYou can claim ${skill_preview_num_2} Energy for free each day.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Daily Energy"
+    }
+  },
+  "20230": {
+    "name": "Long Range",
+    "description": "Increases the Firepower of this Officer's Artillery by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "20240": {
+    "name": "Charisma",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff"
+    }
+  },
+  "20250": {
+    "name": "The Motherland",
+    "description": "Increases the Effective Range of this Officer's Artillery Troop by 1 Map Grid (the Effective Range of this Officer's Troop can be increased by up to 1 Map Grid).",
+    "levelLabels": {}
+  },
+  "11910": {
+    "name": "Mighty Barrage",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). When this Officer's Troop is garrisoned, increases the skill's Dmg Coefficient by ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "11920": {
+    "name": "Unstoppable Force",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Artillery Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "11930": {
+    "name": "Formidable Defense",
+    "description": "When this Officer's Troop is garrisoned in your Base, increases its <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_1} and the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of your Base by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Base's Dmg Resist Buff"
+    }
+  },
+  "11940": {
+    "name": "Preemptive Attack",
+    "description": "Whenever this Officer's Troop attacks, it causes the target Troop to become Vulnerable, reducing the target's Shield generated by ${skill_preview_num_1} for ${skill_display_num_1}s. Can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield HP Reduction"
+    }
+  },
+  "11950": {
+    "name": "Rain of Destruction",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals damage to an enemy (Dmg Coefficient ${skill_display_num_2}). If this Officer is in an Artillery Troop, this skill deals <wiki|param=damage_spatter>AoE Dmg</wiki> to up to ${skill_display_num_3} additional Ground Force Troops within range (Dmg Coefficient ${skill_display_num_4}). Increases the skill's Dmg Coefficient by ${skill_display_num_5} when this Officer's Troop is garrisoned.",
+    "levelLabels": {}
+  },
+  "21710": {
+    "name": "Silent Pursuit",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If no enemies are within 1 Map Grid of this Officer's Troop, deals extra skill Dmg to the target (Dmg Coefficient ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "21720": {
+    "name": "Intel Master",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. While in the field, their Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> is increased by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "21730": {
+    "name": "Covert Connections",
+    "description": "Increases this Officer's Troop's <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> by ${skill_preview_num_1} and <wiki|param=officerskill_boost>Officer Skill Boost</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Officer Skill Boost Buff"
+    }
+  },
+  "21740": {
+    "name": "Deadly Dominance",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "21750": {
+    "name": "Silent Front",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_display_num_2}). If no enemies are within 1 Map Grid of this Officer's Troop, deals extra skill Dmg to that enemy (Dmg Coefficient ${skill_display_num_3}).\nCalls in an airstrike, dealing <wiki|param=damage_spatter>AoE</wiki> Dmg (Dmg Coefficient ${skill_display_num_6}) to up to ${skill_display_num_5} enemies within ${skill_display_num_4} Map Grids of the initial target. The AoE Dmg cannot exceed ${skill_display_num_7} of the hit enemy's max HP.",
+    "levelLabels": {}
+  },
+  "21711": {
+    "name": "Silent Pursuit",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If no enemies are within 1 Map Grid of this Officer's Troop, deals extra skill Dmg to the target (Dmg Coefficient ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "21721": {
+    "name": "Intel Master",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. While in the field, their Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> is increased by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "21731": {
+    "name": "Covert Connections",
+    "description": "Increases this Officer's Troop's <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> by ${skill_preview_num_1} and <wiki|param=officerskill_boost>Officer Skill Boost</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Officer Skill Boost Buff"
+    }
+  },
+  "21741": {
+    "name": "Deadly Dominance",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "21751": {
+    "name": "Silent Front",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_display_num_2}). If no enemies are within 1 Map Grid of this Officer's Troop, deals extra skill Dmg to that enemy (Dmg Coefficient ${skill_display_num_3}).\nCalls in an airstrike, dealing <wiki|param=damage_spatter>AoE</wiki> Dmg (Dmg Coefficient ${skill_display_num_6}) to up to ${skill_display_num_5} enemies within ${skill_display_num_4} Map Grids of the initial target. The AoE Dmg cannot exceed ${skill_display_num_7} of the hit enemy's max HP.",
+    "levelLabels": {}
+  },
+  "13410": {
+    "name": "Cross-Domain Strike",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in a Tank or Helicopter Troop, this skill also increases the Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "13420": {
+    "name": "Shaped Charge",
+    "description": "Whenever this Officer's Tank or Helicopter Troop attacks an enemy Ground Force Troop, it applies <wiki|param=armor_breaking>Breach</wiki> to the target Troop for ${skill_display_num_1}s, reducing the target's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_1}. Can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Reduction"
+    }
+  },
+  "13430": {
+    "name": "Adaptive Sight",
+    "description": "When this Officer is in a Tank or Helicopter Troop, increases the Troop's Normal Attack Critical Strike rate by ${skill_preview_num_1}. After the Troop dodges an attack, its Firepower is further increased by ${skill_preview_num_2} for ${skill_display_num_1}s, stacking up to ${skill_display_num_2} times.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate",
+      "skill_preview_num_2": "Firepower"
+    }
+  },
+  "13440": {
+    "name": "Custom Warhead",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "13450": {
+    "name": "Trajectory Triage",
+    "description": "When this Officer is in a Tank Hunter or Helicopter Troop, the Troop gains an extra ${skill_display_num_1} Dodge chance. When this Officer is in a Tank or Helicopter Troop, the Troop receives a <wiki|param=diminishing>diminishing</wiki> ${skill_display_num_2} Dodge chance buff for ${skill_display_num_3}s upon entering combat.",
+    "levelLabels": {}
+  },
+  "31210": {
+    "name": "Investigator",
+    "description": "Prep Time: ${skill_display_num_1}s\nWhen this Officer's Troop is <wiki|param=field_deployment>deployed in the field</wiki>, increases the Troop's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> and that of all Ground Force Troops within 1 Map Grid by ${skill_preview_num_1} for ${skill_display_num_3}s. When the Troop is garrisoned in your Base, increases the Dmg Resist of your Base by ${skill_preview_num_2} for ${skill_display_num_4}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Base's Dmg Resist Buff"
+    }
+  },
+  "31220": {
+    "name": "Encouraging",
+    "description": "When this Officer's Troop is garrisoned in your Base, increases its <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "31230": {
+    "name": "You're On Camera",
+    "description": "Whenever this Officer's Troop attacks an enemy Ground Force Troop, the attack has a ${skill_display_num_1} chance to inflict Fatigue on the target for 4s, reducing the target's Firepower by ${skill_preview_num_1}. Can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Reduction"
+    }
+  },
+  "31240": {
+    "name": "Raised Spirits",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "31250": {
+    "name": "Winning Mentality",
+    "description": "Prep Time: ${skill_display_num_1}s\nWhen <wiki|param=field_deployment>deployed in the field</wiki>, increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop and all of your Ground Force Troop within ${skill_display_num_2} Map Grid by ${skill_display_num_3} for ${skill_display_num_4}s. When this Officer's Troop is garrisoned in your Base, increases the Base's Dmg Resist by ${skill_display_num_5} for ${skill_display_num_6}s, and reduces the Prep Time for garrisoned Officers' skills by ${skill_display_num_7}s.",
+    "levelLabels": {}
+  },
+  "20110": {
+    "name": "Clusterblast",
+    "description": "Prep Time: ${skill_display_num_1}s\nTosses anti-armor grenades, dealing Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Infantry Troop, increases the skill's Dmg Coefficient by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient Buff"
+    }
+  },
+  "20120": {
+    "name": "Dauntless",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "20130": {
+    "name": "Morale Booster",
+    "description": "Increases the Firepower of this Officer's Infantry by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "20140": {
+    "name": "Bunker Booster",
+    "description": "Increases the <wiki|param=bunker_dmg_resist_coefficient>Bunker Dmg Resist Coefficient</wiki> of this Officer's Infantry Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Bunker Dmg Resist Coefficient"
+    }
+  },
+  "20150": {
+    "name": "Vengeance",
+    "description": "Prep Time: ${skill_display_num_1}s\nTosses anti-armor grenades, dealing Dmg (Dmg Coefficient ${skill_display_num_2}) to an enemy and <wiki|param=damage_spatter>AoE Dmg</wiki> (Dmg Coefficient ${skill_display_num_4}) to a random enemy Troop within ${skill_display_num_3} Map Grids. If this Officer is in an Infantry Troop, increases the Dmg Coefficient of this skill's primary grenade strike by ${skill_display_num_5}.",
+    "levelLabels": {}
+  },
+  "30310": {
+    "name": "Femme Fatale",
+    "description": "Prep Time: ${skill_display_num_1}s\nThrows a flash bomb at an enemy, dealing Dmg to the target (Dmg Coefficient ${skill_preview_num_1}) and increasing the Prep Time of their Officers' skills by 1s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "30320": {
+    "name": "Targeted Weakness",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "30330": {
+    "name": "Speed Demon",
+    "description": "Increases the Speed of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Troop Speed Buff"
+    }
+  },
+  "30340": {
+    "name": "Combat Care",
+    "description": "This Officer's troop automatically recovers ${skill_preview_num_1} HP per second while <wiki|param=field_deployment>deployed in the field</wiki> and not in combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "Field Recovery"
+    }
+  },
+  "30350": {
+    "name": "Blinding Flash",
+    "description": "Prep Time: ${skill_display_num_1}s\nThrows a flash bomb at an enemy, dealing Dmg to the target (Dmg Coefficient ${skill_display_num_2}) and increasing the Prep Time of their Officers' skills by 1s. It also <wiki|param=officer_shocked>shocks</wiki> the enemy Troop for 1s.",
+    "levelLabels": {}
+  },
+  "10410": {
+    "name": "Raining Bullets",
+    "description": "Prep Time: ${skill_display_num_1}s\nPelts the enemy with continuous machine gun fire, dealing Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}) and reducing the Load Time of this Officer's Troop by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Load Time Reduction"
+    }
+  },
+  "10420": {
+    "name": "War Hero",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "10430": {
+    "name": "Fire Suppression",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "10440": {
+    "name": "Fire at Will",
+    "description": "Reduces the Load Time of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Load Time Reduction"
+    }
+  },
+  "10450": {
+    "name": "The Soldier's Soldier",
+    "description": "Prep Time: ${skill_display_num_1}s\nPelts the enemy with continuous machine gun fire, dealing Dmg to an enemy (Dmg Coefficient ${skill_display_num_2}) and reducing the Load Time of this Officer's Troop by ${skill_display_num_3} for ${skill_display_num_4}s.",
+    "levelLabels": {}
+  },
+  "20510": {
+    "name": "Saturation Fire",
+    "description": "Prep Time: ${skill_display_num_1}s\nBombards an enemy with mortars, dealing Dmg to the enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Artillery Troop, increases its <wiki|param=blast_radius>Blast Radius</wiki> by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Blast Radius Buff"
+    }
+  },
+  "20520": {
+    "name": "Bunker Strike",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when attacking <wiki|param=fortification>Fortifications</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "20530": {
+    "name": "Ballistic Cover",
+    "description": "Increases the Firepower of this Officer's Artillery by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "20540": {
+    "name": "Masterblaster",
+    "description": "Increases the <wiki|param=blast_radius>Blast Radius</wiki> of this Officer's Artillery Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Blast Radius Buff"
+    }
+  },
+  "20550": {
+    "name": "Flamestorm",
+    "description": "Reduces the Load Time of this Officer's Artillery Troop by ${skill_display_num_1}.",
+    "levelLabels": {}
+  },
+  "13010": {
+    "name": "Sacred Shield",
+    "description": "Prep Time: ${skill_display_num_1}s\nGrants this Officer's Troop a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s. If this Officer is in a Tank or Helicopter Troop, the skill's Shield Coefficient is increased by ${skill_display_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "13020": {
+    "name": "Resilient Charge",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Tank or Helicopter Troop by ${skill_preview_num_1} when taking damage from garrisoned Troops.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "13030": {
+    "name": "Warrior's Vigor",
+    "description": "Increases the HP of this Officer's Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "13040": {
+    "name": "Tribal Tenacity",
+    "description": "Whenever this Officer's Troop enters combat, increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop and all nearby allied Troops within ${skill_display_num_1} Map Grids by ${skill_preview_num_1} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "13050": {
+    "name": "Zanduni Zeal",
+    "description": "If this Officer's Tank or Helicopter Troop loses ${skill_display_num_1} of its max HP when attacking a Base, increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of all allied Artillery Troops within ${skill_display_num_2} Map Grids by ${skill_display_num_3} for ${skill_display_num_4}s. This skill can only be triggered once per battle.",
+    "levelLabels": {}
+  },
+  "10710": {
+    "name": "First Into the Fray",
+    "description": "Prep Time: ${skill_display_num_1}s\nLets out a rallying cry, increasing the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} for ${skill_display_num_2}s. Also increases the Firepower of all friendly Ground Force Troops within ${skill_display_num_3} Map Grids by ${skill_preview_num_2} for ${skill_display_num_4}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "10720": {
+    "name": "Lions Led By Lions",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "10730": {
+    "name": "Not One Step Back",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "10740": {
+    "name": "Wall of Steel",
+    "description": "Increases the <wiki|param=blast_guard>Blast Mitigation</wiki> of this Officer's troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Blast Mitigation Buff"
+    }
+  },
+  "10751": {
+    "name": "Undaunted",
+    "description": "Prep Time: ${skill_display_num_1}s\nLets out a rallying cry, increasing the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_display_num_2} for ${skill_display_num_3}s; boosts the Firepower of all friendly Ground Force Troops within ${skill_display_num_4} Map Grids by ${skill_display_num_5} for ${skill_display_num_6}s. When serving as the Captain, additionally reduces the skill Prep Time of the Officers leading this Troop by ${skill_display_num_7}s.",
+    "levelLabels": {}
+  },
+  "21110": {
+    "name": "Tiger's Claws",
+    "description": "Prep Time: ${skill_display_num_1}s\nCalls in a salvo of ${skill_display_num_2} to ${skill_display_num_3} missiles, dealing Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1} per missile).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "21120": {
+    "name": "Defending the Nation",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1}. Increases Firepower by an additional ${skill_display_num_1} while in <wiki|param=active_alliance_territory>Active Alliance Territory</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "21130": {
+    "name": "Just Cause",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "21140": {
+    "name": "Veteran Operator",
+    "description": "This Officer's Troop automatically recovers ${skill_preview_num_1} HP per second while <wiki|param=field_deployment>deployed in the field</wiki> and not in combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "Field Recovery"
+    }
+  },
+  "21150": {
+    "name": "Unleash the Tiger",
+    "description": "Prep Time: ${skill_display_num_1}s\nCalls in a salvo of ${skill_display_num_2} missiles, dealing Dmg to an enemy (Dmg Coefficient ${skill_display_num_3} per missile).",
+    "levelLabels": {}
+  },
+  "10310": {
+    "name": "Combat First Aid",
+    "description": "Prep Time: ${skill_display_num_1}s\nAdministers battlefield first aid, healing their Troop (Healing Coefficient ${skill_preview_num_1} per second) for the next ${skill_display_num_2}s. If this Officer is in an Infantry Troop, this Skill heals ${skill_preview_num_2} extra HP.",
+    "levelLabels": {
+      "skill_preview_num_1": "Healing Coefficient",
+      "skill_preview_num_2": "Additional Healing"
+    }
+  },
+  "10320": {
+    "name": "Tranquilized",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "10330": {
+    "name": "Pharmacology",
+    "description": "Increases the HP of this Officer's Infantry by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "10340": {
+    "name": "Bulletproof",
+    "description": "Increases the <wiki|param=blast_guard>Blast Mitigation</wiki> of this Officer's troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Blast Mitigation Buff"
+    }
+  },
+  "10350": {
+    "name": "Caring Angel",
+    "description": "When this Officer's Infantry Troop is attacked by a Skill, it has a ${skill_display_num_1} chance to reduce the Dmg taken by ${skill_display_num_2}. Can be triggered ${skill_display_num_4} time every ${skill_display_num_3}s.",
+    "levelLabels": {}
+  },
+  "20410": {
+    "name": "Mastermine",
+    "description": "Prep Time: ${skill_display_num_1}s\nDetonates pre-placed land mines, damaging an enemy (Dmg Coefficient ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "20420": {
+    "name": "Master of Disguise",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "20430": {
+    "name": "Rugged Survival",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "20440": {
+    "name": "Herb Spotter",
+    "description": "This Officer's troop automatically recovers ${skill_preview_num_1} HP per second while <wiki|param=field_deployment>deployed in the field</wiki> and not in combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "Field Recovery"
+    }
+  },
+  "20450": {
+    "name": "Mine Detonator",
+    "description": "Prep Time: ${skill_display_num_1}s\nDetonates pre-placed land mines, dealing Dmg to the enemy (Dmg Coefficient ${skill_display_num_2}). The land mines also <wiki|param=officer_trapped>trap</wiki> Ground Force Troops for ${skill_display_num_3}s, preventing them from moving.",
+    "levelLabels": {}
+  },
+  "30210": {
+    "name": "Lightning Strike",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}) and increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "30220": {
+    "name": "Psywar",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "30230": {
+    "name": "Tactical Master",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "30240": {
+    "name": "Precision Shooting",
+    "description": "Increases the Pen Dmg of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Pen Dmg Buff"
+    }
+  },
+  "30250": {
+    "name": "Phantom Power",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals damage to an enemy Troop (Dmg Coefficient ${skill_display_num_2}) and applies <wiki|param=armor_breaking>Breach</wiki>, reducing the target Troop's Dmg Resist by ${skill_display_num_3} for ${skill_display_num_4}s. Additionally, increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_display_num_5} for ${skill_display_num_6}s, and boosts its Troop Speed by ${skill_display_num_7}.",
+    "levelLabels": {}
+  },
+  "32910": {
+    "name": "Lockdown Penalty",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Dmg to a target (Dmg Coefficient ${skill_preview_num_1}).\nIn addition, when targeting an enemy Base, reduces the Officer Skill Prep Time by ${skill_preview_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Officer Skill Prep Time Reduction"
+    }
+  },
+  "32920": {
+    "name": "Marked Prey",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "32930": {
+    "name": "Pledged Brothers",
+    "description": "Upon entering combat, this Officer's Artillery Troop increases <wiki|param=officerskill_boost>Officer Skill Boost</wiki> by ${skill_preview_num_1} and <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> by ${skill_preview_num_2} for all friendly Ground Force Troops (including allies) within ${skill_display_num_1} Map Grids for ${skill_display_num_2}s.\nThese buffs are ${skill_display_num_3} more effective for this Officer's Troop.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Officer Skill Resilience Buff"
+    }
+  },
+  "32940": {
+    "name": "Cage Breaker",
+    "description": "When this Officer is in an Artillery Troop, the Troop gains ${skill_preview_num_1} extra <wiki|param=amplify_dmg>Dmg Intensity</wiki> when attacking Fortifications. If the target is a Commander Base, triggers Breach.\nBreach: Increases the Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> based on the target Fortification's max HP, up to ${skill_preview_num_2} extra <wiki|param=amplify_dmg>Dmg Intensity</wiki>. For every ${skill_display_num_1}00M of the Fortification's max HP, the Troop gains ${skill_preview_num_3} <wiki|param=amplify_dmg>Dmg Intensity</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Max Dmg Intensity",
+      "skill_preview_num_3": "Dmg Intensity Buff"
+    }
+  },
+  "32950": {
+    "name": "Lingering Fire",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Dmg to a target (Dmg Coefficient ${skill_display_num_2}). When this Officer is in an Artillery Troop, hitting the same target repeatedly increases the skill's Dmg Coefficient by ${skill_display_num_3} per strike, stacking up to ${skill_display_num_4} times. Switching to a different target resets the extra Dmg Coefficient to zero. In addition, when targeting an enemy Base, reduces the Officer Skill Prep Time by ${skill_display_num_5}s.",
+    "levelLabels": {}
+  },
+  "11110": {
+    "name": "Surgical Strike",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Artillery Troop, the skill's Dmg Coefficient is increased by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient Buff"
+    }
+  },
+  "11120": {
+    "name": "Know Thyself",
+    "description": "Increases this Officer's skill casting speed by ${skill_preview_num_1} when leading an Artillery Troop .",
+    "levelLabels": {
+      "skill_preview_num_1": "Skill Casting Speed"
+    }
+  },
+  "11130": {
+    "name": "Precision-Guided",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when attacking <wiki|param=fortification>Fortifications</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "11140": {
+    "name": "Situational Awareness",
+    "description": "Increases the Firepower of this Officer's Artillery Troop by ${skill_preview_num_1}. Increases Firepower by an extra ${skill_display_num_1} when fighting outside of your <wiki|param=active_alliance_territory>Active Alliance Territory</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "11150": {
+    "name": "Hand of Destruction",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop against hostile Bases by ${skill_display_num_1} when leading an Artillery Troop.",
+    "levelLabels": {}
+  },
+  "33110": {
+    "name": "Favorable Ground",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill damage to the enemy (Damage Coefficient ${skill_preview_num_1}). Deals bonus damage based on enemy Armor thickness (per ${skill_display_num_2}mm Armor thickness, coefficient increases by ${skill_display_num_3}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "33120": {
+    "name": "Artillery Advisor",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and Pen Dmg by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Pen Dmg Buff"
+    }
+  },
+  "33130": {
+    "name": "Terrain Analysis",
+    "description": "Commanded Artillery Troop's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> increases by ${skill_preview_num_1}, and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> against Bombers increases by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Dmg Resist against Bombers"
+    }
+  },
+  "33140": {
+    "name": "Field Observation",
+    "description": "Officer's Troop Load Time reduced by ${skill_preview_num_1}, and its <wiki|param=amplify_dmg>Dmg Intensity</wiki> increases by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Load Time Reduction",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "33150": {
+    "name": "Whispers of the Wind",
+    "description": "When the commanded Artillery Troop attacks, there is a ${skill_display_num_1} chance to deal Skill damage to the target Troops (Damage Coefficient ${skill_display_num_2}). Triggers at most once every ${skill_display_num_3}s.",
+    "levelLabels": {}
+  },
+  "13510": {
+    "name": "Reinforced Frame",
+    "description": "Prep Time: ${skill_display_num_1}s\nGrants this Officer's Troop a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s. While this Troop is garrisoned in the Base, increases <wiki|param=amplify_dmg>Dmg Intensity</wiki> of your garrisoned Troops by ${skill_display_num_3} for ${skill_display_num_4}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "13520": {
+    "name": "Architect's Directive",
+    "description": "Increases the Firepower of this Officer's Tanks and Helicopters by ${skill_preview_num_1} and their <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "13530": {
+    "name": "Unyielding Line",
+    "description": "Increases the HP of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "13540": {
+    "name": "Tactical Blueprint",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Normal Attack Resilience Buff"
+    }
+  },
+  "13550": {
+    "name": "Gridlock Protocol",
+    "description": "Increases the <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> of this Officer's Tanks and Helicopters by ${skill_display_num_1} and their <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> by ${skill_display_num_2}. When this Officer's Troop is garrisoned in the Base, increases <wiki|param=officerskill_resilience_base>Base Officer Skill Resilience</wiki> by ${skill_display_num_3} and <wiki|param=normal_attack_resilience_base>Base Normal Attack Resilience</wiki> by ${skill_display_num_4}.",
+    "levelLabels": {}
+  },
+  "30110": {
+    "name": "Knight of Valor",
+    "description": "Prep Time: ${skill_display_num_1}s\nFires off a barrage of tank shells, dealing Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in a Tank or Helicopter Troop, increases this skill's Dmg Coefficient by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient Buff"
+    }
+  },
+  "30120": {
+    "name": "Iron Will",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.\nYou can claim ${skill_preview_num_2}min of Tech Rush items for free each day.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Daily Tech Rush"
+    }
+  },
+  "30130": {
+    "name": "Exploder",
+    "description": "Increases the Firepower of this Officer's Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "30140": {
+    "name": "Ballistics",
+    "description": "Increases the Pen Dmg of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Pen Dmg Buff"
+    }
+  },
+  "30150": {
+    "name": "Master of War",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Tank and Helicopter Troop by ${skill_display_num_1} while in combat. Has no effect outside of combat.",
+    "levelLabels": {}
+  },
+  "22210": {
+    "name": "Road to Retribution",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). This skill then deals additional Dmg based on the distance between this Officer's Troop and the target (${skill_display_num_2} Dmg Coefficient for each additional Map Grid of distance).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient Buff"
+    }
+  },
+  "22220": {
+    "name": "Relentless Salvos",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Artillery Troop by ${skill_preview_num_1}. While attacking an enemy Troop <wiki|param=field_deployment>in the field</wiki>, the Dmg Intensity is increased by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "22230": {
+    "name": "Dual Dominance",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Officer Skill Resilience Buff"
+    }
+  },
+  "22240": {
+    "name": "Retaliation Overture",
+    "description": "When this Officer's Artillery Troop is attacked by a skill, it has a ${skill_display_num_1} chance to reduce the Dmg taken from this attack by ${skill_preview_num_1}. Can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Skill Dmg Reduction"
+    }
+  },
+  "22250": {
+    "name": "Vengeance Volley",
+    "description": "If this Officer is in an Artillery Troop, each volley fired by the Troop has a ${skill_display_num_1} chance to deal extra skill Dmg (Dmg Coefficient ${skill_display_num_2}) to the target Troop. This effect can be triggered once every ${skill_display_num_3}s.",
+    "levelLabels": {}
+  },
+  "10910": {
+    "name": "Hit 'Em Where It Hurts",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in a Tank or Helicopter Troop, this skill also increases the Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "10920": {
+    "name": "Covert Operator",
+    "description": "Increases the Firepower of this Officer's Tanks and Helicopters by ${skill_preview_num_1} and their Speed by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "Troop Speed Buff"
+    }
+  },
+  "10930": {
+    "name": "Precision Strike",
+    "description": "Whenever this Officer's Tank or Helicopter Troop attacks an enemy Ground Force Troop, the attack has a ${skill_display_num_1} chance to apply <wiki|param=armor_breaking>Breach</wiki> to the target for ${skill_display_num_2}s, reducing the target's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_1}. Can be triggered once every ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Reduction"
+    }
+  },
+  "10940": {
+    "name": "Rapid Reload",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. If leading a Tank Hunter or Helicopter Troop, reduces Load Time by ${skill_display_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "10950": {
+    "name": "Who Dares Wins",
+    "description": "Whenever this Officer's Tank or Helicopter Troop attacks an enemy Ground Force Troop, the attack has a ${skill_display_num_1} chance to apply <wiki|param=armor_breaking>Breach</wiki> to the target for ${skill_display_num_2}s, reducing the target's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_3}. Can be triggered once every ${skill_display_num_4}s. If a target is already affected by Breach, this skill instead deals damage to the target (Dmg Coefficient ${skill_display_num_5}).",
+    "levelLabels": {}
+  },
+  "30910": {
+    "name": "Synergy Strike",
+    "description": "Prep Time: ${skill_display_num_1}s\nFires an artillery shell at an enemy (Dmg Coefficient ${skill_preview_num_1}). If serving as Troop Captain, increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of their Aide by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Officer Skill Boost Buff"
+    }
+  },
+  "30920": {
+    "name": "Dug In",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "30930": {
+    "name": "Rope a Dope",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when it is garrisoned in your Base.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "30940": {
+    "name": "Firepower Doctrine",
+    "description": "Increases the Firepower of this Officer's Artillery by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "30950": {
+    "name": "Devastation",
+    "description": "Prep Time: ${skill_display_num_1}s\nFires an artillery shell at an enemy (Dmg Coefficient ${skill_display_num_2}). If this Officer is in an Artillery Troop, deals additional <wiki|param=damage_spatter>AoE Dmg</wiki> to up to ${skill_display_num_3} enemy Ground Force Troops within 1 Map Grid of the target (Dmg Coefficient ${skill_display_num_4}, reduced by ${skill_display_num_5} for each additional target). If serving as Troop Captain, increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of their Aide by ${skill_display_num_6}.",
+    "levelLabels": {}
+  },
+  "21910": {
+    "name": "Intelligent Control",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Artillery Troop, this skill has a ${skill_preview_num_2} chance to reduce the Prep Time of their troop's Officer skills by 1 second.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Odds"
+    }
+  },
+  "21920": {
+    "name": "Automation Protocols",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Officer Skill Resilience Buff"
+    }
+  },
+  "21930": {
+    "name": "HE Bomb",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when attacking <wiki|param=fortification>Fortifications</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "21940": {
+    "name": "Fortified Positions",
+    "description": "The <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Artillery Troop increases by ${skill_preview_num_1}. If this Officer is in a Rocket Launcher Troop, the troop's Dmg Intensity increases by an additional ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "21950": {
+    "name": "Obliteration Strike",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_display_num_2}). Deals extra skill Dmg if the target is a <wiki|param=fortification>Fortification</wiki> (Dmg Coefficient ${skill_display_num_3}). If this Officer is in an Artillery Troop, this skill has a ${skill_display_num_4} chance to reduce the Prep Time of their troop's Officer skills by 1 second.",
+    "levelLabels": {}
+  },
+  "22010": {
+    "name": "Iron Wall",
+    "description": "Prep Time: ${skill_display_num_1}s\nGrants this Officer's Troop a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s. If this Officer is in a Super Heavy Tank Troop, increases the Troop's <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> by ${skill_preview_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient",
+      "skill_preview_num_2": "Officer Skill Resilience Buff"
+    }
+  },
+  "22020": {
+    "name": "Steel Core",
+    "description": "Increases the HP of this Officer's Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "22030": {
+    "name": "Fortified Plates",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Tank or Helicopter Troop by ${skill_preview_num_1} when taking damage from garrisoned Troops.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "22040": {
+    "name": "Heavy Barrage",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "22050": {
+    "name": "Siege Breaker",
+    "description": "Reduces the Pen Dmg taken by this Officer's Tank or Helicopter Troop by ${skill_display_num_1} for ${skill_display_num_2}s upon entering combat.",
+    "levelLabels": {}
+  },
+  "31710": {
+    "name": "Chain Reaction",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If the enemy is stained, they are inflicted with <wiki|param=officer_burning>Burning</wiki> (Dmg Coefficient ${skill_preview_num_2}) for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "31720": {
+    "name": "Surrealist",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and Pen Dmg by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Pen Dmg Buff"
+    }
+  },
+  "31730": {
+    "name": "Paint Shells",
+    "description": "Each attack of this Officer's Artillery Troop \"stains\" the enemy Troop, reducing their <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_1} for ${skill_display_num_1}s. If the target is already stained, another enemy Troop within 1 Map Grid will be randomly stained as well. This skill can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Reduction"
+    }
+  },
+  "31740": {
+    "name": "Explosive Expression",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "31750": {
+    "name": "Dadaist Destruction",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_display_num_2}). If the target is stained, inflicts <wiki|param=officer_burning>Burning</wiki> on all stained Troops within 1 Map Grid of them (Dmg Coefficient ${skill_display_num_3}) for ${skill_display_num_4}s.",
+    "levelLabels": {}
+  },
+  "31910": {
+    "name": "Rapid Assault",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in a Tank or Helicopter Troop, increases this skill's Dmg Coefficient by ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "31920": {
+    "name": "Bounty Hunt",
+    "description": "Increases the Firepower of this Officer's Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "31930": {
+    "name": "Ruthless Outlaw",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Tank and Helicopter Troop by ${skill_preview_num_1} for ${skill_display_num_1}s when entering combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "31940": {
+    "name": "Declared Strike",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "31950": {
+    "name": "Intend-to-Kill",
+    "description": "Whenever this Officer's Tank or Helicopter Troop attacks an enemy, it gains a stackable effect for ${skill_display_num_1}s, up to ${skill_display_num_2} stacks. Casting this Officer's tactical skill consumes all existing stacks, increasing the skill's Dmg Coefficient by ${skill_display_num_3} for each stack.",
+    "levelLabels": {}
+  },
+  "20810": {
+    "name": "Chain Explosion",
+    "description": "Prep Time: ${skill_display_num_1}s\nThrows explosive charges, dealing Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Infantry Troop, increases the Dmg Coefficient of skills cast on <wiki|param=fortification>Fortifications</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient Buff"
+    }
+  },
+  "20820": {
+    "name": "Grenade Training",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when attacking <wiki|param=fortification>Fortifications</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "20830": {
+    "name": "Walking Fortress",
+    "description": "Increases the HP of this Officer's Troop by ${skill_preview_num_1} but reduces its Troop Speed by ${skill_display_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "20840": {
+    "name": "The Best Offense",
+    "description": "Increases the Firepower of this Officer's Infantry by ${skill_preview_num_1}. Increases Infantry Firepower by an extra ${skill_preview_num_2} when in Bunker mode.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "Additional Firepower"
+    }
+  },
+  "20850": {
+    "name": "Breaching Charge",
+    "description": "Prep Time: ${skill_display_num_1}s\nExecutes a demolition, throwing explosive charges at the enemy Troop, dealing Dmg to the enemy (Dmg Coefficient ${skill_display_num_2}). If this Officer is in an Infantry Troop, increases the Dmg Coefficient of skills cast on <wiki|param=fortification>Fortifications</wiki> by ${skill_display_num_3}. The thrown explosive charges detonate again after ${skill_display_num_4}s, dealing <wiki|param=damage_spatter>AoE Dmg</wiki> to the target and all enemy Troops within 1 Map Grid (Dmg Coefficient ${skill_display_num_5}). The Dmg of the second detonation is reduced by ${skill_display_num_6} for each additional Troop hit.",
+    "levelLabels": {}
+  },
+  "31510": {
+    "name": "Polar Shield",
+    "description": "Prep Time: ${skill_display_num_1}s\nGrants their Troop a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s. If this Officer is in a Tank or Helicopter Troop, the skill's Shield Coefficient is increased by ${skill_display_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "31520": {
+    "name": "Glacial Haven",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Tank or Helicopter Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "31530": {
+    "name": "Tenacious Spirit",
+    "description": "Increases the HP of this Officer's Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "31540": {
+    "name": "Cold Hearted",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff"
+    }
+  },
+  "31550": {
+    "name": "Frostbite",
+    "description": "Whenever the HP of this Officer's Tank or Helicopter Troop falls below ${skill_display_num_1} in combat, increases its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_2}. If this Officer is in a Super Heavy Tank Troop, the Dmg Resist is further increased by ${skill_display_num_3} for 10s. This skill can only be triggered once per battle.",
+    "levelLabels": {}
+  },
+  "11010": {
+    "name": "Justice is Served",
+    "description": "Prep Time: ${skill_display_num_1}s\nBlasts an enemy with her shotgun, dealing Dmg (Dmg Coefficient ${skill_preview_num_1}) to an enemy Ground Force Troop and reducing its Troop Speed by ${skill_display_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "11020": {
+    "name": "Home on the Range",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1}. Increases Firepower by an additional ${skill_display_num_1} while fighting within your <wiki|param=active_alliance_territory>Active Alliance Territory</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "11030": {
+    "name": "Deadeye",
+    "description": "Increases the chance of this Officer's Troop landing a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attack by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate"
+    }
+  },
+  "11040": {
+    "name": "Crimebuster",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "11050": {
+    "name": "Guardian Angel",
+    "description": "Prep Time: ${skill_display_num_1}s\nBlasts an enemy with the shotgun, dealing Dmg (Dmg Coefficient ${skill_display_num_2}) to an enemy Ground Force Troop and reducing its Troop Speed by ${skill_display_num_3} for ${skill_display_num_4}s. Also increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> and Troop Speed of this Officer's Troop by ${skill_display_num_5} for ${skill_display_num_6}s.",
+    "levelLabels": {}
+  },
+  "12010": {
+    "name": "Brutal Force",
+    "description": "Prep Time: ${skill_display_num_1}s\nIncreases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> by ${skill_preview_num_2} for ${skill_display_num_1}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Normal Attack Boost Buff"
+    }
+  },
+  "12020": {
+    "name": "Inspiring Roar",
+    "description": "Increases the Firepower of this Officer's Infantry by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "12030": {
+    "name": "Intimidating Howl",
+    "description": "The attacks of this Officer's Infantry Troop slow its target, reducing the target's Troop Speed by ${skill_preview_num_1} for ${skill_display_num_1}s. This effect can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Troop Speed Reduction"
+    }
+  },
+  "12040": {
+    "name": "Brave Companion",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "12050": {
+    "name": "Primitive Rage",
+    "description": "The attacks of this Officer's Infantry Troop have a ${skill_display_num_1} chance to deal skill Dmg to its target (Dmg Coefficient ${skill_display_num_2}). This effect can be triggered once every ${skill_display_num_3}s.",
+    "levelLabels": {}
+  },
+  "20910": {
+    "name": "Saturation Fire",
+    "description": "Prep Time: ${skill_display_num_1}s\nArtillery fire rains from the sky, dealing Dmg to the enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Artillery Troop, increases its <wiki|param=blast_boost>Blast Boost</wiki> by ${skill_preview_num_2} for ${skill_display_num_1}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Blast Boost Buff"
+    }
+  },
+  "20920": {
+    "name": "Unyielding",
+    "description": "Increases the HP of this Officer's Artillery by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "20930": {
+    "name": "Battle-Scarred",
+    "description": "Increases the Firepower of this Officer's Artillery by ${skill_preview_num_1}. If this Officer is in a Rocket Launcher Troop, this Skill increases Firepower by an extra ${skill_display_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "20940": {
+    "name": "Carnage",
+    "description": "Whenever this Officer's Troop kills an enemy unit, it has a ${skill_preview_num_1} chance to shorten the Prep Time of its skills by ${skill_display_num_1}s. This skill can be triggered ${skill_display_num_3} time every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Odds"
+    }
+  },
+  "20950": {
+    "name": "Flaming Meteors",
+    "description": "The attacks of this Officer's Artillery Troop have a ${skill_display_num_1} chance to inflict <wiki|param=officer_burning>Burning</wiki> on the target for ${skill_display_num_3}s (Dmg Coefficient ${skill_display_num_2}).",
+    "levelLabels": {}
+  },
+  "21410": {
+    "name": "Jungle Pathfinder",
+    "description": "Prep Time: ${skill_display_num_1}s\nThis Officer's Troop gains a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s. If this Officer is in an Infantry Troop, the skill's Shield Coefficient is increased by ${skill_display_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "21420": {
+    "name": "Survival Guide",
+    "description": "Increases the <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Resilience Buff"
+    }
+  },
+  "21430": {
+    "name": "Hidden Trenches",
+    "description": "Increases the HP of this Officer's Infantry Troop by ${skill_preview_num_1} and its <wiki|param=blast_guard>Blast Mitigation</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Blast Mitigation Buff"
+    }
+  },
+  "21440": {
+    "name": "Rapid Support",
+    "description": "Whenever this Officer's Infantry Troop enters combat, increases its Firepower and that of up to 2 nearby friendly Ground Force Troops by ${skill_preview_num_1} for ${skill_display_num_1}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "21450": {
+    "name": "Live Another Day",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Infantry Troop by ${skill_display_num_1}. For every ${skill_display_num_2} HP the Troop loses, its Dmg Resist is increased by an extra ${skill_display_num_3} (up to ${skill_display_num_4}).",
+    "levelLabels": {}
+  },
+  "21510": {
+    "name": "Show of Force",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in a Tank or Helicopter Troop, increases its chance of landing a <wiki|param=officer_critical>Critical Strike</wiki> with normal attacks by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Critical Strike Rate"
+    }
+  },
+  "21520": {
+    "name": "Tactical Mobility",
+    "description": "Increases the Firepower of this Officer's Tanks and Helicopters by ${skill_preview_num_1}. If this Officer is in a Light Tank Troop, its Firepower is increased by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "21530": {
+    "name": "Meld Into Shadows",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and the chance of landing a <wiki|param=officer_critical>Critical Strike</wiki> with normal attacks by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Critical Strike Rate"
+    }
+  },
+  "21540": {
+    "name": "Animosity",
+    "description": "Whenever this Officer's Tank or Helicopter Troop lands a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attacks, increases its <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_1} for ${skill_display_num_1}s. Can stack up to ${skill_display_num_2} times.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "21550": {
+    "name": "Unsheathe the Rapier",
+    "description": "Whenever this Officer's Tank or Helicopter Troop lands a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attacks, increases its <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_display_num_1} for ${skill_display_num_2}s. This effect can stack up to ${skill_display_num_3} times. At max stacks, the Troop deals additional skill Dmg whenever it lands a Critical Strike (Dmg Coefficient ${skill_display_num_4}). This effect can be triggered once every ${skill_display_num_5}s.",
+    "levelLabels": {}
+  },
+  "22810": {
+    "name": "Armored Division",
+    "description": "Prep Time: ${skill_display_num_1}s\nThis Officer's Troop gains a Shield (Shield Coefficient ${skill_preview_num_1}), and increases the Firepower of this Troop by ${skill_display_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "22820": {
+    "name": "Mobile Cover",
+    "description": "Increases the HP of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "22830": {
+    "name": "Tank Commander",
+    "description": "Increases the <wiki|param=firing_accuracy>Firing Accuracy</wiki> of this Officer's Troop by ${skill_preview_num_1}, and its <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firing Accuracy Buff",
+      "skill_preview_num_2": "Officer Skill Resilience Buff"
+    }
+  },
+  "22840": {
+    "name": "Full Suppression",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "22850": {
+    "name": "Out of My Way!",
+    "description": "Prep Time: ${skill_display_num_1}s\nGrants this Officer's Troop a Shield (Shield Coefficient ${skill_display_num_2}), and increases its Firepower and that of all allied Ground Force Troops within a ${skill_display_num_3} Grid radius by ${skill_display_num_4}. Lasts for ${skill_display_num_5}s.",
+    "levelLabels": {}
+  },
+  "31010": {
+    "name": "Bella Donna",
+    "description": "Prep Time: ${skill_display_num_1}s\nGrants this Officer's Troop a Shield (Shield Coefficient ${skill_preview_num_1}), and increases its Firepower and that of all allied Ground Force Troops within a 1 Grid radius by ${skill_preview_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "31020": {
+    "name": "Armed to the Teeth",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "31030": {
+    "name": "One Way or Another",
+    "description": "Increases the <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Resilience Buff"
+    }
+  },
+  "31040": {
+    "name": "Blue Blood",
+    "description": "Increases the HP of this Officer's Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "31050": {
+    "name": "Beauty Worth Preserving",
+    "description": "When this Officer's Troop is garrisoned in the Base, any Shield the Troop gains from its Officers' skills is increased by ${skill_display_num_1} and applies directly to the Base. Also increases <wiki|param=normal_attack_resilience_base>Base Normal Attack Resilience</wiki> by ${skill_display_num_2}.",
+    "levelLabels": {}
+  },
+  "11310": {
+    "name": "Giantslayer",
+    "description": "Prep Time: ${skill_display_num_1}s\nFires off a rocket launcher to deal Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). This skill then deals additional Dmg based on the enemy's Armor Thickness (${skill_preview_num_2} Dmg Coefficient for every ${skill_display_num_2}mm of Armor Thickness.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "11320": {
+    "name": "HEAT Rounds",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> this Officer's Troop deals to Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "11330": {
+    "name": "Fragmentation",
+    "description": "Increases the chance of this Officer's Troop landing a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attack by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate"
+    }
+  },
+  "11340": {
+    "name": "Best of the Best",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}. Increases the Dmg Resist of your Base by ${skill_preview_num_2} when this Officer is garrisoned there.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Base's Dmg Resist Buff"
+    }
+  },
+  "11350": {
+    "name": "Firestorm",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Troop by ${skill_display_num_1}, and its normal attacks ignore ${skill_display_num_2} of the enemy's total <wiki|param=amplify_dmg_resist>Dmg Resist</wiki>, with the ignored value capped at ${skill_display_num_3}.",
+    "levelLabels": {}
+  },
+  "12910": {
+    "name": "Brutal Breach",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Dmg to a target Troop (Dmg Coefficient ${skill_preview_num_1}) and applies <wiki|param=armor_breaking>Breach</wiki>, reducing the target's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_2} for ${skill_display_num_3}s. If the target is already affected by Breach, this skill will reset the effect duration and deal Skill Dmg again (Dmg Coefficient ${skill_display_num_4}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "12920": {
+    "name": "Crushing Combatives",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Infantry Troop by ${skill_preview_num_1} and its <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Normal Attack Resilience Buff"
+    }
+  },
+  "12930": {
+    "name": "Armor Havoc",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop against Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "12940": {
+    "name": "Precision Pace",
+    "description": "Increases the <wiki|param=firing_accuracy>Firing Accuracy</wiki> of this Officer's Infantry Troop by ${skill_preview_num_1} and its Troop Speed by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firing Accuracy Buff",
+      "skill_preview_num_2": "Troop Speed Buff"
+    }
+  },
+  "12950": {
+    "name": "Swift Reflex",
+    "description": "When attacking an enemy Troop, this Officer's Infantry Troop has a ${skill_display_num_1} chance to reduce its Officers' skill Prep Time by ${skill_display_num_2}s. This effect can be triggered once every ${skill_display_num_3}s.",
+    "levelLabels": {}
+  },
+  "20710": {
+    "name": "Armor Reinforcer",
+    "description": "Prep Time: ${skill_display_num_1}s\nReinforces the armor of this Officer's Troop, granting a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "20720": {
+    "name": "Damage Amplifier",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "20730": {
+    "name": "Cladding",
+    "description": "Increases the <wiki|param=blast_guard>Blast Mitigation</wiki> of this Officer's Tank or Helicopter Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Blast Mitigation Buff"
+    }
+  },
+  "20740": {
+    "name": "No Fear",
+    "description": "Increases the HP of this Officer's Tank or Helicopter Troop by ${skill_preview_num_1} and their <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "20750": {
+    "name": "Impenetrable",
+    "description": "Prep Time: ${skill_display_num_1}s\nReinforces the armor of this Officer's Troop, granting it a Shield (Shield Coefficient ${skill_display_num_2}) for ${skill_display_num_3}s. When the Troop is garrisoned in the Base, increases the <wiki|param=officerskill_resilience_base>Base Officer Skill Resilience</wiki> by ${skill_display_num_4}.",
+    "levelLabels": {}
+  },
+  "21210": {
+    "name": "Cavalry Charge",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in a Tank or Helicopter Troop, increases its <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Normal Attack Resilience Buff"
+    }
+  },
+  "21220": {
+    "name": "Hellish Training",
+    "description": "Increases the HP of this Officer's Tank or Helicopter Troop by ${skill_preview_num_1} and their <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "21230": {
+    "name": "Draconian Drills",
+    "description": "Increases the Speed of this Officer's Tanks and Helicopters by ${skill_preview_num_1} and their training speed by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Troop Speed Buff",
+      "skill_preview_num_2": "Training Speed"
+    }
+  },
+  "21240": {
+    "name": "Even-Keeled",
+    "description": "When this Officer's Tank or Helicopter Troop is attacked by a Skill, they have a ${skill_display_num_1} chance to reduce the Dmg taken by ${skill_preview_num_1}. Can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Skill Dmg Reduction"
+    }
+  },
+  "21250": {
+    "name": "War Is Life",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Tank or Helicopter Troop by ${skill_display_num_1}. Whenever the Troop enters combat when <wiki|param=field_deployment>deployed in the field</wiki>, it gains a Shield (Shield Coefficient ${skill_display_num_2}) for ${skill_display_num_3}s.",
+    "levelLabels": {}
+  },
+  "13710": {
+    "name": "Jazz Musician",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Damage to the enemy (Damage Coefficient ${skill_preview_num_1}) and increases Firepower for the Officer's and all allied Ground Force Troops within ${skill_display_num_2} Map Grids by ${skill_preview_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "13720": {
+    "name": "Carnival Night",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13730": {
+    "name": "Sweetheart of the Troops",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "13740": {
+    "name": "Free Refill",
+    "description": "When the Officer's Troop enters combat, <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> increases by ${skill_preview_num_1}. Additionally, Officer Skill Crit Dmg Resilience for the Officer's and all allied Ground Force Troops within ${skill_display_num_1} Map Grids increases by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Resilience Buff",
+      "skill_preview_num_2": "Officer Skill Crit Dmg Resilience increases"
+    }
+  },
+  "13750": {
+    "name": "Nessun Dorma",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Damage to the enemy (Damage Coefficient ${skill_display_num_2}), increases Firepower for the Officer's and all allied Ground Force Troops within ${skill_display_num_3} Map Grids by ${skill_display_num_4} for ${skill_display_num_5}s, and causes 1 Ground Force Troop belonging to the Officer or an ally within ${skill_display_num_6} Map Grids to immediately cast its Captain's Tactical Skill on the target Troop. Each Troop can trigger this effect once every ${skill_display_num_7}s.",
+    "levelLabels": {}
+  },
+  "13711": {
+    "name": "Jazz Musician",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Damage to the enemy (Damage Coefficient ${skill_preview_num_1}) and increases Firepower for the Officer's and all allied Ground Force Troops within ${skill_display_num_2} Map Grids by ${skill_preview_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "13721": {
+    "name": "Carnival Night",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13731": {
+    "name": "Sweetheart of the Troops",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "13741": {
+    "name": "Free Refill",
+    "description": "When the Officer's Troop enters combat, <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> increases by ${skill_preview_num_1}. Additionally, <wiki|param=officerskill_critical_damage_resist>Officer Skill Crit Dmg Resilience</wiki> for the Officer's and all allied Ground Force Troops within ${skill_display_num_1} Map Grids increases by ${skill_preview_num_2} for ${skill_display_num_2}s",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Resilience Buff",
+      "skill_preview_num_2": "Officer Skill Crit Dmg Resilience increases"
+    }
+  },
+  "13751": {
+    "name": "Nessun Dorma",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Damage to the enemy (Damage Coefficient ${skill_display_num_2}), increases Firepower for the Officer's and all allied Ground Force Troops within ${skill_display_num_3} Map Grids by ${skill_display_num_4} for ${skill_display_num_5}s, and causes 1 Ground Force Troop belonging to the Officer or an ally within ${skill_display_num_6} Map Grids to immediately cast its Captain's Tactical Skill on the target Troop. Each Troop can trigger this effect once every ${skill_display_num_7}s.",
+    "levelLabels": {}
+  },
+  "31310": {
+    "name": "Restricted Area",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Infantry Troop, this skill also plants land mines around their Troop. These mines have a ${skill_display_num_2} chance to deal <wiki|param=damage_spatter>AoE Dmg</wiki> (Dmg Coefficient ${skill_preview_num_2}) to enemy Troops within ${skill_display_num_3} Map Grids (up to ${skill_display_num_4} enemy Troops).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "31320": {
+    "name": "Blast Suit",
+    "description": "When this Officer's Troop is attacked, it has a ${skill_display_num_1} chance to gain a shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s. Can be triggered once every ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "31330": {
+    "name": "Bomb Squad",
+    "description": "Increases the HP of this Officer's Infantry Troop by ${skill_preview_num_1} and its <wiki|param=blast_guard>Blast Mitigation</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Blast Mitigation Buff"
+    }
+  },
+  "31340": {
+    "name": "Heavy Weaponry",
+    "description": "If this Officer is in an Infantry Troop, increases its <wiki|param=officerskill_boost>Officer Skill Boost</wiki> by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff"
+    }
+  },
+  "31350": {
+    "name": "Bloodied Veteran",
+    "description": "Increases the <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> of this Officer's Infantry Troop by ${skill_display_num_1}. Non <wiki|param=fortification>Fortification</wiki> type allies protected by this Infantry Troop will take ${skill_display_num_2} less Dmg.",
+    "levelLabels": {}
+  },
+  "32310": {
+    "name": "Lethal Lure",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If the target's HP is below ${skill_display_num_2}, deals extra skill Dmg to the target (Dmg Coefficient ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "32320": {
+    "name": "Killer Charisma",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. While <wiki|param=field_deployment>in the field</wiki>, their Troop's Firepower is increased by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "32330": {
+    "name": "Evasive Steps",
+    "description": "This Officer's Troop has a ${skill_preview_num_1} chance to dodge incoming enemy attacks.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dodge Rate"
+    }
+  },
+  "32340": {
+    "name": "Steel Bloom",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32350": {
+    "name": "Phantom Gambit",
+    "description": "This Officer's Troop has a ${skill_display_num_1} chance of deploying either a flashbang or tear gas grenade.\nThe flashbang will <wiki|param=officer_shocked>shock</wiki> the target for 1s, while the tear gas will delay the target's current Officer skill Prep Time by 1s. This skill can trigger once every ${skill_display_num_2}s, with an equal chance of deploying either grenade type.",
+    "levelLabels": {}
+  },
+  "13610": {
+    "name": "Chain Impact",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Dmg to a target enemy (Dmg Coefficient ${skill_preview_num_1}). When in a Tank or Helicopter Troop, also deals extra AoE Dmg to up to ${skill_display_num_3} other enemies within ${skill_display_num_2} Map Grid of the target (Dmg Coefficient ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "AoE Dmg Coefficient Buff"
+    }
+  },
+  "13620": {
+    "name": "Ruthless Takedown",
+    "description": "While in the field, increases <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> by ${skill_preview_num_1} and <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> by ${skill_preview_num_2} for this Officer's Tank or Helicopter Troop.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Normal Attack Resilience Buff"
+    }
+  },
+  "13630": {
+    "name": "Master Thief",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_2}, and boosts the Critical Strike chance of the Troop's Normal Attacks and Officer Skills by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "13640": {
+    "name": "Feline Grace",
+    "description": "Whenever this Officer's Tank or Helicopter Troop enters a non-siege battle, it gains a Shield for ${skill_display_num_1}s (Shield Coefficient ${skill_preview_num_1}). Can trigger once every ${skill_display_num_2}s. The Shield is immediately removed upon engaging an enemy Base.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "13650": {
+    "name": "Perfect Heist",
+    "description": "While in the field, whenever this Officer's Tank or Helicopter Troop deals Normal Attack or Skill Dmg to an enemy Ground Force Troop, it applies <wiki|param=steal_buff>Seize</wiki>, gaining ${skill_display_num_1} Dmg Intensity and ${skill_display_num_2} Dmg Resist from the target for ${skill_display_num_3}s. Can stack up to ${skill_display_num_4} times.",
+    "levelLabels": {}
+  },
+  "11210": {
+    "name": "Well Trained",
+    "description": "Prep Time: ${skill_display_num_1}s\nFires a barrage of shells, dealing Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Artillery Troop, this Skill also reduces her Troop's Load Time by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Load Time Reduction"
+    }
+  },
+  "11220": {
+    "name": "Artillery Cadet",
+    "description": "Increases the Firepower of this Officer's Artillery by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "11230": {
+    "name": "Shock and Awe",
+    "description": "This Officer's Artillery Troop has a ${skill_preview_num_1} chance to <wiki|param=officer_silenced>silence</wiki> the enemy Ground Force Troop for ${skill_display_num_1}s. Can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Odds"
+    }
+  },
+  "11240": {
+    "name": "Against All Odds",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Artillery Troop by ${skill_preview_num_1} if its current HP is lower than that of the target it attacks.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "11250": {
+    "name": "Art of War",
+    "description": "Increases the Effective Range of this Officer's Artillery Troop by 1 Map Grid (the Effective Range of this Officer's Troop can be increased by up to 1 Map Grid).",
+    "levelLabels": {}
+  },
+  "11510": {
+    "name": "Explosive Shells",
+    "description": "Prep Time: ${skill_display_num_1}s\nFires an incendiary shell, dealing damage to an enemy (Dmg Coefficient ${skill_preview_num_1}), and inflicting <wiki|param=officer_burning>Burning</wiki> on up to ${skill_display_num_2} enemy Troops within 1 Map Grid for ${skill_display_num_3}s (Dmg Coefficient ${skill_preview_num_2}). The Burning effect deals <wiki|param=damage_spatter>AoE Dmg</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "11520": {
+    "name": "Armed Resistance",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Artillery Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "11530": {
+    "name": "Match and Tinder",
+    "description": "Whenever this Officer's Troop inflicts <wiki|param=officer_burning>Burning</wiki> on the enemy, increases the Dmg Coefficient of the Burning effect by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient Buff"
+    }
+  },
+  "11540": {
+    "name": "Invictus",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff"
+    }
+  },
+  "11550": {
+    "name": "Flames of War",
+    "description": "Whenever this Officer's Artillery Troop attacks, it has a ${skill_display_num_1} chance to reduce the skill Prep Time of all Officers leading the Troop by ${skill_display_num_2}s. If the target is <wiki|param=officer_burning>burning</wiki>, the Prep Time will be reduced by an additional ${skill_display_num_3}s. Can be triggered once every ${skill_display_num_4}s.",
+    "levelLabels": {}
+  },
+  "11710": {
+    "name": "Sharpshooter",
+    "description": "Prep Time: ${skill_display_num_1}s\nMarco sprays the enemy down with gunfire, dealing Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "11720": {
+    "name": "Peregrine Falcons",
+    "description": "Increases the chance of this Officer's Troop landing a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attack by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate"
+    }
+  },
+  "11730": {
+    "name": "Master Hacker",
+    "description": "Whenever this Officer's Troop attacks an enemy Ground Force Troop, it has a ${skill_preview_num_1} chance of resetting the target's Load Time and preventing them from attacking for ${skill_display_num_1}s. Can trigger once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Odds"
+    }
+  },
+  "11740": {
+    "name": "One Shot, One Kill",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. Increases Dmg Intensity by an extra ${skill_preview_num_2} if the Troop is at least ${skill_display_num_1} Map Grid away from its target.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "11750": {
+    "name": "Blindside Barrage",
+    "description": "Prep Time: ${skill_display_num_1}s\nMarco sprays the enemy down with Fire Torrent, dealing damage to the enemy (Dmg Coefficient ${skill_display_num_2}). He also drives his SV-001 'Metal Slug' towards the target, dealing damage (Dmg Coefficient ${skill_display_num_3}) and reducing their <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_4}, lasting for ${skill_display_num_5}s.",
+    "levelLabels": {}
+  },
+  "11810": {
+    "name": "Grenade Toss",
+    "description": "Prep Time: ${skill_display_num_1}s\nThrows a grenade, dealing Dmg to the target (Dmg Coefficient ${skill_preview_num_1}) and extra <wiki|param=damage_spatter>AoE Dmg</wiki> (Dmg Coefficient ${skill_preview_num_2}) to two other random enemy Troops within ${skill_display_num_2} Map Grid of the target.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Additional Damage"
+    }
+  },
+  "11820": {
+    "name": "S.P.A.R.R.O.W.S.",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}. When paired with an Officer with the Peregrine Falcons skill, also increases the chance of landing a <wiki|param=officer_critical>Critical Strike</wiki> with normal attacks by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Critical Strike Rate"
+    }
+  },
+  "11830": {
+    "name": "Illusory",
+    "description": "This Officer's Troop has a ${skill_preview_num_1} chance to dodge incoming enemy attacks.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dodge Rate"
+    }
+  },
+  "11840": {
+    "name": "Straggler Slayer",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. When the target enemy's HP falls below ${skill_display_num_1}, the Dmg Intensity is further increased by ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "11850": {
+    "name": "Memphis Barbecue",
+    "description": "Prep Time: ${skill_display_num_1}s\nThrows a grenade, dealing Dmg (Dmg Coefficient ${skill_display_num_2}) to the target and <wiki|param=damage_spatter>AoE Dmg</wiki> (Dmg Coefficient ${skill_display_num_4}) to two other random enemies within 1 Map Grid of the target. This tactical skill also inflicts <wiki|param=officer_burning>Burning</wiki> on enemy Troops, dealing AoE Dmg for ${skill_display_num_6}s (Dmg Coefficient ${skill_display_num_5}).",
+    "levelLabels": {}
+  },
+  "12210": {
+    "name": "Draw If You Dare!",
+    "description": "Prep Time: ${skill_display_num_1}s\n<wiki|param=officer_provoked>Provokes</wiki> an enemy Ground Force Troop for ${skill_display_num_2}s, increasing the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "12220": {
+    "name": "Bullseye!",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Troop by ${skill_preview_num_1}, and its <wiki|param=firing_accuracy>Firing Accuracy</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Damage",
+      "skill_preview_num_2": "Firing Accuracy Buff"
+    }
+  },
+  "12230": {
+    "name": "Let's Dance, Partner!",
+    "description": "Whenever this Officer's Troop is attacked, it has a ${skill_display_num_1} chance to gain ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> for ${skill_display_num_2}s. Can stack up to ${skill_display_num_3} times.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "12240": {
+    "name": "Just Gettin' Warmed Up!",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} every ${skill_display_num_1}s during combat. Can stack up to ${skill_display_num_2} times and expires after leaving combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "12250": {
+    "name": "Now or Never!",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's troop by ${skill_display_num_2} every ${skill_display_num_1}s during combat. This effect can stack up to ${skill_display_num_3} times and expires after leaving combat. At maximum stacks, the Troop's attacks have a ${skill_display_num_4} chance to deal additional skill Dmg to the target (Dmg Coefficient ${skill_display_num_5}), which can be triggered once every ${skill_display_num_6}s.",
+    "levelLabels": {}
+  },
+  "12810": {
+    "name": "Lawman's Immunity",
+    "description": "Prep Time: ${skill_display_num_1}s\nGrants this Officer's Troop a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s. If this Officer's Troop has less than ${skill_display_num_3} HP, increases its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2} for ${skill_display_num_4}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "12820": {
+    "name": "Righteous Defense",
+    "description": "Increases this Officer's Troop's <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> by ${skill_preview_num_1} and <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Resilience Buff",
+      "skill_preview_num_2": "Officer Skill Resilience Buff"
+    }
+  },
+  "12830": {
+    "name": "Absolute Justice",
+    "description": "When this Officer's Troop is attacked by Troops garrisoned in an enemy Base, increases its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "12840": {
+    "name": "Judicial Decree",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "12850": {
+    "name": "License to Kill",
+    "description": "When attacking a Base, the Arbitrator's tactical skill applies the <wiki|param=officer_pk>Challenged</wiki> status to all garrisoned enemy Troops, lasting for ${skill_display_num_1}s.",
+    "levelLabels": {}
+  },
+  "22310": {
+    "name": "Storm's Path",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). When in an Artillery Troop, also deals extra AoE Dmg to the target and up to ${skill_display_num_3} enemies within ${skill_display_num_2} Map Grids (Dmg Coefficient ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "22320": {
+    "name": "Measured Strikes",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "22330": {
+    "name": "Highlander's Grit",
+    "description": "While in the field, increases Skill Casting Speed by ${skill_preview_num_1} and Critical Strike chance by ${skill_preview_num_2} for Normal Attacks and Officer Skills of this Officer's Troop.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skills Casting Speed",
+      "skill_preview_num_2": "Critical Strike Rate"
+    }
+  },
+  "22340": {
+    "name": "Vast Horizons",
+    "description": "Increases Critical Dmg by ${skill_preview_num_1} for Normal Attacks and Officer Skills of this Officer's Artillery Troop. Increases Critical Dmg by an extra ${skill_display_num_2} for every ${skill_display_num_1} additional Map Grid between the Troop and its target.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Dmg"
+    }
+  },
+  "22350": {
+    "name": "Grim Resolve",
+    "description": "Increases the <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> of this Officer's Artillery Troop by ${skill_display_num_1} and its Troop Speed by ${skill_display_num_2}. Upon entering combat, grants the Troop a Shield (Shield Coefficient ${skill_display_num_3}) for ${skill_display_num_4}s. Can trigger once every ${skill_display_num_5}s.",
+    "levelLabels": {}
+  },
+  "22610": {
+    "name": "Blazing Encirclement",
+    "description": "Prep Time: ${skill_display_num_1}s\nThe Officer's Artillery Troop gains <wiki|param=order_26_hot_state>Blazing</wiki> for ${skill_display_num_2}s. After a Normal Attack, it applies <wiki|param=officer_burning>Burn</wiki> (Damage Coefficient ${skill_preview_num_1}) for ${skill_display_num_3}s. Triggers at most once every ${skill_display_num_4}s. On the first attack against a Troop, the Officer's Artillery Troop immediately gains <wiki|param=order_26_hot_state>Blazing</wiki> for ${skill_display_num_5}s. (The Blazing effect is removed immediately before attacking a Base.)",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "22620": {
+    "name": "Incendiary Round",
+    "description": "The Officer's Artillery Troop <wiki|param=amplify_dmg>Dmg Intensity</wiki> increases by ${skill_preview_num_1}. The <wiki|param=officer_burning>Burn</wiki> Damage Coefficient increases by an additional ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Burning Dmg Buff"
+    }
+  },
+  "22630": {
+    "name": "Target Beacon",
+    "description": "The Officer's Artillery Troop Load Time decreases by ${skill_preview_num_1}, and <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> increases by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Load Time Reduction",
+      "skill_preview_num_2": "Normal Attack Resilience Buff"
+    }
+  },
+  "22640": {
+    "name": "Kuran's Eye",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Officer Skill Resilience Buff"
+    }
+  },
+  "22650": {
+    "name": "Sky Breaker",
+    "description": "The Officer's Artillery Troop Effective Range is increased by an additional ${skill_display_num_1} Map Grid (up to a maximum of ${skill_display_num_1} Map Grid).",
+    "levelLabels": {}
+  },
+  "30710": {
+    "name": "Heavy Bombardment",
+    "description": "Prep Time: ${skill_display_num_1}s\nAim, fire! Deals Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). Increases the skill's Dmg Coefficient by ${skill_display_num_3} for each additional Map Grid between the Troop and its target.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "30720": {
+    "name": "Stronger With Age",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "30730": {
+    "name": "Armor Destroyer",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Artillery Troop against Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "30740": {
+    "name": "Target the Weak",
+    "description": "When this Officer's Artillery Troop attacks an enemy with less than ${skill_display_num_1} HP, increases the Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "30750": {
+    "name": "Rain of Blades",
+    "description": "The attacks of this Officer's Artillery Troop have a ${skill_display_num_1} chance to instantly activate the Saber of the Nation's tactical skill.",
+    "levelLabels": {}
+  },
+  "31110": {
+    "name": "Motivator",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in a Tank or Helicopter Troop and the Troop's HP is over ${skill_display_num_2}, deals additional Dmg to the target (Dmg Coefficient ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "31120": {
+    "name": "Antibiotics",
+    "description": "Whenever this Officer's Troop is attacked, it has a ${skill_display_num_1} chance to recover HP (Healing Coefficient ${skill_preview_num_1}). Can trigger once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Healing Coefficient"
+    }
+  },
+  "31130": {
+    "name": "Steadied Nerves",
+    "description": "Increases the Firepower of this Officer's Tanks and Helicopters by ${skill_preview_num_1} and their HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "31140": {
+    "name": "Adrenalin",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff"
+    }
+  },
+  "31150": {
+    "name": "Forlorn Hope",
+    "description": "While in combat, increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Tank or Helicopter Troop by ${skill_display_num_1}, but reduces its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_2}. Has no effect outside of combat.",
+    "levelLabels": {}
+  },
+  "31410": {
+    "name": "Battle Furor",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in a Tank or Helicopter Troop, it will also gain a shield worth ${skill_preview_num_2} of the Dmg dealt for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Shield Conversion Percentage"
+    }
+  },
+  "31420": {
+    "name": "Serrated Blades",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. When attacking an enemy with a Shield, increases the Troop's Dmg Intensity by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "31430": {
+    "name": "The Lord's Domain",
+    "description": "If this Officer is in a Tank or Helicopter Troop, increases its HP by ${skill_preview_num_1}, and recovers ${skill_preview_num_2} HP per second while <wiki|param=field_deployment>deployed in the field</wiki> and not in combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Field Recovery"
+    }
+  },
+  "31440": {
+    "name": "Battle Frenzy",
+    "description": "Increases the <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> of this Officer's Tank or Helicopter Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Resilience Buff"
+    }
+  },
+  "31450": {
+    "name": "Might Makes Right",
+    "description": "When this Officer is in a Tank or Helicopter Troop, increases the <wiki|param=officer_critical>Critical Strike</wiki> chance of damage-dealing Officer skills by ${skill_display_num_1} for all Officers in the troop.",
+    "levelLabels": {}
+  },
+  "31810": {
+    "name": "Vengeful Blaze",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in a Tank or Helicopter Troop, this skill also increases the Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "31820": {
+    "name": "Vigorous Spirit",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Troop by ${skill_preview_num_1}, and reduces its Load Time by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Load Time Reduction"
+    }
+  },
+  "31830": {
+    "name": "Resolute Fighter",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Tank and Helicopter Troops by ${skill_preview_num_1}, and their <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "31840": {
+    "name": "Combat Focus",
+    "description": "Increases the chance of this Officer's Troop landing a <wiki|param=officer_critical>Critical Strike</wiki> with normal attacks by ${skill_preview_num_1}, and the Critical Strike damage of its normal attacks by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate",
+      "skill_preview_num_2": "Critical Dmg Buff"
+    }
+  },
+  "31850": {
+    "name": "Baptized by Fire",
+    "description": "While this Officer's Tank or Helicopter Troop is attacking its targets <wiki|param=field_deployment>in the field</wiki>, it recovers HP every ${skill_display_num_1}s equal to ${skill_display_num_3} of the Dmg dealt within ${skill_display_num_2}s. The excess HP recovered is converted to Shield HP for the Troop, which lasts for ${skill_display_num_5}s. (The Shield HP cannot exceed ${skill_display_num_4} of the Troop's max HP.)",
+    "levelLabels": {}
+  },
+  "32110": {
+    "name": "Punishing Shot",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Artillery Troop, the Dmg Coefficient of this skill is increased by ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "32120": {
+    "name": "Loyal Battalion",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. While <wiki|param=field_deployment>in the field</wiki>, their Troop's Dmg Intensity is increased by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "32130": {
+    "name": "Iron Talon",
+    "description": "If this Officer is in an Artillery Troop, increases their Troop's Firepower by ${skill_preview_num_2} and boosts the <wiki|param=officer_critical>Critical Strike</wiki> chance for skills used by Officers in their Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "32140": {
+    "name": "Unrelenting Will",
+    "description": "If this Officer is in an Artillery Troop, deals extra skill Dmg (Dmg Coefficient ${skill_preview_num_1}) to the target whenever their Troop lands a <wiki|param=officer_critical>Critical Strike</wiki> with a damage-dealing skill. This effect can be triggered once per second.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "32150": {
+    "name": "Ultimate Measures",
+    "description": "Increases the Effective Range of this Officer's Artillery Troop by 1 Map Grid (the Effective Range of this Officer's Troop can be increased by up to 1 Map Grid).",
+    "levelLabels": {}
+  },
+  "32510": {
+    "name": "Ruthless Storm",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}), then grants this Officer's Troop the Ambush effect for 8s.\nAmbush: Whenever the Troop lands a Critical Strike with a normal attack, it also deals skill Dmg (Damage Coefficient ${skill_preview_num_2}). Can trigger up to ${skill_display_num_2} times over the duration of the effect.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "32520": {
+    "name": "Heat Core",
+    "description": "If this Officer is in a Tank or Helicopter Troop, reduces the Troop's Load Time by ${skill_preview_num_1} and increases the Critical Strike rate of its normal attacks by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Load Time Reduction",
+      "skill_preview_num_2": "Critical Strike Rate"
+    }
+  },
+  "32530": {
+    "name": "Mirage Cover",
+    "description": "Increases the <wiki|param=normal_attack_resilience>normal attack Resilience</wiki> of this Officer's Tanks and Helicopters by ${skill_preview_num_1} and grants their Troop a ${skill_preview_num_2} chance to dodge enemy attacks.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Resilience Buff",
+      "skill_preview_num_2": "Dodge Rate"
+    }
+  },
+  "32540": {
+    "name": "Predator's Mark",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. When the target enemy's HP is above ${skill_display_num_1}, the Dmg Intensity is further increased by ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "32550": {
+    "name": "Dune Ghost",
+    "description": "While not in combat, this Officer's Tanks and Helicopters recover ${skill_display_num_1} HP per second. Upon entering combat, this Officer's Troop immediately gains <wiki|param=officer_hidden>Ambush</wiki> for ${skill_display_num_2}s.",
+    "levelLabels": {}
+  },
+  "13310": {
+    "name": "Hammer Wings",
+    "description": "When in a Bomber Troop, each bombing run deals skill Dmg twice to the target (Dmg Coefficient ${skill_preview_num_1}). Whenever this Officer's Troop deals damage, the target is <wiki|param=officer_trapped>trapped</wiki> for ${skill_preview_num_2}s. Repeated triggers reset the trap duration.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Trap Time"
+    }
+  },
+  "13320": {
+    "name": "Sky Lance",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Bomber Troop by ${skill_preview_num_1}. When attacking an enemy Troop, the Bomber Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> is further increased by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "13330": {
+    "name": "Bring 'Em Home",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "13340": {
+    "name": "Ace Instructor",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13350": {
+    "name": "Victory Roll",
+    "description": "When in a Bomber Troop, each bombing run deals skill Dmg twice to the target (Dmg Coefficient ${skill_display_num_1}) and deals AoE Dmg to up to ${skill_display_num_2} enemy Troops in the target's <wiki|param=officer_bomb_range>Perimeter Grids</wiki> (Dmg Coefficient ${skill_display_num_3}). Whenever this Officer's Troop deals damage, the target is <wiki|param=officer_trapped>trapped</wiki> for ${skill_display_num_4}s. Repeated triggers reset the trap duration.",
+    "levelLabels": {}
+  },
+  "12110": {
+    "name": "Ferocious Assault",
+    "description": "When flying with Vanguard or Martyrs Bombers, this Officer's Troop deals skill Dmg to a target (Dmg Coefficient ${skill_preview_num_1}).\nIf the Officer is in a Liberty Bomber Troop, increases <wiki|param=bombing_efficiency>Bombing Efficiency</wiki> by ${skill_preview_num_2} and <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Bombing Efficiency Buff",
+      "skill_preview_num_3": "Dmg Intensity Buff"
+    }
+  },
+  "12120": {
+    "name": "Eagle Eyes",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "12130": {
+    "name": "Steel Resilience",
+    "description": "Increases the <wiki|param=intercept_resilience>Intercept Resilience</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Intercept Resilience Buff"
+    }
+  },
+  "12140": {
+    "name": "Predator's Vigor",
+    "description": "Increases the <wiki|param=stability>Stability</wiki> of this Officer's Bomber Troop by ${skill_preview_num_1} and its Firepower by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Stability Buff",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "12150": {
+    "name": "Winged Devastation",
+    "description": "When flying with Vanguard or Martyrs Bombers, this Officer's Troop deals skill Dmg to a target (Dmg Coefficient ${skill_display_num_1}). Deals skill Dmg to the target again if there are no allied or coalition Troops within 1 Map Grid (Dmg Coefficient ${skill_display_num_2}).\nWhen flying with Liberty Bombers, increases the <wiki|param=bombing_efficiency>Bombing Efficiency</wiki> of this Officer's Troop by ${skill_display_num_3} and its <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_display_num_4}. The Dmg Intensity is further increased by ${skill_display_num_5} if the target is stationary.",
+    "levelLabels": {}
+  },
+  "11410": {
+    "name": "Unconquerable Power",
+    "description": "Whenever this Officer's Fighter Plane Troop is attacked, increases its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_1} for ${skill_display_num_1}s. Can stack up to ${skill_display_num_2} times.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "11420": {
+    "name": "Venomous Bite",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. When attacking an enemy with a Shield, increases the Troop's Dmg Intensity by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "11430": {
+    "name": "Lie Low",
+    "description": "Increases the HP of this Officer's Fighter Plane Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "11440": {
+    "name": "Viper's Cunning",
+    "description": "Whenever this Officer's Troop is attacked, it has a ${skill_display_num_1} chance to gain a shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s. Can be triggered once every ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "11450": {
+    "name": "Serpent Swarm",
+    "description": "If the effect of this Officer's tactical skill is at max stacks, increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of the Officer's Troop by ${skill_display_num_1}. Has no effect outside of combat.",
+    "levelLabels": {}
+  },
+  "30610": {
+    "name": "Last Stand",
+    "description": "When this Officer's Fighter Plane Troop is attacked, it has a ${skill_display_num_1} chance to gain a stack of ${skill_preview_num_1} <wiki|param=amplify_dmg>Dmg Intensity</wiki> bonus for ${skill_display_num_2}s. Can stack up to ${skill_display_num_3} times.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "30620": {
+    "name": "Light Armaments",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Fighter Plane Troop against enemy Fighter Planes by ${skill_preview_num_1}, but reduces its Dmg Intensity against enemy Bombers by ${skill_display_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "30630": {
+    "name": "Supersonic Cruising",
+    "description": "Increases the Cruising Speed of this Officer's Troop by ${skill_preview_num_1} while not in combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "Cruising Speed Buff"
+    }
+  },
+  "30640": {
+    "name": "A Time for Heroes",
+    "description": "Increases the HP of this Officer's Fighter Planes by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "30650": {
+    "name": "Desperate Counterattack",
+    "description": "When this Officer's Fighter Plane Troop is attacked, it has a ${skill_display_num_1} chance to gain a ${skill_display_num_2} <wiki|param=amplify_dmg>Dmg Intensity</wiki> bonus for ${skill_display_num_3}s. This effect can stack up to ${skill_display_num_4} times. After reaching ${skill_display_num_5} stacks, triggering this effect will deal <wiki|param=damage_spatter>AoE Dmg</wiki> to up to ${skill_display_num_6} enemy Air Force Troops within attack range (Dmg Coefficient ${skill_display_num_7}). Can be triggered once every ${skill_display_num_8}s.",
+    "levelLabels": {}
+  },
+  "32810": {
+    "name": "Hounding Hawk",
+    "description": "While this Officer's Fighter Plane Troop is in combat with an enemy Troop, every ${skill_display_num_1}s it deals skill Dmg to the enemy (Dmg Coefficient ${skill_preview_num_1}), has a ${skill_display_num_2} chance to reduce the enemy's Cruising Speed by ${skill_preview_num_2} for ${skill_display_num_3}s. If this Officer's Troop's HP is below ${skill_display_num_4}, the skill's Dmg Coefficient is increased by ${skill_display_num_5}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Cruising Speed Reduction"
+    }
+  },
+  "32820": {
+    "name": "Covert Wings",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32830": {
+    "name": "Tenacious Tempest",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1}. If the Troop's HP is below ${skill_display_num_1}, its <wiki|param=officerskill_boost>Officer Skill Boost</wiki> is increased by an extra ${skill_preview_num_2}. ",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Officer Skill Boost Buff"
+    }
+  },
+  "32840": {
+    "name": "Predator's Pounce",
+    "description": "Increases the <wiki|param=intercept>Intercept</wiki> of this Officer's Fighter Plane Troop by ${skill_preview_num_1} and its <wiki|param=intercept_resilience>Intercept Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Intercept Buff",
+      "skill_preview_num_2": "Intercept Resilience Buff"
+    }
+  },
+  "32850": {
+    "name": "Hawk's Grasp",
+    "description": "When this Officer's Fighter Plane Troop attacks an enemy, reduces the enemy's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_1} for ${skill_display_num_2}s. If the target Troop is slowed, reduces its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by an extra ${skill_display_num_3}.",
+    "levelLabels": {}
+  },
+  "32811": {
+    "name": "Hounding Hawk",
+    "description": "While this Officer's Fighter Plane Troop is in combat with an enemy Troop, every ${skill_display_num_1}s it deals skill Dmg to the enemy (Dmg Coefficient ${skill_preview_num_1}), has a ${skill_display_num_2} chance to reduce the enemy's Cruising Speed by ${skill_preview_num_2} for ${skill_display_num_3}s. If this Officer's Troop's HP is below ${skill_display_num_4}, the skill's Dmg Coefficient is increased by ${skill_display_num_5}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Cruising Speed Reduction"
+    }
+  },
+  "32821": {
+    "name": "Covert Wings",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32831": {
+    "name": "Tenacious Tempest",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1}. If the Troop's HP is below ${skill_display_num_1}, its <wiki|param=officerskill_boost>Officer Skill Boost</wiki> is increased by an extra ${skill_preview_num_2}. ",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Officer Skill Boost Buff"
+    }
+  },
+  "32841": {
+    "name": "Predator's Pounce",
+    "description": "Increases the <wiki|param=intercept>Intercept</wiki> of this Officer's Fighter Plane Troop by ${skill_preview_num_1} and its <wiki|param=intercept_resilience>Intercept Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Intercept Buff",
+      "skill_preview_num_2": "Intercept Resilience Buff"
+    }
+  },
+  "32851": {
+    "name": "Hawk's Grasp",
+    "description": "When this Officer's Fighter Plane Troop attacks an enemy, reduces the enemy's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_1} for ${skill_display_num_2}s. If the target Troop is slowed, reduces its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by an extra ${skill_display_num_3}.",
+    "levelLabels": {}
+  },
+  "21010": {
+    "name": "Airframe Assassin",
+    "description": "While this Officer's Fighter Plane Troop is in combat with an enemy Air Force Troop, it deals Dmg to the enemy (Dmg Coefficient ${skill_preview_num_1}) and has a ${skill_display_num_2} chance to deal Dmg to itself (Dmg Coefficient ${skill_preview_num_2}) every ${skill_display_num_1}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "21020": {
+    "name": "Killer Instinct",
+    "description": "Increases the Firepower of this Officer's Fighter Plane Troop by ${skill_preview_num_1} and its <wiki|param=intercept>Intercept</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "Intercept Buff"
+    }
+  },
+  "21030": {
+    "name": "Brutal",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "21040": {
+    "name": "Quenched Bloodlust",
+    "description": "This Officer's Fighter Plane Troop has a ${skill_display_num_1} chance to recover HP after killing an enemy Unit (Healing Coefficient ${skill_preview_num_1}). Can trigger once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Healing Coefficient"
+    }
+  },
+  "21050": {
+    "name": "Falling Star",
+    "description": "While this Officer's Fighter Plane Troop is in combat with an enemy Air Force Troop, every ${skill_display_num_1}s it deals Dmg to the enemy (Dmg Coefficient ${skill_display_num_2}), has a ${skill_display_num_3} chance to reduce the enemy's Cruising Speed by ${skill_display_num_4} for ${skill_display_num_5}s, and has a ${skill_display_num_6} chance to deal Dmg to itself (Dmg Coefficient ${skill_display_num_7}).",
+    "levelLabels": {}
+  },
+  "20610": {
+    "name": "Silent Glider",
+    "description": "Increases the <wiki|param=maneuverability>Maneuverability</wiki> and <wiki|param=stability>Stability</wiki> of this Officer's Troop by ${skill_preview_num_1}. When attacked, the Troop has a ${skill_display_num_1} chance to gain a Shield (Shield Coefficient ${skill_preview_num_2}) for ${skill_display_num_2}s. Can be triggered ${skill_display_num_4} time(s) every ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Maneuverability and Stability Buff",
+      "skill_preview_num_2": "Shield Coefficient"
+    }
+  },
+  "20620": {
+    "name": "Cool Volition",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "20630": {
+    "name": "Carapace",
+    "description": "Increases the HP of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "20640": {
+    "name": "Mystery Course",
+    "description": "Increases the <wiki|param=maneuverability>Maneuverability</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Maneuverability Buff"
+    }
+  },
+  "20650": {
+    "name": "Night Evader",
+    "description": "When this Officer's Troop dodges an attack, increases its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_1} for ${skill_display_num_2}s. Can stack up to ${skill_display_num_3} times.",
+    "levelLabels": {}
+  },
+  "10510": {
+    "name": "Pure Instinct",
+    "description": "Increases the chance of this Officer's Troop landing a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attack by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate"
+    }
+  },
+  "10520": {
+    "name": "Directed Threat",
+    "description": "Increases the Critical Dmg of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Additional Critical Dmg"
+    }
+  },
+  "10530": {
+    "name": "Rampage",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "10540": {
+    "name": "Anti-G Maneuver",
+    "description": "Increases the Cruising Speed of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Cruising Speed Buff"
+    }
+  },
+  "10550": {
+    "name": "Untouchable",
+    "description": "After landing a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attack, this Officer's Troop takes no Dmg for ${skill_display_num_1}s. Can be triggered ${skill_display_num_3} time every ${skill_display_num_2}s.",
+    "levelLabels": {}
+  },
+  "10610": {
+    "name": "Sky Shepherd",
+    "description": "If this Officer is in a Fighter Plane Troop, reduces the AA Firepower of all enemy Fighter Planes within ${skill_display_num_1} Map Grids by ${skill_preview_num_1} and their <wiki|param=raid>Harass Capability</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "AA Firepower Debuff",
+      "skill_preview_num_2": "Harass Capability Debuff"
+    }
+  },
+  "10620": {
+    "name": "Super Safeguard",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1} while being attacked by a Base.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "10630": {
+    "name": "Real Survivor",
+    "description": "Increases the HP of this Officer's Fighter Planes by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "10640": {
+    "name": "Challenger",
+    "description": "Increases the <wiki|param=intercept>Intercept</wiki> of this Officer's Fighter Planes by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Intercept Buff"
+    }
+  },
+  "10650": {
+    "name": "Heavenly Rays",
+    "description": "If this Officer is in a Fighter Plane Troop, reduces the AA Firepower of all enemy Fighter Planes within ${skill_display_num_1} Map Grids by ${skill_display_num_2} and their <wiki|param=raid>Harass Capability</wiki> by ${skill_display_num_3}. This Skill also increases the Ground Firepower of all friendly Bombers within ${skill_display_num_4} Map Grids by ${skill_display_num_5}.",
+    "levelLabels": {}
+  },
+  "10810": {
+    "name": "Hit and Run",
+    "description": "This Officer's Fighter Plane Troop gains a ${skill_preview_num_1} <wiki|param=amplify_dmg>Dmg Intensity</wiki> bonus after entering combat, and a ${skill_preview_num_2} bonus to <wiki|param=maneuverability>Maneuverability</wiki> after ${skill_display_num_1}s. These bonuses are lost after exiting combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Maneuverability Buff"
+    }
+  },
+  "10820": {
+    "name": "One Man Army",
+    "description": "Increases the <wiki|param=intercept>Intercept</wiki> of this Officer's Fighter Planes by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Intercept Buff"
+    }
+  },
+  "10830": {
+    "name": "Riposte",
+    "description": "This Officer's Fighter Plane Troop gains ${skill_preview_num_1} Firepower for ${skill_display_num_1}s after dodging an enemy attack.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "10840": {
+    "name": "No Retreat",
+    "description": "Increases the chance of this Officer's Fighter Plane Troop landing a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attack by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate"
+    }
+  },
+  "10850": {
+    "name": "Twin Fangs",
+    "description": "After dodging an enemy's attack, this Officer's Fighter Plane Troop has a ${skill_display_num_1} chance to fire a missile at an enemy Air Force Troop (Dmg Coefficient ${skill_display_num_2}). This Skill can be triggered every ${skill_display_num_3}s. The skill's Dmg Coefficient is increased by ${skill_display_num_4} if you have Tip of the Spear deployed as a Ground Force Officer.",
+    "levelLabels": {}
+  },
+  "30410": {
+    "name": "Fast Bombing",
+    "description": "Increases the <wiki|param=bombing_efficiency>Bombing Efficiency</wiki> of this Officer's Bomber Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Bombing Efficiency Buff"
+    }
+  },
+  "30420": {
+    "name": "Dive Bombing",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "30430": {
+    "name": "Bullseye",
+    "description": "Increases the Firepower of this Officer's Bombers by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "30440": {
+    "name": "Precise Control",
+    "description": "Increases the <wiki|param=stability>Stability</wiki> of this Officer's Bomber Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Stability Buff"
+    }
+  },
+  "30450": {
+    "name": "Unleashed Justice",
+    "description": "For every ${skill_display_num_1} bombs this Officer's Bomber Troop drops, it drops ${skill_display_num_2} extra bomb.",
+    "levelLabels": {}
+  },
+  "10210": {
+    "name": "Hot Pursuit",
+    "description": "Increases AA Firepower by ${skill_preview_num_1} for ${skill_display_num_1}s each time their Troop shoots down an enemy aircraft. Can be stacked up to ${skill_display_num_2} times.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "10220": {
+    "name": "Fire Torrent",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "10230": {
+    "name": "Ace Flyer",
+    "description": "Increases the Firepower of this Officer's Fighter Planes by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "10240": {
+    "name": "Locked Target",
+    "description": "Increases the <wiki|param=raid>Harass Capability</wiki> of this Officer's Fighter Planes by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Harass Buff"
+    }
+  },
+  "10250": {
+    "name": "Sky Dancer",
+    "description": "Increases AA Firepower by ${skill_display_num_2} for ${skill_display_num_1}s each time their Troop shoots down an enemy aircraft. Can be stacked up to ${skill_display_num_3} times.",
+    "levelLabels": {}
+  },
+  "21310": {
+    "name": "Loaded For Bear",
+    "description": "Increases the <wiki|param=bombing_efficiency>Bombing Efficiency</wiki> of this Officer's Bombers by ${skill_preview_num_1}. Additionally, each bombing run deals extra skill Dmg to their targets (Dmg Coefficient ${skill_preview_num_2}). The skill Dmg is reduced by ${skill_display_num_1} for each additional target hit.",
+    "levelLabels": {
+      "skill_preview_num_1": "Bombing Efficiency Buff",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "21320": {
+    "name": "Electronic Interference",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "21330": {
+    "name": "Rapid Takeoff",
+    "description": "Increases the <wiki|param=maneuverability>Maneuverability</wiki> of this Officer's Bomber Troop by ${skill_preview_num_1} and its Cruising Speed by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Maneuverability Buff",
+      "skill_preview_num_2": "Cruising Speed Buff"
+    }
+  },
+  "21340": {
+    "name": "Making a Splash",
+    "description": "Increases the Firepower of this Officer's Bombers by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "21350": {
+    "name": "Death From Above",
+    "description": "Increases the <wiki|param=bombing_efficiency>Bombing Efficiency</wiki> of this Officer's Bombers by ${skill_display_num_1}. Additionally, each bombing run deals extra skill Dmg to their targets (Dmg Coefficient ${skill_display_num_2}). The skill Dmg is reduced by ${skill_display_num_3} for each additional target hit.",
+    "levelLabels": {}
+  },
+  "22110": {
+    "name": "Target Locked",
+    "description": "This Officer's Bomber Troop deals skill Dmg to a target with each bombing run (Dmg Coefficient ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient Buff"
+    }
+  },
+  "22120": {
+    "name": "Penetrator Bomb",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "22130": {
+    "name": "Focused Airstrike",
+    "description": "Increases the Firepower of this Officer's Bombers by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "22140": {
+    "name": "Resolute Striker",
+    "description": "When this Officer's Bomber Troop is attacked, it has a ${skill_display_num_1} chance to gain a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s. Can be triggered once every ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "22150": {
+    "name": "Precision Execution",
+    "description": "This Officer's Bomber Troop deals skill Dmg to a target with each bombing run (Dmg Coefficient ${skill_display_num_1}). Deals extra skill Dmg for each enemy Troop surrounding the target (Dmg Coefficient ${skill_display_num_2}).",
+    "levelLabels": {}
+  },
+  "30510": {
+    "name": "Dragon's Breath",
+    "description": "Bombs dropped by this Officer's Bombers are filled with flaming pitch, dealing additional Dmg to targets (Dmg Coefficient ${skill_preview_num_1}, ${skill_display_num_1} less Dmg to each additional target) and <wiki|param=officer_trapped>trapping</wiki> them for ${skill_preview_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Trap Time"
+    }
+  },
+  "30520": {
+    "name": "Homemade Bombs",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Bomber Troop against Tanks and Helicopters by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "30530": {
+    "name": "Neither Snow Nor Rain",
+    "description": "Increases the HP of this Officer's Bombers by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "30540": {
+    "name": "Battlefield Delivery",
+    "description": "Increases the Cruising Speed of this Officer's Bombers by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Cruising Speed Buff"
+    }
+  },
+  "30550": {
+    "name": "Sticky Situation",
+    "description": "Throws out flaming pitch, dealing Dmg to each target hit (Dmg Coefficient ${skill_display_num_1}, ${skill_display_num_2} less damage to each additional target) and <wiki|param=officer_trapped>trapping</wiki> them for ${skill_display_num_3}s. The bombing also inflicts <wiki|param=officer_burning>Burning</wiki> on enemies hit (Dmg Coefficient ${skill_display_num_4}) for ${skill_display_num_5}s.",
+    "levelLabels": {}
+  },
+  "12310": {
+    "name": "Edge of the Blade",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Fighter Plane Troop by ${skill_preview_num_1} and its chance of landing a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attack by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Critical Strike Rate"
+    }
+  },
+  "12320": {
+    "name": "Adaptive Weaponry",
+    "description": "Increases the <wiki|param=intercept>Intercept</wiki> of this Officer's Fighter Plane Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Intercept Buff:",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "12330": {
+    "name": "Standardized Gear",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "12340": {
+    "name": "Tactical Equipment",
+    "description": "Increases the <wiki|param=maneuverability>Maneuverability</wiki> of this Officer's Fighter Plane Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Maneuverability Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "12350": {
+    "name": "Blade of Annihilation",
+    "description": "This Officer's Fighter Plane Troop will strike an enemy again after landing a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attacks, dealing Skill Dmg (Dmg Coefficient ${skill_display_num_1}). Can trigger once every ${skill_display_num_2}s.",
+    "levelLabels": {}
+  },
+  "22710": {
+    "name": "Speed is the Key",
+    "description": "Whenever this Officer's Fighter Plane Troop is attacked, it gains a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_1}s. Can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "22720": {
+    "name": "Phantom in the Clouds",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "22730": {
+    "name": "Rally Master",
+    "description": "Increases this Officer's Troop's <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> by ${skill_preview_num_1} and <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Resilience Buff",
+      "skill_preview_num_2": "Officer Skill Resilience Buff"
+    }
+  },
+  "22740": {
+    "name": "Champion Racer",
+    "description": "The Officer's Fighter Plane Troop <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> increases by ${skill_preview_num_1}, and Slow effect is reduced by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Slow Reduction"
+    }
+  },
+  "22750": {
+    "name": "Fleeting Light",
+    "description": "The Officer's Fighter Plane Troop Dodge Rate increases by ${skill_display_num_1}. After each dodge, <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> increases by ${skill_display_num_2} for ${skill_display_num_3}s, stacking up to ${skill_display_num_4} times.",
+    "levelLabels": {}
+  },
+  "31610": {
+    "name": "Infernal Blast",
+    "description": "Bombs dropped by this Officer's Bomber Troop inflict <wiki|param=officer_burning>Burning</wiki> on their targets (Dmg Coefficient ${skill_preview_num_1}, ${skill_display_num_1} less to each additional target) for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "31620": {
+    "name": "Family Ties",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "31630": {
+    "name": "Arsonist",
+    "description": "Whenever this Officer's Bomber Troop inflicts <wiki|param=officer_burning>Burning</wiki> on the enemy, increases the Dmg Coefficient of the Burning effect by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient Buff"
+    }
+  },
+  "31640": {
+    "name": "Lone Shadow",
+    "description": "When this Officer's Troop is attacked by Ground Force Troop in AA mode, increases its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "31650": {
+    "name": "Flame Fest",
+    "description": "Each time this Officer's Bomber Troop inflicts <wiki|param=officer_burning>Burning</wiki> on a target, it has a ${skill_display_num_1} chance of dealing additional Dmg (Dmg Coefficient ${skill_display_num_2}) to the target. Can be triggered once every second.",
+    "levelLabels": {}
+  },
+  "32610": {
+    "name": "Timeworn Fighter",
+    "description": "Whenever this Officer's Fighter Plane Troop is attacked, it gains a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_1}s. Can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "32620": {
+    "name": "Warbird Wrath",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Fighter Plane Troop by ${skill_preview_num_1} and its <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Normal Attack Resilience Buff"
+    }
+  },
+  "32630": {
+    "name": "Legacy's Bulwark",
+    "description": "Increases the HP of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32640": {
+    "name": "Tactical Intercept",
+    "description": "Increases the <wiki|param=intercept>Intercept</wiki> of this Officer's Fighter Planes by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Intercept Buff"
+    }
+  },
+  "32650": {
+    "name": "Enduring Wings",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Fighter Plane Troop by ${skill_display_num_1}. For every ${skill_display_num_2} HP the Troop loses, its Dmg Resist is increased by an extra ${skill_display_num_3} (up to ${skill_display_num_4}).",
+    "levelLabels": {}
+  },
+  "32010": {
+    "name": "Aero Protection",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Fighter Plane Troop by ${skill_preview_num_1}, and grants the troop a ${skill_preview_num_2} chance to dodge enemy attacks.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Dodge Rate"
+    }
+  },
+  "32020": {
+    "name": "Baiting Maneuvers",
+    "description": "Whenever this Officer's Fighter Plane Troop dodges an enemy attack, increases its <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_1} for ${skill_display_num_1}s. Can stack up to ${skill_display_num_2} times.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "32030": {
+    "name": "Cloud Enforcer",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32040": {
+    "name": "Defensive Split",
+    "description": "Increases the <wiki|param=intercept_resilience>Intercept Resilience</wiki> of this Officer's Fighter Planes by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Intercept Resilience Buff"
+    }
+  },
+  "32050": {
+    "name": "Artemis' Wrath",
+    "description": "Whenever this Officer's Fighter Plane Troop dodges an enemy Fighter Plane Troop's attack, it has a ${skill_display_num_1} chance to deal skill Dmg to the attacker (Dmg Coefficient ${skill_display_num_2}). This effect can be triggered once every ${skill_display_num_3}s.",
+    "levelLabels": {}
+  },
+  "30810": {
+    "name": "Deliverer of Doom",
+    "description": "Whenever this Officer's Bomber Troop is sent out on a bombing run, it deals additional Dmg to enemies hit by its first bomb (Dmg Coefficient ${skill_preview_num_1}, ${skill_display_num_1} less to each additional target). Each bomb dropped increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_2} (stacks up to ${skill_display_num_2} times).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "30820": {
+    "name": "Death Knell",
+    "description": "Increases the Firepower of this Officer's Bombers by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "30830": {
+    "name": "Laughing Mad",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "30840": {
+    "name": "Thrill of the Hunt",
+    "description": "This Officer's Bomber Troop has a ${skill_display_num_1} chance to recover HP after killing an enemy Unit (Healing Coefficient ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Healing Coefficient"
+    }
+  },
+  "30850": {
+    "name": "Last Gasp",
+    "description": "After completing a bombing run, this Officer's Bomber Troop drops an additional bomb, dealing massive Dmg (Dmg Coefficient ${skill_display_num_1}, ${skill_display_num_2} less to each additional target), and increasing its Cruising Speed by ${skill_display_num_3} for ${skill_display_num_4}s.",
+    "levelLabels": {}
+  },
+  "22410": {
+    "name": "Hot Loop",
+    "description": "When this Officer is in a Fighter Plane Troop, increases the Troop's Normal Attack and Skill Critical Strike rate by ${skill_preview_num_1}, and deals Skill Dmg to the target every ${skill_display_num_1}s (Dmg Coefficient ${skill_preview_num_2}) while in combat.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "22420": {
+    "name": "System Override",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "22430": {
+    "name": "Gifted Pilot",
+    "description": "Increases <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Normal Attack Boost Buff"
+    }
+  },
+  "22440": {
+    "name": "Firewall Fracture",
+    "description": "When this Officer is in a Fighter Plane Troop, increases the Troop's Firepower by ${skill_preview_num_1}. Whenever the Troop deals Skill Dmg, reduces the target's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2} for ${skill_display_num_1}s. Each Fighter Plane can trigger this effect ${skill_display_num_3} time every ${skill_display_num_2}s, stacking up to ${skill_display_num_4} times.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "Dmg Resist Reduction"
+    }
+  },
+  "22450": {
+    "name": "Payload Injection",
+    "description": "When this Officer is in a Fighter Plane Troop, increases the Troop's Dmg Resist by ${skill_display_num_1}. Whenever the Troop lands a Critical Strike with an Officer Skill or a Normal Attack, increases its Dmg Intensity by ${skill_display_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {}
+  },
+  "13110": {
+    "name": "Bombshell Surprise",
+    "description": "This Officer's Bomber Troop deals skill Dmg to a target with each bombing run (Dmg Coefficient ${skill_preview_num_1}). Also, whenever this Troop deals damage, it has a ${skill_display_num_1} chance to deal skill Dmg to a random target (Dmg Coefficient ${skill_preview_num_2}). This effect can trigger up to ${skill_display_num_2} times per bombing run.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "13120": {
+    "name": "Fiery Punch",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when attacking enemy Troops.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "13130": {
+    "name": "Hostile Hospitality",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Bomber Troop by ${skill_preview_num_1} and its <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Normal Attack Boost Buff"
+    }
+  },
+  "13140": {
+    "name": "Aerial Dive",
+    "description": "Increases the <wiki|param=bombing_efficiency>Bombing Efficiency</wiki> of this Officer's Bomber Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Bombing Efficiency Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13150": {
+    "name": "Offense Fortress",
+    "description": "Whenever this Officer's Bomber Troop deals damage, ${skill_display_num_1} of that damage will be converted into Shield for ${skill_display_num_3}s. The Shield HP cannot exceed ${skill_display_num_2} of the Troop's max HP.",
+    "levelLabels": {}
+  },
+  "11610": {
+    "name": "Shadow Strike",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Fighter Plane Troop by ${skill_preview_num_1} and its chance of landing a <wiki|param=officer_critical>Critical Strike</wiki> with normal attacks by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Critical Strike Rate"
+    }
+  },
+  "11620": {
+    "name": "Lightning Interception",
+    "description": "Increases the <wiki|param=intercept>Intercept</wiki> of this Officer's Fighter Planes by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Intercept Buff"
+    }
+  },
+  "11630": {
+    "name": "Overwhelming Firepower",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "11640": {
+    "name": "Hunter's Instinct",
+    "description": "Whenever this Officer's Fighter Plane Troop destroys an enemy airplane unit, it has a ${skill_display_num_1} chance of increasing the <wiki|param=officer_critical>Critical Strike</wiki> rate of its normal attacks by ${skill_preview_num_1} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate"
+    }
+  },
+  "11650": {
+    "name": "Rage Against the Machine",
+    "description": "Whenever this Officer's Fighter Plane Troop lands a <wiki|param=officer_critical>Critical Strike</wiki> with its normal attacks, it has a ${skill_display_num_1} chance to enter the berserk state for ${skill_display_num_4}s, increasing the chance of landing a Critical Strike with normal attacks by ${skill_display_num_2} and Critical Dmg by ${skill_display_num_3}.",
+    "levelLabels": {}
+  },
+  "33010": {
+    "name": "Fish Migration",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill damage to the enemy (Damage Coefficient ${skill_preview_num_1}). Officer's Troop <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> increases by ${skill_preview_num_2}, and Officer's Troop <wiki|param=amplify_dmg>Dmg Intensity</wiki> decreases by ${skill_display_num_2}. Lasts ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "33020": {
+    "name": "Blood of Del Rio",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "33030": {
+    "name": "Stormcaller",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Officer Skill Resilience Buff"
+    }
+  },
+  "33040": {
+    "name": "Like Fish to Water",
+    "description": "Commanded Guided Missile Destroyer Troop gains +${skill_preview_num_1} Officer Skill cast speed and +${skill_preview_num_2} Firepower.",
+    "levelLabels": {
+      "skill_preview_num_1": "Skill Cast Speed Bonus",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "33050": {
+    "name": "Hooked!",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill damage to the enemy (Damage Coefficient ${skill_display_num_2}). Officer's Troop <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> increases by ${skill_display_num_3}, and Officer's Troop <wiki|param=amplify_dmg>Dmg Intensity</wiki> increases by ${skill_display_num_4}. Lasts ${skill_display_num_5}s.",
+    "levelLabels": {}
+  },
+  "32210": {
+    "name": "Full Sail Assault",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in a Guided Missile Destroyer Troop, this skill's Dmg Coefficient is increased by ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "32220": {
+    "name": "Fortified Mast",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "32230": {
+    "name": "Tidal Barrage",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when attacking <wiki|param=fortification>Fortifications</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "32240": {
+    "name": "Cannon's Fury",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "32250": {
+    "name": "Strait Dominion",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Guided Missile Destroyer Troop by ${skill_display_num_1} and reduces skill Prep Time by 1s for Officers in the Troop.",
+    "levelLabels": {}
+  },
+  "12410": {
+    "name": "Target Lock",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_2} for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "12420": {
+    "name": "Maritime Expedition",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff"
+    }
+  },
+  "12430": {
+    "name": "Mariner's Resolve",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost"
+    }
+  },
+  "12440": {
+    "name": "Fleet Vanguard",
+    "description": "Increases the Speed of this Officer's Warships by ${skill_preview_num_1} and reduces their Load Time by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Troop Speed Buff",
+      "skill_preview_num_2": "Load Time Reduction"
+    }
+  },
+  "12450": {
+    "name": "Heroic Valor",
+    "description": "When this Officer's Troop enters combat, increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_display_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_2}.",
+    "levelLabels": {}
+  },
+  "22510": {
+    "name": "Siren's Requiem",
+    "description": "Prep Time: ${skill_display_num_1}s\nLaunches torpedoes at an enemy, dealing skill Dmg 3 times (Dmg Coefficient ${skill_preview_num_1}), with each hit being ${skill_display_num_2}s apart. When this Officer is serving as the Aide of a Troop, this skill's Dmg Coefficient further increases by ${skill_display_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "22520": {
+    "name": "Phantom Navigation",
+    "description": "Increases the <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Normal Attack Resilience Buff"
+    }
+  },
+  "22530": {
+    "name": "Abyssal Echo",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_2} and boosts the Critical Strike chance for skills used by Officers in the Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate",
+      "skill_preview_num_2": "Firepower Buff"
+    }
+  },
+  "22540": {
+    "name": "Deepstrike Breach",
+    "description": "When this Officer's Troop attacks an enemy, reduces the target's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_1} for ${skill_display_num_1}s. Also increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Reduction",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "22550": {
+    "name": "Pressing Current",
+    "description": "Whenever this Officer's Troop lands a Critical Strike with an Officer Skill, increases Critical Dmg of this Officer's skills by ${skill_display_num_1} for ${skill_display_num_2}s. Can stack up to ${skill_display_num_3} times.",
+    "levelLabels": {}
+  },
+  "12510": {
+    "name": "Bravado",
+    "description": "Prep Time: ${skill_display_num_1}s\nGrants this Officer's Warships a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s; increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "12520": {
+    "name": "Survival Tactics",
+    "description": "Increases the HP of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "12530": {
+    "name": "Lucky One",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "12540": {
+    "name": "Nimble Defense",
+    "description": "Increases the <wiki|param=intercept_ability_show>Missile Defense</wiki> of this Officer's Warships by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Missile Defense Buff"
+    }
+  },
+  "12550": {
+    "name": "Living Legend",
+    "description": "Whenever this Officer's Warships are attacked, they have a ${skill_display_num_1} chance to recover HP (Healing Coefficient ${skill_display_num_2}). Can trigger once every ${skill_display_num_3}s.",
+    "levelLabels": {}
+  },
+  "21810": {
+    "name": "Daring Stand",
+    "description": "Prep Time: ${skill_display_num_1}s\nCalls for an air strike, dealing Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If the target has over ${skill_display_num_2} HP remaining, the air strike deals extra Dmg (Dmg Coefficient ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "21820": {
+    "name": "Final Defense",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Warships by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff"
+    }
+  },
+  "21830": {
+    "name": "Ocean Fortress",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "21840": {
+    "name": "Counter Salvo",
+    "description": "Increases the <wiki|param=intercept_ability_show>Missile Defense</wiki> of this Officer's Warships by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Missile Defense Buff"
+    }
+  },
+  "21850": {
+    "name": "Wavebreaker",
+    "description": "Whenever this Officer's Troop kills an enemy unit, it has a ${skill_display_num_1} chance to shorten the Prep Time of its skills by 1s. This skill can be triggered once every ${skill_display_num_2}s.",
+    "levelLabels": {}
+  },
+  "32710": {
+    "name": "Tide-Piercer",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). Also reduces the target Troop's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_2} for ${skill_display_num_3}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "32720": {
+    "name": "Breaker Tides",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. When attacking an enemy with an active Shield, increases the Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "32730": {
+    "name": "Saint-Malo Spirit",
+    "description": "Increases the <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Resilience Buff"
+    }
+  },
+  "32740": {
+    "name": "Maritime Fortitude",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "32750": {
+    "name": "Double Current",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_display_num_2}). Also reduces the target Troop's <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_3} for ${skill_display_num_4}s. If the target Troop has an active Shield, deals skill Dmg again (Dmg Coefficient ${skill_display_num_5}).",
+    "levelLabels": {}
+  },
+  "12710": {
+    "name": "Rescue Duty",
+    "description": "Prep Time: ${skill_display_num_1}s\nGrants this Officer's Warships a Shield (Shield Coefficient ${skill_preview_num_1}) for ${skill_display_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield Coefficient"
+    }
+  },
+  "12720": {
+    "name": "Tough as Tide",
+    "description": "Increases the HP of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "12730": {
+    "name": "Endurance Surge",
+    "description": "Increases the <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Resilience Buff"
+    }
+  },
+  "12740": {
+    "name": "Wavebreaker",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "12750": {
+    "name": "Rip Tide",
+    "description": "When this Officer's Warships lose their Shield, gains ${skill_display_num_1} <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> for ${skill_display_num_2}s.",
+    "levelLabels": {}
+  },
+  "32410": {
+    "name": "Blueborne Strike",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). If this Officer is in an Aircraft Carrier Troop, the Dmg Coefficient of this skill is increased by ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "32420": {
+    "name": "Steel Armada",
+    "description": "Increases the HP of this Officer's Troop by ${skill_preview_num_1} and the HP of this Officer's Carrier-Based Aircraft by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "32430": {
+    "name": "Defensive Surge",
+    "description": "When this Officer's Troop is garrisoned in your Base, increases its <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "32440": {
+    "name": "Battle-Hardened",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32450": {
+    "name": "Carrier's Edge",
+    "description": "Attacks from this Officer's Aircraft Carrier Troop gain ${skill_display_num_1} extra <wiki|param=amplify_dmg>Dmg Intensity</wiki> for every Map Grid between itself and the target.",
+    "levelLabels": {}
+  },
+  "13810": {
+    "name": "Salvage Expert",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}). Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_2} for ${skill_display_num_2} s.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "13820": {
+    "name": "Deep Water",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13830": {
+    "name": "Sea Ghost",
+    "description": "Increases this Officer's Troop's <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> by ${skill_preview_num_1} and <wiki|param=officerskill_boost>Officer Skill Boost</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Normal Attack Boost Buff",
+      "skill_preview_num_2": "Officer Skill Boost Buff"
+    }
+  },
+  "13840": {
+    "name": "Treasure Hunter",
+    "description": "For each additional Map Grid between this Officer's Submarine Troop and the target, its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> increases by ${skill_preview_num_1}; for each additional Map Grid between this Officer's Anti-Submarine Frigate Troop and the target, its <wiki|param=amplify_dmg>Dmg Intensity</wiki> increases by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Submarine Dmg Resist per Map Grid increases",
+      "skill_preview_num_2": "Anti-Submarine Frigate Dmg Intensity per Map Grid increases"
+    }
+  },
+  "13850": {
+    "name": "Grand Heist",
+    "description": "Increases this Officer's Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> by ${skill_display_num_2} and <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_display_num_3}; when leading an Anti-Submarine Frigate Troop, <wiki|param=amplify_dmg>Dmg Intensity</wiki> increases by an additional ${skill_display_num_4}; when leading a Submarine Troop, the enemy Troop's Anti-Submarine Detection range against this Officer's Submarines is reduced by ${skill_display_num_1} Map Grid.",
+    "levelLabels": {}
+  },
+  "12610": {
+    "name": "Thunderous Barrage",
+    "description": "Prep Time: ${skill_display_num_1}s\nIncreases the Critical Strike chance of Officer skills by ${skill_preview_num_1} for ${skill_display_num_2}s. Fires ${skill_display_num_2} volleys at an enemy, dealing skill Dmg with each volley (Dmg Coefficient ${skill_preview_num_2} per volley).",
+    "levelLabels": {
+      "skill_preview_num_1": "Critical Strike Rate",
+      "skill_preview_num_2": "Dmg Coefficient"
+    }
+  },
+  "12620": {
+    "name": "Bold Stratagem",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. For every Map Grid of distance between their Troop and its target, its Dmg Intensity is increased by an extra ${skill_display_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff"
+    }
+  },
+  "12630": {
+    "name": "Tactical Supremacy",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Officer Skill Resilience Buff"
+    }
+  },
+  "12640": {
+    "name": "Bastion Fleet",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "12650": {
+    "name": "Dauntless Heart",
+    "description": "When this Officer's Troop lands a Critical Strike with an Officer skill, deals extra skill Dmg to the target (Dmg Coefficient ${skill_display_num_1}). This effect can be triggered once every 0.5s.",
+    "levelLabels": {}
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "title": "Pièces : transformez le bronze en un équipement plus puissant",
+  "intro": "Construisez un approvisionnement stable en matériaux, convertissez les plans excédentaires et équipez votre unité principale pour son travail réel.",
+  "tag": "ÉQUIPEMENT / DÉVELOPPEMENT",
+  "back": "Retour à la maison",
+  "toc": "Dans ce guide",
+  "ready": "Lire le guide",
+  "sourceLabel": "Lire la suite",
+  "summary": [
+    "Activer le désassemblage automatique du bronze de la campagne.",
+    "Convertissez l'argent excédentaire et les plans indésirables après les avoir vérifiés.",
+    "Créez un équipement utile avant de rechercher des créations parfaites."
+  ],
+  "sections": [
+    {
+      "id": "materials",
+      "title": "Plans, matériaux et pièces finies",
+      "paragraphs": [
+        "Un plan définit ce que vous pouvez fabriquer. Les matériaux paient pour l'artisanat. Une pièce finie équipe une unité et fournit des statistiques. Posséder des plans ne signifie pas que vous disposez de suffisamment de matériaux pour un chargement complet.",
+        "Les matériaux des pièces sont différents des rouages de modification d'unité et des matériaux de construction. Lisez les descriptions des articles. Les matériaux de qualité inférieure peuvent être synthétisés en qualités supérieures ; vérifiez le ratio actuel et les coûts supplémentaires avant de confirmer."
+      ],
+      "bullets": [
+        "Coffres à choix ouvert pour une pénurie spécifique.",
+        "Conservez les matériaux universels pour le type qui vous manque.",
+        "Ne synthétisez pas l’intégralité de votre stock sans un plan de fabrication."
+      ]
+    },
+    {
+      "id": "campaign",
+      "title": "La case à cocher de désassemblage automatique de la campagne bronze",
+      "paragraphs": [
+        "Sur l'écran principal de la campagne, activez « Автоматически разбирать детали уровня Медь » en bas à gauche. « Медь » signifie Cuivre, le niveau de bronze évoqué ici. Cela recycle les pièces entrantes éligibles en matériaux plutôt que de stocker les articles finis ; cela n’améliore pas la qualité des chutes.",
+        "Une fois que vous utilisez un équipement plus puissant, c’est une habitude quotidienne utile. Si la case n'est pas cochée, les matériaux ne sont pas perdus : ils restent attachés en pièces jusqu'à ce que vous les démontiez manuellement."
+      ],
+      "bullets": [
+        "Ouvrez l'écran principal de la campagne.",
+        "Activez le démontage automatique des pièces en cuivre en bas à gauche.",
+        "Réclamez les récompenses disponibles, puis vérifiez vos matériaux et si le paramètre persiste.",
+        "Inspectez le bronze plus ancien séparément ; ne présumez pas que la case à cocher efface tout l’inventaire."
+      ],
+      "callout": "Au tout début, remplissez d’abord les emplacements d’équipement vides. Conservez le bronze dont vous avez encore besoin avant d'activer le recyclage automatique."
+    },
+    {
+      "id": "blueprints",
+      "title": "Convertir les plans excédentaires",
+      "paragraphs": [
+        "Lorsque les pièces en argent ne servent plus à votre armée principale, convertissez les plans en argent excédentaires. Faites de même avec les types d’unités en dehors de votre plan de développement. N’accumulez pas d’objets dont vous n’avez aucune utilité.",
+        "Chemin : base → Atelier de pièces → Conversion / Conversion de plan. L'entrée peut être au-dessus du bâtiment ou à l'intérieur de son menu, selon la version. La conversion transforme les plans en points de recherche, que vous dépensez dans la boutique de conversion. Il ne s’agit pas d’un échange direct de plans un pour un."
+      ],
+      "bullets": [
+        "Ouvrez la conversion de plan dans l'atelier de pièces.",
+        "Filtrer par camp et type d'unité. Cette capture d'écran n'a pas de filtre de qualité distinct ; inspectez la qualité de l’argent sur les cartes bleues.",
+        "Sélectionnez les éléments indésirables et inspectez les plans rares et l'aperçu des points individuellement.",
+        "Confirmez la conversion et ouvrez sa boutique.",
+        "Achetez les plans ou les matériaux nécessaires. Un coffre aléatoire est différent d'un sélecteur."
+      ],
+      "example": {
+        "title": "Exemple : une armée axée sur l'artillerie",
+        "text": "Convertissez les surplus d'argent et de plans pour les unités que vous ne prévoyez pas d'utiliser, puis dirigez les points vers l'artillerie. Conservez les plans nécessaires à une future deuxième armée ou à une conversion moderne. Inspectez l’or + et ++ individuellement."
+      },
+      "callout": "Ne sélectionnez jamais aveuglément chaque plan en or. Vérifiez d'abord la compatibilité actuelle et future, les emplacements universels et les options de conversion modernes.",
+      "sources": [
+        "conversion",
+        "workshop"
+      ]
+    },
+    {
+      "id": "perfect",
+      "title": "Comprendre l’artisanat « parfait »",
+      "paragraphs": [
+        "« Parfait » est un terme communautaire désignant un résultat artisanal réussi. Distinguez le niveau de qualité (or, or +, or ++) de la valeur statistique dans sa plage possible. Les couleurs correspondantes ne garantissent pas les statistiques correspondantes.",
+        "Pour les pièces classiques, un résultat de fabrication amélioré peut signifier une pièce or + à partir d'un plan or, ou une pièce or ++ à partir d'un plan or +. Ce sont des résultats possibles, et non une recette garantie pour améliorer un objet équipé. Une statistique maximale au sein d’un niveau est différente du passage au niveau suivant.",
+        "L'artisanat peut produire un résultat amélioré. Un plan d’or ordinaire pertinent peut donc encore être utile pour une autre tentative. Une mise à niveau n'est pas garantie : utilisez les informations actuelles du jeu pour connaître les cotes et les conditions, et ne prétendez pas qu'un nombre fixe d'échecs garantit le succès.",
+        "Équipez d’abord un équipement fonctionnel. Choisissez ensuite une pièce importante et comparez le coût d’une nouvelle tentative avec l’aperçu du démontage. Obtenir un plan amélioré et obtenir un meilleur résultat de fabrication sont des résultats distincts et non une chaîne garantie."
+      ],
+      "example": {
+        "title": "Un exemple sans cotes inventées",
+        "text": "Si vous possédez déjà un pistolet en or utile, comparez une autre tentative avec la fabrication d'une protection manquante ou d'un moteur. La fabrication répétée ne devrait pas quitter votre unité principale sans un équipement fonctionnel."
+      },
+      "callout": "Les signes de qualité plus ne sont pas des niveaux mécaniques. Gold ++ a toujours besoin des bonnes statistiques et de la compatibilité des unités.",
+      "sources": [
+        "perfect"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "Choisir les pièces pour le rôle de l'unité",
+      "paragraphs": [
+        "Commencez par le rôle, puis les statistiques, la compatibilité, le camp et le coût. La puissance totale et les points rouges sont des indices et non une décision complète. Comparez sur la même unité avec les mêmes officiers et buffs.",
+        "Lisez chaque ligne de statistiques. Les bonus forfaitaires et les pourcentages diffèrent. Les dégâts, le rechargement, la précision, la pénétration, la portée, la mobilité et la résistance de la cible n'ont d'importance que là où ils existent réellement et s'appliquent à cette unité."
+      ],
+      "rows": [
+        [
+          "Marchand d'artillerie/de dégâts",
+          "Donnez la priorité aux statistiques offensives utiles, tout en conservant suffisamment de survie et de mobilité pour continuer à tirer."
+        ],
+        [
+          "Char / première ligne",
+          "Survie face aux attaques qu'elle nécessite réellement : HP, armure et résistances appropriées."
+        ],
+        [
+          "Unité mobile",
+          "Équilibrez les dégâts, la vitesse et la survie pour la mission."
+        ],
+        [
+          "Armée de l'air et marine",
+          "Utiliser des pièces compatibles spécifiques à la classe ; un chargement au sol n'est pas un modèle universel."
+        ]
+      ],
+      "callout": "Vérifiez les bonus du camp et les restrictions d'emplacement sur la carte. Ne choisissez pas uniquement par couleur.",
+      "sources": [
+        "workshop"
+      ]
+    },
+    {
+      "id": "mechanic",
+      "title": "Mécanique : puissance de feu et HP",
+      "paragraphs": [
+        "Part Mechanic augmente la puissance de feu et les bonus HP des pièces équipées. Cela ne multiplie pas non plus la pénétration, la profondeur du blindage, la portée, la précision, la vitesse de déplacement ou le rechargement.",
+        "La puissance de feu ne constitue pas les dégâts finaux indiqués dans un rapport de bataille : les cibles, la résistance et autres multiplicateurs comptent toujours. « Dégâts et HP » est un raccourci ; La puissance de feu et les HP sont plus précis.",
+        "Donnez la priorité aux clés pour votre unité de combat principale. La progression s'applique à cette unité, pas automatiquement à l'ensemble de l'armée. Les unités modernes disposent de systèmes offensifs et défensifs distincts ; leurs gains directs et leurs bonus partiels ne correspondent pas au niveau de qualité de l'objet équipé."
+      ],
+      "example": {
+        "title": "Lisez correctement l'effet",
+        "text": "Pour une pièce avec puissance de feu et pénétration, le mécanicien renforce le bonus de puissance de feu applicable, et non la pénétration, du même pourcentage. Pour une pièce avec HP et vitesse, cela améliore les HP, pas la vitesse."
+      },
+      "sources": [
+        "mechanic",
+        "modern"
+      ]
+    },
+    {
+      "id": "dismantle",
+      "title": "Démontage et réutilisation des matériaux",
+      "paragraphs": [
+        "Le démontage détruit une pièce finie et restitue les ressources affichées dans son aperçu. Il publie des documents provenant d'éléments obsolètes, de copies excédentaires et de tentatives infructueuses. La conversion de plans, le démontage de pièces et la restauration d'unités sont des opérations différentes.",
+        "Ouvrez l'atelier de pièces ou l'usine de démontage, choisissez le démontage des pièces, filtrez et sélectionnez un élément indésirable. Vérifiez si une autre unité en a besoin et lisez toute la liste de retour. Déséquipez-le d'abord si nécessaire, puis validez.",
+        "La capture d'écran du jeu fournie par le joueur indique : le démantèlement de l'or ++ renvoie 50 % des matériaux dépensés ; les autres pièces renvoient tous les matériaux. Les plans ne sont pas retournés. Le recrafting a donc besoin d’un nouveau plan même lorsque tous les matériaux reviennent. Vérifiez l'aperçu séparément pour tout autre coût."
+      ],
+      "bullets": [
+        "Le bronze inutile est une matière première ordinaire.",
+        "Remplacez une pièce fonctionnelle avant de décider quoi faire de l’ancienne.",
+        "Excluez l’or rare + / ++ et les doublons utiles de la sélection groupée.",
+        "Comparez un nouveau métier avec le retour réel, et non avec le coût de fabrication initial."
+      ],
+      "sources": [
+        "recycling",
+        "workshop"
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Où trouver des plans et du matériel",
+      "paragraphs": [
+        "Vérifiez si une récompense est une pièce finie, un plan, des fragments de plan ou des matériaux. Ils ne sont pas interchangeables. Le stock du magasin, les limites et les déverrouillages dépendent de la progression et de l'événement actif."
+      ],
+      "rows": [
+        [
+          "Boutique Alliance",
+          "Recherchez des coffres à plans utiles. Certains titres nécessitent une recherche d'alliance."
+        ],
+        [
+          "Magasin d'arène",
+          "Vérifiez les plans et les coffres disponibles par rapport à d’autres utilisations importantes de la monnaie de l’arène."
+        ],
+        [
+          "Magasin de conversions",
+          "Transformez les plans excédentaires en points de recherche pour des achats ciblés. Les niveaux de qualité peuvent avoir des conditions d'échange différentes."
+        ],
+        [
+          "Campagne",
+          "Progressez dans les missions, collectez des récompenses et recyclez le bronze inutile pour une base matérielle stable."
+        ],
+        [
+          "Invasion de parachutistes",
+          "Une priorité du SyndiCate pour les pièces : les récompenses incluent des plans et des matériaux. Assistez au départ convenu, aidez vos alliés à se défendre et réclamez les récompenses personnelles et d'alliance disponibles. Il s’agit d’une recommandation d’alliance et non d’un calcul de profit universel."
+        ],
+        [
+          "Autres événements et boutiques",
+          "Échanges saisonniers et événements planifiés ; Juridiction et récompenses hebdomadaires pour les matériaux. Consultez les offres actuelles de la campagne, des VIP et du marché noir."
+        ]
+      ],
+      "callout": "Ne manquez pas les Parachutistes en attendant un largage parfait. Vérifiez les récompenses de votre difficulté et contribuez à la défense partagée.",
+      "sources": [
+        "invasion",
+        "workshop",
+        "conversion"
+      ]
+    },
+    {
+      "id": "routine",
+      "title": "Liste de contrôle du syndicat",
+      "bullets": [
+        "Réclamez les récompenses de la campagne et gardez le démontage automatique du bronze configuré.",
+        "Choisissez votre unité principale et votre partie cible avant d'ouvrir les coffres de choix.",
+        "Convertissez l’argent excédentaire et les types d’unités indésirables après vérification.",
+        "Le rôle et la configuration fonctionnelle comptent plus que la couleur et la puissance totale.",
+        "Lisez le retour de démontage, notamment pour l'or ++.",
+        "Faites des réserves dans un but précis, assistez aux parachutistes et vérifiez les magasins.",
+        "Si un événement marque des points en matière de fabrication ou de démantèlement, alignez-le sur le calendrier ; ne fabriquez pas d'objets inutiles juste pour des points."
+      ],
+      "callout": "Vérifiez la compatibilité de la pièce résultante avant la conversion moderne. Planifiez avant un échange irréversible."
+    }
+  ],
+  "evidence": "Les emplacements de construction, le démontage automatique de la campagne, la conversion, le démantèlement et les magasins utilisent des captures d'écran fournies par les joueurs. La mécanique a été vérifiée par rapport aux messages de Lilith ; l'artisanat parfait utilise des sources communautaires. La capture d'écran de l'AK-190 montre un résultat de fabrication parfait. Les prix et les stocks sont des exemples de comptes et non des conditions permanentes du magasin."
+}

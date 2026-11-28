@@ -1,0 +1,65 @@
+{
+  "title": "Combat mechanics",
+  "back": "Field manual",
+  "intro": "Artillery sorties, base targeting and reserve attrition: actions, reasons and tests in battle.",
+  "caution": "The complete server algorithms are not public. This is theory and tactical guidance from the supplied chat, not a proven universal SyndiCate optimum. Historical timings and hypotheses need testing in the current version.",
+  "test": "What to test",
+  "source": "Source and evidence limits",
+  "sourceLink": "Original chat — detailed combat mechanics",
+  "sourceNote": "Adapted from the supplied chat. Its references to older guides do not establish current hidden mechanics; unverified numerical timings are not treated as rules.",
+  "sections": [
+    [
+      "Combat cycle and effectiveness",
+      [
+        "A useful model: command → availability and range check → approach and preparation → attack and damage processing → next action. This is a conceptual diagram, not a verified server sequence.",
+        "Consider damage per shot, attack frequency, actual firing time and survivability together. A higher damage stat alone does not decide the outcome."
+      ],
+      "Approaching and idle time reduce damage uptime. Durable cover may give artillery time to fire; high damage offers no benefit if it is destroyed before shooting.",
+      "Use identical lineups and conditions. Record the command, first shot, subsequent attacks and retreat."
+    ],
+    [
+      "Short artillery sorties",
+      [
+        "Keep artillery in base until a suitable opportunity. Select a dangerous or vulnerable target, check range, order the attack and watch both firing and incoming fire. After attacking or when threatened, assess returning.",
+        "Against a light tank ready to attack, distance and cover matter especially. Do not chase a retreating enemy with slow artillery: the sortie can become a dangerous approach."
+      ],
+      "A short sortie limits exposure, but returning too early can interrupt the attack. A distant target requires movement; a nearby base does not guarantee a safe escape.",
+      "Do not assume returning cancels incoming projectiles or skills. Record what happens to each after entering the garrison."
+    ],
+    [
+      "Reload and range",
+      [
+        "Compare continuous firing outside, sortie → shot → return, and another sortie before the expected reload ends. Retaining reload progress in garrison remains a hypothesis.",
+        "The source mentions a historical five-cell range tactic involving Antonina. Check the current skill description and actual range before relying on that number. An active defender can sortie with artillery."
+      ],
+      "If reload continues inside, short sorties may reduce exposure between attacks. If it resets, frequent returns reduce firing rate. A range advantage depends on the defender’s actual capabilities.",
+      "Measure shot intervals in all three cases with identical officers and conditions. Test movement separately."
+    ],
+    [
+      "Assault and base targeting",
+      [
+        "Practical sequence: a durable tank attacks first → observe the defensive target → bring in artillery → monitor retargeting and retreat options. Use visible fire rather than a fixed delay.",
+        "First attacker, nearest target, target retention, threat reassessment and event-driven switching are possible models, not confirmed rules. Several may operate together."
+      ],
+      "Staggering entry lets you check whether the tank receives fire before exposing artillery. If the base switches targets, the original order no longer provides cover.",
+      "Reverse attack order, then change only distance. Separately test retreat, destruction and garrison return of the first target. Record switches and repeat: one battle cannot establish a rule."
+    ],
+    [
+      "Reserve attrition",
+      [
+        "Separate combat damage, unit restoration and reserve depletion. Do not equate the kill counter with reserve consumption one for one.",
+        "Choose an acceptable target, fight briefly, withdraw damaged units and review before repeating. Compare both sides’ losses, your reserve stock and ability to keep fighting; enemy stock and recovery rate may be unknown."
+      ],
+      "A high kill count does not guarantee a worthwhile exchange: your own losses may stop you fighting first. Stop unfavourable repetitions; attacking a strong base for statistics can exhaust your reserves.",
+      "Record reserves before and after restoration, not only the battle result. The source’s numerical example is illustrative, not a conversion coefficient."
+    ],
+    [
+      "Further controlled tests",
+      [
+        "Study penetration and armour, active-skill preparation, focused versus split fire, manual-order cancellation, targeting after return, range measurement, volley timing, base position and officer-buff interactions separately."
+      ],
+      "Changing several factors at once obscures the cause. Video and repeatable conditions help distinguish observations from assumptions before issuing alliance advice.",
+      "Change one factor at a time. Save the game version, lineup, officers, skills, positions and timestamped video. For an assault, capture the tank’s opening attack, artillery exit and the base retaining or switching its target."
+    ]
+  ]
+}

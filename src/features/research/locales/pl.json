@@ -1,0 +1,54 @@
+{
+  "title": "Badania: plan progresji SyndiCate",
+  "intro": "Najpierw ekonomia i wyróżnienie miasta, a następnie skoncentruj się na jednej podstawowej jednostce. Postępuj zgodnie z etapami w odpowiedniej kolejności, zamiast rozkładać badania na każdy typ oddziału.",
+  "tag": "BADANIA / ROZWÓJ",
+  "back": "Powrót do domu",
+  "ready": "Przeczytaj przewodnik",
+  "toc": "Trasa progresji",
+  "parallel": "Trzy równoległe tory",
+  "finish": "Kiedy iść dalej",
+  "summary": "Przemysł + Zaawansowany przemysł → ukończ Honory Miasta → limit 200 poziomu → pierwsza docelowa karta jednostki → zrównoważony rozwój.",
+  "stages": [
+    {
+      "title": "Ekonomia, trasa City Honors i poziom 120",
+      "text": "Twoim głównym priorytetem jest pełna maksymalizacja przemysłu i zaawansowanego przemysłu. Równolegle pracuj nad ostatecznymi badaniami w zakresie Honoru Miasta i odblokuj limit poziomu 120 dla wybranej jednostki bojowej.",
+      "tracks": [
+        [
+          "Ekonomia",
+          "Max obie gałęzie przemysłu. Nie porzucajcie ich na rzecz szeroko zakrojonych badań wojskowych."
+        ],
+        [
+          "Honory miejskie",
+          "Dotrzyj do końcowych badań, ulepszając węzły pośrednie tylko na tyle, na ile wymagają tego wymagania wstępne. Następnie następuje pełne ukończenie całej gałęzi."
+        ],
+        [
+          "Jednostka podstawowa",
+          "Zbadaj limit poziomu 120 dla jednostki, której potrzebujesz. Spowoduje to odblokowanie zatyczki; nie poziomuje automatycznie jednostki do 120."
+        ]
+      ],
+      "gate": "Obie gałęzie przemysłu są ukończone, droga do końcowych badań nad tytułem City Honors została oczyszczona i odblokowany został maksymalny poziom 120 poziomu docelowej jednostki."
+    },
+    {
+      "title": "W pełni zmaksymalizuj Honory Miasta",
+      "text": "Wróć do pozostałych węzłów i zmaksymalizuj wszystkie badania nad Honorami Miasta. Pierwszy etap spełniał minimalne wymagania wstępne; teraz ukończ całą gałąź.",
+      "gate": "Każdy węzeł badawczy „City Honors” ma maksimum."
+    },
+    {
+      "title": "Odblokuj limit 200 dla pierwszej frakcji",
+      "text": "Według planu SyndiCate ukończ Honory Miasta, a potem odblokuj limit poziomu 200 dla frakcji głównej jednostki.",
+      "gate": "Limit poziomu 200 jest otwarty dla frakcji głównej jednostki."
+    },
+    {
+      "title": "Jeden typ jednostki, aż do pierwszej karty docelowej",
+      "text": "Rozwijaj zaawansowane badania dla jednego potrzebnego typu jednostki, aż zdobędziesz pierwszą kartę dla swojej docelowej jednostki. Nie podążaj jednocześnie kilkoma równie głębokimi ścieżkami.",
+      "gate": "Zdobywa się pierwszą kartę celu na wybranej ścieżce badawczej."
+    },
+    {
+      "title": "Stopniowo równoważ potrzebne badania",
+      "text": "Po tym kamieniu milowym stale ulepszaj badania związane z twoją armią i jej zadaniami. Zrównoważone środki wśród przydatnych ścieżek, a nie równe wydatki na każdą gałąź.",
+      "gate": "Utrzymuj użyteczną równowagę dla swojej obecnej armii."
+    }
+  ],
+  "reminder": "City Honors składa się z dwóch odrębnych faz: najpierw należy spełnić minimalne wymagania wstępne w kierunku końcowych badań, a następnie zmaksymalizować całą gałąź. Dopiero później następuje badanie limitu poziomu 200.",
+  "attribution": "Polityka postępu zapewniona przez kierownictwo SyndiCate. Nazwy poszczególnych węzłów i koszty nie są zgadywane; wybierz je dla swojej jednostki docelowej w grze."
+}

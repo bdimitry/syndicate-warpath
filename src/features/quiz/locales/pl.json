@@ -1,0 +1,14 @@
+{
+  "title": "Test z poradnika",
+  "intro": "Rozpoznaj zaznaczony szczegół na zrzucie ekranu z gry. Możesz pominąć pytania.",
+  "general": "Test ogólny",
+  "start": "Rozpocznij",
+  "prompt": "Który opis pasuje do zaznaczonego miejsca?",
+  "submit": "Wyślij odpowiedzi",
+  "correct": "Poprawne",
+  "incorrect": "Błędne",
+  "skipped": "Pominięte",
+  "solution": "Poprawna odpowiedź",
+  "restart": "Nowy test",
+  "topic": "Temat"
+}

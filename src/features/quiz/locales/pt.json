@@ -1,0 +1,14 @@
+{
+  "title": "Teste do guia",
+  "intro": "Identifique o detalhe marcado na captura do jogo. Você pode pular perguntas.",
+  "general": "Teste geral",
+  "start": "Começar",
+  "prompt": "Qual explicação descreve o detalhe marcado?",
+  "submit": "Enviar teste",
+  "correct": "Acertos",
+  "incorrect": "Erros",
+  "skipped": "Em branco",
+  "solution": "Resposta correta",
+  "restart": "Novo teste",
+  "topic": "Tema"
+}

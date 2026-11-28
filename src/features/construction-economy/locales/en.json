@@ -1,0 +1,53 @@
+{
+  "freezeTitle": "What to pause temporarily",
+  "freezeIntro": "During a rush, preserve planks, bricks, concrete, steel beams and asphalt for the next goal. A pause postpones optional upgrades without stopping a functioning Base.",
+  "speedTitle": "How to progress faster",
+  "speedIntro": "Target the bottleneck: needed-material production, research and useful upgrades. First check which action and timer are actually available in the game.",
+  "exceptionLabel": "When to make an exception",
+  "freeze": [
+    {
+      "title": "Do not level all five Barracks equally",
+      "text": "Concentrate materials on one or two relevant Barracks and mandatory CC requirements. Postpone the others; develop unit levels, parts and research for your main army.",
+      "why": "This avoids spending building materials on unused formations. Barracks levels affect capacity and training speed, which parts do not replace. Treating Barracks as nearly useless after a tier unlock is not a universal rule.",
+      "exception": "Upgrade a needed Barracks when it limits your main formation, training, replenishment or a required upgrade."
+    },
+    {
+      "title": "Resource producers: aim around 15–20, then pause",
+      "text": "Under SyndiCate’s rush plan, Treasury/funds, oil and steel production buildings can pause around levels 15–20. Supplement ordinary resources through map gathering, working trucks and event rewards.",
+      "why": "Optional producers compete with the CC and manufacturing for materials. Levels 15–20 are a planning target, not a calculated optimum. A months-long payback needs costs, output gains and collection frequency to support it; ordinary resources also do not replace finished building materials.",
+      "exception": "Resume when required, when useful for Build Index, or when the upgrade solves an actual resource shortage. Account for your map activity."
+    },
+    {
+      "title": "Storage and Radar: upgrade for a reason",
+      "text": "If your version has upgradeable Storage or Radar buildings/functions, defer optional levels. Check actual CC and Wall conditions and the features unlocked.",
+      "why": "An upgrade without a near-term purpose takes materials from your route. A name or a guide for another version does not establish a mandatory building.",
+      "exception": "Upgrade for a displayed requirement or a useful unlock needed now; do not block a critical function just to keep levels low."
+    }
+  ],
+  "speed": [
+    {
+      "title": "Prioritize Industry early",
+      "text": "Follow the research plan for Industry and Advanced Industry. Read actual material-production and resource bonuses; count construction speed only where explicitly stated and applicable.",
+      "why": "Early economic bonuses benefit later cycles and material preparation. Exact savings depend on unlocked research and queues; hundreds of hours by levels 28–32 require a calculation, not an assumption.",
+      "exception": "Material production and the building upgrade itself are different actions. Match each technology effect to your actual bottleneck."
+    },
+    {
+      "title": "Engineering: produce one step ahead",
+      "text": "Keep available lines busy with needed orders. While preparing the next CC, produce unlocked steel beams/profiles, asphalt, concrete and other materials according to the next goal’s actual costs, including the Wall.",
+      "why": "Advance production removes waiting that would otherwise start only after discovering a shortage. Filling slots with unnecessary materials can instead delay the needed order.",
+      "exception": "Change the queue when requirements or stock change. Check material names and availability at your Engineering Center level."
+    },
+    {
+      "title": "Alliance, territory and help: check the effect",
+      "text": "Before rushing, check active alliance research, skills, territory bonuses and their conditions. If the relevant timer has a help button, request help and use available ally responses before speedups.",
+      "why": "Applicable free bonuses or help reduce the remaining need for speedups. Being near Alliance HQ does not itself prove a bonus, and help for one timer does not imply help for every action.",
+      "exception": "If no relevant bonus, timer or help exists, proceed without waiting for an unavailable mechanic. Do not require territory-only construction without an actual condition."
+    },
+    {
+      "title": "Align useful upgrades with events",
+      "text": "Before spending, check Battle Honors/Arms Race and the current Jurisdiction stage. Match building-power gains to power tasks and production rushes to tasks for that speedup type. Choose an achievable reward threshold.",
+      "why": "One useful action can progress several matching events. Completing a building and spending speedups are different conditions. Gold or speedups return only if included in the reward you reach, not automatically with every spend.",
+      "exception": "If waiting blocks an important unlock or production, weigh the delay. The site calendar is guidance; check current tasks and reset times in game."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Quiz du guide",
+  "intro": "Identifiez le détail indiqué sur la capture du jeu. Vous pouvez passer des questions.",
+  "general": "Quiz général",
+  "start": "Commencer",
+  "prompt": "Quelle explication correspond à la zone indiquée ?",
+  "submit": "Envoyer les réponses",
+  "correct": "Réponses justes",
+  "incorrect": "Réponses fausses",
+  "skipped": "Sans réponse",
+  "solution": "Bonne réponse",
+  "restart": "Nouveau quiz",
+  "topic": "Thème"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Retomar missões na Jurisdição",
+  "intro": "O recurso de retomada permite voltar a uma etapa incompleta da lista. Só uma etapa da Jurisdição fica ativa por vez. Escolha a que combina com a ação que pretende fazer agora.",
+  "steps": [
+    [
+      "1. Confira a etapa atual",
+      "Tela da Jurisdição com botão de retomada, barra de recompensas e tarefas.",
+      "Abra a retomada de missões à esquerda para ver as etapas incompletas disponíveis.",
+      "Compare os pontos com o limite do baú desejado. A imagem mostra 119.000 pontos, dois baús marcados e um terceiro que exige 600.000. Se a meta eram os dois primeiros, considere outra etapa.",
+      "Leia as condições da etapa atual. O exemplo aceita as acelerações, os cartões e os chips de computação listados. Se pretende usá-los, confira essa etapa antes de trocar."
+    ],
+    [
+      "2. Compare os cartões e escolha uma etapa",
+      "Menu de retomada com a etapa atual, uma etapa Raven disponível e o ajuste de notificações.",
+      "O cartão normal marcado como em andamento é a etapa atual. Confira o tempo restante e a recompensa que deseja alcançar.",
+      "No cartão de retomada, confira as tarefas, o prazo e os pontos já ganhos. No exemplo Raven, você tem 7.600 de 10.000 pontos para o primeiro baú, faltam 2.400. Se pretende fazer tarefas válidas, toque em Selecionar e confira se a etapa certa abriu.",
+      "A lixeira pertence ao cartão da lista. Se quiser removê-lo, leia o aviso do jogo antes de confirmar. A etapa ainda pode ser útil.",
+      "A caixa na parte inferior controla as notificações de Jurisdições incompletas. Deixe ativada para receber lembretes ou desative se preferir consultar a lista manualmente."
+    ],
+    [
+      "3. Confira o evento semanal",
+      "Visão geral de Battle Honors com os temas diários.",
+      "Abra o tema do dia para conferir quais ações dão pontos no evento ativo.",
+      "A visão geral mostra o tema e o bônus do dia. Para receber recompensas dos dois eventos, a mesma ação precisa atender ao tema do dia e à Jurisdição selecionada."
+    ]
+  ],
+  "check": "Antes de gastar muito, confira o cartão ativo e o cronômetro. Se uma ação de baixo custo for válida, experimente e veja se a pontuação aumentou. Ao alcançar o baú desejado, confira o próximo limite antes de gastar mais.",
+  "source": "Fonte: capturas do jogo da SyndiCate. Pontos e horários são exemplos. Consulte a ajuda do jogo para saber o prazo de retomada e as regras de troca."
+}

@@ -1,0 +1,91 @@
+{
+  "zoom": "Enlarge screenshot",
+  "close": "Close",
+  "original": "Open original",
+  "note": "Player-provided screenshots. The game UI is in Russian; prices, stock and discounts illustrate this account, not permanent store conditions.",
+  "items": {
+    "perfect-ak190": {
+      "title": "Perfect craft result: AK-190",
+      "alt": "Upgraded part window with the Perfect stamp and AK-190 stats.",
+      "points": [
+        "The Perfect stamp and Gold++ label show the crafting result.",
+        "Check the slot, unit type and stats to see whether the part fits your core unit.",
+        "The bottom note shows a bonus for Martyrs’ Watch. Check your unit’s faction when judging the part."
+      ]
+    },
+    "conversion-filter": {
+      "title": "Step 2. Filter unwanted blueprints",
+      "alt": "Blueprint conversion filter with all camps and displayed unit types selected.",
+      "points": [
+        "Filter entry. This window controls which blueprints are shown; filtering does not convert anything.",
+        "Camp and universal categories. Review universal blueprints separately: universal does not mean unwanted.",
+        "Unit type. Every type is currently checked. For example, to keep howitzer blueprints, display only unwanted types and uncheck “Гаубицы” (Howitzers). Check silver quality on the cards; this screen has no separate quality filter.",
+        "Press “ОК”, return to the cards and inspect the actual selection before confirming conversion. A display filter does not protect against an incorrect bulk selection."
+      ]
+    },
+    "conversion-store": {
+      "title": "Step 3. Spend points in the Conversion Store",
+      "alt": "Conversion Store with separate 650 and 2000 balances, blueprint and material chests, and Armorer’s Wrenches.",
+      "points": [
+        "After conversion, open “Магазин конверсии” on the left. Here you choose rewards, not the blueprints to sacrifice.",
+        "The two currencies are separate. This account has 650 blue and 2000 brown points. Do not add them together; match the price icon to the balance icon.",
+        "The materials chest costs 800 blue points; the adjacent blueprint chest costs 1800. A balance of 650 is insufficient. Read the description: a chest does not guarantee selection of a specific part.",
+        "The medium-tank blueprint chest costs 6000 brown points, so 2000 is insufficient. Choose the unit type you need and compare cost and stock. The wrench shown here is for Mechanic, not a gear key from the event calendar."
+      ]
+    },
+    "dismantling": {
+      "title": "Dismantling: returns and losses",
+      "alt": "Disassembly Plant, part dismantling tab and the in-game material and blueprint return rule.",
+      "points": [
+        "Open the Disassembly Plant → “Разборка детали” (Part dismantling). This differs from unit dismantling, reset and the “Улучшенный разбор” tab.",
+        "The in-game rule: gold ++ returns 50% of materials spent; other parts return all materials. Blueprints are not returned.",
+        "Three parts are visible here. Being listed does not mean every part is unwanted. Always review Quick Select, especially for rare parts and useful duplicates.",
+        "“Разобрать” confirms destruction. Example: of 100 materials spent on gold ++, 50 return; recrafting needs the missing materials and a new blueprint. This calculation illustrates the rule, not a return preview shown in this screenshot."
+      ]
+    },
+    "alliance-store": {
+      "title": "Alliance Store: buy for your army",
+      "alt": "Alliance contribution store with different unit blueprint chests.",
+      "points": [
+        "Contribution coins pay for these offers. The example balance is 173; compare it with the chest price.",
+        "The howitzer blueprint chest is priced at 2360 here, while many other unit types cost 4720. These are this offer’s prices. Do not buy an irrelevant unit type just because it is available.",
+        "Material chests and blueprint chests solve different shortages. “Распродано” means sold out; check the refresh timer."
+      ]
+    },
+    "arena-store": {
+      "title": "Arena Store: blueprints, materials and Mechanic",
+      "alt": "Arena Store with chests, Armorer’s Wrenches, prices and sold-out labels.",
+      "points": [
+        "Several chests have similar names. Open each description before buying: blueprint or materials, what quality, random or selectable?",
+        "Armorer’s Wrenches develop Mechanic rather than craft parts directly. The cogs below are unit components, not part-crafting materials.",
+        "Discounts, stock and the timer belong to this store rotation. Prioritize your core army rather than buying everything on sale."
+      ]
+    },
+    "base-workshop": {
+      "title": "Find the workshop and Disassembly Plant",
+      "alt": "Base with the Parts Workshop near the center and Disassembly Plant toward the upper left.",
+      "points": [
+        "The building labeled “Мастерская запчастей” is the Parts Workshop. Look here for crafting and the entry to blueprint conversion.",
+        "The “Разборочный комплекс” is a separate building: the Disassembly Plant with the part dismantling tab shown earlier. These buildings and operations differ."
+      ]
+    },
+    "campaign-auto-disassembly": {
+      "title": "Campaign: enable automatic Copper part disassembly",
+      "alt": "Campaign screen with the Copper part auto-disassembly checkbox enabled at the bottom left.",
+      "points": [
+        "The checkbox is directly at the bottom left of the main campaign screen: “Автоматически разбирать детали уровня Медь”. It is enabled here. “Медь” means Copper, the bronze tier discussed in this guide.",
+        "The accumulated reward area is right of center and currently says all rewards claimed. The checkbox recycles the relevant loot; it does not turn items into gold, improve drop quality or purchase energy."
+      ]
+    },
+    "conversion-selection": {
+      "title": "Step 1. Open conversion and inspect the cards",
+      "alt": "Main blueprint conversion screen with two blueprint cards, filter and confirmation button.",
+      "points": [
+        "Open “Конвертировать”. The left description explains that blueprints become research or advanced research points for the Conversion Store.",
+        "The cards show an NS-37 aircraft gun and a 48-round rocket launcher blueprint. They illustrate the interface, not a recommendation to destroy these particular items. Check each against your unit plan.",
+        "Open “Фильтр” to filter by camp and unit type. The next screenshot explains those settings.",
+        "Use “Конвертировать” only after reviewing your actual selection. Check the blueprints spent and the currency gained before confirming; visit the store after conversion."
+      ]
+    }
+  }
+}

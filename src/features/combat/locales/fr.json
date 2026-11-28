@@ -1,0 +1,65 @@
+{
+  "title": "Mécaniques de combat",
+  "back": "Manuel de terrain",
+  "intro": "Sorties d'artillerie, ciblage de bases et attrition de réserve : actions, raisons et épreuves au combat.",
+  "caution": "Les algorithmes complets du serveur ne sont pas publics. Il s’agit de théorie et de conseils tactiques issus du chat fourni, et non d’un optimal universel éprouvé de SyndiCate. Les timings et hypothèses historiques doivent être testés dans la version actuelle.",
+  "test": "Que tester",
+  "source": "Limites des sources et des preuves",
+  "sourceLink": "Chat original – mécanismes de combat détaillés",
+  "sourceNote": "Adapté du chat fourni. Ses références à des guides plus anciens n’établissent pas de mécanismes cachés actuels ; les timings numériques non vérifiés ne sont pas traités comme des règles.",
+  "sections": [
+    [
+      "Cycle de combat et efficacité",
+      [
+        "Un modèle utile : commandement → disponibilité et vérification de la portée → approche et préparation → traitement des attaques et des dégâts → action suivante. Il s'agit d'un diagramme conceptuel et non d'une séquence de serveur vérifiée.",
+        "Considérez ensemble les dégâts par tir, la fréquence d’attaque, le temps de tir réel et la capacité de survie. Une statistique de dégâts plus élevée ne décide pas à elle seule du résultat."
+      ],
+      "Les temps d’approche et d’inactivité réduisent la disponibilité des dommages. Une couverture durable peut donner à l’artillerie le temps de tirer ; des dégâts élevés n'offrent aucun avantage s'ils sont détruits avant le tir.",
+      "Utilisez des files d’attente et des conditions identiques. Enregistrez le commandement, le premier tir, les attaques ultérieures et la retraite."
+    ],
+    [
+      "Courtes sorties d'artillerie",
+      [
+        "Gardez l'artillerie dans la base jusqu'à une opportunité appropriée. Sélectionnez une cible dangereuse ou vulnérable, vérifiez la portée, commandez l'attaque et surveillez les tirs et les tirs entrants. Après avoir attaqué ou en cas de menace, évaluez le retour.",
+        "Contre un char léger prêt à attaquer, la distance et la couverture comptent particulièrement. Ne poursuivez pas un ennemi en retraite avec une artillerie lente : la sortie peut devenir une approche dangereuse."
+      ],
+      "Une courte sortie limite l'exposition, mais revenir trop tôt peut interrompre l'attaque. Une cible éloignée nécessite du mouvement ; une base à proximité ne garantit pas une évasion en toute sécurité.",
+      "Ne présumez pas que le retour annule les projectiles ou les compétences entrants. Enregistrez ce qui arrive à chacun après être entré dans la garnison."
+    ],
+    [
+      "Rechargement et portée",
+      [
+        "Comparez les tirs continus à l'extérieur, la sortie → tir → retour et une autre sortie avant la fin du rechargement prévu. Conserver la progression du rechargement en garnison reste une hypothèse.",
+        "La source mentionne une tactique historique à cinq cellules impliquant Antonina. Vérifiez la description actuelle de la compétence et la portée réelle avant de vous fier à ce chiffre. Un défenseur actif peut faire une sortie avec l'artillerie."
+      ],
+      "Si le rechargement continue à l'intérieur, de courtes sorties peuvent réduire l'exposition entre les attaques. S'il se réinitialise, des retours fréquents réduisent la cadence de tir. L’avantage en portée dépend des capacités réelles du défenseur.",
+      "Mesurez les intervalles de tir dans les trois cas avec des agents et des conditions identiques. Testez le mouvement séparément."
+    ],
+    [
+      "Ciblage d'assaut et de base",
+      [
+        "Séquence pratique : un char durable attaque en premier → observe la cible défensive → amène l'artillerie → surveille les options de reciblage et de retraite. Utilisez un feu visible plutôt qu'un délai fixe.",
+        "Le premier attaquant, la cible la plus proche, la rétention de la cible, la réévaluation de la menace et la commutation basée sur les événements sont des modèles possibles, et non des règles confirmées. Plusieurs peuvent fonctionner ensemble."
+      ],
+      "L'entrée échelonnée vous permet de vérifier si le char reçoit des tirs avant d'exposer l'artillerie. Si la base change de cible, l'ordre initial ne fournit plus de couverture.",
+      "Inversez l’ordre d’attaque, puis changez uniquement la distance. Testez séparément la retraite, la destruction et le retour de la garnison de la première cible. Enregistrez les changements et répétez : une bataille ne peut pas établir de règle."
+    ],
+    [
+      "Attrition des réserves",
+      [
+        "Séparez les dégâts de combat, la restauration des unités et l'épuisement des réserves. N'assimilez pas le compteur de victimes à la consommation de réserve un pour un.",
+        "Choisissez une cible acceptable, combattez brièvement, retirez les unités endommagées et examinez avant de répéter. Comparez les pertes des deux camps, votre stock de réserve et votre capacité à continuer à vous battre ; le stock ennemi et le taux de récupération peuvent être inconnus."
+      ],
+      "Un nombre élevé de victimes ne garantit pas un échange intéressant : vos propres pertes peuvent vous empêcher de combattre en premier. Arrêtez les répétitions défavorables ; attaquer une base statistique solide peut épuiser vos réserves.",
+      "Enregistrez les réserves avant et après la restauration, pas seulement le résultat de la bataille. L’exemple numérique de la source est illustratif et non un coefficient de conversion."
+    ],
+    [
+      "Autres tests contrôlés",
+      [
+        "Étudiez séparément la pénétration et le blindage, la préparation aux compétences actives, les tirs concentrés ou partagés, l'annulation des ordres manuels, le ciblage après le retour, la mesure de la portée, le timing des volées, la position de base et les interactions officier-buff."
+      ],
+      "Changer plusieurs facteurs à la fois obscurcit la cause. La vidéo et les conditions reproductibles aident à distinguer les observations des hypothèses avant d'émettre des conseils d'alliance.",
+      "Changez un facteur à la fois. Enregistrez la version du jeu, la composition, les officiers, les compétences, les postes et la vidéo horodatée. Pour un assaut, capturez l'attaque d'ouverture du char, la sortie de l'artillerie et la base en conservant ou en changeant de cible."
+    ]
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Nâng cấp đơn vị theo kế hoạch",
+  "intro": "Chọn đội hình chủ lực, giữ các bản sao cần thiết và lên kế hoạch cho từng bước nâng cấp.",
+  "back": "Về trang chủ",
+  "tag": "HUẤN LUYỆN / QUÂN ĐỘI",
+  "toc": "Trong hướng dẫn này",
+  "headings": [
+    "Đọc bậc đơn vị",
+    "Quy tắc ghép",
+    "Phiếu & phe",
+    "Trước khi nâng cấp"
+  ],
+  "definition": "5.0, 5.1 và 6.0 là ký hiệu bậc sao, không phải cấp kinh nghiệm. Số trước dấu chấm là bậc chính; số sau dấu chấm là bước nâng cấp bổ sung trong bậc đó.",
+  "columns": [
+    "Bậc",
+    "Ký hiệu trên thẻ"
+  ],
+  "stars": [
+    "Năm sao bạc, không vạch",
+    "Năm sao bạc và một vạch",
+    "Một sao vàng, không vạch",
+    "Một sao vàng và một vạch",
+    "Hai sao vàng, không vạch",
+    "Hai sao vàng và một vạch",
+    "Hai sao vàng và hai vạch"
+  ],
+  "rules": [
+    [
+      "Không phân tán nguyên liệu",
+      "Đừng ghép nhiều đơn vị 5.0, 6.0 và 7.0 khác nhau để dự phòng. Chọn đơn vị chủ lực và tập trung nguyên liệu để nâng cấp chúng."
+    ],
+    [
+      "Giữ các bản sao cùng loại",
+      "Các bước 5.0 → 5.1, 6.0 → 6.1 và 7.0 → 7.1 cần đơn vị giống nhau. Đừng dùng bản sao cần thiết khi có thể dùng nguyên liệu khác phù hợp cùng phe."
+    ],
+    [
+      "Lên kế hoạch ghép trung gian",
+      "Với 5.1 → 6.0 và 6.1 → 7.0, dùng nguyên liệu phù hợp cùng phe. Kiểm tra yêu cầu ghép trong trò chơi trước."
+    ]
+  ],
+  "callout": "Chỉ ghép 7.0 khi có kế hoạch nâng lên 7.1.",
+  "example": "Để có 7.1 cần ba đơn vị 7.0 giống nhau: đơn vị chính và hai bản sao. Ba đơn vị 7.0 khác nhau không dùng được.",
+  "same": "Cùng một mẫu đơn vị",
+  "coupons": [
+    [
+      "600 vàng",
+      "Có thể chọn phe để quay trong kho vũ khí với 600 vàng. Xác định phe chủ lực trước khi dùng phiếu."
+    ],
+    [
+      "Một phe",
+      "Tập trung phiếu vàng vào một phe chủ lực đã chọn. Đừng đổi phe vì những thẻ ngẫu nhiên riêng lẻ."
+    ],
+    [
+      "Mỗi 100 phiếu",
+      "Chọn phe chủ lực cho phần thưởng: một thẻ đơn vị 5 sao ngẫu nhiên. Bạn chọn phe, không chọn đơn vị cụ thể."
+    ]
+  ],
+  "warning": "Ưu tiên tháo dỡ nâng cao để lấy mảnh nguyên mẫu",
+  "checks": [
+    "Tôi biết mình đang phát triển đơn vị chủ lực nào.",
+    "Tôi biết cách kiếm các bản sao cùng loại.",
+    "Tôi không dùng bản sao cần thiết làm nguyên liệu thường.",
+    "Lần ghép này đưa đội hình chủ lực đến gần bậc tiếp theo."
+  ],
+  "end": "Chưa chắc về cách ghép? Hãy hỏi trong chat liên minh trước.",
+  "source": "Dựa trên thư huấn luyện liên minh ngày 27 tháng 10 năm 2026. Kiểm tra giá và phần thưởng hiện tại trong trò chơi.",
+  "ready": "Đọc hướng dẫn"
+}

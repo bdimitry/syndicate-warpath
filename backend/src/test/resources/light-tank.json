@@ -1,0 +1,23 @@
+{
+  "unit": "light-tank",
+  "commander": {
+    "officer": "haymaker",
+    "skills": [
+      "21530",
+      "31540"
+    ],
+    "item": "painter-rocket-launcher"
+  },
+  "adjutant": {
+    "officer": "lady-shadow",
+    "skills": [
+      "33120",
+      "13540"
+    ],
+    "item": "tiger-knuckles"
+  },
+  "tasks": {
+    "primary": "field",
+    "additional": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "sourceCards": 66,
+  "linkedCards": 11,
+  "workbookVariants": 107,
+  "pending": [
+    {
+      "key": "antitank-garrison:steel-angel+lady-shadow",
+      "unit": "anti-tank-artillery",
+      "reason": "composition_conflicts_with_catalog"
+    },
+    {
+      "key": "artillery-b2b-f2p:futurus-venturer+eye-of-providence",
+      "unit": "howitzer",
+      "reason": "keep_in_guide_pending_author"
+    },
+    {
+      "key": "artillery-b2b-f2p:futurus-venturer+eye-of-providence",
+      "unit": "rocket-artillery",
+      "reason": "keep_in_guide_pending_author"
+    },
+    {
+      "key": "tank-f2p:everbloom+angel-of-light",
+      "unit": "infantry",
+      "reason": "primary_task_unconfirmed"
+    },
+    {
+      "key": "tank-f2p:scavenger+everbloom",
+      "unit": "infantry",
+      "reason": "primary_task_unconfirmed"
+    },
+    {
+      "key": "helicopter-f2p:haymaker+margarita",
+      "unit": "military-helicopter",
+      "reason": "primary_task_unconfirmed"
+    },
+    {
+      "key": "helicopter-skills:lady-shadow+madame-havoc",
+      "unit": "military-helicopter",
+      "reason": "primary_task_unconfirmed"
+    }
+  ],
+  "remainingSourceCards": [
+    "aircraft#pair-bomber-liberty-ol-stache-lone-eagle",
+    "aircraft#pair-bomber-precision-ol-stache-dawn-striker",
+    "aircraft#pair-fighter-attack-f2p-nighthawk-bladewing",
+    "aircraft#pair-fighter-attack-p2w-cloud-buster-nighthawk",
+    "aircraft#pair-fighter-attack-p2w-darkwing-sky-jockey",
+    "aircraft#pair-fighter-defense-f2p-shadow-chaser-silver-fox",
+    "aircraft#pair-fighter-defense-p2w-shadow-chaser-fleeting-arrow",
+    "artillery#pair-antitank-garrison-steel-angel-lady-shadow",
+    "artillery#pair-antitank-garrison-steel-angel-maestro",
+    "artillery#pair-antitank-garrison-steel-angel-terrain-tactician",
+    "artillery#pair-artillery-b2b-f2p-futurus-venturer-eye-of-providence",
+    "artillery#pair-artillery-b2b-p2w-silent-thunder-eye-of-providence",
+    "artillery#pair-artillery-field-f2p-frostfire-champion-of-the-people",
+    "artillery#pair-artillery-field-f2p-lady-shadow-champion-of-the-people",
+    "artillery#pair-artillery-field-p2w-silent-thunder-champion-of-the-people",
+    "artillery#pair-artillery-garrison-argent-flame-stinger-fist",
+    "artillery#pair-artillery-garrison-steel-angel-stinger-fist",
+    "infantry#pair-attack-f2p-rogue-edge-herald-of-peace",
+    "infantry#pair-attack-f2p-rogue-edge-lady-shadow",
+    "infantry#pair-attack-p2w-wings-of-wanderlust-lady-shadow",
+    "infantry#pair-attack-p2w-wings-of-wanderlust-rogue-edge",
+    "infantry#pair-tank-f2p-everbloom-angel-of-light",
+    "infantry#pair-tank-f2p-scavenger-everbloom",
+    "infantry#pair-tank-p2w-the-arbitrator-everbloom",
+    "naval#pair-antiair-fleet-ripcurrent-la-sirena",
+    "naval#pair-antiair-fleet-ripcurrent-liberty-blaze",
+    "naval#pair-antiair-fleet-steel-commodore-la-sirena",
+    "naval#pair-antisub-fleet-ripcurrent-black-jack",
+    "naval#pair-antisub-fleet-ripcurrent-la-sirena",
+    "naval#pair-antisub-fleet-ripcurrent-liberty-blaze",
+    "naval#pair-antisub-fleet-steel-commodore-la-sirena",
+    "naval#pair-armored-fleet-captain-unbeaten-surf-strider",
+    "naval#pair-carrier-fleet-ripcurrent-dame-sombra",
+    "naval#pair-carrier-fleet-ripcurrent-la-sirena",
+    "naval#pair-carrier-fleet-steel-commodore-la-sirena",
+    "naval#pair-missile-fleet-ripcurrent-skiptide",
+    "naval#pair-missile-fleet-steel-commodore-la-sirena",
+    "naval#pair-missile-fleet-tidal-fang-skiptide",
+    "naval#pair-submarine-fleet-ripcurrent-la-sirena",
+    "naval#pair-submarine-fleet-ripcurrent-liberty-blaze",
+    "tanks#pair-helicopter-f2p-haymaker-lady-shadow",
+    "tanks#pair-helicopter-f2p-haymaker-margarita",
+    "tanks#pair-helicopter-p2w-haymaker-desert-jaeger",
+    "tanks#pair-helicopter-skills-lady-shadow-madame-havoc",
+    "tanks#pair-light-f2p-lady-shadow-rapier",
+    "tanks#pair-light-f2p-rapier-haymaker",
+    "tanks#pair-light-p2w-catseye-haymaker",
+    "tanks#pair-mbt-b2b-f2p-iron-cavalier-dawn-anthem",
+    "tanks#pair-mbt-b2b-p2w-the-arbitrator-iron-cavalier",
+    "tanks#pair-mbt-field-f2p-lady-shadow-haymaker",
+    "tanks#pair-mbt-field-p2w-catseye-haymaker",
+    "tanks#pair-mbt-field-p2w-desert-jaeger-haymaker",
+    "tanks#pair-mbt-field-p2w-wings-of-wanderlust-lady-shadow",
+    "tanks#pair-mbt-garrison-uncle-ivankov-gridlock-architect",
+    "tanks#pair-superheavy-b2b-p2w-the-arbitrator-iron-cavalier"
+  ]
+}

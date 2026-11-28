@@ -1,0 +1,32 @@
+{
+  "assembly": [
+    "Assemblée : onglet faction et étoiles sur une carte d'unité",
+    "Écran d’assemblage avec la faction Martyrs’ Watch sélectionnée.",
+    "Utilisez l'onglet Faction au-dessus de la liste pour trouver des unités du bon camp. Vérifiez le nom du modèle sur la carte lorsque vous recherchez une copie identique.",
+    "Des étoiles apparaissent au bas de la carte. Par exemple, le sous-marin de classe Kit possède deux étoiles dorées sans rayures : niveau 7.0."
+  ],
+  "faction": [
+    "Caisses : une caisse de faction verrouillée",
+    "La caisse verrouillée de la Vanguard Division est sélectionnée dans la liste des caisses.",
+    "Le cadenas indique que la caisse de faction est actuellement indisponible. Vérifiez que la faction sélectionnée correspond à votre plan de roster avant de l'ouvrir.",
+    "Le minuteur et le prix de déverrouillage anticipé se trouvent en dessous de la barre de progression. S’il n’y a aucune raison de vous précipiter, attendez le chronomètre ; vérifiez le prix dans votre jeu."
+  ],
+  "progress": [
+    "Caisses : progression des coupons et aperçu des récompenses",
+    "Caisse des forces terrestres et navales avec une barre de progression à 43 sur 100.",
+    "La barre affiche la progression actuelle sur l'écran des caisses. Ici, il indique 43 sur 100 à titre d'exemple dans le jeu.",
+    "Utilisez l'aperçu des récompenses pour vérifier ce que contient la caisse sélectionnée avant de dépenser des coupons."
+  ],
+  "disassembly": [
+    "Où se procurer des pièces prototypes",
+    "Usine de démontage avec un navire sélectionné et l'aperçu du retour.",
+    "Ouvrez le démontage d'unité avancé dans l'usine de démontage.",
+    "Vérifiez la faction des pièces dans l'aperçu du retour avant de confirmer."
+  ],
+  "prototypes": [
+    "Comment reconnaître l'écran de recherche de prototype",
+    "Écran de recherche de prototype avec plans de faction et universels.",
+    "Les plans et l'étiquette de recherche du prototype universel distinguent cet écran des caisses de faction.",
+    "Évitez la recherche sur les prototypes comme principale source de pièces prototypes. Enregistrez des coupons pour les caisses de votre faction principale."
+  ]
+}

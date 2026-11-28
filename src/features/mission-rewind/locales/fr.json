@@ -1,0 +1,29 @@
+{
+  "title": "Mission de retour en arrière dans la juridiction",
+  "intro": "Mission Rewind vous permet de reprendre une étape inachevée à partir de la liste disponible. Une seule étape de juridiction peut être active à la fois. Choisissez-le en fonction de l'action que vous envisagez d'entreprendre maintenant.",
+  "steps": [
+    [
+      "1. Vérifiez l'étape actuelle",
+      "Écran de juridiction avec bouton de rembobinage, piste de récompense et tâches.",
+      "Ouvrez Mission Rewind sur la gauche pour voir les étapes inachevées disponibles pour reprendre.",
+      "Comparez vos points avec votre coffre cible. La capture d'écran montre 119 000 points, les deux premiers coffres marqués et un troisième seuil de 600 000. Si les deux premières étaient votre objectif, envisagez une autre étape.",
+      "Lisez les règles actuelles de l'étape. L'exemple accepte les accélérations, les cartes informatiques et les puces répertoriées. Vérifiez cette étape avant de changer si vous prévoyez de les utiliser."
+    ],
+    [
+      "2. Comparez les cartes et sélectionnez une étape",
+      "Menu de rembobinage avec l'étape actuelle, une étape Raven disponible et un paramètre de notification.",
+      "La carte Normale marquée En cours est votre étape actuelle. Vérifiez son chronomètre et la récompense que vous souhaitez atteindre.",
+      "Sur la carte de rembobinage, vérifiez les tâches, le délai et les points déjà gagnés. L'exemple Raven a 7 600 sur 10 000 vers le premier coffre, il en reste donc 2 400. Si vous envisagez d'effectuer des tâches éligibles, appuyez sur Sélectionner et vérifiez que l'étape prévue s'ouvre.",
+      "L'icône de la corbeille appartient à la carte répertoriée. Si vous souhaitez le supprimer, lisez l'invite du jeu avant de confirmer. Vous aurez peut-être encore besoin de la scène.",
+      "La case à cocher contrôle les notifications de juridiction inachevées. Conservez-le pour les rappels ou effacez-le si vous vérifiez la liste manuellement."
+    ],
+    [
+      "3. Vérifiez l'événement hebdomadaire",
+      "Aperçu des honneurs de bataille montrant les thèmes quotidiens.",
+      "Ouvrez le thème quotidien pour vérifier quelles actions rapportent des points dans l'événement actif.",
+      "L'aperçu montre le thème et le boost quotidien. Pour gagner des récompenses lors des deux événements, la même action doit être qualifiée à la fois pour le thème quotidien et pour la juridiction sélectionnée."
+    ]
+  ],
+  "check": "Avant de dépenser beaucoup, vérifiez la carte active et la minuterie. Si une action à faible coût est admissible, essayez-la et vérifiez que votre score augmente. Une fois que vous avez atteint le coffre cible, vérifiez le seuil suivant avant de dépenser davantage.",
+  "source": "Source : captures d'écran du jeu SyndiCate. Les points et les horaires sont des exemples. Consultez l'aide en jeu pour connaître la date limite de rembobinage et les règles de changement."
+}

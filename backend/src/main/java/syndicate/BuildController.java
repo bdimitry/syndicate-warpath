@@ -1,0 +1,54 @@
+package syndicate;
+
+import java.net.URI;
+import java.util.*;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.http.*;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/api")
+class BuildController {
+    private final Catalog catalog;
+    private final BuildStore store;
+    private final AdminAccess admin;
+    private final URI site;
+    BuildController(Catalog catalog,BuildStore store,AdminAccess admin,@Value("${syndicate.site-url}") URI site) {
+        this.catalog=catalog;this.store=store;this.admin=admin;this.site=site;
+    }
+    @PostMapping("/builds")
+    ResponseEntity<?> publish(@RequestBody Catalog.Publication build) {return save(build,"community");}
+    @PostMapping("/admin/builds")
+    ResponseEntity<?> official(@RequestHeader(value="Authorization",required=false) String token,@RequestBody Catalog.Publication build) {
+        admin.check(token);return save(build,"official");
+    }
+    private ResponseEntity<?> save(Catalog.Publication p,String status) {
+        var r=store.publish(catalog.document(p,status));
+        var link=site.resolve("ru/builds/?id="+r.id());
+        return ResponseEntity.status(r.created()?201:409).location(link).body(r.created()?Map.of("id",r.id(),"url",link):
+            Map.of("id",r.id(),"url",link,"code","DUPLICATE_BUILD"));
+    }
+    @RequestMapping(value="/admin/builds/{id}/approval",method={RequestMethod.PUT,RequestMethod.DELETE})
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void approval(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,
+                  jakarta.servlet.http.HttpServletRequest request) {
+        admin.check(token);boolean add=request.getMethod().equals("PUT");
+        store.transition(id,add?"community":"community_approved",add?"community_approved":"community");
+    }
+    @RequestMapping(value="/admin/builds/{id}/outdated",method={RequestMethod.PUT,RequestMethod.DELETE})
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void outdated(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,
+                  jakarta.servlet.http.HttpServletRequest request) {
+        admin.check(token);boolean mark=request.getMethod().equals("PUT");
+        store.transition(id,mark?"official":"official_outdated",mark?"official_outdated":"official");
+    }
+    @PatchMapping("/admin/builds/{id}/tasks")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void tasks(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,@RequestBody Catalog.Tasks tasks) {
+        admin.check(token);store.tasks(id,catalog.tasks(tasks));
+    }
+    @ExceptionHandler(Catalog.Invalid.class)
+    ResponseEntity<?> invalid(Catalog.Invalid e) {
+        return ResponseEntity.status(422).body(Map.of("code",e.getMessage(),"field",e.field));
+    }
+}

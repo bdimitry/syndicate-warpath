@@ -1,5 +1,5 @@
 const badges = {
- ru:'БОМБАРДИРОВЩИК', en:'BOMBER', vi:'MÁY BAY NÉM BOM', ar:'قاذفة', pl:'BOMBOWIEC', pt:'BOMBARDEIRO',
+ ru:'БОМБАРДИРОВЩИК', fr:"BOMBARDIER", en:'BOMBER', vi:'MÁY BAY NÉM BOM', ar:'قاذفة', pl:'BOMBOWIEC', pt:'BOMBARDEIRO',
 };
 
 export const bomberGroups = [
@@ -19,7 +19,17 @@ export const bomberCopy = {
   ],
   types:['Бомбардировщик Либерти','Точечный бомбардировщик'],
  },
- en:{
+ fr:{
+  intro:"Cinq paires de chasseurs et deux paires de bombardiers : builds SyndiCate, compatibilité des factions et conditions de compétences.",
+  headings:["Bombardier · Liberté","Bombardiers de précision · Vanguard et Martyrs"],
+  intros:["Ol' Stache + Lone Eagle pour le Liberty Bomber.","Ol' Stache + Dawn Striker pour les bombardiers de précision Vanguard et Martyrs."],
+  whys:["Le choix de faction tient compte des bonus du Liberty Bomber de Lone Eagle.","SyndiCate recommande cette paire pour les bombardiers de précision de ces deux factions ; vérifiez la classe de l'avion avant de l'attribuer."],
+  reasons:[
+   "Ol' Stache renforce le bombardier ; Lone Eagle ajoute des bonus d'efficacité de bombardement spécifiquement pour Liberty. Réévaluez la paire lorsque vous changez de faction car les effets disponibles changent. Les bonus d'éveil nécessitent l'éveil.",
+   "Ol' Stache et Dawn Striker infligent des dégâts lors des bombardements, maintenant la pression sur la cible sélectionnée. SyndiCate recommande cette paire pour Vanguard et Martyrs. Le bouclier de Dawn Striker est conditionnel ; tenir compte du risque d’interception.",
+  ],
+  types:["Bombardier Liberté","Bombardier de précision"],
+ }, en:{
   intro:'Five fighter pairs and two bomber pairs: SyndiCate builds, faction compatibility and skill conditions.',
   headings:['Bomber · Liberty','Precision bombers · Vanguard and Martyrs'],
   intros:["Ol’ Stache + Lone Eagle for the Liberty Bomber.","Ol’ Stache + Dawn Striker for Vanguard and Martyrs precision bombers."],

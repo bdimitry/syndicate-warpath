@@ -1,0 +1,53 @@
+{
+  "freezeTitle": "Co chwilowo wstrzymać",
+  "freezeIntro": "W pośpiechu zachowaj deski, cegły, beton, stalowe belki i asfalt, aby osiągnąć następny cel. Przerwa opóźnia opcjonalne ulepszenia bez zatrzymywania działającej Bazy.",
+  "speedTitle": "Jak szybciej osiągać postępy",
+  "speedIntro": "Celuj w wąskie gardło: produkcję potrzebnych materiałów, badania i przydatne ulepszenia. Najpierw sprawdź, która akcja i licznik czasu są faktycznie dostępne w grze.",
+  "exceptionLabel": "Kiedy zrobić wyjątek",
+  "freeze": [
+    {
+      "title": "Nie zrównaj jednakowo wszystkich pięciu koszar",
+      "text": "Skoncentruj materiały na jednym lub dwóch odpowiednich koszarach i obowiązkowych wymaganiach CC. Odłóż inne; rozwijaj poziomy jednostek, części i badania dla swojej głównej armii.",
+      "why": "Pozwala to uniknąć wydawania materiałów budowlanych na niewykorzystane formacje. Poziomy koszar wpływają na pojemność i prędkość treningu, których części nie zastępują. Traktowanie Koszar jako prawie bezużytecznych po odblokowaniu poziomu nie jest uniwersalną zasadą.",
+      "exception": "Ulepsz potrzebne koszary, gdy ogranicza to twoją główną formację, szkolenie, uzupełnienie lub wymagane ulepszenie."
+    },
+    {
+      "title": "Producenci zasobów: celuj w okolicach 15–20, a następnie zatrzymaj się",
+      "text": "Zgodnie z planem pilnym SyndiCate budynki skarbowe/fundusze, produkcja ropy i stali mogą zostać wstrzymane na poziomach 15–20. Uzupełniaj zwykłe zasoby poprzez gromadzenie map, działające ciężarówki i nagrody z wydarzeń.",
+      "why": "Producenci opcjonalni konkurują z CC i produkcją o materiały. Poziomy 15–20 stanowią cel planowania, a nie obliczone maksimum. Miesięczny zwrot wymaga kosztów, zysków z produkcji i częstotliwości zbiórki, aby go wesprzeć; zwykłe zasoby również nie zastępują gotowych materiałów budowlanych.",
+      "exception": "Wznów, gdy jest to wymagane, gdy jest to przydatne do indeksu kompilacji lub gdy aktualizacja rozwiąże rzeczywisty niedobór zasobów. Konto dla Twojej aktywności na mapie."
+    },
+    {
+      "title": "Pamięć masowa i radar: aktualizacja nie bez powodu",
+      "text": "Jeśli Twoja wersja posiada możliwość rozbudowy budynków/funkcji Magazynu lub Radaru, odłóż opcjonalne poziomy. Sprawdź aktualne warunki CC i Wall oraz odblokowane funkcje.",
+      "why": "Ulepszenie bez celu krótkoterminowego powoduje pobranie materiałów z Twojej trasy. Nazwa lub przewodnik po innej wersji nie określa budynku obowiązkowego.",
+      "exception": "Uaktualnij do wyświetlanych wymagań lub przydatnego odblokowania potrzebnego teraz; nie blokuj funkcji krytycznej tylko po to, aby utrzymać niski poziom."
+    }
+  ],
+  "speed": [
+    {
+      "title": "Nadaj priorytet przemysłowi już na wczesnym etapie",
+      "text": "Postępuj zgodnie z planem badawczym dla przemysłu i przemysłu zaawansowanego. Przeczytaj aktualne premie za produkcję materiałów i zasoby; liczyć prędkość budowy tylko tam, gdzie jest to wyraźnie określone i ma zastosowanie.",
+      "why": "Wczesne premie ekonomiczne przynoszą korzyści w późniejszych cyklach i przygotowaniu materiałów. Dokładne oszczędności zależą od odblokowanych badań i kolejek; setki godzin na poziomach 28–32 wymagają obliczeń, a nie założeń.",
+      "exception": "Produkcja materiałów i samo ulepszanie budynków to różne działania. Dopasuj każdy efekt technologii do rzeczywistego wąskiego gardła."
+    },
+    {
+      "title": "Inżynieria: produkuj o krok do przodu",
+      "text": "Utrzymuj dostępne linie zajęte potrzebnymi zamówieniami. Przygotowując kolejny CC, wyprodukuj odblokowane stalowe belki/profile, asfalt, beton i inne materiały zgodnie z rzeczywistymi kosztami następnego celu, łącznie z Murem.",
+      "why": "Produkcja zaawansowana eliminuje oczekiwanie, które w innym przypadku rozpoczęłoby się dopiero po wykryciu niedoboru. Wypełnianie szczelin niepotrzebnymi materiałami może zamiast tego opóźnić potrzebne zamówienie.",
+      "exception": "Zmień kolejkę, gdy zmienią się wymagania lub zapasy. Sprawdź nazwy materiałów i dostępność na poziomie Centrum Inżynierskiego."
+    },
+    {
+      "title": "Sojusz, terytorium i pomoc: sprawdź efekt",
+      "text": "Zanim ruszysz, sprawdź aktywne badania sojuszy, umiejętności, premie terytorialne i ich warunki. Jeśli odpowiedni licznik czasu ma przycisk pomocy, poproś o pomoc i skorzystaj z dostępnych odpowiedzi sojuszników przed przyspieszeniem.",
+      "why": "Obowiązujące darmowe bonusy lub pomagają zmniejszyć pozostałą potrzebę przyspieszeń. Bycie w pobliżu Kwatery Głównej Sojuszu samo w sobie nie zapewnia premii, a pomoc przez jeden czas nie oznacza pomocy w każdej akcji.",
+      "exception": "Jeśli nie ma odpowiedniego bonusu, licznika czasu ani pomocy, kontynuuj, nie czekając na niedostępną mechanikę. Nie wymagaj budowy wyłącznie terytorialnej bez faktycznego stanu."
+    },
+    {
+      "title": "Dopasuj przydatne ulepszenia do wydarzeń",
+      "text": "Przed wydaniem sprawdź Battle Honors/Wyścig zbrojeń i bieżący etap Jurisdiction. Dopasuj przyrost mocy budynku do zadań energetycznych, a przyspieszenie produkcji do zadań dla tego typu przyspieszenia. Wybierz osiągalny próg nagrody.",
+      "why": "Jedna przydatna akcja może przyspieszyć kilka pasujących wydarzeń. Ukończenie budowy i przyspieszenie wydatków to różne warunki. Złoto lub przyspieszenia zwracają się tylko wtedy, gdy są uwzględnione w zdobytej nagrodzie, a nie automatycznie przy każdym wydaniu.",
+      "exception": "Jeśli oczekiwanie blokuje ważne odblokowanie lub produkcję, rozważ opóźnienie. Kalendarz witryny ma charakter wskazówek; sprawdź aktualne zadania i zresetuj czasy w grze."
+    }
+  ]
+}
