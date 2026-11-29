@@ -114,8 +114,8 @@ function Builds({lang,guides: routeGuides,recommended=false}){
     return ()=>observer.disconnect();
   },[]);
   const guides={tanks,infantry,artillery,aircraft,naval};
-  if(recommended&&!id)return <main className="section build-page" id="guide"><h1>{t.recommendations}</h1>
-    {token&&<a className="studio-link" href={pageUrl(lang,'official-builder')}>{t.officialBuilder}</a>}
+  if(recommended&&!id)return <main className="build-page recommendations-index" id="guide"><header className="recommendations-heading"><h1>{t.recommendations}</h1>
+    {token&&<a className="studio-link" href={pageUrl(lang,'official-builder')}>{t.officialBuilder}</a>}</header>
     <OfficerBuildLinks lang={lang} guides={routeGuides}/></main>;
   return <main className="section build-page build-library" id="guide"><header className="library-heading"><div><h1>{recommended?t.recommendations:t.builds}</h1><p>{recommended?t.introRec:t.introBuild}</p></div><a className="studio-link" href={pageUrl(lang,'builder')}>{t.newBuild}</a></header>
 

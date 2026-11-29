@@ -86,3 +86,39 @@
  .catalog-controls .build-filters[data-open=false]{display:none}
  .build-studio .build-roles{grid-template-columns:minmax(0,1fr)}
 }
+.build-page.recommendations-index {
+  box-sizing:border-box;
+  width:min(100%,1440px);
+  max-width:none;
+  margin-inline:auto;
+  padding:clamp(28px,5vw,76px) clamp(16px,4vw,64px);
+}
+.recommendations-heading {
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:18px 32px;
+  margin-block-end:clamp(24px,3vw,44px);
+}
+.recommendations-index .recommendations-heading h1 {
+  flex:1 1 540px;
+  margin:0;
+  font-size:clamp(2.1rem,4.6vw,4rem);
+  line-height:1.08;
+}
+.recommendations-heading .studio-link {
+  display:inline-flex;
+  align-items:center;
+  max-width:100%;
+  min-height:44px;
+  box-sizing:border-box;
+  text-decoration:none;
+}
+.recommendations-index .hub-builds {grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.6vw,24px)}
+.recommendations-index .hub-build {display:flex;flex-direction:column;min-width:0}
+.recommendations-index .hub-build img {display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.recommendations-index .hub-build>div {flex:1;align-items:baseline;padding-block:12px}
+.recommendations-index .hub-build h3 {margin:0}
+@media (max-width:1000px){.recommendations-index .hub-builds{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:650px){.recommendations-index .hub-builds{grid-template-columns:repeat(2,minmax(0,1fr))}}
