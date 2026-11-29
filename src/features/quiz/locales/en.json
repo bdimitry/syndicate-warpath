@@ -1,0 +1,14 @@
+{
+  "title": "Guide quiz",
+  "intro": "Use the game screenshot to identify the marked detail. You can skip questions.",
+  "general": "General quiz",
+  "start": "Start",
+  "prompt": "Which explanation describes the marked detail?",
+  "submit": "Submit quiz",
+  "correct": "Correct",
+  "incorrect": "Incorrect",
+  "skipped": "Skipped",
+  "solution": "Correct answer",
+  "restart": "New quiz",
+  "topic": "Topic"
+}

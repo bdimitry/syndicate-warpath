@@ -13,9 +13,9 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
   const t=cardCopy[lang], context=cardContext(groupId), key=`${groupId}:${pair.join('+')}`, original=referenceLoadouts[key];
   const stagedGear=workbookGear[key], gearCopy=workbookGearCopy[lang];
   const options=[...(original?[original]:[]),...(workbookLoadouts[key]||[])], [selected,setSelected]=useState(0), loadout=options[selected];
-  const names=pair.map(id=>lang==='ru'?officers[id].ru:officers[id].en);
+  const names=pair.map(id=>officers[id][lang] ?? officers[id].en);
   const portraitSize=id=>officers[id].portrait||(id==='scavenger'?{width:136,height:192}:{width:216,height:180});
-  return <div className={`tank-pair officer-build-card${featured ? ' tank-pair-featured' : ''}`} data-pair={pair.join('+')}>
+  return <div id={`pair-${groupId}-${pair.join('-')}`} className={`tank-pair officer-build-card${featured ? ' tank-pair-featured' : ''}`} data-pair={pair.join('+')}>
     <div className="build-visual">
       <div className="build-classification"><span>{label}</span><span>SYNDICATE</span></div>
       <div className="tank-pair-portraits build-portrait-stage">

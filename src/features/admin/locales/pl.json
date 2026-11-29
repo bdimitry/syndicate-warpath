@@ -1,0 +1,10 @@
+{
+  "title": "Logowanie administratora",
+  "email": "Adres e-mail",
+  "password": "Hasło",
+  "submit": "Zaloguj się",
+  "logout": "Wyloguj się",
+  "unavailable": "Skonfiguruj Supabase, aby włączyć logowanie.",
+  "error": "Żądanie nie powiodło się. Sprawdź dane i połączenie.",
+  "pending": "Proszę czekać…"
+}

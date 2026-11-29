@@ -1,0 +1,63 @@
+{
+  "label": "Dlaczego to pomaga",
+  "home": "Zacznij od bieżącego ograniczenia: brakujące kopie oznaczają przewodnik po jednostkach; brakujące materiały oznaczają części; niejasne priorytety oznaczają badania. Rozwiąż konkretny problem, a następnie skorzystaj z kalendarza, aby zdobyć dodatkowe nagrody za działania, których już potrzebujesz.",
+  "research": [
+    "Premie ekonomiczne wspierają wiele późniejszych ulepszeń: dochód zasobów i szybkość rozwoju określają, jak często możesz ulepszać armię. SyndiCate traktuje ten fundament priorytetowo, podczas gdy Honory Miejskie i poziom 120 zachowują postęp wydarzenia i użyteczną jednostkę bojową. Z jedną kolejką, alternatywnymi ścieżkami; cele równoległe nie wymagają kolejek zakupowych.",
+    "City Honors poprawia punktację wydarzeń i dostęp do nagród. Po dotarciu do kluczowej ścieżki ukończenie gałęzi wzmacnia inne przydatne działania. Nagrody z późniejszych cykli mogą następnie wesprzeć rozwój, zanim dostawy zostaną przeznaczone na głębokie badania wojskowe.",
+    "Limit poziomu 200 nie oznacza poziomu jednostki za ciebie; rzeczywiste ulepszenia nadal kosztują zasoby. Plan ten najpierw zapewnia wsparcie gospodarcze i związane z wydarzeniami, a następnie inwestuje w jedną podstawową jednostkę. Odblokowanie zakrętek dla wielu jednostek stwarza jednocześnie kilka kosztownych wymagań.",
+    "Jedna ukończona ścieżka docelowa dociera do określonej karty. Podział tych samych zasobów na kilka typów może sprawić, że każda ścieżka będzie niedokończona. Pierwsza karta celu jest wyraźnym kamieniem milowym, przy którym należy ponownie ocenić priorytety.",
+    "Gdy jednostka podstawowa osiągnie docelowy kamień milowy, dalsze wydatki w jednym oddziale mogą pozostawić inne słabe punkty bez nadzoru. Porównaj kolejną korzyść badawczą z obecnymi ograniczeniami swojej armii i gospodarki. Równowaga oznacza zajmowanie się użytecznymi potrzebami, a nie równy poziom wszędzie."
+  ],
+  "researchTracks": [
+    "Postęp gospodarczy wspiera to konto, a nie tylko jeden typ żołnierzy. Wcześniejsze przydatne bonusy przynoszą większe korzyści w przypadku następujących po nich działań.",
+    "Minimalne wymagania wstępne pozwalają zaopatrzyć się w końcowy użyteczny efekt. Maksymalizacja każdego węzła pośredniego najpierw opóźnia ten wynik; pełne ukończenie następuje później.",
+    "Jednostka użyteczna jest nadal potrzebna do walki i zadań w trakcie rozwoju gospodarczego. Jeden docelowy limit poziomu zapewnia to minimum bez rozdzielania zasobów na kilka typów."
+  ],
+  "units": {
+    "tiers": "Poziomy gwiazdy definiują wymagania montażowe; poziomy doświadczenia służą innemu celowi. Jednostka z dużym doświadczeniem może nadal być niewłaściwym poziomem gwiazdowym dla wymaganego materiału.",
+    "rules": [
+      "W razie potrzeby różne modele nie mogą zastąpić identycznych kopii. Rozproszone materiały pozostają zablokowane w jednostkach pośrednich, zamiast posuwać się do przodu jednostki głównej.",
+      "Jako zwykły materiał może służyć inna kwalifikująca się jednostka z tego samego obozu, przy czym potrzebny będzie identyczny egzemplarz, który będzie musiał zostać ponownie uzyskany. Utrzymanie go pozwala uniknąć tworzenia nowych niedoborów.",
+      "Planowanie łączy dzisiejszy montaż z następnym. W przeciwnym razie możesz utworzyć jednostkę pośrednią bez kopii potrzebnych do kontynuowania."
+    ],
+    "assembly": "Jednostka główna plus dwie identyczne kopie wyjaśniają zasadę 7.0: kosztowny zespół pośredni powinien wspierać docelowy 7.1. To jest plan wydatków sojuszu, a nie zakaz tymczasowego używania istniejącej wersji 7.0.",
+    "coupons": [
+      "Wybór frakcji pomaga, gdy docelowa armia jest już ustalona. Koszt wyboru obsługuje wówczas jeden plan, a nie powtarzalne zmiany.",
+      "Jedna frakcja koncentruje przychodzące karty w wybranym przez ciebie kierunku. Nie gwarantuje konkretnego modelu, ale pozwala uniknąć dzielenia ograniczonych kuponów pomiędzy konkurencyjnymi planami.",
+      "Wybierz tę samą frakcję, aby otrzymać nagrodę za kamień milowy wspierający plan. Pojedyncza jednostka pozostaje losowa, więc nie licz jej jako gwarantowanego brakującego egzemplarza."
+    ],
+    "warning": "SyndiCate zaleca demontaż zbędnych jednostek 7.0–7.2 frakcji, której fragmentów potrzebujesz. Zachowaj kupony na skrzynie głównej frakcji. Sprawdź podgląd zwrotu. Demontaż zużywa jednostkę, więc zachowaj jednostki bojowe i kopie potrzebne do montażu.",
+    "checks": "Sprawdzenie przed potwierdzeniem kosztuje mniej niż poprawienie zużytej karty. Zapytaj sojusz, kiedy ta sama kopia może być celem bojowym lub materiałem dla innego zgromadzenia."
+  },
+  "events": {
+    "days": [
+      "Zbieranie i tak dostarcza przydatnych zasobów; pasujący etap dodaje nagrody bez kuponów i pośpiechów. Zbierajcie się także w inne dni.",
+      "Zyski mocy i wykorzystanie pośpiechu punktują inaczej. Dopasuj przydatny podstawowy postęp do etapu; przechowuj ograniczone klucze, dopóki lista punktacji wyraźnie ich nie uwzględni.",
+      "Rozpocznij badania z wyprzedzeniem i dopasuj ich ukończenie do etapu punktacji mocy. Kolejka się przesuwa; oddzielnie oceniaj punktację w pośpiechu.",
+      "Kupony można łatwo zapisać na dzień ich zdobycia. Rysowanie może wtedy również przynieść nagrody z wydarzenia, ale nigdy nie zmieniaj frakcji ani nie montuj niechcianych jednostek tylko dla punktów.",
+      "Dwie opcje rozwoju pozwalają dokończyć tę, która jest bardziej przydatna. Niepotrzebnie kosztowny budynek może kosztować więcej niż nagroda z wydarzenia.",
+      "Punkty zależą od kwalifikujących się wydatków w trybie pilnym. Przyspiesz użyteczną produkcję lub badania, zamiast zużywać zapasy tylko dlatego, że jest sobota.",
+      "Dzień mieszany to kolejne okno na przydatne zadania i nagrody, a nie powód do opróżniania zapasów przed końcem tygodnia."
+    ],
+    "steps": [
+      "Jedno wydarzenie może zaliczyć akcję, podczas gdy drugie nie. Zaznaczenie obu pozwoli uniknąć zdobycia tylko części oczekiwanych nagród.",
+      "Nagrody mają progi. Zapasy, które nie mogą osiągnąć następnej wybranej nagrody, mogą być bardziej przydatne i zapisane na inny etap.",
+      "Dopasowanie punktacji zapewnia więcej nagród za tę samą użyteczną akcję. Oszczędza zasoby, zamiast wymagać dodatkowych, niepotrzebnych wydatków.",
+      "Punkty etapowe nie przechodzą. Po Twoim celu reszta może osiągnąć kolejną nagrodę w późniejszym oknie dopasowania."
+    ],
+    "honors": "Battle Honors dodaje statuetki oficerów, więc te same zaplanowane wydatki mogą pozwolić na zdobycie bardziej przydatnego pakietu nagród. To nie sprawia, że ​​każdy wydatek jest opłacalny: porównaj osiągalne kamienie milowe, rzeczywiste nagrody i rozwój, który opóźniłbyś.",
+    "plan": "Posiadanie zapasów samo w sobie nie sprawia, że wydawanie pieniędzy jest opłacalne. Wszystkie cztery kontrole łączą rozwój konta z nagrodami, a nie zmuszają je do rywalizacji o ten sam zasób.",
+    "sources": "Wydarzenia się zmieniają, a stare harmonogramy mogą wyglądać przekonująco. Źródła pokazują, skąd pochodzą porady; lista punktacji i licznik czasu bieżącego wydarzenia mają pierwszeństwo."
+  },
+  "parts": {
+    "materials": "Schematy i materiały ograniczają możliwość tworzenia przedmiotów oddzielnie. Skrzynie z wyborem i uniwersalne materiały mogą rozwiązać przyszłe niedobory; wydawanie ich bez celu może spowodować, że zostanie ci mnóstwo złego typu.",
+    "campaign": "Niepotrzebna miedź może zasilić następną jednostkę, a słabo ukończona część nie poprawia już twojej jednostki podstawowej. Automatyczny demontaż regularnie uwalnia materiały bez pracy ręcznej. Wyjątkiem są wczesne konta, które nadal potrzebują miedzi do pustych miejsc.",
+    "blueprints": "Niewykorzystany plan nie zapewnia korzyści bojowych w magazynie. Konwersja przekierowuje jej wartość w kierunku bieżącego celu, ale zużywa oryginał: przyszłe jednostki, uniwersalne miejsca lub nowoczesna konwersja mogą nadal tego potrzebować.",
+    "perfect": "Funkcjonalne wyposażenie już działa; powtarzalne rzemiosło zużywa ograniczone projekty, nie gwarantując lepszego wyniku. Wypełnianie przydatnych miejsc w pierwszej kolejności zmniejsza poleganie na szczęściu. W porównaniu uwzględnij straty w złocie ++ z demontażu.",
+    "choice": "Statystyka jest cenna, gdy rozwiązuje zadanie tej jednostki. Wyższa moc całkowita nie oznacza lepszej wydajności w stosunku do celu. Porównaj rzeczywiste statystyki i role tych samych oficerów i wzmocnień.",
+    "mechanic": "Mechanik poprawia tylko obsługiwane statystyki. Jeśli penetracja, mobilność lub inna specjalna statystyka jest ograniczeniem, więcej kluczy nie rozwiąże tego automatycznie. Zidentyfikuj słabość przed wyborem mechanika lub części zamiennej.",
+    "dismantle": "Demontaż powoduje ponowne wykorzystanie materiałów, ale niszczy przedmiot i nie przywraca jego planu. Złoto ++ traci również połowę swoich materiałów. Przeniesienie przydatnej części do innej jednostki może zatem pokonać późniejszy demontaż i ponowne wykonanie.",
+    "sources": "Stałe źródła i wydarzenia sojuszu oferują możliwości bez przypadkowych zakupów. Waluta sklepu służy również innym potrzebom, więc dopasuj faktyczną nagrodę do swoich niedoborów. Pomaganie sojusznikom w Spadochroniarzach również wspiera wspólny wynik.",
+    "routine": "Te nawyki łączą dzienny dochód z planowanym wyposażeniem: łupy stają się materiałami, nadwyżki planów finansują ukierunkowane zakupy, a nieodwracalne działania są sprawdzane. Mniej zapasów trafia do niechcianych przedmiotów lub poprawiania błędów."
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "title": "Parts: turn bronze into a stronger loadout",
+  "intro": "Build a steady material supply, convert surplus blueprints and equip your main unit for its actual job.",
+  "tag": "EQUIPMENT / DEVELOPMENT",
+  "back": "Back to home",
+  "toc": "In this guide",
+  "ready": "Read the guide",
+  "sourceLabel": "Read more",
+  "summary": [
+    "Enable campaign bronze auto-disassembly.",
+    "Convert surplus silver and unwanted blueprints after checking them.",
+    "Build a useful loadout before chasing perfect crafts."
+  ],
+  "sections": [
+    {
+      "id": "materials",
+      "title": "Blueprints, materials and finished parts",
+      "paragraphs": [
+        "A blueprint defines what you can craft. Materials pay for crafting. A finished part equips to a unit and provides stats. Owning blueprints does not mean you have enough materials for a complete loadout.",
+        "Part materials are different from unit modification cogs and building supplies. Read item descriptions. Lower-grade materials can be synthesized into higher grades; check the current ratio and extra cost before confirming."
+      ],
+      "bullets": [
+        "Open choice chests for a specific shortage.",
+        "Save universal materials for the type you lack.",
+        "Do not synthesize your entire stockpile without a crafting plan."
+      ]
+    },
+    {
+      "id": "campaign",
+      "title": "The campaign bronze auto-disassembly checkbox",
+      "paragraphs": [
+        "On the main campaign screen, enable “Автоматически разбирать детали уровня Медь” at the bottom left. “Медь” is Copper, the bronze tier discussed here. This recycles eligible incoming parts into materials rather than storing finished items; it does not improve drop quality.",
+        "Once you use stronger equipment, this is a useful daily habit. With the box unchecked, materials are not lost: they remain tied up in parts until you dismantle them manually."
+      ],
+      "bullets": [
+        "Open the main campaign screen.",
+        "Enable Copper part auto-disassembly at the bottom left.",
+        "Claim available rewards, then check your materials and whether the setting persists.",
+        "Inspect older bronze separately; do not assume the checkbox clears all inventory."
+      ],
+      "callout": "At the very beginning, fill empty equipment slots first. Keep any bronze you still need before enabling automatic recycling."
+    },
+    {
+      "id": "blueprints",
+      "title": "Convert surplus blueprints",
+      "paragraphs": [
+        "When silver parts no longer serve your core army, convert surplus silver blueprints. Do the same with unit types outside your development plan. Do not hoard items you have no use for.",
+        "Path: base → Parts Workshop → Conversion / Blueprint Conversion. The entry may be above the building or inside its menu, depending on the version. Conversion turns blueprints into research points, which you spend in the Conversion Store. It is not a direct one-for-one blueprint exchange."
+      ],
+      "bullets": [
+        "Open Blueprint Conversion in the Parts Workshop.",
+        "Filter by camp and unit type. This screenshot has no separate quality filter; inspect silver quality on the blueprint cards.",
+        "Select unwanted items and inspect rare blueprints and the point preview individually.",
+        "Confirm conversion and open its store.",
+        "Buy needed blueprints or materials. A random chest is different from a selector."
+      ],
+      "example": {
+        "title": "Example: an artillery-focused army",
+        "text": "Convert surplus silver and blueprints for units you do not plan to use, then direct the points toward artillery. Keep blueprints needed for a future second army or modern conversion. Inspect gold + and ++ individually."
+      },
+      "callout": "Never blindly select every gold blueprint. Check current and future compatibility, universal slots and modern conversion options first.",
+      "sources": [
+        "conversion",
+        "workshop"
+      ]
+    },
+    {
+      "id": "perfect",
+      "title": "Understanding “perfect” crafts",
+      "paragraphs": [
+        "“Perfect” is a community term for a successful crafting result. Distinguish the quality tier (gold, gold +, gold ++) from the stat value within its possible range. Matching colors do not guarantee matching stats.",
+        "For classic parts, an improved crafting outcome can mean a gold + part from a gold blueprint, or a gold ++ part from a gold + blueprint. These are possible successful outcomes, not a guaranteed recipe to upgrade an equipped item. A maximum stat within a tier is different from moving to the next tier.",
+        "Crafting can produce an improved result. A relevant ordinary gold blueprint may therefore still be useful for another attempt. An upgrade is not guaranteed: use the current game information for odds and conditions, not claims that a fixed number of failures guarantees success.",
+        "First equip a functional loadout. Then choose an important part and compare a new attempt’s cost with the dismantling preview. Getting an improved blueprint and getting a better crafting result are separate outcomes, not a guaranteed chain."
+      ],
+      "example": {
+        "title": "An example without invented odds",
+        "text": "If you already have a useful gold gun, compare another attempt with crafting missing protection or an engine. Repeated crafting should not leave your main unit without a working loadout."
+      },
+      "callout": "Quality plus signs are not Mechanic levels. Gold ++ still needs the right stats and unit compatibility.",
+      "sources": [
+        "perfect"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "Choose parts for the unit’s role",
+      "paragraphs": [
+        "Start with the role, then stats, compatibility, camp and cost. Total power and red dots are hints, not a complete decision. Compare on the same unit with the same officers and buffs.",
+        "Read every stat line. Flat bonuses and percentages differ. Target damage, reload, accuracy, penetration, range, mobility and resistance matter only where they actually exist and apply to that unit."
+      ],
+      "rows": [
+        [
+          "Artillery / damage dealer",
+          "Prioritize useful offensive stats, while retaining enough survival and mobility to keep firing."
+        ],
+        [
+          "Tank / frontline",
+          "Survival against the attacks it actually takes: HP, armor and appropriate resistances."
+        ],
+        [
+          "Mobile unit",
+          "Balance damage, speed and survival for the assignment."
+        ],
+        [
+          "Air force and navy",
+          "Use compatible class-specific parts; a ground loadout is not a universal template."
+        ]
+      ],
+      "callout": "Check camp bonuses and slot restrictions on the card. Do not choose solely by color.",
+      "sources": [
+        "workshop"
+      ]
+    },
+    {
+      "id": "mechanic",
+      "title": "Mechanic: Firepower and HP",
+      "paragraphs": [
+        "Part Mechanic increases the Firepower and HP bonuses from equipped parts. It does not also multiply penetration, armor depth, range, accuracy, movement speed or reload.",
+        "Firepower is not the final damage shown in a battle report: targets, resistance and other multipliers still matter. “Damage and HP” is shorthand; Firepower and HP is more precise.",
+        "Prioritize wrenches for your main combat unit. Progress applies to that unit, not automatically to the entire army. Modern units have separate offensive and defensive systems; their direct gains and part bonuses are not the quality tier of the equipped item."
+      ],
+      "example": {
+        "title": "Read the effect correctly",
+        "text": "For a part with Firepower and penetration, Mechanic strengthens the applicable Firepower bonus, not penetration by the same percentage. For a part with HP and speed, it improves HP, not speed."
+      },
+      "sources": [
+        "mechanic",
+        "modern"
+      ]
+    },
+    {
+      "id": "dismantle",
+      "title": "Dismantling and reusing materials",
+      "paragraphs": [
+        "Dismantling destroys a finished part and returns the resources shown in its preview. It releases materials from outdated items, surplus copies and unsuccessful attempts. Blueprint conversion, part dismantling and unit restoration are different operations.",
+        "Open the Parts Workshop or Disassembly Plant, choose part dismantling, filter and select an unwanted item. Check whether another unit needs it and read the entire return list. Unequip it first if necessary, then confirm.",
+        "The player-provided in-game screenshot states: dismantling gold ++ returns 50% of the materials spent; other parts return all materials. Blueprints are not returned. Recrafting therefore needs a new blueprint even when all materials return. Check the preview separately for any other costs."
+      ],
+      "bullets": [
+        "Unneeded bronze is regular raw material.",
+        "Replace a working part before deciding what to do with the old one.",
+        "Exclude rare gold + / ++ and useful duplicates from bulk selection.",
+        "Compare a new craft with the real return, not the original crafting cost."
+      ],
+      "sources": [
+        "recycling",
+        "workshop"
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Where to get blueprints and materials",
+      "paragraphs": [
+        "Check whether a reward is a finished part, blueprint, blueprint fragments or materials. They are not interchangeable. Store stock, limits and unlocks depend on progress and the active event."
+      ],
+      "rows": [
+        [
+          "Alliance Store",
+          "Look for useful blueprint chests. Some stock requires alliance research."
+        ],
+        [
+          "Arena Store",
+          "Check available blueprints and chests against other important uses of arena currency."
+        ],
+        [
+          "Conversion Store",
+          "Turn surplus blueprints into research points for targeted purchases. Quality tiers may have different exchange conditions."
+        ],
+        [
+          "Campaign",
+          "Progress missions, collect rewards and recycle unwanted bronze for a steady material base."
+        ],
+        [
+          "Paratrooper Invasion",
+          "A SyndiCate priority for parts: rewards include blueprints and materials. Attend the agreed start, help allies defend and claim available personal and alliance rewards. This is an alliance recommendation, not a universal profit calculation."
+        ],
+        [
+          "Other events and shops",
+          "Seasonal exchanges and blueprint events; Jurisdiction and weekly rewards for materials. Check current Campaign, VIP and Black Market offers."
+        ]
+      ],
+      "callout": "Do not miss Paratroopers while waiting for a perfect drop. Check the rewards for your difficulty and contribute to the shared defense.",
+      "sources": [
+        "invasion",
+        "workshop",
+        "conversion"
+      ]
+    },
+    {
+      "id": "routine",
+      "title": "SyndiCate checklist",
+      "bullets": [
+        "Claim campaign rewards and keep bronze auto-disassembly configured.",
+        "Choose your main unit and target part before opening choice chests.",
+        "Convert surplus silver and unwanted unit types after checking.",
+        "Role and a functional loadout matter more than color and total power.",
+        "Read the dismantling return, especially for gold ++.",
+        "Stockpile with a purpose, attend Paratroopers and check stores.",
+        "If an event scores crafting or dismantling, align it with the calendar; do not craft useless items just for points."
+      ],
+      "callout": "Check the resulting part’s compatibility before modern conversion. Plan before an irreversible exchange."
+    }
+  ],
+  "evidence": "Building locations, campaign auto-disassembly, conversion, dismantling and stores use player-provided screenshots. Mechanic was checked against Lilith posts; perfect crafting uses community sources. The AK-190 screenshot shows a perfect crafting result. Prices and stock are account examples, not permanent store conditions."
+}

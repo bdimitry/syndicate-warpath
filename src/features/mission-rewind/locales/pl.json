@@ -1,0 +1,29 @@
+{
+  "title": "Wznawianie misji w Jurisdiction",
+  "intro": "Wznawianie misji pozwala wrócić do niedokończonego etapu z listy. W danym momencie aktywny jest jeden etap Jurisdiction. Wybierz etap pasujący do działania, które planujesz teraz.",
+  "steps": [
+    [
+      "1. Sprawdź bieżący etap",
+      "Ekran Jurisdiction z przyciskiem wznawiania, paskiem nagród i zadaniami.",
+      "Otwórz wznawianie misji po lewej, aby zobaczyć dostępne niedokończone etapy.",
+      "Porównaj punkty z progiem wybranej skrzyni. Na zdjęciu widać 119 000 punktów, dwie pierwsze skrzynie są oznaczone, a trzecia wymaga 600 000. Jeśli cel obejmował dwie pierwsze, rozważ inny etap.",
+      "Przeczytaj warunki bieżącego etapu. W przykładzie liczą się wymienione przyspieszenia oraz karty i chipy obliczeniowe. Jeśli planujesz ich użyć, sprawdź ten etap przed zmianą."
+    ],
+    [
+      "2. Porównaj karty i wybierz etap",
+      "Menu wznawiania z bieżącym etapem, dostępnym etapem Raven i ustawieniem powiadomień.",
+      "Zwykła karta oznaczona jako trwająca to bieżący etap. Sprawdź czas i próg interesującej cię nagrody.",
+      "Sprawdź zadania, termin i zdobyte punkty na karcie wznawiania. W przykładzie Raven do pierwszej skrzyni masz 7 600 z 10 000 punktów, czyli brakuje 2 400. Jeśli planujesz odpowiednie zadania, naciśnij przycisk wyboru i sprawdź aktywny etap.",
+      "Kosz należy do karty na liście. Jeśli chcesz ją usunąć, przeczytaj komunikat gry przed potwierdzeniem. Etap może ci się jeszcze przydać.",
+      "Pole wyboru u dołu steruje powiadomieniami o niedokończonych etapach. Włącz je dla przypomnień lub wyłącz, jeśli samodzielnie sprawdzasz listę."
+    ],
+    [
+      "3. Sprawdź wydarzenie tygodnia",
+      "Przegląd Battle Honors z tematami dnia.",
+      "Otwórz temat dnia, aby sprawdzić, które działania dają punkty w aktywnym wydarzeniu.",
+      "Przegląd pokazuje temat i premię dnia. Aby zdobyć nagrody w obu wydarzeniach, działanie musi pasować do tematu dnia i wybranego etapu Jurisdiction."
+    ]
+  ],
+  "check": "Przed większym wydatkiem sprawdź aktywną kartę i licznik. Jeśli pasuje niedrogie działanie, wykonaj je i sprawdź przyrost punktów. Po zdobyciu wybranej skrzyni sprawdź kolejny próg, zanim wydasz więcej.",
+  "source": "Źródło: zrzuty gry od SyndiCate. Punkty i czasy są przykładami. Termin wznowienia i warunki zmiany sprawdź w pomocy gry."
+}

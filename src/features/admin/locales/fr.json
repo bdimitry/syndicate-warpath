@@ -1,0 +1,10 @@
+{
+  "title": "Connexion administrateur",
+  "email": "Adresse e-mail",
+  "password": "Mot de passe",
+  "submit": "Se connecter",
+  "logout": "Se déconnecter",
+  "unavailable": "Configurez Supabase pour activer la connexion.",
+  "error": "La demande a échoué. Vérifiez vos identifiants et votre connexion.",
+  "pending": "Veuillez patienter…"
+}

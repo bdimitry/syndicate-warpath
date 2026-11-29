@@ -1,0 +1,1143 @@
+{
+  "uncle-ivankov": {
+    "name": "Oncle Ivankov",
+    "fullName": "Ruslan Ivankov",
+    "biography": "Demandez à n'importe quel soldat, et il vous dira que Ruslan Ivankov est un avare malhonnête. Mais cela n'empêche personne de faire appel à lui quand ils ont besoin de quelque chose. Pourquoi ? Parce que tout le monde sait que Ruslan peut obtenir tout ce que vous voulez, du moment que vous y mettez le prix.\n  Les rumeurs prétendent souvent que des personnes comme Ruslan sont les véritables vainqueurs des guerres. Ruslan se contente généralement de sourire et d'ignorer ces ragots.",
+    "labels": [
+      "Char",
+      "Garnison",
+      "Défense"
+    ],
+    "career": "Marché noir",
+    "country": "France"
+  },
+  "serzhant-spaner": {
+    "name": "Sergent Spanner",
+    "fullName": "Jack Spanner",
+    "biography": "Ingénieur chevronné appelé au début de la guerre pour entraîner les jeunes soldats qui manquaient d'expérience de combat.\nBien qu'il ne combatte plus sur le front, toute l'armée se sent beaucoup en sécurité quand il est là.",
+    "labels": [
+      "Char",
+      "Siège",
+      "Défense"
+    ],
+    "career": "Ingénieur",
+    "country": "USA"
+  },
+  "steel-angel": {
+    "name": "Ange d'acier",
+    "fullName": "Elif Demir",
+    "biography": "Les soldats se demandent souvent ce qu'une fille discrète comme Elif fait sur la ligne de front, mais elle reste concentrée sur son travail, occupée à créer ses « miracles ».\nUne fois son miracle accompli, elle remballe ses affaires comme si elle n'avait fait que resserrer un boulon desserré, et les doutes de ceux qui la mettaient en question s'évanouissent en silence. Sa présence constante devient un symbole d'espoir chaque fois qu'une panne mécanique survient de nouveau.\nSon talent de mécanicienne maintient l'artillerie à pleine puissance, protégeant ses alliés à chaque détonation tonitruante.",
+    "labels": [
+      "Artillerie",
+      "Garnison",
+      "Compétences"
+    ],
+    "career": "Mécanicienne d'artillerie",
+    "country": "Dinde"
+  },
+  "miss-persi": {
+    "name": "Miss Percy",
+    "fullName": "Percy",
+    "biography": "Très professionnelle, instruite et incroyablement méticuleuse.\nElle rêve de devenir auteur, mais ce qui compte le plus pour elle est de voir Raven subir une défaite cuisante.",
+    "labels": [
+      "Versatile",
+      "Garnison",
+      "Assistance"
+    ],
+    "career": "Aide",
+    "country": "Royaume-Uni"
+  },
+  "champion-of-the-people": {
+    "name": "Championne du peuple",
+    "fullName": "Antonina Chevtchenko",
+    "biography": "Le plus grand désir d'Antonina Chevtchenko est de transmettre des connaissances et des idées au commun des mortels.\nSon travail implique la rédaction et la diffusion continues de littérature. Bien que d'autres pourraient trouver ce travail fastidieux, Chevtchenko fait preuve d'un talent indéniable.\nDes soldats analphabètes se rassembleront autour d'elle, écouteront ses histoires et apprendront la vérité sur le monde qui les entoure.",
+    "labels": [
+      "Artillerie",
+      "Garnison",
+      "Compétences"
+    ],
+    "career": "Commissaire",
+    "country": "URSS"
+  },
+  "stinger-fist": {
+    "name": "Dard percutant",
+    "fullName": "Michel Louis",
+    "biography": "Michel Louis est un nom qui inspire la peur dans le cœur des boxeurs du monde entier. Certains prétendent que son regard intimidant suffit à rendre les mains de ses adversaires moites.\nMichel a perfectionné ses compétences mortelles grâce à des milliers de combats brutaux clandestins. Parfois, même ses coéquipiers évitent inconsciemment de croiser son regard.",
+    "labels": [
+      "Artillerie",
+      "Garnison",
+      "Attaque"
+    ],
+    "career": "Boxeur",
+    "country": "France"
+  },
+  "lady-shadow": {
+    "name": "Lady Ombre",
+    "fullName": "Mulian",
+    "biography": "Mulian fait partie d'une unité secrète appelée « L'Aube », opérant sous le pseudonyme d'agent M. Son rôle clandestin en tant qu'enquêtrice consiste à démasquer la corruption et les actes répréhensibles au sein des organisations alliées, ce qui la met souvent en conflit avec les autres.\nCependant, Mulian ne se soucie pas de sa popularité. Sa mission est claire : démasquer l'agent de Raven insaisissable qui met en danger l'avenir des Forces alliées.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Investigateur",
+    "country": "Chine"
+  },
+  "haymaker": {
+    "name": "La Massue",
+    "fullName": "Jackson Hays",
+    "biography": "Jackson Hays est issu d'une ville industrielle, bercé dès l'enfance par le grondement des machines lourdes et les détonations des mines. Devenu ingénieur en mécanique, il a fini par être repéré par l'armée, qui l'a recruté pour participer au développement d'un armement de nouvelle génération.\nEn travaillant sur le projet, Jackson a découvert par accident que ses propres conceptions étaient discrètement livrées à Raven. Furieux, il a remis les preuves à sa hiérarchie, persuadé qu'une enquête serait ouverte. À la place, il a reçu un ordre de mutation… puis une équipe chargée de le faire taire. Avec un explosif de fortune, Jackson a forcé le passage et pris la fuite. Peu de temps après, les Forces alliées l'ont retrouvé et mis à l'abri.\nPar reconnaissance, et surtout par besoin de réparer ce qui avait été trahi, Jackson a rallié leur cause. Son expérience hors norme l'a rapidement placé à la tête du développement de leurs munitions spécialisées. Désormais, il est prêt à assouvir sa vengeance… explosion après explosion.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Spécialiste en munitions",
+    "country": "Australie"
+  },
+  "golos-istiny": {
+    "name": "Vox Veritatis",
+    "fullName": "Ana Garcia",
+    "biography": "Ana Garcia était photographe naturaliste avant la guerre. Une nuit, en prenant des photos, elle a accidentellement capturé des preuves des atrocités de Raven.\nAlors qu'elle fuyait des agents de Raven à sa poursuite, son assistante a été tuée.\nDepuis, elle cherche sans cesse à exposer les nombreux crimes de Raven, ce qui lui vaut la première place sur la liste des personnes à abattre de Raven.",
+    "labels": [
+      "Versatile",
+      "Garnison",
+      "Assistance"
+    ],
+    "career": "Photographe de guerre",
+    "country": "Espagne"
+  },
+  "belaya-volchitsa": {
+    "name": "Loup blanc",
+    "fullName": "Mira Volkova",
+    "biography": "On ne sait rien du passé mystérieux de Mira Volkova.\nBeaucoup aimeraient connaître les raisons qui ont conduit cette femme à devenir une guerrière redoutable au cœur de glace.\nBien qu'impitoyable, son sens du devoir et des responsabilités lui valent la loyauté inébranlable des soldats à son service.",
+    "labels": [
+      "Infanterie",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Commandant de commando",
+    "country": "URSS"
+  },
+  "krovavaya-meri": {
+    "name": "Bloody Mary",
+    "fullName": "Dorothy Rodriguez",
+    "biography": "« Bloody Mary » est le nom de code d'un agent légendaire du service des opérations clandestines. Quelques élus la connaissent sous le nom de Dorothy Rodriguez, à défaut de connaître le vrai.\nEn tant que vétéran du COS, Bloody Mary est un agent double infiltré aux services des alliés. Elle rassemble des informations vitales sur les programmes d'armement de Raven. Aussi bien ses alliés que ses ennemis la considèrent comme un être quasi-mythique.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Mobilité"
+    ],
+    "career": "Agent secret",
+    "country": "Espagne"
+  },
+  "mashina-voyny": {
+    "name": "Machine de guerre",
+    "fullName": "Randall Miller",
+    "biography": "Les armes n'ont aucun secret pour Randall Miller. Il a un besoin viscéral de combattre. Sa musculature ne laisse aucun doute quant à sa vigueur et à ses décisions impitoyables face aux ennemis.\nIl ne se sépare jamais de sa précieuse mitrailleuse Maxim qu'il a trouvée sur le champ de bataille. Les officiers supérieurs des Forces alliées le décrivent comme une puissante Machine de guerre.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Sergent Major",
+    "country": "USA"
+  },
+  "vulkan": {
+    "name": "Eruptor",
+    "fullName": "Valery Alexey",
+    "biography": "La force extraordinaire de Valery Alexey lui vaut le respect au sein d'une armée qui privilégie les plus forts.\nL'artillerie qu'il dirige est capable de déchaîner une pluie de balles sur des positions ennemies malchanceuses.\nPartout où il passe, Eruptor sème le chaos et la mort dans son sillage.",
+    "labels": [
+      "Artillerie",
+      "Siège",
+      "Attaque"
+    ],
+    "career": "Commandant d'artillerie",
+    "country": "URSS"
+  },
+  "dawn-anthem": {
+    "name": "Hymne de l'aube",
+    "fullName": "Aminah Zanduni",
+    "biography": "Aminah Zanduni envisageait autrefois une carrière dans le milieu universitaire ou médical. Mais Raven a brisé tous ces rêves. Elle a perdu son foyer, sa famille et tout ce qui lui était cher. Sa tribu était au bord de l'extinction, plus que jamais en quête d'une meneuse. Elle a donc enterré son passé, puisé dans sa force et s'est transformée en une cheffe sage et intrépide pour son peuple.\nDepuis lors, elle pense avoir trouvé sa voie et elle est prête à saisir l'avenir pour elle-même et sa tribu.",
+    "labels": [
+      "Char",
+      "Siège",
+      "Défense"
+    ],
+    "career": "Reine de la tribu",
+    "country": "Savane d'Afrique de l'Est"
+  },
+  "ostrie-kopya": {
+    "name": "Fer de lance",
+    "fullName": "John Reilly",
+    "biography": "Le sergent-chef John Reilly est un leader naturel qui maîtrise le maniement des armes légères et lourdes. Son acuité visuelle et son esprit vif lui permettent de tirer parti de toutes les opportunités, même en plein chaos sur le champ de bataille.\nIl a mené son escouade de victoire glorieuse en victoire glorieuse, ce qui lui a valu le surnom « Fer de lance ».",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Assistance"
+    ],
+    "career": "Sergent-chef",
+    "country": "USA"
+  },
+  "tigr-maroder": {
+    "name": "Maraudeur tigre",
+    "fullName": "Yang Feng",
+    "biography": "Les commandos des Maraudeurs tigres se sont fait un nom durant l'Opération Péninsule, une mission de sauvetage d'otages réussie. Ils sont connus pour surmonter des difficultés extrêmes, apparaître et disparaître sur commande, faire preuve d'une résilience extrême et d'une intrépidité ultime.\nBien que cela surprenne beaucoup de monde, leur chef Yang Feng est poli et discret. Parlez-lui longuement, cependant, et vous vous rendrez compte que sous ses airs décontractés se cache une volonté inébranlable.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Capitaine des Maraudeurs tigres",
+    "country": "Chine"
+  },
+  "angel-of-light": {
+    "name": "Ange de lumière",
+    "fullName": "Florence Borden",
+    "biography": "Religieuse dévouée et infirmière talentueuse, Mlle Florence Borden sert de pilier spirituel aux innombrables soldats qu'elle soigne.\nSes soins excellents et ses paroles réconfortantes apaisent les blessures du corps et de l'âme.\nMlle Borden continue malgré tout à prier pour que la guerre prenne fin. Elle estime que l'humanité mérite d'être sauvée.",
+    "labels": [
+      "Infanterie",
+      "Terrain",
+      "Défense"
+    ],
+    "career": "Infirmière",
+    "country": "USA"
+  },
+  "zimniy-okhotnik": {
+    "name": "Chasseur de l'hiver",
+    "fullName": "Ivan Volkov",
+    "biography": "Ivan Volkov et son fidèle chien Shemyaka ont tous deux gagné des médailles pour leurs services.\nLes ennemis tremblent de peur à la vue du Chasseur de l'hiver et de son lévrier, car ils savent que leur destin est scellé.\nMême le renard le plus rusé ne peut échapper à ses crocs.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Chasseur",
+    "country": "URSS"
+  },
+  "smertonosnyy-aspid": {
+    "name": "Aspic mortel",
+    "fullName": "Erwin Schmitz",
+    "biography": "Erwin Schmitz a un statut particulier parmi les forces alliées.\nGrâce à ses contributions considérables à la cause alliée, il est traité comme un allié et non comme un ennemi d'état. Il est même autorisé à participer aux prises de décision en haut lieu.\nCependant, cet ancien haut-gradé de Raven a du mal à gagner la confiance d'une grande partie de ses nouveaux alliés, qui le haïssent même pour certains.\nMais pour Schmitz, la seule chose qui compte est qu'il peut enfin combattre pour ses convictions.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Conseiller militaire",
+    "country": "Allemagne"
+  },
+  "krylatyy-plennik": {
+    "name": "Le Captif",
+    "fullName": "Mateo Rossi",
+    "biography": "Mateo Rossi a grandi en multipliant les braquages avec une bande d'orphelins des rues, sans jamais se faire prendre… jusqu'à l'attaque d'un dépôt d'armes de Raven qui a mal tourné. Un officier leur a laissé deux choix : rejoindre une unité de reconnaissance pénale ou mourir. Mateo et son ami sont devenus les yeux de Raven derrière les lignes ennemies.\nPuis vint la débâcle : le haut commandement de Raven les abandonna. Capturés, ils ne reçurent aucune aide. Son meilleur ami mourut lentement d'une blessure abdominale. Rongé par la haine, Mateo vendit tous ses secrets aux Forces alliées et livra les infos qui anéantirent un régiment de Raven.\nDésormais, il se porte volontaire pour toutes les missions de reconnaissance, traquant les cibles les plus risquées comme s'il n'avait plus rien à perdre. Le commandement allié reste pourtant méfiant et le garde sous surveillance constante. Dans les rares silences, Mateo fixe l'oiseau de papier plié par son ami avant sa mort, origine du surnom « Le Captif ». Nul ne sait ce qui le fait encore avancer : vengeance, culpabilité… ou pire.",
+    "labels": [
+      "Artillerie",
+      "Siège",
+      "Compétences"
+    ],
+    "career": "Observateur avancé d'artillerie",
+    "country": "Italie"
+  },
+  "eye-of-providence": {
+    "name": "Œil de la providence",
+    "fullName": "Aaron Matthews",
+    "biography": "Les guetteurs sont les yeux d'une unité d'artillerie. Il suffit d'un bon guetteur pour que les feux de l'artillerie s'abattent précisément sur des ennemis à différents emplacements.\nSurnommé « l'œil de la Providence » pour son omniscience apparente, Aaron Matthews peut repérer les moindres failles d'une formation ennemie.",
+    "labels": [
+      "Artillerie",
+      "Siège",
+      "Compétences"
+    ],
+    "career": "Guetteur",
+    "country": "USA"
+  },
+  "terrain-tactician": {
+    "name": "Tacticienne de terrain",
+    "fullName": "Alicia Fels",
+    "biography": "Alicia Fels est une météorologue de renommée mondiale, titulaire d'un doctorat en structures géologiques et en microclimatologie.\nLors d'une expédition scientifique, elle a utilisé son expertise en météorologie pour détruire des positions d'artillerie de Raven contre toute attente. Par la suite, elle a été promue commandante et a pris le commandement du bataillon d'artillerie tout-terrain de la résistance.",
+    "labels": [
+      "Artillerie",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Météorologue",
+    "country": "Allemagne"
+  },
+  "gridlock-architect": {
+    "name": "Architecte du blocage",
+    "fullName": "Victoria Thorne",
+    "biography": "Avant la guerre, Victoria Thorne était une étoile montante de l'architecture moderne.\nTout a basculé lorsque Raven a tenté de s'emparer de l'un de ses projets urbains pour en faire un symbole de sa puissance. Refusant de se plier à leurs exigences, elle a rejoint les forces alliées et, en seulement trois jours, a contribué à faire échouer leur plan de l'intérieur.\nDepuis lors, elle consacre son génie aux fortifications défensives. Pionnière de conceptions urbaines centrées sur les blindés, Victoria transforme chaque ville qu'elle façonne en un bastion imprenable — un cauchemar pour les forces de Raven et un phare d'espoir pour ceux qui résistent.",
+    "labels": [
+      "Char",
+      "Garnison",
+      "Défense"
+    ],
+    "career": "Architecte",
+    "country": "USA"
+  },
+  "strazh-istiny": {
+    "name": "Gardien de la vérité",
+    "fullName": "Wilhelm von Zeppelin",
+    "biography": "Parmi les forces partisanes, un bataillon de chars d'assaut a suscité de nombreuses interrogations en raison de ses idéaux semblant sortir d'un autre âge.\nComme les chevaliers médiévaux d'antan, ils s'imposent les plus hauts standards d'honneur, de chevalerie et de discipline.\nCes traditions austères ont été insufflées par leur chef, le commandant de chars légendaire Wilhelm von Zeppelin.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Défense"
+    ],
+    "career": "Commandant de char",
+    "country": "Allemagne"
+  },
+  "frostfire": {
+    "name": "Givrefeu",
+    "fullName": "Viktor Ivanovich",
+    "biography": "Les actions irréfléchies de Viktor Ivanovich ont coûté la vie à toute sa famille lors d'une attaque rebelle. Rongé par la culpabilité, il a sombré peu à peu… jusqu'à ce que la guerre éclate.\nLorsqu'il a découvert que Raven était à l'origine de l'attaque, sa colère s'est transformée en une soif de vengeance inextinguible.\nMaintenant, il est déterminé à détruire tous ceux qui ont joué un rôle dans sa perte.",
+    "labels": [
+      "Artillerie",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Artillerie",
+    "country": "Russie"
+  },
+  "valkiriya": {
+    "name": "Valkyrie",
+    "fullName": "Kate Douglas",
+    "biography": "Une des rares femmes à avoir rejoint l'unité d'élite des forces spéciales « Trident », Kate Douglas serait pressentie pour diriger l'unité.\nEn dépit de sa discrétion, tout le monde peut voir qu'elle aime ce travail. Non pas par soif de pouvoir, mais par envie d'exploiter pleinement son immense talent.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Forces spéciales",
+    "country": "USA"
+  },
+  "argent-flame": {
+    "name": "Flamme d'argent",
+    "fullName": "Steven Hammer",
+    "biography": "Steven Hammer rêvait de devenir soldat, mais l'armée de Raven fit de lui un autre dommage collatéral de la politique.\nAprès avoir tenté en vain de négocier des prestations de décès pour les veuves de ses compagnons défunts, il tomba amèrement de haut face à la désillusion que lui causa Raven. Ainsi, il constata leur cruauté et leur absence de cœur.\nPlus tard, il abandonna secrètement Raven pour rejoindre la Division Avant-garde où il forma un groupe appelé « Gants cramoisis » pour l'aider à mettre à exécution sa vengeance contre Raven.",
+    "labels": [
+      "Artillerie",
+      "Garnison",
+      "Compétences"
+    ],
+    "career": "Conseiller militaire",
+    "country": "Allemagne"
+  },
+  "futurus-venturer": {
+    "name": "Explorateur du futur",
+    "fullName": "Gavrilo Jolic",
+    "biography": "Gavrilo Jolic est un mécanicien exceptionnel connu pour avoir dirigé le programme de modernisation des équipements militaires.\nPour un grand nombre de personnes, il semble froidement pragmatique, dénué de sentiments et totalement obnubilé par ce qu'il croit être « l'efficacité maximale ».",
+    "labels": [
+      "Artillerie",
+      "Siège",
+      "Compétences"
+    ],
+    "career": "Mécanicien",
+    "country": "Croatie"
+  },
+  "iron-cavalier": {
+    "name": "Cavalier de fer",
+    "fullName": "Mikhail Baturin",
+    "biography": "Mikhail Baturin est un nomade imposant et robuste. Il aspire à vaincre ses ennemis avec la même férocité que ses ancêtres, qui régnaient autrefois sur les vastes steppes.\nAux commandes de son char, le « Destrier de Fer », il a pulvérisé d'innombrables adversaires sur le champ de bataille.\nMikhail est certain que seule la gloire l'attend.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Défense"
+    ],
+    "career": "Commandant de char",
+    "country": "Cosaques"
+  },
+  "maestro": {
+    "name": "Maestro",
+    "fullName": "Emilio Solari",
+    "biography": "Emilio Solari, un ancien peintre, s'est enrôlé dans l'armée par pur hasard. Dans le but de protéger ses élèves, il a persuadé une unité alliée en déroute de continuer à se battre, et les a conduits à la victoire contre leurs poursuivants.\nSes efforts ont attiré l'attention et l'appréciation d'un officier supérieur, qui lui a proposé un poste d'officier dans la résistance alliée. Emilio a accepté, ne serait-ce que pour contribuer à mettre fin à la guerre au nom de ses chers élèves.",
+    "labels": [
+      "Artillerie",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Commandant de bataillon d'artillerie",
+    "country": "Argentine"
+  },
+  "madame-havoc": {
+    "name": "Madame Chaos",
+    "fullName": "Kyra Adler",
+    "biography": "Kyra est connue pour ses méthodes sans scrupules, privilégiant systématiquement le profit à la loyauté.\nOn dit qu'elle accepterait un contrat même si cela signifiait trahir ceux qui luttaient à ses côtés quelques minutes avant.\nLes problèmes de Kyra avec les hauts responsables de Raven ont fait d'elle une cible à éliminer, la contraignant à s'unir aux Forces alliées dans le conflit en cours.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Mercenaire",
+    "country": "Pologne"
+  },
+  "zheleznyy-bastion": {
+    "name": "Bastion d'acier",
+    "fullName": "Seryozha Brozak",
+    "biography": "Sergei « Seryozha » Brozak a un talent hors du commun quand il s'agit de construire des choses, mais avec l'arrivée de Raven, il a dû mettre sa passion de côté et rejoindre les forces défensives de sa patrie.\nFace à la brutalité des combats urbains, Seryozha a vite compris que ses connaissances avancées des conceptions de fortification étaient un atout précieux.\nSous son commandement, les soldats de l'Armée rouge ont remporté victoire sur victoire lors de combats féroces sur le territoire.",
+    "labels": [
+      "Infanterie",
+      "Siège",
+      "Compétences"
+    ],
+    "career": "Ingénieur",
+    "country": "URSS"
+  },
+  "svalinn": {
+    "name": "Svalinn",
+    "fullName": "Viktor Theodorsen",
+    "biography": "Fils de bûcheron, Viktor Theodorsen a développé une puissante musculature et une personnalité audacieuse en grandissant si près du cercle arctique. Lorsque Raven a envahi sa patrie et l'a dépouillée de ses ressources, Viktor a mené ses camarades bûcherons dans une révolte contre Raven. Bercé par les légendes vikings, Viktor a modelé son style de combat féroce et son code d'honneur martial sur ses ancêtres.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Défense"
+    ],
+    "career": "Commandant de char",
+    "country": "Norvège"
+  },
+  "femida": {
+    "name": "Dame Justice",
+    "fullName": "Veronica Brown",
+    "biography": "Veronica a commencé en tant qu'adjointe de son oncle, le vieux shérif Brown. Aidés de quelques braves concitoyens, ils protégeaient leur petite ville des méfaits des fauteurs de trouble et des desperados.\nDurant son travail, Veronica Brown cachait son visage derrière un masque. Après tout, elle ne voulait pas que les criminels voient son jeune âge et commettent la grave erreur de la sous-estimer.\nQuand le vieux Brown prit sa retraite en raison de son âge avancé et d'une blessure, Veronica se retrouva au poste de shérif, ce qui lui valut le pseudo de « Dame Justice ».",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Shérif",
+    "country": "USA"
+  },
+  "herald-of-peace": {
+    "name": "Héraut de la paix",
+    "fullName": "Harmonix",
+    "biography": "Après avoir perdu sa mère, Harmonix a été fortuitement adopté par une petite unité militaire et est rapidement devenu le compagnon adoré de tous ses soldats.\nEn grandissant au sein du camp militaire, Harmonix est devenu bien plus qu'une simple mascotte. Il s'est révélé être un officier logistique intrépide, résilient et persévérant. Sa performance remarquable lui a même valu une médaille.",
+    "labels": [
+      "Infanterie",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Officier logistique",
+    "country": "Pologne"
+  },
+  "medved-berserk": {
+    "name": "Ours berserker",
+    "fullName": "Andrey Kurbsky",
+    "biography": "Andrey Kurbsky est un excellent soldat et, la plupart du temps, un exemple irréprochable pour ses camarades.\nMais sous ses airs enjoués se cache une profonde tristesse. Il n'oubliera jamais la façon dont Raven a massacré sa fiancée.\nIl a commencé à boire pour apaiser sa douleur, noyant sa haine et sa rage dans ses verres.\nAprès plusieurs démêlés avec la justice, Andrey a décidé de faire face à ses démons et de prendre le long chemin de la guérison.",
+    "labels": [
+      "Artillerie",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Commandant d'artillerie",
+    "country": "Russie"
+  },
+  "everbloom": {
+    "name": "Flore éternelle",
+    "fullName": "Thu Suong Nguyen",
+    "biography": "Thu Suong Nguyen compense sa petite taille par son courage et sa détermination.\nTelle une orchidée fleurissant dans un col de montagne, elle peut sembler délicate, mais rien au monde ne peut faner ses pétales.",
+    "labels": [
+      "Infanterie",
+      "Terrain",
+      "Défense"
+    ],
+    "career": "Guérillero",
+    "country": "Vietnam"
+  },
+  "rapier": {
+    "name": "Rapière",
+    "fullName": "Qiming Ye",
+    "biography": "Qiming Ye est surnommé « Rapière » en raison de sa flexibilité et de son talent pour repérer les points faibles de l'ennemi. Il est habitué des opérations nocturnes, certaines personnes le surnomment également « l'Infatigable », car il semble ne jamais avoir besoin de dormir.\nMalgré tous ses exploits, son audace et sa tendance à ignorer les ordres ont causé de gros problèmes à ses supérieurs.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Forces spéciales",
+    "country": "Chine"
+  },
+  "scavenger": {
+    "name": "Pillard",
+    "fullName": "Bruno Stahl",
+    "biography": "Bruno était autrefois un commandant de char d'élite au tempérament explosif. Lors d'une bataille pour défendre une ville, il désobéit ouvertement aux ordres pour protéger les fantassins abandonnés comme « appâts » par le haut commandement. Il arracha à mains nues la mitrailleuse lourde multitube montée sur son véhicule et, seul au milieu des ruines, tint Raven en respect.\nAprès avoir été secouru par la Résistance, il refusa de remettre les pieds dans un blindé, dont il détestait le champ de vision limité. Il enfila une lourde combinaison de démineur de 100 kg, modifiée à partir d'une armure, empoigna une mitrailleuse lourde et devint un véritable « char humain ». Lors des sièges, ce « vieux » colérique et farouchement protecteur mène toujours l'assaut. Son imposante silhouette blindée offre aux fantassins une couverture mobile fiable, tandis que la tempête de métal crachée par son arme balaie sans pitié fortifications et positions de tir ennemies.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Défense"
+    ],
+    "career": "Soldat d'assaut lourd",
+    "country": "Allemagne"
+  },
+  "ternovaya-grafinya": {
+    "name": "Comtesse aux épines",
+    "fullName": "Sofia de Moretti",
+    "biography": "La belle comtesse Sofia de Moretti est une cheffe de guerre. Elle a autant de prétendants que de soldats.\nElle travaillait autrefois pour Raven, mais a depuis changé de camp pour rejoindre la Division Avant-garde. La haine qu'elle voue à Raven fait même sourciller dans les rangs alliés.\nBeaucoup soupçonnent que son changement d'allégeance n'est qu'un autre jeu de pouvoir de cette opportuniste Comtesse aux épines, mais dans l'intérêt de former un front uni, nous pourrions être amenés à accepter quelques alliés « spéciaux »…",
+    "labels": [
+      "Char",
+      "Garnison",
+      "Défense"
+    ],
+    "career": "Cheffe de guerre",
+    "country": "Italie"
+  },
+  "golden-eagle": {
+    "name": "Aigle doré",
+    "fullName": "Jake Barnes",
+    "biography": "Dominer vos peurs est tout aussi important que dominer vos adversaires. Ceux qui connaissent Jake Barnes auraient du mal à imaginer à quel point ses jambes tremblaient avant son premier saut.\nIls ne connaissent que celui qu'on surnomme « Aigle doré », un homme d'une bravoure et d'une audace inégalées, armé d'un lance-roquettes qui a décimé des dizaines de chars de Raven. Jake ne fuit pas quand la situation est désespérée, il fonce droit dessus.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Parachutiste",
+    "country": "USA"
+  },
+  "rogue-edge": {
+    "name": "Lame rebelle",
+    "fullName": "Mason Walker",
+    "biography": "Mason Walker s'adresse à ses ennemis dans le langage de l'acier et de la cruauté. Malheureusement, ses méthodes brutales ne faisaient pas l'unanimité dans son propre camp. Après un certain nombre de plaintes, son supérieur n'eut d'autre choix que de le relever de ses fonctions d'instructeur au combat.\nPuis Raven est arrivé, semant le chaos et la destruction. Soudain, la cruauté de Mason trouva sa place dans cette folie. Désormais libre de suivre sa propre voie, il avançait tel une lame brisée, libre, indompté, et impossible à arrêter.",
+    "labels": [
+      "Infanterie",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Forces spéciales",
+    "country": "Confidentiel"
+  },
+  "stalnoy-boets": {
+    "name": "Chasseur d'acier",
+    "fullName": "Galina Kovalchuk",
+    "biography": "Galina Kovalchuk a rejoint l'armée pour une simple raison : retrouver son mari qui a été porté disparu alors qu'il combattait sur les lignes de front.\nElle-même a été étonnée de découvrir son talent naturel pour les combats de chars.",
+    "labels": [
+      "Char",
+      "Garnison",
+      "Défense"
+    ],
+    "career": "Pilote",
+    "country": "Asie de l'Est"
+  },
+  "pogonshchitsa": {
+    "name": "Père fouettard",
+    "fullName": "Albina Karanovic",
+    "biography": "Albina Karanovic a la réputation d'être le sergent instructeur le plus coriace qui soit, mais les équipages de chars qu'elle forme sont uniques.\nC'est souvent source de paradoxe car chaque membre d'équipage potentiel désire son approbation, mais est également effrayé par la perspective de s'entraîner sous ses ordres.\nElle a beau être douée comme nulle autre, Albina attend avec impatience le jour où elle pourra retourner combattre en ligne de front.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Défense"
+    ],
+    "career": "Sergent instructeur",
+    "country": "Yougoslavie"
+  },
+  "pesn-triumfa": {
+    "name": "Chant du triomphe",
+    "fullName": "Vivian Moore",
+    "biography": "Avant la guerre, Vivian Moore était une célèbre trompettiste de jazz au tempérament fougueux. Lorsque le conflit a éclaté, elle a emmené son orchestre sur le front pour divertir les soldats. Avec son rouge à lèvres écarlate et sa musique endiablée, elle est vite devenue la « pin-up du champ de bataille ».\nAu cours d'une bataille visant à percer les lignes ennemies, son unité s'est retrouvée encerclée et coupée de toute communication. Dans un ultime élan de courage, elle est montée sur un char abandonné et, sous le feu ennemi, a fait retentir un appel de trompette défiant l'adversaire. Ce son intrépide est devenu un véritable cri de ralliement, ravivant la combativité des survivants et leur permettant de percer les lignes ennemies.\nPour les Forces alliées, elle incarne un symbole d'espoir indestructible. Pour Raven, entendre les accents audacieux de sa trompette sur le champ de bataille signifie que l'ennemi auquel ils font face est sur le point de devenir une force intrépide et impossible à arrêter.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Artiste",
+    "country": "USA"
+  },
+  "odinokaya-zvezda": {
+    "name": "Étoile solitaire",
+    "fullName": "Mikołaj Ścibor",
+    "biography": "Après la mort de son fils, Mikołaj Ścibor est devenu un homme dur : morose, inflexible et fermé. \nCependant, lors d'une mission, il a sauvé un jeune pilote du nom d'Ilya, qui était le portrait craché de son défunt fils. En sauvant Ilya, il a perdu l'usage de son bras droit.",
+    "labels": [
+      "Infanterie",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Ingénieur",
+    "country": "Espagne"
+  },
+  "margarita": {
+    "name": "Margarita",
+    "fullName": "Matilde Sanchez",
+    "biography": "Même sans en avoir conscience, Margarita se surprend souvent à imiter chacun des gestes de son mentor, l'espionne légendaire : Bloody Mary.\nC'est pourtant ce qui inquiète le plus Mary. Elle pense que Margarita doit se forger son propre style et affirmer sa propre identité au combat. Sans cela, ce chemin ne lui réserve qu'une succession de périls.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Agent secret",
+    "country": "Mexique"
+  },
+  "catseye": {
+    "name": "Œil-de-Chat",
+    "fullName": "Elena Loch",
+    "biography": "La vie paisible d'Elena Loch a pris fin le jour où elle a appris la mort de ses parents. Accablés par des dettes inexpliquées et sous la pression d'un syndicat criminel, ils sont morts sans que la vérité n'éclate.\nDéterminée à découvrir la vérité, Elena a fini par apprendre que Raven était derrière tout ça. Plutôt que de foncer tête baissée en quête de justice, elle a misé sur ses talents : s'infiltrer dans leurs cercles les plus fermés et leur dérober leurs secrets. Des galas mondains aux planques clandestines, elle les a dépouillés de leurs informations comme de leur argent sale, ne laissant derrière elle qu'une carte de visite marquée d'un œil de chat. Le nom de « Voleuse Œil-de-Chat » est vite devenu impossible à ignorer chez Raven.\nDésormais officière des Forces alliées, elle a troqué les petits larcins contre le sabotage tactique. Elle ne se contente plus de voler l'ennemi : elle retourne désormais sa propre puissance contre lui, pour que personne d'autre n'ait à payer le prix qu'a payé sa famille.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Voleuse",
+    "country": "USA"
+  },
+  "gospozha-svoboda": {
+    "name": "Dame Liberté",
+    "fullName": "Sophie Lepetit",
+    "biography": "Sophie Lepetit appartenait à la Garde républicaine. En tant que soldats exemplaires, leur but était d'exhiber leurs uniformes majestueux lors de visites diplomatiques et d'autres occasions importantes. La patriotique Sophie n'était pas tellement attirée par cette vie simple et mondaine. Elle souhaitait ardemment se battre en ligne de front pour la République.\nL'invasion de Raven se présenta à elle à la fois comme une tragédie et une opportunité. Suite aux lourdes pertes subies par l'armée régulière, la Garde républicaine, y compris Sophie, fut appelée en renfort.\nSophie parviendra-t-elle à se démarquer comme l'héroïne qu'elle est convaincue d'être ?",
+    "labels": [
+      "Artillerie",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Garde républicaine",
+    "country": "France"
+  },
+  "red-heat": {
+    "name": "Chaleur rouge",
+    "fullName": "Fiona Kelly",
+    "biography": "Fiona Kelly est connue pour ses cheveux roux flamboyants et sa personnalité franche et directe.\nSelon la légende, avant même de s'enrôler, elle aurait réussi à éliminer toute une section de Raven à elle seule.\nQuand on lui demande si c'est vrai, Fiona se contente de rire.",
+    "labels": [
+      "Artillerie",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Artillerie",
+    "country": "Irlande"
+  },
+  "lovkach": {
+    "name": "Soldat astucieux",
+    "fullName": "Marco Rossi",
+    "biography": "Marco Rossi s'est fait un nom grâce à ses excellentes performances au cours de nombreuses opérations. Il a été nommé à la tête de la force d'assaut des Peregrine Falcons.\nC'est un féru d'informatique et un expert en équipement de haute technologie. Ayant déjoué les plans diaboliques du général Morden à de nombreuses reprises, Marco fait face à une nouvelle menace avec Raven.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Commandant des Peregrine Falcons",
+    "country": "USA"
+  },
+  "printsessa-bomb": {
+    "name": "Princesse des bombes",
+    "fullName": "Eri Kasamoto",
+    "biography": "Abandonnée par ses parents, Eri Kasamoto a rejoint un gang de rue durant sa jeunesse. Plus tard, elle a été approchée pour devenir espionne.\nAprès une série d'accidents, elle s'est rendu compte que sa voie était ailleurs, et elle a rejoints les S.P.A.R.R.O.W.S. en tant que soldat.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Sergent des S.P.A.R.R.O.W.S.",
+    "country": "Japon"
+  },
+  "wings-of-wanderlust": {
+    "name": "Ailes de l'errance",
+    "fullName": "Ethan Brown",
+    "biography": "Ethan Brown est revenu en ville lorsqu'il a appris que sa sœur avait été nommée shérif.\nHanté par la culpabilité d'avoir laissé à Veronica le fardeau qui aurait dû être le sien.\nCette fois, il ne recule pas. Il est prêt à affronter tous les défis qui se présentent à lui, que ce soit Raven ou quiconque ose se mettre sur son chemin.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Shérif",
+    "country": "USA"
+  },
+  "the-arbitrator": {
+    "name": "L'Arbitre",
+    "fullName": "Robert Brown",
+    "biography": "Pour faire face à la menace de Raven, Robert Brown a secrètement formé une équipe de rebelles après avoir transmis l'étoile de shérif à sa nièce, Veronica.\nMalgré le poids des années, Robert reste une figure redoutable grâce à son expérience et son courage indéfectible.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Défense"
+    ],
+    "career": "Ancien shérif",
+    "country": "USA"
+  },
+  "silent-thunder": {
+    "name": "Tonnerre silencieux",
+    "fullName": "Dai Gong",
+    "biography": "Dai Gong a grandi dans des montagnes impitoyables, où les tempêtes frappaient sans répit et où survivre exigeait un regard perçant et des mains sûres.\nAu combat, il devint l'un des meilleurs officiers d'artillerie des Alliés, capable de déclencher des tirs d'une précision chirurgicale, que ce soit sous le soleil brûlant du désert ou sous une pluie battante.\nCe fut au cours de ces opérations qu'il gagna le surnom de Tonnerre silencieux. Aucune mise en garde, aucun geste superflu : seulement le calme d'un homme donnant ses ordres avec assurance, suivi du fracas soudain de l'artillerie déchirant le champ de bataille.",
+    "labels": [
+      "Artillerie",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Commandant d'artillerie",
+    "country": "Chine"
+  },
+  "fighting-falcon": {
+    "name": "Faucon de combat",
+    "fullName": "Aliya Yumagulova",
+    "biography": "Aliya Yumagulova est une prodige du tir à l'arc issue d'une tribu des terres enneigées. Après la destruction de sa terre natale par l'artillerie de Raven, elle rejoint sans hésiter la Résistance aux côtés de son faucon, Kuran.\nElle combine le tir à l'arc ancestral de sa tribu avec la technologie tactique. Son arc à poulies modifié peut tirer des balises laser, ce qui lui permet de commander les troupes au combat, même dans des conditions météorologiques extrêmes.\nBravant le vent et la neige, Aliya utilise des flèches-balises pour désigner les cibles de l'artillerie lourde, devenant ainsi le « Faucon du champ de bataille », qui sème la terreur dans les rangs ennemis.",
+    "labels": [
+      "Artillerie",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Officier d'artillerie",
+    "country": "Russie"
+  },
+  "sablya-natsii": {
+    "name": "Sabre de la Nation",
+    "fullName": "Gustav Ukkonen",
+    "biography": "Le vaillant Gustav Ukkonen a été à maintes reprises acclamé par ses hommes, car il n'a jamais manqué de les conduire à la victoire.\nIl a une compréhension extraordinaire des stratégies offensives, et ses yeux perçants peuvent repérer même la plus petite trace d'un avion ennemi.\nLa place de ce vieux soldat sera toujours au cœur de la bataille, à préparer le terrain pour la victoire.",
+    "labels": [
+      "Artillerie",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Commandant d'artillerie",
+    "country": "Finlande"
+  },
+  "professor-peyn": {
+    "name": "Professeur Pain",
+    "fullName": "Marcus Koch",
+    "biography": "Marcus Koch était avant tout un érudit, se consacrant corps et âme à la recherche médicale au détriment de tout le reste.\nQuand Raven a détruit son labo suite à un différend insignifiant, ils lui ont pris sa raison de vivre, mais aussi la vie de ses étudiants.\nFaisant fi du passé, Koch réalisa qu'il ne pouvait plus rester les bras croisés. La bataille contre Raven est un devoir qui concerne tout le monde.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Professeur",
+    "country": "Autriche"
+  },
+  "povelitel-poryadka": {
+    "name": "Seigneur de l'Ordre",
+    "fullName": "Bekoe Yeboah",
+    "biography": "Après plusieurs années loin de chez lui, Bekoe Yeboah est retourné à la tête d'une petite armée de mercenaires.\nContrairement à ses compagnons de fortune, Bekoe comprenait le peuple et la terre, et pas seulement comment tirer avec un fusil. Sa connaissance des coutumes et traditions locales lui a valu la confiance et le respect des autochtones.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Mercenaire",
+    "country": "Ghana"
+  },
+  "steel-phoenix": {
+    "name": "Phoenix d'acier",
+    "fullName": "Klaudia Nowak",
+    "biography": "« Votre nom est Klaudia Nowak. Vous êtes dans le coma depuis que nous vous avons sauvée d'un accident de char. »C'est ce que l'infirmière a dit à Klaudia, qui s'est réveillée en ne se souvenant de rien.\nElle a perdu presque tous ses souvenirs, mais une seule chose est restée dans son esprit : la vengeance. Elle doit retrouver et détruire le char ennemi qui a massacré son unité et lui a causé tout ce chagrin : le Spectre blanc.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Commandant de char",
+    "country": "Pologne"
+  },
+  "madame-vindicta": {
+    "name": "Madame Vindicta",
+    "fullName": "Carolyn Heller",
+    "biography": "Les gens ne cessent de parler de la beauté de Carolyn Heller et de la façon dont elle a gagné la loyauté indéfectible de ses soldats.\nElle trouve le juste équilibre entre fermeté et compassion, sachant quand récompenser et quand discipliner.\nAprès tout, tous les chefs ne peuvent pas appeler chacun de leurs soldats par leur nom.",
+    "labels": [
+      "Artillerie",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Officier d'artillerie",
+    "country": "Allemagne"
+  },
+  "desert-jaeger": {
+    "name": "Chasseur du désert",
+    "fullName": "Hans Seckler",
+    "biography": "Hans Seckler est né pour le désert. Élevé aux côtés de son père, il a tout appris sur les chars et la survie sur le champ de bataille. On appelait souvent Hans « l'Ombre de l'aspic ».\nCependant, la disparition soudaine de son père et la trahison de Raven ont brisé cette vision. Hans a alors tourné le dos à son ancienne vie. Aujourd'hui, il revient sous le nom de « Chasseur du désert », prêt à défendre sa terre et à écraser quiconque ose se dresser sur son chemin.",
+    "labels": [
+      "Char",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Commandant de char",
+    "country": "Allemagne"
+  },
+  "ol-stache": {
+    "name": "Vieux Moustachu",
+    "fullName": "Duke Baird",
+    "biography": "Des légendes circulent encore sur les années de combat d' Duke Baird, sinon sur son talent de pilote, du moins sur sa moustache emblématique. Il a gagné ses galons au fil d'innombrables batailles, mais les honneurs et les distinctions ne l'ont jamais détourné des difficultés auxquelles sont confrontés les jeunes pilotes.\nIl a vu trop d'équipages vaciller face à de véritables urgences, des situations pour lesquelles aucun manuel ne peut vraiment préparer. C'est pourquoi il a choisi de quitter la ligne de front pour retourner sur les bancs de classe, partageant des leçons durement acquises que seule l'expérience peut transmettre.\nDuke veut que ses élèves n'apprennent pas seulement les règles, mais aussi comment rester en vie quand les choses dérapent. Il veille à ce que, lorsque les feux de piste s'allument, chaque jeune pilote se sente rassuré en sachant que le Vieux Moustachu s'est un jour tenu à leur place.",
+    "labels": [
+      "Bombardier",
+      "Piéger"
+    ],
+    "career": "Instructeur de vol",
+    "country": "USA"
+  },
+  "lone-eagle": {
+    "name": "Aigle solitaire",
+    "fullName": "Tyler Mitchell",
+    "biography": "Tyler Mitchell, une légende oubliée, travaille désormais comme pilote instructeur au beau milieu de nulle part.\nEn plein conflit à grande échelle contre les forces de Raven, des rumeurs courent selon lesquelles l'un des meilleurs élèves de Tyler est devenu le pilote d'élite de Raven, devenant ainsi un gros problème pour les Forces alliées.\nAprès mûre réflexion, Tyler décide de rejoindre à nouveau le combat et de confronter le « problème » qu'il a créé.",
+    "labels": [
+      "Bombardier",
+      "Polyvalent"
+    ],
+    "career": "Instructeur de vol",
+    "country": "Canada"
+  },
+  "nagarani": {
+    "name": "Nagarani",
+    "fullName": "Manasa Mitra",
+    "biography": "Raven a détruit tout ce qui était cher à Manasa Mitra : sa maison, sa famille, même son visage.\nBien que celle-ci ait survécu, elle ne sera plus jamais la même. Elle est à présent doté d'un esprit impitoyable, méfiant et enragé, animé par la vengeance.\nTout ce qu'elle a perdu à cause de Raven, elle compte bien lui faire payer au centuple.",
+    "labels": [
+      "Avion de chasse",
+      "Contre"
+    ],
+    "career": "Guérillero",
+    "country": "Inde"
+  },
+  "polar-phantom": {
+    "name": "Fantôme polaire",
+    "fullName": "Pekka Toivonen",
+    "biography": "Pekka Toivonen est originaire du nord glacial, une terre froide inadaptée à la vie humaine.\nL'environnement hostile a aiguisé son instinct de survie à l'extrême, ce qui lui a permis de maintenir sa confiance en soi et sa détermination, même dans les situations les plus extrêmes.\nQuoi qu'il en soit, les vents glaciaux pourraient nuire à la santé mentale de n'importe qui... à moins qu'il ne soit déjà un peu fou.",
+    "labels": [
+      "Avion de chasse",
+      "Contre"
+    ],
+    "career": "Pilote",
+    "country": "Finlande"
+  },
+  "nighthawk": {
+    "name": "Faucon de nuit",
+    "fullName": "Felix Fogel",
+    "biography": "Certaines personnes sont nées pour voler, et Felix Fogel en fait partie.\nRepéré très jeune par un pilote légendaire qui décelait en lui un talent inné, Felix fut pris sous son aile pour un entraînement intensif. Le parcours fut éprouvant, mais il s'accrocha aux leçons de persévérance que sa mère lui avait transmises dans son enfance. À force de ténacité, il franchit tous les obstacles et finit par gagner sa place parmi les véritables as du ciel.\nFelix possède une acuité sensorielle quasi surnaturelle, un don qui fait de lui un pilote inégalé en pleine nuit. À maintes reprises, ses raids nocturnes audacieux ont fait basculer le cours des combats — un témoignage discret de son talent, de sa précision et de sa détermination inébranlable.",
+    "labels": [
+      "Avion de chasse",
+      "Compétences"
+    ],
+    "career": "Pilote d'avion de chasse",
+    "country": "Allemagne"
+  },
+  "bladewing": {
+    "name": "Ailerasoir",
+    "fullName": "Vasily Sokolov",
+    "biography": "Les ailes de l'avion de Vasily Sokolov ont été modifiées afin d'avoir des bouts pointus.\nIl préfère attaquer en combat rapproché, transperçant les ailes et les fuselages des avions ennemis comme du beurre.\nOn peut dire que même les pilotes les plus courageux redoutent de l'affronter.",
+    "labels": [
+      "Avion de chasse",
+      "Ralentir"
+    ],
+    "career": "Pilote d'avion de chasse",
+    "country": "Russie"
+  },
+  "the-witcher": {
+    "name": "La Sorceleuse",
+    "fullName": "Lydia Skvortsova",
+    "biography": "Lydia Skvortsova a abandonné son poste tranquille d'officier trouvé par son père pour un poste dangereux au sein de la légendaire escadrille Vol de nuit.\nSon audace et ses compétences de vol extraordinaires sont mises à bon escient, car elle s'abat telle la foudre sur ses ennemis pour les anéantir.\nLa simple mention de celle qu'ils appellent la Sorceleuse fait trembler de peur même les officiers haut gradés de Raven.",
+    "labels": [
+      "Versatile",
+      "Esquive"
+    ],
+    "career": "Pilote",
+    "country": "URSS"
+  },
+  "brisk-eagle": {
+    "name": "Aigle agile",
+    "fullName": "Nara",
+    "biography": "Nara n'avait pas prévu de rejoindre l'armée de l'air, mais après avoir obtenu un score dépassant de loin ceux des autres candidats à un test d'entraînement militaire, elle a décidé de saisir l'occasion.\nL'armée de l'air l'a engagée sans aucune hésitation, mais ses camarades lui en voulaient de ne pas avoir d'expérience. Ils pensaient que son génie mathématique ne lui donnait aucun avantage réel. Elle a donc décidé de suivre un programme d'entraînement intensif pour pouvoir faire ses preuves auprès de tous.",
+    "labels": [
+      "Versatile",
+      "Frappe critique"
+    ],
+    "career": "Pilote",
+    "country": "Asie de l'Est"
+  },
+  "heaven-s-savior": {
+    "name": "Sauveur céleste",
+    "fullName": "Edward Freeman",
+    "biography": "Edward Freeman a vécu un événement qui a changé sa vie lorsqu'il s'est retrouvé le soir caché dans un musée rempli d'avions anciens.\nIl n'a pas fermé l'œil cette nuit-là, les yeux fixés sur un avion de guerre de guerre décoré et marqué par les combats. Cet avion incroyable prit alors une place très spéciale dans son cœur.\nDevenu lui-même pilote, il a enfin l'occasion d'écrire ses propres légendes.",
+    "labels": [
+      "Avion de chasse",
+      "Leurre"
+    ],
+    "career": "Pilote",
+    "country": "Asie de l'Est"
+  },
+  "silver-comet": {
+    "name": "Comète argentée",
+    "fullName": "Pete Reilly",
+    "biography": "Comparé à son frère John, tenu à ses obligations, Pete Reilly préfère vivre sa vie à sa façon.\nAu bout de quelques années au sein de l'armée de l'air, il était déjà reconnu comme un pilote d'élite.\nBien que son talent soit indéniable, son imprudence et son indépendance l'ont mis en danger plus d'une fois.",
+    "labels": [
+      "Avion de chasse",
+      "Esquive"
+    ],
+    "career": "Pilote",
+    "country": "USA"
+  },
+  "golden-pixie": {
+    "name": "Golden Pixie",
+    "fullName": "Doris Morgenstern",
+    "biography": "La douce et jeune Doris Morgenstern peut sembler décalée dans l'armée de l'air, mais on ne peut nier qu'elle domine le ciel d'une main de fer. Elle manque peut-être d'expérience au combat, mais les soldats de Raven qui subissent son courroux ne voient pas la différence.",
+    "labels": [
+      "Bombardier",
+      "Bombardement rapide"
+    ],
+    "career": "Période d'essai",
+    "country": "Autriche"
+  },
+  "wings-of-glory": {
+    "name": "Ailes glorieuses",
+    "fullName": "Jean Dufort",
+    "biography": "Pilote de l'armée de l'air française que tout le monde apprécie, et pas uniquement pour son physique ravageur.\nTalentueux, passionné de pilotage et audacieux, il sait qu'il sortira victorieux de toute bataille.",
+    "labels": [
+      "Avion de chasse",
+      "As des airs"
+    ],
+    "career": "Pilote",
+    "country": "France"
+  },
+  "rising-star": {
+    "name": "Étoile montante",
+    "fullName": "Ilya Popov",
+    "biography": "Difficile de croire en voyant son visage poupon qu'Ilya Popov est un pilote chevronné, mais ses performances aériennes parlent d'elles-mêmes.\nIl est vite devenu une étoile montante au sein de son escadre aérienne, mais Ilya cache un sombre secret : il n'est pas celui qu'il prétend.",
+    "labels": [
+      "Bombardier",
+      "Bombardement rapide"
+    ],
+    "career": "Pilote de bombardier",
+    "country": "URSS"
+  },
+  "dawn-striker": {
+    "name": "Émissaire de l'aube",
+    "fullName": "Katerina Pavlova",
+    "biography": "Katerina Pavlova, une jeune pilote talentueuse, s'est fait connaître après un atterrissage d'urgence audacieux lorsque son avion a été pris pour cible. Grâce à son sang-froid et à son habileté, elle a sauvé tous les passagers, y compris un mystérieux voyageur. Reconnaissant et admiratif, ce dernier a ensuite joué un rôle clé dans son intégration remarquable au sein de l'armée de l'air.",
+    "labels": [
+      "Bombardier",
+      "Compétences"
+    ],
+    "career": "Pilote de bombardier",
+    "country": "Russie"
+  },
+  "el-cartero": {
+    "name": "El Cartero",
+    "fullName": "Sebastian Saavedra",
+    "biography": "Autrefois simple facteur, Sebastian Saavedra a rejoint un mouvement rebelle local lorsque le seigneur de guerre du coin s'est allié à Raven.\nParcourant le ciel tel un chevalier errant chevauchant son fidèle destrier de fer, « El Cartero » protège son peuple de tous ceux qui le menacent.",
+    "labels": [
+      "Bombardier",
+      "Piéger",
+      "Brûler"
+    ],
+    "career": "El Cartero",
+    "country": "Amérique du Sud"
+  },
+  "sky-jockey": {
+    "name": "As de l'air",
+    "fullName": "Isabel Gómez",
+    "biography": "Le rire d'Isabel Gómez résonne constamment dans la base.\nLes vétérans aiment lui demander des conseils sur l'entretien de leur équipement, tandis que les nouvelles recrues ont toujours hâte d'entendre parler de « Blade », l'avion de chasse de ses rêves qu'elle est en train de concevoir. Il est équipé d'une puissance de feu et de performances élevées, prêt à abattre tout ennemi et à dominer le ciel.",
+    "labels": [
+      "Avion de chasse",
+      "Frappe critique"
+    ],
+    "career": "Mécanicien",
+    "country": "Mexique"
+  },
+  "shadow-chaser": {
+    "name": "Traqueuse de l'ombre",
+    "fullName": "Valentina Cruz",
+    "biography": "Avant la guerre, Valentina Cruz était la pilote la plus redoutable du Championnat du monde des rallyes.\nLorsque la flotte de Raven a imposé un blocus maritime, Valentina a été appelée à intervenir. Au volant d'une vieille Chevrolet, elle a semé tous les hélicoptères d'attaque et est parvenue à livrer à destination une mallette qu'un officier des Forces alliées lui avait confiée, empêchant ainsi le lancement d'un missile ennemi.\nAprès cet exploit, plus rien sur terre n'était assez rapide pour elle. L'Académie de l'armée de l'air alliée lui a proposé de rejoindre ses rangs et, sans surprise, ses talents de pilote se sont révélés tout aussi spectaculaires que ceux qui avaient fait sa renommée sur les pistes de rallye.",
+    "labels": [
+      "Avion de chasse",
+      "Défense"
+    ],
+    "career": "Pilote de course",
+    "country": "Cuba"
+  },
+  "inferno": {
+    "name": "Inferno",
+    "fullName": "Andrés Ávila",
+    "biography": "La vie d'Andrés Ávila a été sauvée autrefois par Sebastian Saavedra, et les deux hommes sont devenus des frères d'armes depuis. Tout comme la ville natale de Sebastian, celle d'Andrés a été attaquée par Raven. Cependant, comparé à Sebastian et son attitude optimiste, Andrés n'a jamais pu laisser oublier sa colère.\nPourtant, avec un ami aussi joyeux toujours à ses côtés, Andrés ouvre à nouveau son cœur, malgré tous ses efforts.",
+    "labels": [
+      "Bombardier",
+      "Brûler"
+    ],
+    "career": "Pilote de bombardier",
+    "country": "Amérique du Sud"
+  },
+  "silver-fox": {
+    "name": "Renard argenté",
+    "fullName": "Nicolás Acosta",
+    "biography": "Après l'assassinat du général Ávila par Raven, Nicolás Acosta n'eut d'autre choix que de disparaître dans l'ombre.\nEn tant que bras droit du général Ávila, il n'a jamais oublié son devoir de reconstruire l'armée d'Ávila. Alors, lorsqu'il a croisé la route d'Andrés, le fils d'Ávila, au sein des Forces alliées, Nicolás a pensé que le moment était enfin venu pour lui d'accomplir son devoir. Mais, à sa grande frustration, Andrés n'a pas montré le moindre désir de reprendre le flambeau de son père.",
+    "labels": [
+      "Avion de chasse",
+      "Défense"
+    ],
+    "career": "Conseiller",
+    "country": "Argentine"
+  },
+  "fleeting-arrow": {
+    "name": "Flèche fugace",
+    "fullName": "Isabella Romano",
+    "biography": "Isabella Romano a obtenu le poste de cheffe adjointe de l'équipe de voltige aérienne « Tri-Star » grâce à ses compétences exceptionnelles. Cependant, au lieu de recevoir des éloges et de la reconnaissance, cette réussite a attiré jalousie et critiques. Malgré ces défis, elle a persévéré et est revenue dans l'équipe plus forte que jamais.",
+    "labels": [
+      "Avion de chasse",
+      "Esquive"
+    ],
+    "career": "Pilote de voltige aérienne",
+    "country": "Italie"
+  },
+  "rictus-reaper": {
+    "name": "Trouble-fête",
+    "fullName": "Leone Conti",
+    "biography": "Leone Conti a rejoint Raven pour se venger. C'est alors qu'il a appris que la personne dont il voulait se venger avait aussi rejoint Raven.\nToujours froid et calculateur, Conti a comploté sa vengeance. Au cours d'un exercice militaire, il a fait exploser son ennemi et son officier supérieur d'un seul coup.\nSa fuite et son enrôlement dans la Division Avant-garde pour poursuivre le combat… ça c'est une autre histoire.",
+    "labels": [
+      "Bombardier",
+      "Tapis de bombes"
+    ],
+    "career": "Pilote",
+    "country": "Italie"
+  },
+  "cloud-buster": {
+    "name": "Brise-nuages",
+    "fullName": "Alina Lebed",
+    "biography": "Sur le papier, Alina Lebed est une pilote d'élite et une virtuose de l'avionique. Dans l'ombre, hors des radars, elle est surtout le fantôme qui a paralysé à elle seule les réseaux de Raven depuis son appartement encombré.\nQuand Raven a retrouvé une personne proche d'Alina et l'a menacée, elle était prête à se rendre pour sauver son amie. Mais au tout dernier moment, le commandement allié l'a exfiltrée et lui a proposé un marché bien plus intéressant : voler pour eux.\nAujourd'hui, elle pilote son appareil de combat personnalisé, dont le cockpit est équipé d'une manette modifiée qu'elle utilise pour frapper avec une précision chirurgicale. Ses talents de hackeuse ont aussi offert au commandement allié un avantage inédit, lui permettant d'inverser le cours des affrontements… mais toujours selon ses propres règles.",
+    "labels": [
+      "Avion de chasse",
+      "Compétences"
+    ],
+    "career": "Opérateur de système d'armes",
+    "country": "Russie"
+  },
+  "mischief-maker": {
+    "name": "Fauteuse de troubles",
+    "fullName": "Maya Douglas",
+    "biography": "Maya Douglas a passé sa vie dans l'ombre de sa sœur aînée, Kate, la Valkyrie. Kate est née pour diriger, destinée à la gloire. Mais Maya ? Elle n'a jamais suivi les sentiers battus.\nRebelle dans l'âme, elle a rejeté les traditions et s'est forgé un style de combat bien à elle.\nÀ présent que Kate est portée disparue, Maya se retrouve en terrain inconnu. L'avenir est incertain, et sa place dans ce nouveau monde, plus floue que jamais. Sera-t-elle prête à affronter les épreuves qui l'attendent ?",
+    "labels": [
+      "Bombardier",
+      "Compétences"
+    ],
+    "career": "Pilote de bombardier",
+    "country": "USA"
+  },
+  "darkwing": {
+    "name": "Aile noire",
+    "fullName": "Connor Lawrence",
+    "biography": "La vie de Connor Lawrence est placée sous le signe de la rage. Il ne s'agit pas d'une colère dirigée vers une personne ou une chose en particulier, il s'agit plutôt d'une amertume profonde envers le monde entier.\nIl apprécie de nombreux styles musicaux, mais pour lui, rien ne vaut de fracasser sa guitare pendant qu'il joue.\nÀ cause de son attitude, Connor n'a pas beaucoup d'amis, mais il s'en fiche.",
+    "labels": [
+      "Avion de chasse",
+      "Frappe critique"
+    ],
+    "career": "Instructeur de vol",
+    "country": "Canada"
+  },
+  "skiptide": {
+    "name": "Skiptide",
+    "fullName": "Leon Del Rio",
+    "biography": "Après le massacre de sa famille, Leon Del Rio est parvenu à renaître grâce à la protection et à la volonté inébranlable de sa sœur, Esmeralda.\nGrâce à son affinité naturelle avec l'eau et à sa précision infaillible, il est rapidement devenu un combattant naval redouté de tous ses ennemis.",
+    "labels": [
+      "Destroyer à missiles guidés",
+      "Siège",
+      "Compétences"
+    ],
+    "career": "Fier-à-bras",
+    "country": "Amérique du Sud"
+  },
+  "tidal-fang": {
+    "name": "Crocs des marées",
+    "fullName": "Esmeralda Del Rio",
+    "biography": "Esmeralda Del Rio est une pirate à la réputation redoutable. Impulsive et téméraire, elle sème le chaos partout où elle passe.\nLorsque la Marine de Raven eut vent de son existence, elle n'eut d'autre choix que de prendre le large. Son esprit impitoyable et son style de combat brutal firent rapidement d'elle l'une des adversaires les plus redoutables de la Marine de Raven.",
+    "labels": [
+      "Destroyer à missiles guidés",
+      "Siège",
+      "Compétences"
+    ],
+    "career": "Fier-à-bras",
+    "country": "Amérique du Sud"
+  },
+  "liberty-blaze": {
+    "name": "Flamme de la liberté",
+    "fullName": "Lucas Oliveira",
+    "biography": "Lucas en avait assez des nouvelles incessantes sur la guerre qui dévastait le reste du monde.\nIl a donc intégré un corps expéditionnaire pour poursuivre ses rêves et lutter pour la liberté des personnes prises dans le chaos.\nMais bientôt, il découvrira de près les dures réalités derrière les gros titres…",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Capitaine de navire",
+    "country": "USA"
+  },
+  "la-sirena": {
+    "name": "La Sirena",
+    "fullName": "Camila Morales",
+    "biography": "Camila Morales a grandi dans les eaux chaudes au large de La Havane, une fille capable de retenir son souffle plus longtemps que la plupart des adultes ne peuvent nager. La vie n'était que soleil, plage et famille, jusqu'à ce que les forces de Raven empoisonnent la côte pour leurs expériences. Lorsque son père, pêcheur, s'éleva contre eux, il mourut dans un « accident de bateau » bien opportun.\nAnimée par la vengeance, elle élabora une riposte qu'elle seule pouvait mener. Seule, elle se faufila à travers des kilomètres de filets sonar et de patrouilles, posa des charges sur la coque du navire amiral le plus avancé de Raven, puis disparut dans les profondeurs. À l'aube, le bâtiment reposait au fond de l'océan. Dans les cercles navals de Raven, elle devint une légende fantomatique : « La Sirena ».\nLa nouvelle parvint à la capitaine Victoria Taylor, la « Commodore d'acier » de la flotte alliée. Elle y vit une louve solitaire qu'elle pouvait transformer en chasseuse de meute, et lui proposa de rejoindre son équipe. Camila savait qu'une guerre menée seule avait ses limites. Elle accepta, troquant sa vengeance personnelle contre un uniforme et l'opportunité d'envoyer par le fond le reste de ceux qui avaient tué son père.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Plongeuse",
+    "country": "Cuba"
+  },
+  "captain-unbeaten": {
+    "name": "Capitaine Invincible",
+    "fullName": "James Patrick",
+    "biography": "Après avoir passé une grande partie de sa carrière en mer, il a été promu de manière inattendue au commandement d'une flotte en raison de son dossier impeccable. Ce changement le rendait nerveux, incertain de sa capacité à gérer cette responsabilité. Mais au fond de lui, il voyait cela comme une opportunité de prouver enfin sa valeur…",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Défense"
+    ],
+    "career": "Lieutenant",
+    "country": "Royaume-Uni"
+  },
+  "tidewatcher": {
+    "name": "Guetteur des marées",
+    "fullName": "Sergey Petrovich",
+    "biography": "Sergey Petrovich a été témoin de l'ascension et de la chute de la puissante flotte de sa nation.\nSa carrière a subi un coup dur lorsque la flotte a essuyé de lourdes pertes. Mais Sergey n'a jamais abandonné. Il a travaillé sans relâche pour tout reconstruire, saisissant chaque occasion pour renforcer la flotte, morceau par morceau.\nPoussé par une détermination farouche à retrouver sa gloire perdue, il est prêt à tout sacrifier pour y parvenir.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Attaque"
+    ],
+    "career": "Lieutenant",
+    "country": "Royaume-Uni"
+  },
+  "ripcurrent": {
+    "name": "Courant-Fou",
+    "fullName": "Loïc Messier",
+    "biography": "Loïc Messier est l'héritier parfait de ses parents : la minutie artisanale de son père, l'optimisme romantique de sa mère… et le lien ancestral de la famille avec la mer.\nEn grandissant à Saint-Malo, il traînait sur les quais, fasciné par l'océan et ses mystères. Cette vie a pris fin le jour où Raven est arrivé.\nL'expérience incontrôlée de Raven a coûté la vie à ses parents et forcé le jeune Loïc à découvrir la haine dans sa forme la plus brute. Aujourd'hui, il transforme cette perte en une efficacité implacable sur le champ de bataille. Alliant sa connaissance intime de la mer à un sens tactique affûté, Loïc est devenu l'un des meilleurs spécialistes de la guerre amphibie au sein des Forces alliées.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Marines",
+    "country": "France"
+  },
+  "surf-strider": {
+    "name": "Surfeur des vagues",
+    "fullName": "David Knight",
+    "biography": "Après des années de service, David a retrouvé sa plage préférée, où il a intégré l'équipe des sauveteurs locaux pour savourer enfin le soleil et la tranquillité qu'il avait tant protégés.\nMais sa vie paisible fut bouleversée lorsqu'il apprit que sa flotte d'autrefois avait été anéantie lors d'une bataille.\nAlors que la guerre déferlait sur les océans, son pays déclara l'état d'urgence et mobilisa toutes ses réserves. Sans la moindre hésitation, David s'engagea à nouveau, résolu à défendre sa patrie une fois de plus.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Défense"
+    ],
+    "career": "Sauveteur",
+    "country": "Australie"
+  },
+  "dame-sombra": {
+    "name": "Dame Sombra",
+    "fullName": "Elena Casar",
+    "biography": "Elena Casar était autrefois une officière d'élite des forces de Raven.\nAprès avoir été témoin de leurs actes brutaux, elle ne put rester silencieuse. Elle simula sa propre mort pour échapper aux forces de Raven et rejoignit les Alliés dans leur combat.\nDepuis, elle utilise de faux noms pour dissimuler son passé, gravissant peu à peu les échelons jusqu'à occuper secrètement un poste de commandement à bord d'un destroyer. Mais sa mission reste inchangée : rendre justice à ceux que Raven a lésés.",
+    "labels": [
+      "Porte-avions",
+      "Garnison",
+      "Compétences"
+    ],
+    "career": "Commandant adjoint",
+    "country": "Espagne"
+  },
+  "black-jack": {
+    "name": "Black Jack",
+    "fullName": "Jack Callahan",
+    "biography": "Black Jack était autrefois un tristement célèbre chasseur de trésors des profondeurs opérant au marché noir. Pour lui, la pression écrasante des abysses n'était qu'un terrain de jeu, où il enchaînait les audacieux larcins sous-marins au nez et à la barbe des flottes d'élite du monde entier.\nEngagé pour renflouer un sous-marin nucléaire, Jack découvrit que son client, « Raven », comptait s'emparer d'armes biologiques. Refusant de mettre des innocents en danger, il fit exploser ses charges pour faire capoter l'opération et s'enfuit avec les armes, avant d'être secouru par la Résistance armée. Menacé de prison, il accepta de s'engager à une condition : « tout butin récupéré sous l'eau allait lui revenir ».\nAujourd'hui, ce pirate des profondeurs est devenu l'officier sous-marinier le plus redoutable de la Résistance. Grâce à son instinct hors pair sous l'eau et à sa parfaite maîtrise du sonar, il peut lancer des frappes anti-sous-marines de précision au-delà de la portée visuelle et éliminer ses cibles à bout portant dans les profondeurs extrêmes. Il est ainsi devenu le cauchemar dont Raven ne parvient pas à se défaire.",
+    "labels": [
+      "Sous-marin et frégate anti-sous-marine",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Expert en récupération sous-marine",
+    "country": "USA"
+  },
+  "steel-commodore": {
+    "name": "Commodore d'acier",
+    "fullName": "Victoria Taylor",
+    "biography": "Sans formation militaire officielle, les exploits de Victoria Taylor parlent deux-mêmes. Son approche pratique et exigeante du leadership lui a valu une grande reconnaissance et a fait avancer sa carrière bien au-delà de celle de ses collègues. Cependant, ce succès a un prix. Face à une pression énorme, la prise en charge d'une nouvelle branche militaire semble être un défi qui pourrait lui convenir.",
+    "labels": [
+      "Versatile",
+      "Terrain",
+      "Compétences"
+    ],
+    "career": "Capitaine de navire",
+    "country": "Royaume-Uni"
+  }
+}

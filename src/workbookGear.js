@@ -49,7 +49,28 @@ export const workbookGearCopy={
     },
     "choice": "В каждой основной строке два предмета на выбор. Они не назначены по одному каждому офицеру."
   },
-  "en": {
+  fr:{
+    "heading": "Progression de l'équipement",
+    "purple": "Équipement violet · choisissez une option",
+    "target": "Équipement cible · choisir une option",
+    "alternatives": "Alternatives",
+    "note": "Utilisez un équipement violet approprié lorsque l’option cible n’est pas disponible. Les éléments placés séparément à droite du classeur sont des remplacements supplémentaires. Vous n’avez pas besoin de collecter tous les éléments affichés. C’est le plan de SyndiCate ; vérifiez les bonus individuels dans le jeu.",
+    "credit": "Équipement : classeur SyndiCate",
+    "skillsPending": "Les compétences formées n'ont pas encore été précisées.",
+    "roles": "Les rôles de leader et d’assistant n’ont pas encore été attribués.",
+    "skillsNote": "Les compétences suivent les portraits et les positions des icônes. Choisissez une variante complète ; le mélange des compétences entre les rangées n’a pas été spécifié par l’auteur. Les rôles de leader et d’assistant ne sont pas spécifiés.",
+    "items": {
+      "knife": "Couteau",
+      "knuckles": "Jointures",
+      "tablet": "Tablette",
+      "shotgun": "Fusil de chasse",
+      "map": "Carte",
+      "launcher": "Lance-roquettes",
+      "headset": "Casque",
+      "shield": "Bouclier"
+    },
+    "choice": "Chaque ligne principale propose deux éléments parmi lesquels choisir. Il n'y en a pas un par officier."
+  }, "en": {
     "heading": "Gear progression",
     "purple": "Purple gear · choose an option",
     "target": "Target gear · choose an option",

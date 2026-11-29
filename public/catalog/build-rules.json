@@ -1,0 +1,264 @@
+{
+  "analogPairs": [],
+  "units": {
+    "light-tank": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "tank",
+        "helicopter"
+      ],
+      "clientLabel": "light_tank"
+    },
+    "heavy-tank": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "tank",
+        "helicopter"
+      ],
+      "clientLabel": "heavy_tank"
+    },
+    "medium-tank": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "tank",
+        "helicopter"
+      ],
+      "clientLabel": "medium_tank"
+    },
+    "tank-destroyer": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "tank",
+        "helicopter"
+      ],
+      "clientLabel": "tank_destroyer"
+    },
+    "super-heavy-tank": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "tank",
+        "helicopter"
+      ],
+      "clientLabel": "super-heavy_tank"
+    },
+    "main-battle-tank": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "tank",
+        "helicopter"
+      ],
+      "clientLabel": "main_battle_tank"
+    },
+    "military-helicopter": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "tank",
+        "helicopter"
+      ],
+      "clientLabel": "military_helicopter"
+    },
+    "infantry": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "infantry"
+      ],
+      "clientLabel": "infantry"
+    },
+    "rocket-artillery": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "artillery"
+      ],
+      "clientLabel": "rocket_artillery"
+    },
+    "howitzer": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "artillery"
+      ],
+      "clientLabel": "howitzer"
+    },
+    "anti-tank-artillery": {
+      "category": "ground",
+      "specializations": [
+        "universal",
+        "artillery"
+      ],
+      "clientLabel": "anti-tank_artillery"
+    },
+    "fighter-aircraft": {
+      "category": "air",
+      "specializations": [
+        "universal",
+        "fighter"
+      ],
+      "clientLabel": "fighter_aircraft"
+    },
+    "strategic-bomber": {
+      "category": "air",
+      "specializations": [
+        "universal",
+        "bomber"
+      ],
+      "clientLabel": "strategic_bomber"
+    },
+    "missile-destroyer": {
+      "category": "naval",
+      "specializations": [
+        "universal",
+        "missile-destroyer"
+      ],
+      "clientLabel": "missile_destroyer"
+    },
+    "aircraft-carrier": {
+      "category": "naval",
+      "specializations": [
+        "universal",
+        "aircraft-carrier"
+      ],
+      "clientLabel": "aircraft_carrier",
+      "relatedClientLabels": ["shipboard_bomber"]
+    },
+    "submarine": {
+      "category": "naval",
+      "specializations": [
+        "universal",
+        "submarine-and-asw-frigate"
+      ],
+      "clientLabel": "submarine"
+    },
+    "anti-submarine-frigate": {
+      "category": "naval",
+      "specializations": [
+        "universal",
+        "submarine-and-asw-frigate"
+      ],
+      "clientLabel": "anti-submarine_frigate"
+    },
+    "anti-aircraft-destroyer": {
+      "category": "naval",
+      "specializations": [
+        "universal",
+        "ship"
+      ],
+      "clientLabel": "anti-aircraft_destroyer"
+    },
+    "armored-destroyer": {
+      "category": "naval",
+      "specializations": [
+        "universal",
+        "ship"
+      ],
+      "clientLabel": "armored_destroyer"
+    }
+  },
+  "items": {
+    "tactical-knife": {
+      "category": "ground",
+      "name": "Tactical Knife"
+    },
+    "tiger-knuckles": {
+      "category": "ground",
+      "name": "Tiger Knuckles"
+    },
+    "sheriff-shotgun": {
+      "category": "ground",
+      "name": "Sheriff Shotgun"
+    },
+    "all-seer-drone": {
+      "category": "ground",
+      "name": "All-Seer Drone"
+    },
+    "sand-table-kit": {
+      "category": "ground",
+      "name": "Sand Table Kit"
+    },
+    "bulwark-shield": {
+      "category": "ground",
+      "name": "Bulwark Shield"
+    },
+    "painter-rocket-launcher": {
+      "category": "ground",
+      "name": "Painter Rocket Launcher"
+    },
+    "omni-keycard": {
+      "category": "ground",
+      "name": "Omni Keycard"
+    },
+    "helios-i-exo-gloves": {
+      "category": "ground",
+      "name": "Helios-I Exo Gloves"
+    },
+    "sky-eye-holographic-field-map": {
+      "category": "ground",
+      "name": "Sky Eye Holographic Field Map"
+    },
+    "war-cry-tactical-air-throat-mic": {
+      "category": "ground",
+      "name": "War Cry Tactical Air Throat Mic"
+    },
+    "air-night-sweeper-helm": {
+      "category": "air",
+      "name": "Night-Sweeper Helm"
+    },
+    "air-flare-gun": {
+      "category": "air",
+      "name": "Flare Gun"
+    },
+    "air-silver-star-handgun": {
+      "category": "air",
+      "name": "Silver-Star Handgun"
+    },
+    "air-military-map": {
+      "category": "air",
+      "name": "Military Map"
+    },
+    "air-moon-shadow-nvg": {
+      "category": "air",
+      "name": "Moon Shadow Air Force NVG"
+    },
+    "air-peregrine-kneeboard": {
+      "category": "air",
+      "name": "Peregrine Air Tactical Kneeboard"
+    },
+    "naval-waterproof-radio": {
+      "category": "naval",
+      "name": "Waterproof Handheld"
+    },
+    "naval-devil-ray-drone": {
+      "category": "naval",
+      "name": "Devil Ray Drone"
+    },
+    "naval-frogman-sonar": {
+      "category": "naval",
+      "name": "Frogman Handheld Sonar Detector"
+    },
+    "naval-sawtooth-harpoon": {
+      "category": "naval",
+      "name": "Sawtooth Harpoon"
+    },
+    "naval-sea-fox-binoculars": {
+      "category": "naval",
+      "name": "Seafox Goggles"
+    },
+    "naval-tactical-watch": {
+      "category": "naval",
+      "name": "Tactical Watch"
+    }
+  },
+  "tasks": [
+    "field",
+    "siege",
+    "garrison"
+  ]
+}

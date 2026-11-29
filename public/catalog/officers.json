@@ -1,0 +1,3344 @@
+[
+  {
+    "id": "uncle-ivankov",
+    "portrait": "catalog/heads/uncle-ivankov.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "garrison",
+      "defense"
+    ],
+    "clientId": "order_16",
+    "clientLabels": [
+      "army_tank_order",
+      "scene_garrison_order",
+      "ability_defense_order"
+    ],
+    "skills": {
+      "active": [
+        "21610"
+      ],
+      "passive1": [
+        "21620"
+      ],
+      "passive2": [
+        "21630"
+      ],
+      "passive3": [
+        "21640"
+      ],
+      "ultimate": [
+        "21650"
+      ]
+    }
+  },
+  {
+    "id": "serzhant-spaner",
+    "portrait": "catalog/heads/serzhant-spaner.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "siege",
+      "defense"
+    ],
+    "clientId": "freedom_01",
+    "clientLabels": [
+      "army_tank_freedom",
+      "scene_siege_freedom",
+      "ability_defense_freedom"
+    ],
+    "skills": {
+      "active": [
+        "10110"
+      ],
+      "passive1": [
+        "10120"
+      ],
+      "passive2": [
+        "10130"
+      ],
+      "passive3": [
+        "10140"
+      ],
+      "ultimate": [
+        "10150"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "steel-angel",
+    "portrait": "catalog/heads/steel-angel.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "garrison",
+      "skills"
+    ],
+    "clientId": "freedom_32",
+    "clientLabels": [
+      "army_artillery_freedom",
+      "scene_garrison_freedom",
+      "ability_skill_freedom"
+    ],
+    "skills": {
+      "active": [
+        "13210"
+      ],
+      "passive1": [
+        "13220"
+      ],
+      "passive2": [
+        "13230"
+      ],
+      "passive3": [
+        "13240"
+      ],
+      "ultimate": [
+        "13250"
+      ]
+    }
+  },
+  {
+    "id": "miss-persi",
+    "portrait": "catalog/heads/miss-persi.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "garrison",
+      "support"
+    ],
+    "clientId": "order_03",
+    "clientLabels": [
+      "army_currency_freedom",
+      "scene_garrison_freedom",
+      "ability_auxiliary_freedom"
+    ],
+    "skills": {
+      "active": [
+        "20310"
+      ],
+      "passive1": [
+        "20320"
+      ],
+      "passive2": [
+        "20330"
+      ],
+      "passive3": [
+        "20340"
+      ],
+      "ultimate": [
+        "20350"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "champion-of-the-people",
+    "portrait": "catalog/heads/champion-of-the-people.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "garrison",
+      "skills"
+    ],
+    "clientId": "order_02",
+    "clientLabels": [
+      "army_artillery_order",
+      "scene_garrison_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "20210"
+      ],
+      "passive1": [
+        "20220"
+      ],
+      "passive2": [
+        "20230"
+      ],
+      "passive3": [
+        "20240"
+      ],
+      "ultimate": [
+        "20250"
+      ]
+    }
+  },
+  {
+    "id": "stinger-fist",
+    "portrait": "catalog/heads/stinger-fist.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "garrison",
+      "attack"
+    ],
+    "clientId": "freedom_19",
+    "clientLabels": [
+      "army_artillery_freedom",
+      "scene_garrison_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "11910"
+      ],
+      "passive1": [
+        "11920"
+      ],
+      "passive2": [
+        "11930"
+      ],
+      "passive3": [
+        "11940"
+      ],
+      "ultimate": [
+        "11950"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "lady-shadow",
+    "portrait": "catalog/heads/lady-shadow.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "order_17",
+    "clientLabels": [
+      "army_currency_order",
+      "scene_field_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "21710"
+      ],
+      "passive1": [
+        "21720"
+      ],
+      "passive2": [
+        "21730"
+      ],
+      "passive3": [
+        "21740"
+      ],
+      "ultimate": [
+        "21750"
+      ]
+    },
+    "enhancedSkills": {
+      "active": [
+        "21711"
+      ],
+      "passive1": [
+        "21721"
+      ],
+      "passive2": [
+        "21731"
+      ],
+      "passive3": [
+        "21741"
+      ],
+      "ultimate": [
+        "21751"
+      ]
+    },
+    "awakeningEnhances": "active",
+    "enhancedAwakeningEnhances": "active"
+  },
+  {
+    "id": "haymaker",
+    "portrait": "catalog/heads/haymaker.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_34",
+    "clientLabels": [
+      "army_tank_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "13410"
+      ],
+      "passive1": [
+        "13420"
+      ],
+      "passive2": [
+        "13430"
+      ],
+      "passive3": [
+        "13440"
+      ],
+      "ultimate": [
+        "13450"
+      ]
+    }
+  },
+  {
+    "id": "golos-istiny",
+    "portrait": "catalog/heads/golos-istiny.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "garrison",
+      "support"
+    ],
+    "clientId": "power_12",
+    "clientLabels": [
+      "army_currency_power",
+      "scene_garrison_power",
+      "ability_auxiliary_power"
+    ],
+    "skills": {
+      "active": [
+        "31210"
+      ],
+      "passive1": [
+        "31220"
+      ],
+      "passive2": [
+        "31230"
+      ],
+      "passive3": [
+        "31240"
+      ],
+      "ultimate": [
+        "31250"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "belaya-volchitsa",
+    "portrait": "catalog/heads/belaya-volchitsa.png",
+    "category": "ground",
+    "specialization": "infantry",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "order_01",
+    "clientLabels": [
+      "army_infantry_order",
+      "scene_field_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "20110"
+      ],
+      "passive1": [
+        "20120"
+      ],
+      "passive2": [
+        "20130"
+      ],
+      "passive3": [
+        "20140"
+      ],
+      "ultimate": [
+        "20150"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "krovavaya-meri",
+    "portrait": "catalog/heads/krovavaya-meri.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "mobility"
+    ],
+    "clientId": "power_03",
+    "clientLabels": [
+      "army_currency_power",
+      "scene_field_power",
+      "ability_maneuver_power"
+    ],
+    "skills": {
+      "active": [
+        "30310"
+      ],
+      "passive1": [
+        "30320"
+      ],
+      "passive2": [
+        "30330"
+      ],
+      "passive3": [
+        "30340"
+      ],
+      "ultimate": [
+        "30350"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "mashina-voyny",
+    "portrait": "catalog/heads/mashina-voyny.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_04",
+    "clientLabels": [
+      "army_currency_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "10410"
+      ],
+      "passive1": [
+        "10420"
+      ],
+      "passive2": [
+        "10430"
+      ],
+      "passive3": [
+        "10440"
+      ],
+      "ultimate": [
+        "10450"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "vulkan",
+    "portrait": "catalog/heads/vulkan.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "siege",
+      "attack"
+    ],
+    "clientId": "order_05",
+    "clientLabels": [
+      "army_artillery_order",
+      "scene_siege_order",
+      "ability_attack_order"
+    ],
+    "skills": {
+      "active": [
+        "20510"
+      ],
+      "passive1": [
+        "20520"
+      ],
+      "passive2": [
+        "20530"
+      ],
+      "passive3": [
+        "20540"
+      ],
+      "ultimate": [
+        "20550"
+      ]
+    }
+  },
+  {
+    "id": "dawn-anthem",
+    "portrait": "catalog/heads/dawn-anthem.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "siege",
+      "defense"
+    ],
+    "clientId": "freedom_30",
+    "clientLabels": [
+      "army_tank_freedom",
+      "scene_siege_freedom",
+      "ability_defense_freedom"
+    ],
+    "skills": {
+      "active": [
+        "13010"
+      ],
+      "passive1": [
+        "13020"
+      ],
+      "passive2": [
+        "13030"
+      ],
+      "passive3": [
+        "13040"
+      ],
+      "ultimate": [
+        "13050"
+      ]
+    }
+  },
+  {
+    "id": "ostrie-kopya",
+    "portrait": "catalog/heads/ostrie-kopya.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "support"
+    ],
+    "clientId": "freedom_07",
+    "clientLabels": [
+      "army_currency_freedom",
+      "scene_field_freedom",
+      "ability_auxiliary_freedom"
+    ],
+    "skills": {
+      "active": [
+        "10710"
+      ],
+      "passive1": [
+        "10720"
+      ],
+      "passive2": [
+        "10730"
+      ],
+      "passive3": [
+        "10740"
+      ],
+      "ultimate": [
+        "10751"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "tigr-maroder",
+    "portrait": "catalog/heads/tigr-maroder.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "order_11",
+    "clientLabels": [
+      "army_currency_order",
+      "scene_field_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "21110"
+      ],
+      "passive1": [
+        "21120"
+      ],
+      "passive2": [
+        "21130"
+      ],
+      "passive3": [
+        "21140"
+      ],
+      "ultimate": [
+        "21150"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "angel-of-light",
+    "portrait": "catalog/heads/angel-of-light.png",
+    "category": "ground",
+    "specialization": "infantry",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "defense"
+    ],
+    "clientId": "freedom_03",
+    "clientLabels": [
+      "army_infantry_freedom",
+      "scene_field_freedom",
+      "ability_defense_freedom"
+    ],
+    "skills": {
+      "active": [
+        "10310"
+      ],
+      "passive1": [
+        "10320"
+      ],
+      "passive2": [
+        "10330"
+      ],
+      "passive3": [
+        "10340"
+      ],
+      "ultimate": [
+        "10350"
+      ]
+    }
+  },
+  {
+    "id": "zimniy-okhotnik",
+    "portrait": "catalog/heads/zimniy-okhotnik.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "order_04",
+    "clientLabels": [
+      "army_currency_order",
+      "scene_field_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "20410"
+      ],
+      "passive1": [
+        "20420"
+      ],
+      "passive2": [
+        "20430"
+      ],
+      "passive3": [
+        "20440"
+      ],
+      "ultimate": [
+        "20450"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "smertonosnyy-aspid",
+    "portrait": "catalog/heads/smertonosnyy-aspid.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "power_02",
+    "clientLabels": [
+      "army_currency_power",
+      "scene_field_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "30210"
+      ],
+      "passive1": [
+        "30220"
+      ],
+      "passive2": [
+        "30230"
+      ],
+      "passive3": [
+        "30240"
+      ],
+      "ultimate": [
+        "30250"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "krylatyy-plennik",
+    "portrait": "catalog/heads/krylatyy-plennik.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "siege",
+      "skills"
+    ],
+    "clientId": "power_29",
+    "clientLabels": [
+      "army_artillery_power",
+      "scene_siege_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "32910"
+      ],
+      "passive1": [
+        "32920"
+      ],
+      "passive2": [
+        "32930"
+      ],
+      "passive3": [
+        "32940"
+      ],
+      "ultimate": [
+        "32950"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "eye-of-providence",
+    "portrait": "catalog/heads/eye-of-providence.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "siege",
+      "skills"
+    ],
+    "clientId": "freedom_11",
+    "clientLabels": [
+      "army_artillery_freedom",
+      "scene_siege_freedom",
+      "ability_skill_freedom"
+    ],
+    "skills": {
+      "active": [
+        "11110"
+      ],
+      "passive1": [
+        "11120"
+      ],
+      "passive2": [
+        "11130"
+      ],
+      "passive3": [
+        "11140"
+      ],
+      "ultimate": [
+        "11150"
+      ]
+    }
+  },
+  {
+    "id": "terrain-tactician",
+    "portrait": "catalog/heads/terrain-tactician.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "power_31",
+    "clientLabels": [
+      "army_artillery_power",
+      "scene_field_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "33110"
+      ],
+      "passive1": [
+        "33120"
+      ],
+      "passive2": [
+        "33130"
+      ],
+      "passive3": [
+        "33140"
+      ],
+      "ultimate": [
+        "33150"
+      ]
+    }
+  },
+  {
+    "id": "gridlock-architect",
+    "portrait": "catalog/heads/gridlock-architect.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "garrison",
+      "defense"
+    ],
+    "clientId": "freedom_35",
+    "clientLabels": [
+      "army_tank_freedom",
+      "scene_garrison_freedom",
+      "ability_defense_freedom"
+    ],
+    "skills": {
+      "active": [
+        "13510"
+      ],
+      "passive1": [
+        "13520"
+      ],
+      "passive2": [
+        "13530"
+      ],
+      "passive3": [
+        "13540"
+      ],
+      "ultimate": [
+        "13550"
+      ]
+    }
+  },
+  {
+    "id": "strazh-istiny",
+    "portrait": "catalog/heads/strazh-istiny.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "defense"
+    ],
+    "clientId": "power_01",
+    "clientLabels": [
+      "army_tank_power",
+      "scene_field_power",
+      "ability_defense_power"
+    ],
+    "skills": {
+      "active": [
+        "30110"
+      ],
+      "passive1": [
+        "30120"
+      ],
+      "passive2": [
+        "30130"
+      ],
+      "passive3": [
+        "30140"
+      ],
+      "ultimate": [
+        "30150"
+      ]
+    }
+  },
+  {
+    "id": "frostfire",
+    "portrait": "catalog/heads/frostfire.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "order_22",
+    "clientLabels": [
+      "army_artillery_order",
+      "scene_field_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "22210"
+      ],
+      "passive1": [
+        "22220"
+      ],
+      "passive2": [
+        "22230"
+      ],
+      "passive3": [
+        "22240"
+      ],
+      "ultimate": [
+        "22250"
+      ]
+    }
+  },
+  {
+    "id": "valkiriya",
+    "portrait": "catalog/heads/valkiriya.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_10",
+    "clientLabels": [
+      "army_tank_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "10910"
+      ],
+      "passive1": [
+        "10920"
+      ],
+      "passive2": [
+        "10930"
+      ],
+      "passive3": [
+        "10940"
+      ],
+      "ultimate": [
+        "10950"
+      ]
+    },
+    "awakeningEnhances": "passive2"
+  },
+  {
+    "id": "argent-flame",
+    "portrait": "catalog/heads/argent-flame.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "garrison",
+      "skills"
+    ],
+    "clientId": "power_09",
+    "clientLabels": [
+      "army_artillery_power",
+      "scene_garrison_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "30910"
+      ],
+      "passive1": [
+        "30920"
+      ],
+      "passive2": [
+        "30930"
+      ],
+      "passive3": [
+        "30940"
+      ],
+      "ultimate": [
+        "30950"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "futurus-venturer",
+    "portrait": "catalog/heads/futurus-venturer.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "siege",
+      "skills"
+    ],
+    "clientId": "order_19",
+    "clientLabels": [
+      "army_artillery_order",
+      "scene_siege_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "21910"
+      ],
+      "passive1": [
+        "21920"
+      ],
+      "passive2": [
+        "21930"
+      ],
+      "passive3": [
+        "21940"
+      ],
+      "ultimate": [
+        "21950"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "iron-cavalier",
+    "portrait": "catalog/heads/iron-cavalier.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "defense"
+    ],
+    "clientId": "order_20",
+    "clientLabels": [
+      "army_tank_order",
+      "scene_field_order",
+      "ability_defense_order"
+    ],
+    "skills": {
+      "active": [
+        "22010"
+      ],
+      "passive1": [
+        "22020"
+      ],
+      "passive2": [
+        "22030"
+      ],
+      "passive3": [
+        "22040"
+      ],
+      "ultimate": [
+        "22050"
+      ]
+    }
+  },
+  {
+    "id": "maestro",
+    "portrait": "catalog/heads/maestro.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "power_17",
+    "clientLabels": [
+      "army_artillery_power",
+      "scene_field_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "31710"
+      ],
+      "passive1": [
+        "31720"
+      ],
+      "passive2": [
+        "31730"
+      ],
+      "passive3": [
+        "31740"
+      ],
+      "ultimate": [
+        "31750"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "madame-havoc",
+    "portrait": "catalog/heads/madame-havoc.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "power_19",
+    "clientLabels": [
+      "army_tank_power",
+      "scene_field_power",
+      "ability_attack_power"
+    ],
+    "skills": {
+      "active": [
+        "31910"
+      ],
+      "passive1": [
+        "31920"
+      ],
+      "passive2": [
+        "31930"
+      ],
+      "passive3": [
+        "31940"
+      ],
+      "ultimate": [
+        "31950"
+      ]
+    }
+  },
+  {
+    "id": "zheleznyy-bastion",
+    "portrait": "catalog/heads/zheleznyy-bastion.png",
+    "category": "ground",
+    "specialization": "infantry",
+    "specialBar": false,
+    "gameTags": [
+      "siege",
+      "skills"
+    ],
+    "clientId": "order_08",
+    "clientLabels": [
+      "army_infantry_order",
+      "scene_siege_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "20810"
+      ],
+      "passive1": [
+        "20820"
+      ],
+      "passive2": [
+        "20830"
+      ],
+      "passive3": [
+        "20840"
+      ],
+      "ultimate": [
+        "20850"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "svalinn",
+    "portrait": "catalog/heads/svalinn.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "defense"
+    ],
+    "clientId": "power_15",
+    "clientLabels": [
+      "army_tank_power",
+      "scene_field_power",
+      "ability_defense_power"
+    ],
+    "skills": {
+      "active": [
+        "31510"
+      ],
+      "passive1": [
+        "31520"
+      ],
+      "passive2": [
+        "31530"
+      ],
+      "passive3": [
+        "31540"
+      ],
+      "ultimate": [
+        "31550"
+      ]
+    }
+  },
+  {
+    "id": "femida",
+    "portrait": "catalog/heads/femida.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_09",
+    "clientLabels": [
+      "army_currency_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "11010"
+      ],
+      "passive1": [
+        "11020"
+      ],
+      "passive2": [
+        "11030"
+      ],
+      "passive3": [
+        "11040"
+      ],
+      "ultimate": [
+        "11050"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "herald-of-peace",
+    "portrait": "catalog/heads/herald-of-peace.png",
+    "category": "ground",
+    "specialization": "infantry",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_20",
+    "clientLabels": [
+      "army_infantry_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "12010"
+      ],
+      "passive1": [
+        "12020"
+      ],
+      "passive2": [
+        "12030"
+      ],
+      "passive3": [
+        "12040"
+      ],
+      "ultimate": [
+        "12050"
+      ]
+    }
+  },
+  {
+    "id": "medved-berserk",
+    "portrait": "catalog/heads/medved-berserk.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "order_09",
+    "clientLabels": [
+      "army_artillery_order",
+      "scene_field_order",
+      "ability_attack_order"
+    ],
+    "skills": {
+      "active": [
+        "20910"
+      ],
+      "passive1": [
+        "20920"
+      ],
+      "passive2": [
+        "20930"
+      ],
+      "passive3": [
+        "20940"
+      ],
+      "ultimate": [
+        "20950"
+      ]
+    }
+  },
+  {
+    "id": "everbloom",
+    "portrait": "catalog/heads/everbloom.png",
+    "category": "ground",
+    "specialization": "infantry",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "defense"
+    ],
+    "clientId": "order_14",
+    "clientLabels": [
+      "army_infantry_order",
+      "scene_field_order",
+      "ability_defense_order"
+    ],
+    "skills": {
+      "active": [
+        "21410"
+      ],
+      "passive1": [
+        "21420"
+      ],
+      "passive2": [
+        "21430"
+      ],
+      "passive3": [
+        "21440"
+      ],
+      "ultimate": [
+        "21450"
+      ]
+    }
+  },
+  {
+    "id": "rapier",
+    "portrait": "catalog/heads/rapier.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "order_15",
+    "clientLabels": [
+      "army_tank_order",
+      "scene_field_order",
+      "ability_attack_order"
+    ],
+    "skills": {
+      "active": [
+        "21510"
+      ],
+      "passive1": [
+        "21520"
+      ],
+      "passive2": [
+        "21530"
+      ],
+      "passive3": [
+        "21540"
+      ],
+      "ultimate": [
+        "21550"
+      ]
+    },
+    "awakeningEnhances": "passive3"
+  },
+  {
+    "id": "scavenger",
+    "portrait": "catalog/heads/scavenger.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "defense"
+    ],
+    "clientId": "order_28",
+    "clientLabels": [
+      "army_currency_order",
+      "scene_field_order",
+      "ability_defense_order"
+    ],
+    "skills": {
+      "active": [
+        "22810"
+      ],
+      "passive1": [
+        "22820"
+      ],
+      "passive2": [
+        "22830"
+      ],
+      "passive3": [
+        "22840"
+      ],
+      "ultimate": [
+        "22850"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "ternovaya-grafinya",
+    "portrait": "catalog/heads/ternovaya-grafinya.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "garrison",
+      "defense"
+    ],
+    "clientId": "power_10",
+    "clientLabels": [
+      "army_tank_power",
+      "scene_garrison_power",
+      "ability_defense_power"
+    ],
+    "skills": {
+      "active": [
+        "31010"
+      ],
+      "passive1": [
+        "31020"
+      ],
+      "passive2": [
+        "31030"
+      ],
+      "passive3": [
+        "31040"
+      ],
+      "ultimate": [
+        "31050"
+      ]
+    }
+  },
+  {
+    "id": "golden-eagle",
+    "portrait": "catalog/heads/golden-eagle.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_13",
+    "clientLabels": [
+      "army_currency_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "11310"
+      ],
+      "passive1": [
+        "11320"
+      ],
+      "passive2": [
+        "11330"
+      ],
+      "passive3": [
+        "11340"
+      ],
+      "ultimate": [
+        "11350"
+      ]
+    }
+  },
+  {
+    "id": "rogue-edge",
+    "portrait": "catalog/heads/rogue-edge.png",
+    "category": "ground",
+    "specialization": "infantry",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_29",
+    "clientLabels": [
+      "army_infantry_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "12910"
+      ],
+      "passive1": [
+        "12920"
+      ],
+      "passive2": [
+        "12930"
+      ],
+      "passive3": [
+        "12940"
+      ],
+      "ultimate": [
+        "12950"
+      ]
+    }
+  },
+  {
+    "id": "stalnoy-boets",
+    "portrait": "catalog/heads/stalnoy-boets.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "garrison",
+      "defense"
+    ],
+    "clientId": "order_07",
+    "clientLabels": [
+      "army_tank_order",
+      "scene_garrison_order",
+      "ability_defense_order"
+    ],
+    "skills": {
+      "active": [
+        "20710"
+      ],
+      "passive1": [
+        "20720"
+      ],
+      "passive2": [
+        "20730"
+      ],
+      "passive3": [
+        "20740"
+      ],
+      "ultimate": [
+        "20750"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "pogonshchitsa",
+    "portrait": "catalog/heads/pogonshchitsa.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "defense"
+    ],
+    "clientId": "order_12",
+    "clientLabels": [
+      "army_tank_order",
+      "scene_field_order",
+      "ability_defense_order"
+    ],
+    "skills": {
+      "active": [
+        "21210"
+      ],
+      "passive1": [
+        "21220"
+      ],
+      "passive2": [
+        "21230"
+      ],
+      "passive3": [
+        "21240"
+      ],
+      "ultimate": [
+        "21250"
+      ]
+    }
+  },
+  {
+    "id": "pesn-triumfa",
+    "portrait": "catalog/heads/pesn-triumfa.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "freedom_37",
+    "clientLabels": [
+      "army_currency_freedom",
+      "scene_field_freedom",
+      "ability_skill_freedom"
+    ],
+    "skills": {
+      "active": [
+        "13710"
+      ],
+      "passive1": [
+        "13720"
+      ],
+      "passive2": [
+        "13730"
+      ],
+      "passive3": [
+        "13740"
+      ],
+      "ultimate": [
+        "13750"
+      ]
+    },
+    "enhancedSkills": {
+      "active": [
+        "13711"
+      ],
+      "passive1": [
+        "13721"
+      ],
+      "passive2": [
+        "13731"
+      ],
+      "passive3": [
+        "13741"
+      ],
+      "ultimate": [
+        "13751"
+      ]
+    },
+    "awakeningEnhances": "active",
+    "enhancedAwakeningEnhances": "active"
+  },
+  {
+    "id": "odinokaya-zvezda",
+    "portrait": "catalog/heads/odinokaya-zvezda.png",
+    "category": "ground",
+    "specialization": "infantry",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "power_13",
+    "clientLabels": [
+      "army_infantry_power",
+      "scene_field_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "31310"
+      ],
+      "passive1": [
+        "31320"
+      ],
+      "passive2": [
+        "31330"
+      ],
+      "passive3": [
+        "31340"
+      ],
+      "ultimate": [
+        "31350"
+      ]
+    }
+  },
+  {
+    "id": "margarita",
+    "portrait": "catalog/heads/margarita.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": false,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "power_23",
+    "clientLabels": [
+      "army_currency_power",
+      "scene_field_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "32310"
+      ],
+      "passive1": [
+        "32320"
+      ],
+      "passive2": [
+        "32330"
+      ],
+      "passive3": [
+        "32340"
+      ],
+      "ultimate": [
+        "32350"
+      ]
+    }
+  },
+  {
+    "id": "catseye",
+    "portrait": "catalog/heads/catseye.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_36",
+    "clientLabels": [
+      "army_tank_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "13610"
+      ],
+      "passive1": [
+        "13620"
+      ],
+      "passive2": [
+        "13630"
+      ],
+      "passive3": [
+        "13640"
+      ],
+      "ultimate": [
+        "13650"
+      ]
+    }
+  },
+  {
+    "id": "gospozha-svoboda",
+    "portrait": "catalog/heads/gospozha-svoboda.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_12",
+    "clientLabels": [
+      "army_artillery_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "11210"
+      ],
+      "passive1": [
+        "11220"
+      ],
+      "passive2": [
+        "11230"
+      ],
+      "passive3": [
+        "11240"
+      ],
+      "ultimate": [
+        "11250"
+      ]
+    }
+  },
+  {
+    "id": "red-heat",
+    "portrait": "catalog/heads/red-heat.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "freedom_15",
+    "clientLabels": [
+      "army_artillery_freedom",
+      "scene_field_freedom",
+      "ability_skill_freedom"
+    ],
+    "skills": {
+      "active": [
+        "11510"
+      ],
+      "passive1": [
+        "11520"
+      ],
+      "passive2": [
+        "11530"
+      ],
+      "passive3": [
+        "11540"
+      ],
+      "ultimate": [
+        "11550"
+      ]
+    }
+  },
+  {
+    "id": "lovkach",
+    "portrait": "catalog/heads/lovkach.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_17",
+    "clientLabels": [
+      "army_currency_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "11710"
+      ],
+      "passive1": [
+        "11720"
+      ],
+      "passive2": [
+        "11730"
+      ],
+      "passive3": [
+        "11740"
+      ],
+      "ultimate": [
+        "11750"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "printsessa-bomb",
+    "portrait": "catalog/heads/printsessa-bomb.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "freedom_18",
+    "clientLabels": [
+      "army_currency_freedom",
+      "scene_field_freedom",
+      "ability_skill_freedom"
+    ],
+    "skills": {
+      "active": [
+        "11810"
+      ],
+      "passive1": [
+        "11820"
+      ],
+      "passive2": [
+        "11830"
+      ],
+      "passive3": [
+        "11840"
+      ],
+      "ultimate": [
+        "11850"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "wings-of-wanderlust",
+    "portrait": "catalog/heads/wings-of-wanderlust.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "freedom_22",
+    "clientLabels": [
+      "army_currency_freedom",
+      "scene_field_freedom",
+      "ability_skill_freedom"
+    ],
+    "skills": {
+      "active": [
+        "12210"
+      ],
+      "passive1": [
+        "12220"
+      ],
+      "passive2": [
+        "12230"
+      ],
+      "passive3": [
+        "12240"
+      ],
+      "ultimate": [
+        "12250"
+      ]
+    },
+    "awakeningEnhances": "passive3"
+  },
+  {
+    "id": "the-arbitrator",
+    "portrait": "catalog/heads/the-arbitrator.png",
+    "category": "ground",
+    "specialization": "universal",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "defense"
+    ],
+    "clientId": "freedom_28",
+    "clientLabels": [
+      "army_currency_freedom",
+      "scene_field_freedom",
+      "ability_defense_freedom"
+    ],
+    "skills": {
+      "active": [
+        "12810"
+      ],
+      "passive1": [
+        "12820"
+      ],
+      "passive2": [
+        "12830"
+      ],
+      "passive3": [
+        "12840"
+      ],
+      "ultimate": [
+        "12850"
+      ]
+    }
+  },
+  {
+    "id": "silent-thunder",
+    "portrait": "catalog/heads/silent-thunder.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "order_23",
+    "clientLabels": [
+      "army_artillery_order",
+      "scene_field_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "22310"
+      ],
+      "passive1": [
+        "22320"
+      ],
+      "passive2": [
+        "22330"
+      ],
+      "passive3": [
+        "22340"
+      ],
+      "ultimate": [
+        "22350"
+      ]
+    }
+  },
+  {
+    "id": "fighting-falcon",
+    "portrait": "catalog/heads/fighting-falcon.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "order_26",
+    "clientLabels": [
+      "army_artillery_order",
+      "scene_field_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "22610"
+      ],
+      "passive1": [
+        "22620"
+      ],
+      "passive2": [
+        "22630"
+      ],
+      "passive3": [
+        "22640"
+      ],
+      "ultimate": [
+        "22650"
+      ]
+    }
+  },
+  {
+    "id": "sablya-natsii",
+    "portrait": "catalog/heads/sablya-natsii.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "power_07",
+    "clientLabels": [
+      "army_artillery_power",
+      "scene_field_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "30710"
+      ],
+      "passive1": [
+        "30720"
+      ],
+      "passive2": [
+        "30730"
+      ],
+      "passive3": [
+        "30740"
+      ],
+      "ultimate": [
+        "30750"
+      ]
+    }
+  },
+  {
+    "id": "professor-peyn",
+    "portrait": "catalog/heads/professor-peyn.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "power_11",
+    "clientLabels": [
+      "army_tank_power",
+      "scene_field_power",
+      "ability_attack_power"
+    ],
+    "skills": {
+      "active": [
+        "31110"
+      ],
+      "passive1": [
+        "31120"
+      ],
+      "passive2": [
+        "31130"
+      ],
+      "passive3": [
+        "31140"
+      ],
+      "ultimate": [
+        "31150"
+      ]
+    }
+  },
+  {
+    "id": "povelitel-poryadka",
+    "portrait": "catalog/heads/povelitel-poryadka.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "power_14",
+    "clientLabels": [
+      "army_tank_power",
+      "scene_field_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "31410"
+      ],
+      "passive1": [
+        "31420"
+      ],
+      "passive2": [
+        "31430"
+      ],
+      "passive3": [
+        "31440"
+      ],
+      "ultimate": [
+        "31450"
+      ]
+    }
+  },
+  {
+    "id": "steel-phoenix",
+    "portrait": "catalog/heads/steel-phoenix.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "power_18",
+    "clientLabels": [
+      "army_tank_power",
+      "scene_field_power",
+      "ability_attack_power"
+    ],
+    "skills": {
+      "active": [
+        "31810"
+      ],
+      "passive1": [
+        "31820"
+      ],
+      "passive2": [
+        "31830"
+      ],
+      "passive3": [
+        "31840"
+      ],
+      "ultimate": [
+        "31850"
+      ]
+    }
+  },
+  {
+    "id": "madame-vindicta",
+    "portrait": "catalog/heads/madame-vindicta.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "power_21",
+    "clientLabels": [
+      "army_artillery_power",
+      "scene_field_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "32110"
+      ],
+      "passive1": [
+        "32120"
+      ],
+      "passive2": [
+        "32130"
+      ],
+      "passive3": [
+        "32140"
+      ],
+      "ultimate": [
+        "32150"
+      ]
+    }
+  },
+  {
+    "id": "desert-jaeger",
+    "portrait": "catalog/heads/desert-jaeger.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": true,
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "power_25",
+    "clientLabels": [
+      "army_tank_power",
+      "scene_field_power",
+      "ability_attack_power"
+    ],
+    "skills": {
+      "active": [
+        "32510"
+      ],
+      "passive1": [
+        "32520"
+      ],
+      "passive2": [
+        "32530"
+      ],
+      "passive3": [
+        "32540"
+      ],
+      "ultimate": [
+        "32550"
+      ]
+    }
+  },
+  {
+    "id": "ol-stache",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "bomber",
+    "portrait": "catalog/heads/ol-stache.png",
+    "gameTags": [
+      "ability_imprisoned_freedom"
+    ],
+    "clientId": "freedom_33",
+    "clientLabels": [
+      "army_bomber_aircraft_freedom",
+      "ability_imprisoned_freedom"
+    ],
+    "skills": {
+      "active": [
+        "13310"
+      ],
+      "passive1": [
+        "13320"
+      ],
+      "passive2": [
+        "13330"
+      ],
+      "passive3": [
+        "13340"
+      ],
+      "ultimate": [
+        "13350"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "lone-eagle",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "bomber",
+    "portrait": "catalog/heads/lone-eagle.png",
+    "gameTags": [
+      "ability_freedom_21"
+    ],
+    "clientId": "freedom_21",
+    "clientLabels": [
+      "army_bomber_aircraft_freedom",
+      "ability_freedom_21"
+    ],
+    "skills": {
+      "active": [
+        "12110"
+      ],
+      "passive1": [
+        "12120"
+      ],
+      "passive2": [
+        "12130"
+      ],
+      "passive3": [
+        "12140"
+      ],
+      "ultimate": [
+        "12150"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "nagarani",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/nagarani.png",
+    "gameTags": [
+      "ability_counterattack"
+    ],
+    "clientId": "freedom_14",
+    "clientLabels": [
+      "army_fighter_aircraft_freedom",
+      "ability_counterattack"
+    ],
+    "skills": {
+      "active": [
+        "11410"
+      ],
+      "passive1": [
+        "11420"
+      ],
+      "passive2": [
+        "11430"
+      ],
+      "passive3": [
+        "11440"
+      ],
+      "ultimate": [
+        "11450"
+      ]
+    }
+  },
+  {
+    "id": "polar-phantom",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/polar-phantom.png",
+    "gameTags": [
+      "ability_counterattack"
+    ],
+    "clientId": "power_06",
+    "clientLabels": [
+      "army_fighter_aircraft_power",
+      "ability_counterattack"
+    ],
+    "skills": {
+      "active": [
+        "30610"
+      ],
+      "passive1": [
+        "30620"
+      ],
+      "passive2": [
+        "30630"
+      ],
+      "passive3": [
+        "30640"
+      ],
+      "ultimate": [
+        "30650"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "nighthawk",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/nighthawk.png",
+    "gameTags": [
+      "ability_skill_power"
+    ],
+    "clientId": "power_28",
+    "clientLabels": [
+      "army_fighter_aircraft_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "32810"
+      ],
+      "passive1": [
+        "32820"
+      ],
+      "passive2": [
+        "32830"
+      ],
+      "passive3": [
+        "32840"
+      ],
+      "ultimate": [
+        "32850"
+      ]
+    },
+    "enhancedSkills": {
+      "active": [
+        "32811"
+      ],
+      "passive1": [
+        "32821"
+      ],
+      "passive2": [
+        "32831"
+      ],
+      "passive3": [
+        "32841"
+      ],
+      "ultimate": [
+        "32851"
+      ]
+    }
+  },
+  {
+    "id": "bladewing",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/bladewing.png",
+    "gameTags": [
+      "ability_move_speed_down"
+    ],
+    "clientId": "order_10",
+    "clientLabels": [
+      "army_fighter_aircraft_order",
+      "ability_move_speed_down"
+    ],
+    "skills": {
+      "active": [
+        "21010"
+      ],
+      "passive1": [
+        "21020"
+      ],
+      "passive2": [
+        "21030"
+      ],
+      "passive3": [
+        "21040"
+      ],
+      "ultimate": [
+        "21050"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "the-witcher",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "universal",
+    "portrait": "catalog/heads/the-witcher.png",
+    "gameTags": [
+      "ability_miss"
+    ],
+    "clientId": "order_06",
+    "clientLabels": [
+      "army_air_currency_order",
+      "ability_miss"
+    ],
+    "skills": {
+      "active": [
+        "20610"
+      ],
+      "passive1": [
+        "20620"
+      ],
+      "passive2": [
+        "20630"
+      ],
+      "passive3": [
+        "20640"
+      ],
+      "ultimate": [
+        "20650"
+      ]
+    }
+  },
+  {
+    "id": "brisk-eagle",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "universal",
+    "portrait": "catalog/heads/brisk-eagle.png",
+    "gameTags": [
+      "ability_critical"
+    ],
+    "clientId": "freedom_05",
+    "clientLabels": [
+      "army_air_currency_freedom",
+      "ability_critical"
+    ],
+    "skills": {
+      "active": [
+        "10510"
+      ],
+      "passive1": [
+        "10520"
+      ],
+      "passive2": [
+        "10530"
+      ],
+      "passive3": [
+        "10540"
+      ],
+      "ultimate": [
+        "10550"
+      ]
+    }
+  },
+  {
+    "id": "heaven-s-savior",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/heaven-s-savior.png",
+    "gameTags": [
+      "ability_halo"
+    ],
+    "clientId": "freedom_06",
+    "clientLabels": [
+      "army_fighter_aircraft_freedom",
+      "ability_halo"
+    ],
+    "skills": {
+      "active": [
+        "10610"
+      ],
+      "passive1": [
+        "10620"
+      ],
+      "passive2": [
+        "10630"
+      ],
+      "passive3": [
+        "10640"
+      ],
+      "ultimate": [
+        "10650"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "silver-comet",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/silver-comet.png",
+    "gameTags": [
+      "ability_miss_freedom_08"
+    ],
+    "clientId": "freedom_08",
+    "clientLabels": [
+      "army_fighter_aircraft_freedom",
+      "ability_miss_freedom_08"
+    ],
+    "skills": {
+      "active": [
+        "10810"
+      ],
+      "passive1": [
+        "10820"
+      ],
+      "passive2": [
+        "10830"
+      ],
+      "passive3": [
+        "10840"
+      ],
+      "ultimate": [
+        "10850"
+      ]
+    }
+  },
+  {
+    "id": "golden-pixie",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "bomber",
+    "portrait": "catalog/heads/golden-pixie.png",
+    "gameTags": [
+      "ability_fast_boom_power"
+    ],
+    "clientId": "power_04",
+    "clientLabels": [
+      "army_bomber_aircraft_power",
+      "ability_fast_boom_power"
+    ],
+    "skills": {
+      "active": [
+        "30410"
+      ],
+      "passive1": [
+        "30420"
+      ],
+      "passive2": [
+        "30430"
+      ],
+      "passive3": [
+        "30440"
+      ],
+      "ultimate": [
+        "30450"
+      ]
+    }
+  },
+  {
+    "id": "wings-of-glory",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/wings-of-glory.png",
+    "gameTags": [
+      "ability_continuous_shoot_freedom"
+    ],
+    "clientId": "freedom_02",
+    "clientLabels": [
+      "army_fighter_aircraft_freedom",
+      "ability_continuous_shoot_freedom"
+    ],
+    "skills": {
+      "active": [
+        "10210"
+      ],
+      "passive1": [
+        "10220"
+      ],
+      "passive2": [
+        "10230"
+      ],
+      "passive3": [
+        "10240"
+      ],
+      "ultimate": [
+        "10250"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "rising-star",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "bomber",
+    "portrait": "catalog/heads/rising-star.png",
+    "gameTags": [
+      "ability_fast_boom_order"
+    ],
+    "clientId": "order_13",
+    "clientLabels": [
+      "army_bomber_aircraft_order",
+      "ability_fast_boom_order"
+    ],
+    "skills": {
+      "active": [
+        "21310"
+      ],
+      "passive1": [
+        "21320"
+      ],
+      "passive2": [
+        "21330"
+      ],
+      "passive3": [
+        "21340"
+      ],
+      "ultimate": [
+        "21350"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "dawn-striker",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "bomber",
+    "portrait": "catalog/heads/dawn-striker.png",
+    "gameTags": [
+      "ability_order_21"
+    ],
+    "clientId": "order_21",
+    "clientLabels": [
+      "army_bomber_aircraft_order",
+      "ability_order_21"
+    ],
+    "skills": {
+      "active": [
+        "22110"
+      ],
+      "passive1": [
+        "22120"
+      ],
+      "passive2": [
+        "22130"
+      ],
+      "passive3": [
+        "22140"
+      ],
+      "ultimate": [
+        "22150"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "el-cartero",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "bomber",
+    "portrait": "catalog/heads/el-cartero.png",
+    "gameTags": [
+      "ability_imprisoned_power",
+      "ability_burn_power"
+    ],
+    "clientId": "power_05",
+    "clientLabels": [
+      "army_bomber_aircraft_power",
+      "ability_imprisoned_power",
+      "ability_burn_power"
+    ],
+    "skills": {
+      "active": [
+        "30510"
+      ],
+      "passive1": [
+        "30520"
+      ],
+      "passive2": [
+        "30530"
+      ],
+      "passive3": [
+        "30540"
+      ],
+      "ultimate": [
+        "30550"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "sky-jockey",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/sky-jockey.png",
+    "gameTags": [
+      "ability_fighter_critical"
+    ],
+    "clientId": "freedom_23",
+    "clientLabels": [
+      "army_fighter_aircraft_freedom",
+      "ability_fighter_critical"
+    ],
+    "skills": {
+      "active": [
+        "12310"
+      ],
+      "passive1": [
+        "12320"
+      ],
+      "passive2": [
+        "12330"
+      ],
+      "passive3": [
+        "12340"
+      ],
+      "ultimate": [
+        "12350"
+      ]
+    }
+  },
+  {
+    "id": "shadow-chaser",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/shadow-chaser.png",
+    "gameTags": [
+      "ability_defense_order"
+    ],
+    "clientId": "order_27",
+    "clientLabels": [
+      "army_fighter_aircraft_order",
+      "ability_defense_order"
+    ],
+    "skills": {
+      "active": [
+        "22710"
+      ],
+      "passive1": [
+        "22720"
+      ],
+      "passive2": [
+        "22730"
+      ],
+      "passive3": [
+        "22740"
+      ],
+      "ultimate": [
+        "22750"
+      ]
+    }
+  },
+  {
+    "id": "inferno",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "bomber",
+    "portrait": "catalog/heads/inferno.png",
+    "gameTags": [
+      "ability_burn_power"
+    ],
+    "clientId": "power_16",
+    "clientLabels": [
+      "army_bomber_aircraft_power",
+      "ability_burn_power"
+    ],
+    "skills": {
+      "active": [
+        "31610"
+      ],
+      "passive1": [
+        "31620"
+      ],
+      "passive2": [
+        "31630"
+      ],
+      "passive3": [
+        "31640"
+      ],
+      "ultimate": [
+        "31650"
+      ]
+    }
+  },
+  {
+    "id": "silver-fox",
+    "category": "air",
+    "specialBar": false,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/silver-fox.png",
+    "gameTags": [
+      "ability_power_26"
+    ],
+    "clientId": "power_26",
+    "clientLabels": [
+      "army_fighter_aircraft_power",
+      "ability_power_26"
+    ],
+    "skills": {
+      "active": [
+        "32610"
+      ],
+      "passive1": [
+        "32620"
+      ],
+      "passive2": [
+        "32630"
+      ],
+      "passive3": [
+        "32640"
+      ],
+      "ultimate": [
+        "32650"
+      ]
+    }
+  },
+  {
+    "id": "fleeting-arrow",
+    "category": "air",
+    "specialBar": true,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/fleeting-arrow.png",
+    "gameTags": [
+      "ability_miss"
+    ],
+    "clientId": "power_20",
+    "clientLabels": [
+      "army_fighter_aircraft_power",
+      "ability_miss"
+    ],
+    "skills": {
+      "active": [
+        "32010"
+      ],
+      "passive1": [
+        "32020"
+      ],
+      "passive2": [
+        "32030"
+      ],
+      "passive3": [
+        "32040"
+      ],
+      "ultimate": [
+        "32050"
+      ]
+    }
+  },
+  {
+    "id": "rictus-reaper",
+    "category": "air",
+    "specialBar": true,
+    "specialization": "bomber",
+    "portrait": "catalog/heads/rictus-reaper.png",
+    "gameTags": [
+      "ability_continuous_bombing"
+    ],
+    "clientId": "power_08",
+    "clientLabels": [
+      "army_bomber_aircraft_power",
+      "ability_continuous_bombing"
+    ],
+    "skills": {
+      "active": [
+        "30810"
+      ],
+      "passive1": [
+        "30820"
+      ],
+      "passive2": [
+        "30830"
+      ],
+      "passive3": [
+        "30840"
+      ],
+      "ultimate": [
+        "30850"
+      ]
+    }
+  },
+  {
+    "id": "cloud-buster",
+    "category": "air",
+    "specialBar": true,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/cloud-buster.png",
+    "gameTags": [
+      "ability_skill_order"
+    ],
+    "clientId": "order_24",
+    "clientLabels": [
+      "army_fighter_aircraft_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "22410"
+      ],
+      "passive1": [
+        "22420"
+      ],
+      "passive2": [
+        "22430"
+      ],
+      "passive3": [
+        "22440"
+      ],
+      "ultimate": [
+        "22450"
+      ]
+    }
+  },
+  {
+    "id": "mischief-maker",
+    "category": "air",
+    "specialBar": true,
+    "specialization": "bomber",
+    "portrait": "catalog/heads/mischief-maker.png",
+    "gameTags": [
+      "ability_skill_freedom_air"
+    ],
+    "clientId": "freedom_31",
+    "clientLabels": [
+      "army_bomber_aircraft_freedom",
+      "ability_skill_freedom_air"
+    ],
+    "skills": {
+      "active": [
+        "13110"
+      ],
+      "passive1": [
+        "13120"
+      ],
+      "passive2": [
+        "13130"
+      ],
+      "passive3": [
+        "13140"
+      ],
+      "ultimate": [
+        "13150"
+      ]
+    }
+  },
+  {
+    "id": "darkwing",
+    "category": "air",
+    "specialBar": true,
+    "specialization": "fighter",
+    "portrait": "catalog/heads/darkwing.png",
+    "gameTags": [
+      "ability_fighter_critical"
+    ],
+    "clientId": "freedom_16",
+    "clientLabels": [
+      "army_fighter_aircraft_freedom",
+      "ability_fighter_critical"
+    ],
+    "skills": {
+      "active": [
+        "11610"
+      ],
+      "passive1": [
+        "11620"
+      ],
+      "passive2": [
+        "11630"
+      ],
+      "passive3": [
+        "11640"
+      ],
+      "ultimate": [
+        "11650"
+      ]
+    }
+  },
+  {
+    "id": "skiptide",
+    "category": "naval",
+    "specialBar": false,
+    "specialization": "missile-destroyer",
+    "portrait": "catalog/heads/skiptide.png",
+    "gameTags": [
+      "siege",
+      "skills"
+    ],
+    "clientId": "power_30",
+    "clientLabels": [
+      "army_missile_destroyer_power",
+      "scene_siege_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "33010"
+      ],
+      "passive1": [
+        "33020"
+      ],
+      "passive2": [
+        "33030"
+      ],
+      "passive3": [
+        "33040"
+      ],
+      "ultimate": [
+        "33050"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "tidal-fang",
+    "category": "naval",
+    "specialBar": false,
+    "specialization": "missile-destroyer",
+    "portrait": "catalog/heads/tidal-fang.png",
+    "gameTags": [
+      "siege",
+      "skills"
+    ],
+    "clientId": "power_22",
+    "clientLabels": [
+      "army_missile_destroyer_power",
+      "scene_siege_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "32210"
+      ],
+      "passive1": [
+        "32220"
+      ],
+      "passive2": [
+        "32230"
+      ],
+      "passive3": [
+        "32240"
+      ],
+      "ultimate": [
+        "32250"
+      ]
+    }
+  },
+  {
+    "id": "liberty-blaze",
+    "category": "naval",
+    "specialBar": false,
+    "specialization": "universal",
+    "portrait": "catalog/heads/liberty-blaze.png",
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "freedom_24",
+    "clientLabels": [
+      "army_navy_currency_freedom",
+      "scene_field_freedom",
+      "ability_attack_freedom"
+    ],
+    "skills": {
+      "active": [
+        "12410"
+      ],
+      "passive1": [
+        "12420"
+      ],
+      "passive2": [
+        "12430"
+      ],
+      "passive3": [
+        "12440"
+      ],
+      "ultimate": [
+        "12450"
+      ]
+    }
+  },
+  {
+    "id": "la-sirena",
+    "category": "naval",
+    "specialBar": false,
+    "specialization": "universal",
+    "portrait": "catalog/heads/la-sirena.png",
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "order_25",
+    "clientLabels": [
+      "army_navy_currency_order",
+      "scene_field_order",
+      "ability_skill_order"
+    ],
+    "skills": {
+      "active": [
+        "22510"
+      ],
+      "passive1": [
+        "22520"
+      ],
+      "passive2": [
+        "22530"
+      ],
+      "passive3": [
+        "22540"
+      ],
+      "ultimate": [
+        "22550"
+      ]
+    }
+  },
+  {
+    "id": "captain-unbeaten",
+    "category": "naval",
+    "specialBar": false,
+    "specialization": "universal",
+    "portrait": "catalog/heads/captain-unbeaten.png",
+    "gameTags": [
+      "field",
+      "defense"
+    ],
+    "clientId": "freedom_25",
+    "clientLabels": [
+      "army_navy_currency_freedom",
+      "scene_field_freedom",
+      "ability_defense_freedom"
+    ],
+    "skills": {
+      "active": [
+        "12510"
+      ],
+      "passive1": [
+        "12520"
+      ],
+      "passive2": [
+        "12530"
+      ],
+      "passive3": [
+        "12540"
+      ],
+      "ultimate": [
+        "12550"
+      ]
+    }
+  },
+  {
+    "id": "tidewatcher",
+    "category": "naval",
+    "specialBar": false,
+    "specialization": "universal",
+    "portrait": "catalog/heads/tidewatcher.png",
+    "gameTags": [
+      "field",
+      "attack"
+    ],
+    "clientId": "order_18",
+    "clientLabels": [
+      "army_navy_currency_order",
+      "scene_field_order",
+      "ability_attack_order"
+    ],
+    "skills": {
+      "active": [
+        "21810"
+      ],
+      "passive1": [
+        "21820"
+      ],
+      "passive2": [
+        "21830"
+      ],
+      "passive3": [
+        "21840"
+      ],
+      "ultimate": [
+        "21850"
+      ]
+    }
+  },
+  {
+    "id": "ripcurrent",
+    "category": "naval",
+    "specialBar": false,
+    "specialization": "universal",
+    "portrait": "catalog/heads/ripcurrent.png",
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "power_27",
+    "clientLabels": [
+      "army_navy_currency_power",
+      "scene_field_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "32710"
+      ],
+      "passive1": [
+        "32720"
+      ],
+      "passive2": [
+        "32730"
+      ],
+      "passive3": [
+        "32740"
+      ],
+      "ultimate": [
+        "32750"
+      ]
+    },
+    "awakeningEnhances": "active"
+  },
+  {
+    "id": "surf-strider",
+    "category": "naval",
+    "specialBar": false,
+    "specialization": "universal",
+    "portrait": "catalog/heads/surf-strider.png",
+    "gameTags": [
+      "field",
+      "defense"
+    ],
+    "clientId": "freedom_27",
+    "clientLabels": [
+      "army_navy_currency_freedom",
+      "scene_field_freedom",
+      "ability_defense_freedom"
+    ],
+    "skills": {
+      "active": [
+        "12710"
+      ],
+      "passive1": [
+        "12720"
+      ],
+      "passive2": [
+        "12730"
+      ],
+      "passive3": [
+        "12740"
+      ],
+      "ultimate": [
+        "12750"
+      ]
+    }
+  },
+  {
+    "id": "dame-sombra",
+    "category": "naval",
+    "specialBar": false,
+    "specialization": "aircraft-carrier",
+    "portrait": "catalog/heads/dame-sombra.png",
+    "gameTags": [
+      "garrison",
+      "skills"
+    ],
+    "clientId": "power_24",
+    "clientLabels": [
+      "army_aircraft_carrier_power",
+      "scene_garrison_power",
+      "ability_skill_power"
+    ],
+    "skills": {
+      "active": [
+        "32410"
+      ],
+      "passive1": [
+        "32420"
+      ],
+      "passive2": [
+        "32430"
+      ],
+      "passive3": [
+        "32440"
+      ],
+      "ultimate": [
+        "32450"
+      ]
+    }
+  },
+  {
+    "id": "black-jack",
+    "category": "naval",
+    "specialBar": false,
+    "specialization": "submarine-and-asw-frigate",
+    "portrait": "catalog/heads/black-jack.png",
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "freedom_38",
+    "clientLabels": [
+      "army_submarine_anti-submarine_frigate_freedom",
+      "scene_field_freedom",
+      "ability_skill_freedom"
+    ],
+    "skills": {
+      "active": [
+        "13810"
+      ],
+      "passive1": [
+        "13820"
+      ],
+      "passive2": [
+        "13830"
+      ],
+      "passive3": [
+        "13840"
+      ],
+      "ultimate": [
+        "13850"
+      ]
+    }
+  },
+  {
+    "id": "steel-commodore",
+    "category": "naval",
+    "specialBar": true,
+    "specialization": "universal",
+    "portrait": "catalog/heads/steel-commodore.png",
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "clientId": "freedom_26",
+    "clientLabels": [
+      "army_navy_currency_freedom",
+      "scene_field_freedom",
+      "ability_skill_freedom"
+    ],
+    "skills": {
+      "active": [
+        "12610"
+      ],
+      "passive1": [
+        "12620"
+      ],
+      "passive2": [
+        "12630"
+      ],
+      "passive3": [
+        "12640"
+      ],
+      "ultimate": [
+        "12650"
+      ]
+    }
+  }
+]

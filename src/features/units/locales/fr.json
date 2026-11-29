@@ -1,0 +1,68 @@
+{
+  "title": "Améliorer les unités avec un plan",
+  "intro": "Choisissez votre armée principale, conservez les copies dont vous avez besoin et planifiez chaque promotion.",
+  "back": "Retour à la maison",
+  "tag": "FORMATION / ARMÉE",
+  "toc": "Dans ce guide",
+  "headings": [
+    "Niveaux d'unités de lecture",
+    "Règles de montage",
+    "Coupons et factions",
+    "Avant de procéder à la mise à niveau"
+  ],
+  "definition": "5.0, 5.1 et 6.0 décrivent les niveaux d'étoiles, pas les niveaux d'expérience. Le nombre avant le point est le niveau principal ; le numéro après est une promotion supplémentaire au sein de ce niveau.",
+  "columns": [
+    "Niveau",
+    "Symboles sur la carte de l'unité"
+  ],
+  "stars": [
+    "Cinq étoiles argentées, sans rayures",
+    "Cinq étoiles argentées et une bande",
+    "Une étoile dorée, pas de rayures",
+    "Une étoile dorée et une bande",
+    "Deux étoiles d'or, pas de rayures",
+    "Deux étoiles dorées et une bande",
+    "Deux étoiles dorées et deux rayures"
+  ],
+  "rules": [
+    [
+      "N'étalez pas vos matériaux en fine couche",
+      "N'assemblez pas plusieurs unités 5.0, 6.0 et 7.0 différentes au cas où. Choisissez vos unités de combat principales et utilisez des matériaux pour les faire progresser."
+    ],
+    [
+      "Conserver des copies identiques",
+      "Les étapes 5.0 → 5.1, 6.0 → 6.1 et 7.0 → 7.1 nécessitent des unités identiques. Ne consommez pas une copie nécessaire lorsqu'une autre unité éligible du même camp peut être utilisée."
+    ],
+    [
+      "Planifier les assemblages intermédiaires",
+      "Pour 5.1 → 6.0 et 6.1 → 7.0, utilisez du matériel éligible du même camp. Vérifiez d'abord les exigences d'assemblage dans le jeu."
+    ]
+  ],
+  "callout": "Construisez 7.0 uniquement avec un plan pour le transformer en 7.1.",
+  "example": "Un 7.1 nécessite trois unités 7.0 identiques : l'unité principale et deux copies. Trois unités 7.0 différentes ne fonctionneront pas.",
+  "same": "Le même modèle d'unité",
+  "coupons": [
+    [
+      "600 pièces d'or",
+      "Dans l'armurerie, vous pouvez sélectionner une faction pour des tirages au sort pour 600 pièces d'or. Décidez de votre faction principale avant de dépenser des coupons."
+    ],
+    [
+      "Une faction",
+      "Investissez des coupons d’or dans une faction principale choisie. Ne changez pas pour des cartes aléatoires individuelles."
+    ],
+    [
+      "Tous les 100 coupons",
+      "Choisissez votre faction principale pour la récompense : une carte d'unité 5 étoiles aléatoire. Vous choisissez la faction, pas l'unité spécifique."
+    ]
+  ],
+  "warning": "Utilisez Advanced Unit Disassembly comme principale source de pièces prototypes",
+  "checks": [
+    "Je sais quelle unité de base je développe.",
+    "Je sais comment j'obtiendrai des copies identiques.",
+    "Je ne consomme pas une copie nécessaire comme un matériel ordinaire.",
+    "Cette assemblée fait progresser mon armée de base vers son prochain niveau."
+  ],
+  "end": "Vous n'êtes pas sûr d'une assemblée ? Demandez d’abord dans le chat de l’alliance.",
+  "source": "Basé sur les lettres de formation de l'alliance du 27 octobre 2026. Vérifiez les prix actuels et les récompenses du jeu.",
+  "ready": "Lire le guide"
+}

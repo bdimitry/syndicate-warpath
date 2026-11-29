@@ -1,0 +1,81 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: syndicate
+      POSTGRES_USER: syndicate
+      POSTGRES_PASSWORD: local-development
+    ports: ["127.0.0.1:4788:5432"]
+    volumes:
+      - syndicate_builds:/var/lib/postgresql/data
+      - ./backend/local/roles.sql:/docker-entrypoint-initdb.d/roles.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U syndicate -d syndicate"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  rest:
+    image: postgrest/postgrest:v13.0.7
+    environment:
+      PGRST_DB_URI: postgres://web_reader:local-read-only@db:5432/syndicate
+      PGRST_DB_SCHEMAS: public
+      PGRST_DB_ANON_ROLE: anon
+    ports: ["127.0.0.1:4787:3000"]
+    depends_on:
+      db: {condition: service_healthy}
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_JDBC_URL: jdbc:postgresql://db:5432/syndicate
+      DATABASE_USER: syndicate
+      DATABASE_PASSWORD: local-development
+      SITE_URL: http://127.0.0.1:4782/syndicate-warpath/
+      IMPORT_RECOMMENDATIONS: "true"
+      SUPABASE_URL: http://auth-gateway:8000
+      SUPABASE_PUBLISHABLE_KEY: local-publishable
+      SUPABASE_ADMIN_ID: 7bb7c8f0-e5d6-4e7c-9af5-faae6a35a891
+      PORT: 8080
+    ports: ["127.0.0.1:4786:8080"]
+    depends_on:
+      db: {condition: service_healthy}
+  auth-db:
+    profiles: [auth]
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_PASSWORD: auth-local-development
+    volumes:
+      - syndicate_auth:/var/lib/postgresql/data
+      - ./backend/local/auth-db.sql:/docker-entrypoint-initdb.d/auth.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U postgres"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  auth:
+    profiles: [auth]
+    image: supabase/gotrue:v2.177.0
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      PORT: 9999
+      API_EXTERNAL_URL: http://127.0.0.1:4789/auth/v1
+      GOTRUE_SITE_URL: http://127.0.0.1:4782/syndicate-warpath/
+      GOTRUE_DB_DRIVER: postgres
+      DATABASE_URL: postgres://postgres:auth-local-development@auth-db:5432/postgres?sslmode=disable
+      GOTRUE_JWT_SECRET: ${LOCAL_AUTH_SECRET:-}
+      GOTRUE_JWT_ADMIN_ROLES: service_role
+      GOTRUE_DISABLE_SIGNUP: "true"
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: "true"
+    depends_on:
+      auth-db: {condition: service_healthy}
+  auth-gateway:
+    profiles: [auth]
+    image: nginx:stable-alpine
+    ports: ["127.0.0.1:4789:8000"]
+    volumes:
+      - ./backend/local/auth-gateway.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on: [auth, rest]
+volumes:
+  syndicate_auth: {}
+  syndicate_builds: {}

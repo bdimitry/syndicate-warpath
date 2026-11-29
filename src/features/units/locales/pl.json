@@ -1,0 +1,68 @@
+{
+  "title": "Ulepszaj jednostki za pomocą planu",
+  "intro": "Wybierz swoją podstawową armię, zachowaj potrzebne kopie i planuj każdy awans.",
+  "back": "Powrót do domu",
+  "tag": "SZKOLENIE / WOJSKO",
+  "toc": "W tym przewodniku",
+  "headings": [
+    "Odczytywanie poziomów jednostek",
+    "Zasady montażu",
+    "Kupony i frakcja",
+    "Zanim dokonasz aktualizacji"
+  ],
+  "definition": "5.0, 5.1 i 6.0 opisują poziomy gwiazdek, a nie poziomy doświadczenia. Liczba przed kropką oznacza poziom główny; liczba po nim oznacza dodatkową promocję w ramach tego poziomu.",
+  "columns": [
+    "Poziom",
+    "Symbole na karcie jednostki"
+  ],
+  "stars": [
+    "Pięć srebrnych gwiazdek, bez paska",
+    "Pięć srebrnych gwiazdek i jeden pasek",
+    "Jedna złota gwiazda, bez paska",
+    "Jedna złota gwiazda i jeden pasek",
+    "Dwie złote gwiazdki, bez paska",
+    "Dwie złote gwiazdki i jeden pasek",
+    "Dwie złote gwiazdki i dwa paski"
+  ],
+  "rules": [
+    [
+      "Nie rozprowadzaj materiałów cienko",
+      "Na wszelki wypadek nie montuj wielu różnych jednostek 5.0, 6.0 i 7.0. Wybierz swoje podstawowe jednostki bojowe i korzystaj z materiałów, aby je rozwijać."
+    ],
+    [
+      "Zachowaj identyczne kopie",
+      "Kroki 5.0 → 5.1, 6.0 → 6.1 i 7.0 → 7.1 wymagają identycznych jednostek. Nie zużywaj potrzebnej kopii, gdy można użyć innej kwalifikującej się jednostki z tego samego obozu."
+    ],
+    [
+      "Zaplanuj zespoły pośrednie",
+      "W przypadku wersji 5.1 → 6.0 i 6.1 → 7.0 użyj kwalifikujących się materiałów z tego samego obozu. Najpierw sprawdź wymagania montażowe w grze."
+    ]
+  ],
+  "callout": "Zbuduj tylko wersję 7.0 z planem przekształcenia jej w wersję 7.1.",
+  "example": "Wersja 7.1 wymaga trzech identycznych jednostek 7.0: jednostki głównej i dwóch kopii. Trzy różne jednostki 7.0 nie będą działać.",
+  "same": "Ten sam model jednostki",
+  "coupons": [
+    [
+      "600 sztuk złota",
+      "W zbrojowni możesz wybrać frakcję, która będzie losowana za 600 sztuk złota. Zanim wydasz kupony, wybierz swoją główną frakcję."
+    ],
+    [
+      "Jedna frakcja",
+      "Inwestuj złote kupony w jedną wybraną główną frakcję. Nie przełączaj się na pojedyncze losowe karty."
+    ],
+    [
+      "Co 100 kuponów",
+      "Wybierz swoją główną frakcję, aby otrzymać nagrodę: jedną losową 5-gwiazdkową kartę jednostki. Wybierasz frakcję, a nie konkretną jednostkę."
+    ]
+  ],
+  "warning": "Zdobywaj fragmenty prototypów przez zaawansowany demontaż",
+  "checks": [
+    "Wiem, którą podstawową jednostkę rozwijam.",
+    "Wiem, jak uzyskać identyczne kopie.",
+    "Nie zużywam potrzebnej kopii jak zwykłego materiału.",
+    "To zgromadzenie przesuwa moją podstawową armię na wyższy poziom."
+  ],
+  "end": "Nie jesteś pewien co do montażu? Najpierw zapytaj na czacie sojuszu.",
+  "source": "Na podstawie listów szkoleniowych sojuszu z 27 października 2026 r. Sprawdź aktualne ceny i nagrody w grze.",
+  "ready": "Przeczytaj przewodnik"
+}

@@ -1,0 +1,63 @@
+{
+  "label": "Why this helps",
+  "home": "Start with your current constraint: missing copies means the unit guide; missing materials means parts; unclear priorities means research. Solve a specific problem, then use the calendar to earn extra rewards from actions you already need.",
+  "research": [
+    "Economic bonuses support many later upgrades: resource income and development speed determine how often you can improve the army. SyndiCate prioritizes that foundation, while City Honors and level 120 preserve event progress and a usable combat unit. With one queue, alternate paths; parallel goals do not require buying queues.",
+    "City Honors improves event scoring and reward access. After reaching the key path, completing the branch strengthens other useful actions. Rewards from later cycles can then support development before supplies go into deep military research.",
+    "A level 200 cap does not level the unit for you; actual upgrades still cost resources. This plan builds economic and event support first, then invests in one core unit. Unlocking caps for many units creates several expensive demands at once.",
+    "One completed target path reaches a specific card. Splitting the same supplies across several types can leave every path unfinished. The first target card is a clear milestone at which to reassess priorities.",
+    "After the core unit reaches its target milestone, further single-branch spending may leave other weaknesses unattended. Compare the next research benefit with your army and economy’s current constraints. Balance means addressing useful needs, not equal levels everywhere."
+  ],
+  "researchTracks": [
+    "Economic progress supports the account, not just one troop type. Earlier useful bonuses benefit more of the actions that follow.",
+    "Minimum prerequisites keep supplies moving toward the final useful effect. Maxing every intermediate node first delays that result; full completion comes afterward.",
+    "A usable unit is still needed for combat and tasks during economic development. One level-cap target provides that minimum without spreading resources across several types."
+  ],
+  "units": {
+    "tiers": "Star tiers define assembly requirements; experience levels serve a different purpose. A unit with high experience may still be the wrong star tier for the required material.",
+    "rules": [
+      "Different models cannot replace identical copies where required. Scattered materials stay locked in intermediate units instead of advancing the core unit.",
+      "Another eligible same-camp unit may serve as ordinary material, while a needed identical copy would have to be obtained again. Keeping it avoids creating a new shortage.",
+      "Planning connects today’s assembly to the next one. Otherwise you can create an intermediate unit without the copies needed to continue."
+    ],
+    "assembly": "The main unit plus two identical copies explains the 7.0 rule: a costly intermediate assembly should support the target 7.1. This is an alliance spending plan, not a ban on temporarily using an existing 7.0.",
+    "coupons": [
+      "Choosing a faction helps when the target army is already decided. The selection cost then supports one plan rather than repeated switches.",
+      "One faction concentrates incoming cards in your chosen direction. It does not guarantee a specific model, but avoids splitting limited coupons between competing plans.",
+      "Choose the same faction for the milestone reward to support the plan. The individual unit remains random, so do not count it as a guaranteed missing copy."
+    ],
+    "warning": "SyndiCate recommends dismantling surplus 7.0–7.2 units from the faction whose prototype pieces you need. Save coupons for your main faction’s crates. Check the return preview first. Disassembly consumes the unit, so keep combat units and copies needed for assembly.",
+    "checks": "Checking before confirmation costs less than correcting a consumed card. Ask the alliance when the same copy could be a combat target or material for another assembly."
+  },
+  "events": {
+    "days": [
+      "Gathering supplies useful resources anyway; a matching stage adds rewards without coupons or rushes. Keep gathering on other days too.",
+      "Power gains and rush use score differently. Match useful base progress to the stage; keep limited keys until the scoring list explicitly includes them.",
+      "Start research ahead of time and align completion with a power-scoring stage. The queue keeps moving; assess rush scoring separately.",
+      "Coupons are easy to save for their scoring day. Drawing can then earn event rewards too, but never change faction or assemble unwanted units just for points.",
+      "Two development options let you finish whichever is more useful. An unnecessary expensive building may cost more than its event reward.",
+      "Points here depend on eligible rush spending. Accelerate useful production or research instead of consuming supplies simply because it is Saturday.",
+      "The mixed day is another window for useful tasks and rewards, not a reason to empty the stockpile before the week ends."
+    ],
+    "steps": [
+      "One event may score an action while the other does not. Checking both avoids earning only part of the expected rewards.",
+      "Rewards have thresholds. Supplies that cannot reach your next chosen reward may be more useful saved for another stage.",
+      "Matching scoring earns more rewards from the same useful action. It saves supplies rather than requiring extra unnecessary spending.",
+      "Stage points do not carry over. After your target, the remainder may reach another reward in a later matching window."
+    ],
+    "honors": "Battle Honors adds officer statues, so the same planned spending may earn a more useful reward bundle. That does not make every spend worthwhile: compare reachable milestones, actual rewards and the development you would delay.",
+    "plan": "Having supplies does not itself make spending worthwhile. All four checks align account development with rewards rather than making them compete for the same resource.",
+    "sources": "Events change and old schedules can look convincing. Sources show where advice comes from; your current event’s scoring list and timer take priority."
+  },
+  "parts": {
+    "materials": "Blueprints and materials constrain crafting separately. Choice chests and universal materials can solve a future shortage; spending them without a target can leave you with plenty of the wrong type.",
+    "campaign": "Unneeded Copper can supply the next craft, while a weak finished part no longer improves your core unit. Auto-disassembly regularly frees materials without manual work. Early accounts still needing Copper for empty slots are the exception.",
+    "blueprints": "An unused blueprint provides no combat benefit in storage. Conversion redirects its value toward a current goal, but consumes the original: future units, universal slots or modern conversion may still need it.",
+    "perfect": "A functional loadout works now; repeat crafts consume limited blueprints without guaranteeing a better result. Filling useful slots first reduces reliance on luck. Include gold ++ dismantling losses in the comparison.",
+    "choice": "A stat is valuable when it solves this unit’s task. Higher total power does not prove better performance against the target. Compare actual stats and roles under the same officers and buffs.",
+    "mechanic": "Mechanic improves only its supported stats. If penetration, mobility or another special stat is the constraint, more wrenches will not automatically fix it. Identify the weakness before choosing Mechanic or a replacement part.",
+    "dismantle": "Dismantling recycles materials but destroys the item and does not return its blueprint. Gold ++ also loses half its materials. Moving a useful part to another unit may therefore beat dismantling and recrafting later.",
+    "sources": "Steady sources and alliance events offer opportunities without random purchases. Store currency also serves other needs, so match the actual reward to your shortage. Helping allies in Paratroopers supports the shared result too.",
+    "routine": "These habits connect daily income to a planned loadout: loot becomes materials, surplus blueprints fund targeted purchases, and irreversible actions get checked. Fewer supplies go into unwanted items or correcting mistakes."
+  }
+}

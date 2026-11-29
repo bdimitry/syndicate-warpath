@@ -1,0 +1,32 @@
+{
+  "assembly": [
+    "Montagem: aba da facção e estrelas na carta",
+    "Tela de montagem com a facção Martyrs’ Watch selecionada.",
+    "Use a aba acima da lista para encontrar unidades da facção certa. Confira o nome do modelo na carta ao procurar uma cópia idêntica.",
+    "As estrelas ficam na parte inferior da carta. Por exemplo, o submarino da classe Kit tem duas estrelas douradas sem marcas: grau 7.0."
+  ],
+  "faction": [
+    "Caixas: uma caixa de facção bloqueada",
+    "A caixa bloqueada da Vanguard Division está selecionada na lista.",
+    "O cadeado indica que a caixa da facção está indisponível. Antes de abrir, confirme se a facção selecionada combina com seu plano de formação.",
+    "O cronômetro e o preço para abrir antes do prazo ficam abaixo da barra de progresso. Se não houver pressa, espere o cronômetro e confira o preço no jogo."
+  ],
+  "progress": [
+    "Caixas: progresso dos cupons e resumo das recompensas",
+    "Caixa das forças terrestres e navais com a barra de progresso em 43 de 100.",
+    "A barra mostra o progresso atual na tela de caixas. O valor de 43 de 100 é um exemplo do jogo.",
+    "Consulte o resumo das recompensas para verificar o conteúdo da caixa selecionada antes de gastar cupons."
+  ],
+  "disassembly": [
+    "Onde obter fragmentos de protótipos",
+    "Instalação de desmontagem com um navio selecionado e a prévia do retorno.",
+    "Abra a aba de desmontagem avançada de unidades na instalação.",
+    "Confira a facção dos fragmentos na prévia do retorno antes de confirmar."
+  ],
+  "prototypes": [
+    "Como reconhecer a tela de pesquisa de protótipos",
+    "Tela de pesquisa de protótipos com projetos de facções e projetos universais.",
+    "Os projetos e o texto sobre pesquisa de protótipos universais ajudam a distinguir esta tela das caixas de facção.",
+    "Evite usar a Pesquisa de Protótipos como fonte principal de fragmentos. Guarde os cupons para as caixas da facção principal."
+  ]
+}

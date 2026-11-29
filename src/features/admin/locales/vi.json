@@ -1,0 +1,10 @@
+{
+  "title": "Đăng nhập quản trị",
+  "email": "Email",
+  "password": "Mật khẩu",
+  "submit": "Đăng nhập",
+  "logout": "Đăng xuất",
+  "unavailable": "Cần cấu hình Supabase để đăng nhập.",
+  "error": "Yêu cầu thất bại. Hãy kiểm tra thông tin và kết nối.",
+  "pending": "Vui lòng chờ…"
+}

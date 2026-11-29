@@ -1,0 +1,437 @@
+[
+  {
+    "sources": [
+      "artillery#pair-artillery-field-p2w-red-heat-fighting-falcon"
+    ],
+    "build": {
+      "unit": "howitzer",
+      "commander": {
+        "officer": "red-heat",
+        "item": "sheriff-shotgun",
+        "skills": [
+          "22330",
+          "31140"
+        ]
+      },
+      "adjutant": {
+        "officer": "fighting-falcon",
+        "item": "helios-i-exo-gloves",
+        "skills": [
+          "21731",
+          "22230"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "field",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "artillery#pair-artillery-field-p2w-red-heat-fighting-falcon"
+    ],
+    "build": {
+      "unit": "rocket-artillery",
+      "commander": {
+        "officer": "red-heat",
+        "item": "sheriff-shotgun",
+        "skills": [
+          "22330",
+          "31140"
+        ]
+      },
+      "adjutant": {
+        "officer": "fighting-falcon",
+        "item": "helios-i-exo-gloves",
+        "skills": [
+          "21731",
+          "22230"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "field",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "artillery#pair-artillery-field-p2w-silent-thunder-madame-vindicta",
+      "artillery#pair-artillery-b2b-p2w-silent-thunder-madame-vindicta"
+    ],
+    "build": {
+      "unit": "howitzer",
+      "commander": {
+        "officer": "silent-thunder",
+        "item": "helios-i-exo-gloves",
+        "skills": [
+          "11120",
+          "11540"
+        ]
+      },
+      "adjutant": {
+        "officer": "madame-vindicta",
+        "item": "all-seer-drone",
+        "skills": [
+          "22640",
+          "31140"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "field",
+        "additional": [
+          "siege"
+        ]
+      }
+    }
+  },
+  {
+    "sources": [
+      "artillery#pair-artillery-field-p2w-silent-thunder-madame-vindicta",
+      "artillery#pair-artillery-b2b-p2w-silent-thunder-madame-vindicta"
+    ],
+    "build": {
+      "unit": "rocket-artillery",
+      "commander": {
+        "officer": "silent-thunder",
+        "item": "helios-i-exo-gloves",
+        "skills": [
+          "11120",
+          "11540"
+        ]
+      },
+      "adjutant": {
+        "officer": "madame-vindicta",
+        "item": "all-seer-drone",
+        "skills": [
+          "22640",
+          "31140"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "field",
+        "additional": [
+          "siege"
+        ]
+      }
+    }
+  },
+  {
+    "sources": [
+      "artillery#pair-artillery-b2b-f2p-futurus-venturer-eye-of-providence"
+    ],
+    "build": {
+      "unit": "howitzer",
+      "commander": {
+        "officer": "futurus-venturer",
+        "item": "sand-table-kit",
+        "skills": [
+          "20240",
+          "11120"
+        ]
+      },
+      "adjutant": {
+        "officer": "eye-of-providence",
+        "item": "all-seer-drone",
+        "skills": []
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "siege",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "artillery#pair-artillery-b2b-f2p-futurus-venturer-eye-of-providence"
+    ],
+    "build": {
+      "unit": "rocket-artillery",
+      "commander": {
+        "officer": "futurus-venturer",
+        "item": "sand-table-kit",
+        "skills": [
+          "20240",
+          "11120"
+        ]
+      },
+      "adjutant": {
+        "officer": "eye-of-providence",
+        "item": "all-seer-drone",
+        "skills": []
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "siege",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "artillery#pair-artillery-garrison-stinger-fist-red-heat"
+    ],
+    "build": {
+      "unit": "howitzer",
+      "commander": {
+        "officer": "stinger-fist",
+        "item": "sheriff-shotgun",
+        "skills": [
+          "11120",
+          "31140"
+        ]
+      },
+      "adjutant": {
+        "officer": "red-heat",
+        "item": "helios-i-exo-gloves",
+        "skills": [
+          "20240",
+          "21920"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "garrison",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "artillery#pair-artillery-garrison-stinger-fist-red-heat"
+    ],
+    "build": {
+      "unit": "rocket-artillery",
+      "commander": {
+        "officer": "stinger-fist",
+        "item": "sheriff-shotgun",
+        "skills": [
+          "11120",
+          "31140"
+        ]
+      },
+      "adjutant": {
+        "officer": "red-heat",
+        "item": "helios-i-exo-gloves",
+        "skills": [
+          "20240",
+          "21920"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "garrison",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "tanks#pair-light-f2p-haymaker-lady-shadow"
+    ],
+    "build": {
+      "unit": "light-tank",
+      "commander": {
+        "officer": "haymaker",
+        "item": "painter-rocket-launcher",
+        "skills": [
+          "21530",
+          "31540"
+        ]
+      },
+      "adjutant": {
+        "officer": "lady-shadow",
+        "item": "tiger-knuckles",
+        "skills": [
+          "33120",
+          "13540"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "field",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "tanks#pair-light-p2w-haymaker-desert-jaeger"
+    ],
+    "build": {
+      "unit": "light-tank",
+      "commander": {
+        "officer": "haymaker",
+        "item": "painter-rocket-launcher",
+        "skills": [
+          "31840",
+          "31540"
+        ]
+      },
+      "adjutant": {
+        "officer": "desert-jaeger",
+        "item": "war-cry-tactical-air-throat-mic",
+        "skills": [
+          "33120",
+          "13540"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "field",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "tanks#pair-light-p2w-desert-jaeger-steel-phoenix"
+    ],
+    "build": {
+      "unit": "light-tank",
+      "commander": {
+        "officer": "desert-jaeger",
+        "item": "painter-rocket-launcher",
+        "skills": [
+          "13430",
+          "31420"
+        ]
+      },
+      "adjutant": {
+        "officer": "steel-phoenix",
+        "item": "sky-eye-holographic-field-map",
+        "skills": [
+          "31540",
+          "13620"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "field",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "tanks#pair-light-f2p-rapier-golden-eagle"
+    ],
+    "build": {
+      "unit": "light-tank",
+      "commander": {
+        "officer": "rapier",
+        "item": "painter-rocket-launcher",
+        "skills": [
+          "31540",
+          "11030"
+        ]
+      },
+      "adjutant": {
+        "officer": "golden-eagle",
+        "item": "tiger-knuckles",
+        "skills": [
+          "12040",
+          "22040"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "field",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "tanks#pair-helicopter-garrison-gridlock-architect-uncle-ivankov"
+    ],
+    "build": {
+      "unit": "military-helicopter",
+      "commander": {
+        "officer": "gridlock-architect",
+        "item": "painter-rocket-launcher",
+        "skills": [
+          "13420",
+          "11340"
+        ]
+      },
+      "adjutant": {
+        "officer": "uncle-ivankov",
+        "item": "sky-eye-holographic-field-map",
+        "skills": [
+          "31020",
+          "31740"
+        ]
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "garrison",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "tanks#pair-superheavy-b2b-f2p-iron-cavalier-dawn-anthem"
+    ],
+    "build": {
+      "unit": "super-heavy-tank",
+      "commander": {
+        "officer": "iron-cavalier",
+        "item": "bulwark-shield",
+        "skills": [
+          "31930",
+          "13730"
+        ]
+      },
+      "adjutant": {
+        "officer": "dawn-anthem",
+        "item": "omni-keycard",
+        "skills": [
+          "12830",
+          "13440"
+        ]
+      },
+      "nickname": "SyndiCate",
+      "tasks": {
+        "primary": "siege",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "tanks#pair-mbt-field-f2p-lady-shadow-madame-havoc"
+    ],
+    "build": {
+      "unit": "main-battle-tank",
+      "commander": {
+        "officer": "lady-shadow",
+        "item": "sheriff-shotgun",
+        "skills": [
+          "31140",
+          "22330"
+        ]
+      },
+      "adjutant": {
+        "officer": "madame-havoc",
+        "item": "sand-table-kit",
+        "skills": [
+          "11540",
+          "22230"
+        ]
+      },
+      "nickname": "SyndiCate",
+      "tasks": {
+        "primary": "field",
+        "additional": []
+      }
+    }
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "assembly": [
+    "Montaż: zakładka frakcji i gwiazdki na karcie",
+    "Ekran montażu z wybraną frakcją Martyrs’ Watch.",
+    "Użyj zakładki nad listą, aby znaleźć jednostki właściwej frakcji. Szukając identycznej kopii, sprawdź nazwę modelu na karcie.",
+    "Gwiazdki są na dole karty. Na przykład okręt podwodny typu Kit ma dwie złote gwiazdki bez pasków, czyli stopień 7.0."
+  ],
+  "faction": [
+    "Skrzynie: zablokowana skrzynia frakcji",
+    "Na liście wybrano zablokowaną skrzynię Vanguard Division.",
+    "Kłódka oznacza, że skrzynia frakcji nie jest jeszcze dostępna. Przed otwarciem sprawdź, czy wybrana frakcja pasuje do planu twojego składu.",
+    "Pod paskiem postępu widać licznik i cenę wcześniejszego otwarcia. Jeśli ci się nie spieszy, poczekaj do końca odliczania; sprawdź cenę w grze."
+  ],
+  "progress": [
+    "Skrzynie: postęp kuponów i przegląd nagród",
+    "Skrzynia sił lądowych i morskich z postępem 43 ze 100.",
+    "Pasek pokazuje bieżący postęp na ekranie skrzyń. 43 ze 100 to przykład z gry.",
+    "Przed wydaniem kuponów sprawdź zawartość wybranej skrzyni w przeglądzie nagród."
+  ],
+  "disassembly": [
+    "Gdzie zdobyć fragmenty prototypów",
+    "Zakład demontażu z wybranym okrętem i podglądem zwrotu.",
+    "Otwórz kartę zaawansowanego demontażu jednostek w zakładzie demontażu.",
+    "Przed zatwierdzeniem sprawdź frakcję fragmentów w podglądzie zwrotu."
+  ],
+  "prototypes": [
+    "Jak rozpoznać ekran badań prototypów",
+    "Ekran badań prototypów z planami frakcji i planami uniwersalnymi.",
+    "Plany i napis o badaniu uniwersalnych prototypów odróżniają ten ekran od skrzyń frakcji.",
+    "Unikaj badań prototypów jako głównego źródła fragmentów. Zachowaj kupony na skrzynie głównej frakcji."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "freezeTitle": "Quoi suspendre temporairement",
+  "freezeIntro": "Pendant une course, préservez les planches, les briques, le béton, les poutres d'acier et l'asphalte pour le prochain objectif. Une pause reporte les mises à niveau facultatives sans arrêter une base fonctionnelle.",
+  "speedTitle": "Comment progresser plus vite",
+  "speedIntro": "Ciblez le goulot d'étranglement : production des matériaux nécessaires, recherche et améliorations utiles. Vérifiez d’abord quelle action et quel minuteur sont réellement disponibles dans le jeu.",
+  "exceptionLabel": "Quand faire une exception",
+  "freeze": [
+    {
+      "title": "Ne nivelez pas les cinq casernes de la même manière",
+      "text": "Concentrez les matériaux sur une ou deux casernes pertinentes et sur les exigences obligatoires du CC. Reportez les autres ; développez des niveaux d'unités, des pièces et des recherches pour votre armée principale.",
+      "why": "Cela évite de dépenser des matériaux de construction dans des formations inutilisées. Les niveaux des casernes affectent la capacité et la vitesse d’entraînement, que les pièces ne remplacent pas. Traiter les casernes comme presque inutiles après le déverrouillage d’un niveau n’est pas une règle universelle.",
+      "exception": "Améliorez une caserne nécessaire lorsque cela limite votre formation principale, votre entraînement, votre réapprovisionnement ou une mise à niveau requise."
+    },
+    {
+      "title": "Producteurs de ressources : visez environ 15 à 20, puis faites une pause",
+      "text": "Dans le cadre du plan urgent de SyndiCate, les bâtiments de trésorerie/fonds, de production de pétrole et d’acier peuvent s’arrêter autour des niveaux 15 à 20. Complétez les ressources ordinaires grâce à la collecte de cartes, aux camions fonctionnels et aux récompenses d'événements.",
+      "why": "Les producteurs facultatifs sont en concurrence avec le CC et la fabrication pour les matériaux. Les niveaux 15 à 20 sont un objectif de planification et non un optimal calculé. Un retour sur investissement sur plusieurs mois nécessite des coûts, des gains de production et une fréquence de collecte pour le soutenir ; Les ressources ordinaires ne remplacent pas non plus les matériaux de construction finis.",
+      "exception": "Reprenez lorsque cela est nécessaire, lorsque cela est utile pour Build Index ou lorsque la mise à niveau résout une pénurie réelle de ressources. Tenez compte de votre activité cartographique."
+    },
+    {
+      "title": "Stockage et radar : mise à niveau pour une raison",
+      "text": "Si votre version dispose de bâtiments/fonctions de stockage ou de radar évolutifs, différez les niveaux optionnels. Vérifiez les conditions réelles du CC et du mur ainsi que les fonctionnalités déverrouillées.",
+      "why": "Une mise à niveau sans objectif à court terme retire des matériaux de votre itinéraire. Un nom ou un guide pour une autre version n'établit pas de bâtiment obligatoire.",
+      "exception": "Mise à niveau pour une exigence affichée ou un déverrouillage utile nécessaire maintenant ; ne bloquez pas une fonction critique simplement pour maintenir les niveaux bas."
+    }
+  ],
+  "speed": [
+    {
+      "title": "Donner la priorité à l’industrie dès le début",
+      "text": "Suivez le plan de recherche pour l'Industrie et l'Industrie Avancée. Lire les bonus réels de production de matériaux et de ressources ; comptez la vitesse de construction uniquement lorsque cela est explicitement indiqué et applicable.",
+      "why": "Les premiers bonus économiques profitent aux cycles ultérieurs et à la préparation du matériel. Les économies exactes dépendent de la recherche débloquée et des files d'attente ; des centaines d'heures par niveaux 28 à 32 nécessitent un calcul, pas une hypothèse.",
+      "exception": "La production de matériaux et la modernisation du bâtiment lui-même sont des actions différentes. Faites correspondre chaque effet technologique à votre goulot d’étranglement réel."
+    },
+    {
+      "title": "Ingénierie : produire avec une longueur d’avance",
+      "text": "Gardez les lignes disponibles occupées avec les commandes nécessaires. Lors de la préparation du prochain CC, produisez des poutres/profilés en acier non verrouillés, de l'asphalte, du béton et d'autres matériaux en fonction des coûts réels du prochain objectif, y compris le mur.",
+      "why": "La production anticipée supprime l’attente qui autrement ne commencerait qu’après la découverte d’une pénurie. Remplir les emplacements avec des matériaux inutiles peut au contraire retarder la commande nécessaire.",
+      "exception": "Modifiez la file d'attente lorsque les besoins ou le stock changent. Vérifiez les noms des matériaux et leur disponibilité au niveau de votre centre d'ingénierie."
+    },
+    {
+      "title": "Alliance, territoire et aide : vérifiez l'effet",
+      "text": "Avant de vous précipiter, vérifiez les recherches actives d'alliance, les compétences, les bonus de territoire et leurs conditions. Si le minuteur concerné dispose d'un bouton d'aide, demandez de l'aide et utilisez les réponses disponibles des alliés avant les accélérations.",
+      "why": "Bonus gratuits applicables ou aide à réduire le besoin restant d’accélérations. Être à proximité du QG de l'Alliance ne constitue pas en soi un bonus, et une aide pour un chronomètre n'implique pas une aide pour chaque action.",
+      "exception": "Si aucun bonus, minuteur ou aide pertinent n'existe, continuez sans attendre une mécanique indisponible. Ne nécessitez pas de construction sur le territoire uniquement sans condition réelle."
+    },
+    {
+      "title": "Alignez les mises à niveau utiles avec les événements",
+      "text": "Avant de dépenser, vérifiez les honneurs de bataille/la course aux armements et l'étape de juridiction actuelle. Faites correspondre les gains de puissance de construction aux tâches de puissance et la production se précipite vers les tâches pour ce type d'accélération. Choisissez un seuil de récompense réalisable.",
+      "why": "Une action utile peut faire progresser plusieurs événements correspondants. L'achèvement d'un bâtiment et l'accélération des dépenses sont des conditions différentes. L'or ou les accélérations ne sont rendus que s'ils sont inclus dans la récompense que vous atteignez, et non automatiquement à chaque dépense.",
+      "exception": "Si l’attente bloque un déverrouillage ou une production importante, pesez le retard. Le calendrier du site est indicatif ; vérifiez les tâches en cours et réinitialisez les heures dans le jeu."
+    }
+  ]
+}

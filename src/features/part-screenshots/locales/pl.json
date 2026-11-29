@@ -1,0 +1,91 @@
+{
+  "zoom": "Powiększ zrzut ekranu",
+  "close": "Zamknij",
+  "original": "Otwórz oryginał",
+  "note": "Zrzuty ekranu dostarczone przez gracza. Interfejs gry jest w języku rosyjskim; ceny, stany magazynowe i rabaty ilustrują to konto, a nie stałe warunki sklepu.",
+  "items": {
+    "perfect-ak190": {
+      "title": "Wynik doskonałego wykonania: AK-190",
+      "alt": "Okno ulepszonej części z oznaczeniem Perfect i statystykami AK-190.",
+      "points": [
+        "Oznaczenie Perfect i jakość Złoto++ pokazują wynik wykonania.",
+        "Sprawdź gniazdo, typ jednostki i statystyki, aby ocenić, czy część pasuje do głównej jednostki.",
+        "Na dole widnieje premia dla Martyrs’ Watch. Oceń część z uwzględnieniem frakcji jednostki."
+      ]
+    },
+    "conversion-filter": {
+      "title": "Krok 2. Odfiltruj niechciane plany",
+      "alt": "Filtr konwersji planów z wybranymi wszystkimi obozami i wyświetlanymi typami jednostek.",
+      "points": [
+        "Filtruj wpis. To okno kontroluje, które plany są wyświetlane; filtrowanie niczego nie konwertuje.",
+        "Kategorie kampowe i uniwersalne. Przejrzyj uniwersalne plany osobno: uniwersalny nie oznacza niechciany.",
+        "Typ jednostki. Każdy typ jest obecnie sprawdzany. Na przykład, aby zachować plany haubic, wyświetl tylko niechciane typy i odznacz „Гаубицы” (Haubice). Sprawdź jakość srebra na kartach; ten ekran nie ma oddzielnego filtra jakości.",
+        "Naciśnij „ОК”, wróć do kart i sprawdź faktyczny wybór przed zatwierdzeniem konwersji. Filtr wyświetlania nie chroni przed nieprawidłowym wyborem zbiorczym."
+      ]
+    },
+    "conversion-store": {
+      "title": "Krok 3. Wydaj punkty w sklepie konwersji",
+      "alt": "Sklep konwersji z oddzielnymi saldami 650 i 2000, skrzyniami z planami i materiałami oraz kluczami płatnerskimi.",
+      "points": [
+        "Po konwersji otwórz „Магазин конверсии” po lewej stronie. Tutaj wybierasz nagrody, a nie plany do poświęcenia.",
+        "Te dwie waluty są odrębne. Na tym koncie znajduje się 650 niebieskich i 2000 brązowych punktów. Nie dodawaj ich razem; dopasuj ikonę ceny do ikony salda.",
+        "Skrzynia z materiałami kosztuje 800 niebieskich punktów; sąsiednia skrzynia ze schematami kosztuje 1800. Saldo 650 jest niewystarczające. Przeczytaj opis: skrzynia nie gwarantuje wyboru konkretnej części.",
+        "Skrzynia ze schematem czołgu średniego kosztuje 6000 brązowych punktów, więc 2000 to za mało. Wybierz rodzaj jednostki, której potrzebujesz i porównaj koszty i zapasy. Pokazany tutaj klucz jest przeznaczony dla mechanika, a nie klucza do zmiany biegów z kalendarza wydarzeń."
+      ]
+    },
+    "dismantling": {
+      "title": "Demontaż: zwroty i straty",
+      "alt": "Zakład demontażu, zakładka demontażu części oraz zasady zwrotu materiałów i planów w grze.",
+      "points": [
+        "Otwórz zakład demontażu → „Разборка детали” (Demontaż części). Różni się to od demontażu jednostki, resetowania i zakładki „Улучшенный разбор”.",
+        "Zasada w grze: złoto ++ zwraca 50% wydanych materiałów; inne części zwracają wszystkie materiały. Plany nie podlegają zwrotowi.",
+        "Widoczne są tu trzy części. To, że znajduje się na liście, nie oznacza, że ​​każda część jest niechciana. Zawsze przeglądaj opcję Szybki wybór, szczególnie w przypadku rzadkich części i przydatnych duplikatów.",
+        "„Разобрать” potwierdza zniszczenie. Przykład: ze 100 materiałów wydanych na złoto ++, 50 zwróci; przebudowa wymaga brakujących materiałów i nowego planu. To obliczenie ilustruje regułę, a nie podgląd zwrotu pokazany na tym zrzucie ekranu."
+      ]
+    },
+    "alliance-store": {
+      "title": "Sklep Sojuszu: kup dla swojej armii",
+      "alt": "Sklep z wkładami sojuszu z różnymi skrzyniami ze schematami jednostek.",
+      "points": [
+        "Monety kontrybucyjne płacą za te oferty. Przykładowe saldo to 173; porównaj to z ceną skrzyni.",
+        "Skrzynia z planem haubicy kosztuje tutaj 2360, podczas gdy wiele innych typów jednostek kosztuje 4720. Takie są ceny w tej ofercie. Nie kupuj nieistotnego typu jednostki tylko dlatego, że jest dostępna.",
+        "Skrzynie z materiałami i skrzynie ze schematami rozwiązują różne niedobory. „Распродано” oznacza wyprzedane; sprawdź licznik odświeżania."
+      ]
+    },
+    "arena-store": {
+      "title": "Sklep Arena: plany, materiały i mechanik",
+      "alt": "Sklep Arena ze skrzyniami, kluczami płatnerskimi, cenami i wyprzedanymi etykietami.",
+      "points": [
+        "Kilka skrzyń ma podobne nazwy. Otwórz każdy opis przed zakupem: projekt lub materiały, jaka jakość, losowa czy do wyboru?",
+        "Klucze płatnerskie rozwijają mechanikę, a nie bezpośrednio wytwarzają części. Poniższe tryby są komponentami jednostek, a nie materiałami do częściowego wytwarzania.",
+        "Rabaty, zapasy i licznik czasu należą do rotacji tego sklepu. Nadaj priorytet swojej podstawowej armii, zamiast kupować wszystko na wyprzedaży."
+      ]
+    },
+    "base-workshop": {
+      "title": "Znajdź warsztat i zakład demontażu",
+      "alt": "Baza z warsztatem części w pobliżu środka i zakładem demontażu w lewym górnym rogu.",
+      "points": [
+        "Budynek oznaczony jako „Мастерская запчастей” to warsztat części. Poszukaj tutaj rzemiosła i wejścia do konwersji schematu.",
+        "„Разборочный комплекс” to odrębny budynek: Zakład Demontażu z pokazaną wcześniej zakładką demontażu części. Te budynki i operacje różnią się."
+      ]
+    },
+    "campaign-auto-disassembly": {
+      "title": "Kampania: włącz automatyczny demontaż części miedzianych",
+      "alt": "Ekran kampanii z zaznaczonym polem wyboru Automatyczny demontaż części miedzianych w lewym dolnym rogu.",
+      "points": [
+        "Pole wyboru znajduje się bezpośrednio w lewym dolnym rogu głównego ekranu kampanii: „Автоматически разбирать детали уровня Медь”. Tutaj jest to włączone. „Медь” oznacza miedź, brązowy poziom omawiany w tym przewodniku.",
+        "Skumulowany obszar nagród znajduje się na prawo od środka i obecnie zawiera informację o wszystkich zdobytych nagrodach. Pole wyboru umożliwia ponowne wykorzystanie odpowiedniego łupu; nie zamienia przedmiotów w złoto, nie poprawia jakości wypadania ani nie kupuje energii."
+      ]
+    },
+    "conversion-selection": {
+      "title": "Krok 1. Otwórz konwersję i sprawdź karty",
+      "alt": "Główny ekran konwersji planu z dwiema kartami planów, filtrem i przyciskiem potwierdzenia.",
+      "points": [
+        "Otwórz „Конвертировать”. Opis po lewej stronie wyjaśnia, że ​​plany stają się punktami badań lub zaawansowanymi badaniami dla Sklepu konwersji.",
+        "Karty przedstawiają działo lotnicze NS-37 i plan 48-nabojowej wyrzutni rakiet. Ilustrują interfejs, a nie zalecenie zniszczenia tych konkretnych elementów. Sprawdź każdy z planów jednostki.",
+        "Otwórz „Фильтр”, aby filtrować według typu obozu i jednostki. Następny zrzut ekranu wyjaśnia te ustawienia.",
+        "Użyj „Конвертировать” dopiero po sprawdzeniu aktualnego wyboru. Przed potwierdzeniem sprawdź wydane plany i zdobytą walutę; odwiedź sklep po konwersji."
+      ]
+    }
+  }
+}

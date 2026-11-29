@@ -2,61 +2,67 @@
   "Pledged Brothers": {
     "key": "OfficerSkillDesc#skill_name#32930",
     "labels": {
+      "fr": "Frères d'armes",
       "en": "Pledged Brothers",
       "ru": "Побратимы",
       "pl": "Bracia w przysiędze",
       "pt": "Irmãos Jurados",
-      "vi": "Huynh Đệ Kết Nghĩa",
+      "vi": "Huynh Đệ Kết Nghĩa",
       "ar": "الإخوة المتعاهدون"
     }
   },
   "Serrated Blades": {
     "key": "OfficerSkillDesc#skill_name#31420",
     "labels": {
+      "fr": "Lames dentelées",
       "en": "Serrated Blades",
       "ru": "Рифленые клинки",
       "pl": "Ząbkowane ostrza",
       "pt": "Lâminas Serrilhadas",
-      "vi": "Kiếm Răng Cưa",
+      "vi": "Kiếm Răng Cưa",
       "ar": "شفرات مسننة"
     }
   },
   "Artillery Advisor": {
     "key": "OfficerSkillDesc#skill_name#33120",
     "labels": {
+      "fr": "Experte en artillerie",
       "en": "Artillery Advisor",
       "ru": "Артиллерийский советник",
       "pl": "Doradztwo artyleryjskie",
       "pt": "Conselheira de Artilharia",
-      "vi": "Cố Vấn Pháo Binh",
+      "vi": "Cố Vấn Pháo Binh",
       "ar": "مستشارة المدفعية"
     }
   },
   "Resolute Fighter": {
     "key": "OfficerSkillDesc#skill_name#31830",
     "labels": {
+      "fr": "Combattant résolu",
       "en": "Resolute Fighter",
       "ru": "Решительный боец",
       "pl": "Śmiała wojowniczka",
       "pt": "Guerreiro Resoluto",
-      "vi": "Chiến Binh Kiên Trung",
+      "vi": "Chiến Binh Kiên Trung",
       "ar": "المقاتل الحازم"
     }
   },
   "Highlander’s Grit": {
     "key": "OfficerSkillDesc#skill_name#22330",
     "labels": {
+      "fr": "Courage du montagnard",
       "en": "Highlander's Grit",
       "ru": "Стойкость горца",
       "pl": "Górskie zacięcie",
       "pt": "Resiliência do Montanhês",
-      "vi": "Hậu Duệ Cao Nguyên",
+      "vi": "Hậu Duệ Cao Nguyên",
       "ar": "شجاعة رجل الجبال"
     }
   },
   "Adrenalin": {
     "key": "OfficerSkillDesc#skill_name#31140",
     "labels": {
+      "fr": "Adrénaline",
       "en": "Adrenalin",
       "ru": "Адреналин",
       "pl": "Adrenalina",
@@ -68,39 +74,43 @@
   "Covert Connections": {
     "key": "OfficerSkillDesc#skill_name#21731",
     "labels": {
+      "fr": "Connexions clandestines",
       "en": "Covert Connections",
       "ru": "Тайные связи",
       "pl": "Tajne koneksje",
       "pt": "Conexões Secretas",
-      "vi": "Kết Nối Bí Mật",
+      "vi": "Kết Nối Bí Mật",
       "ar": "الاتصالات السرية"
     }
   },
   "Dual Dominance": {
     "key": "OfficerSkillDesc#skill_name#22230",
     "labels": {
+      "fr": "Double domination",
       "en": "Dual Dominance",
       "ru": "Двойное превосходство",
       "pl": "Podwójna dominacja",
       "pt": "Domínio Duplo",
-      "vi": "Thống Trị Song Hành",
+      "vi": "Thống Trị Song Hành",
       "ar": "الهيمنة المزدوجة"
     }
   },
   "Know Thyself": {
     "key": "OfficerSkillDesc#skill_name#11120",
     "labels": {
+      "fr": "Connaissance de soi",
       "en": "Know Thyself",
       "ru": "Знай себя",
       "pl": "Introspekcja",
       "pt": "Conhece a Ti Mesmo",
-      "vi": "Biết Rõ Bản Thân",
+      "vi": "Biết Rõ Bản Thân",
       "ar": "اعرف نفسك"
     }
   },
   "Invictus": {
     "key": "OfficerSkillDesc#skill_name#11540",
     "labels": {
+      "fr": "Invictus",
       "en": "Invictus",
       "ru": "Непобедимый",
       "pl": "Zwycięstwo",
@@ -112,171 +122,187 @@
   "Kuran’s Eye": {
     "key": "OfficerSkillDesc#skill_name#22640",
     "labels": {
+      "fr": "Œil de Kuran",
       "en": "Kuran's Eye",
       "ru": "Глаз Курана",
       "pl": "Oko Kurana",
       "pt": "Olho de Kuran",
-      "vi": "Ưng Nhãn Kuran",
+      "vi": "Ưng Nhãn Kuran",
       "ar": "عين كوران"
     }
   },
   "Charisma": {
     "key": "OfficerSkillDesc#skill_name#20240",
     "labels": {
+      "fr": "Charisme",
       "en": "Charisma",
       "ru": "Харизма",
       "pl": "Charyzma",
       "pt": "Carisma",
-      "vi": "Khí Chất Lãnh Đạo",
+      "vi": "Khí Chất Lãnh Đạo",
       "ar": "الجاذبية"
     }
   },
   "Automation Protocols": {
     "key": "OfficerSkillDesc#skill_name#21920",
     "labels": {
+      "fr": "Protocoles automatisés",
       "en": "Automation Protocols",
       "ru": "Протоколы автоматизации",
       "pl": "Protokoły automatyzacji",
       "pt": "Protocolos de Automação",
-      "vi": "Giao Thức Tự Động",
+      "vi": "Giao Thức Tự Động",
       "ar": "بروتوكولات التشغيل الآلي"
     }
   },
   "Tribal Tenacity": {
     "key": "OfficerSkillDesc#skill_name#13040",
     "labels": {
+      "fr": "Ténacité tribale",
       "en": "Tribal Tenacity",
       "ru": "Племенная стойкость",
       "pl": "Plemienna wytrwałość",
       "pt": "Tenacidade Tribal",
-      "vi": "Ý Chí Bộ Tộc",
+      "vi": "Ý Chí Bộ Tộc",
       "ar": "صلابة القبيلة"
     }
   },
   "Absolute Justice": {
     "key": "OfficerSkillDesc#skill_name#12830",
     "labels": {
+      "fr": "Justice absolue",
       "en": "Absolute Justice",
       "ru": "Абсолютное правосудие",
       "pl": "Absolutna sprawiedliwość",
       "pt": "Justiça Absoluta",
-      "vi": "Công Lý Tuyệt Đối",
+      "vi": "Công Lý Tuyệt Đối",
       "ar": "العدالة المطلقة"
     }
   },
   "Crimebuster": {
     "key": "OfficerSkillDesc#skill_name#11040",
     "labels": {
+      "fr": "Chasseuse de crimes",
       "en": "Crimebuster",
       "ru": "Борец с преступностью",
       "pl": "Pogromczyni przestępczości",
       "pt": "Justiceiro",
-      "vi": "Triệt Phá Tội Phạm",
+      "vi": "Triệt Phá Tội Phạm",
       "ar": "محطم الجريمة"
     }
   },
   "Full Suppression": {
     "key": "OfficerSkillDesc#skill_name#22840",
     "labels": {
+      "fr": "Suppression totale",
       "en": "Full Suppression",
       "ru": "Полное подавление",
       "pl": "Pełna neutralizacja",
       "pt": "Supressão Total",
-      "vi": "Áp Chế Toàn Diện",
+      "vi": "Áp Chế Toàn Diện",
       "ar": "قمع كامل"
     }
   },
   "Explosive Expression": {
     "key": "OfficerSkillDesc#skill_name#31740",
     "labels": {
+      "fr": "Expression explosive",
       "en": "Explosive Expression",
       "ru": "Взрывная экспрессия",
       "pl": "Wybuchowa ekspresja",
       "pt": "Expressão Explosiva",
-      "vi": "Dễ Cháy Dễ Nổ",
+      "vi": "Dễ Cháy Dễ Nổ",
       "ar": "التعبير المتفجر"
     }
   },
   "Mirage Cover": {
     "key": "OfficerSkillDesc#skill_name#32530",
     "labels": {
+      "fr": "Mirage",
       "en": "Mirage Cover",
       "ru": "Прикрытие миражом",
       "pl": "Płaszcz mirażu",
       "pt": "Disfarce de Miragem",
-      "vi": "Ảo Ảnh Che Giấu",
+      "vi": "Ảo Ảnh Che Giấu",
       "ar": "غطاء السراب"
     }
   },
   "Cold Hearted": {
     "key": "OfficerSkillDesc#skill_name#31540",
     "labels": {
+      "fr": "Sans cœur",
       "en": "Cold Hearted",
       "ru": "Хладнокровие",
       "pl": "Bezwzględność",
       "pt": "Coração de Gelo",
-      "vi": "Xạ Thủ Tim Lạnh",
+      "vi": "Xạ Thủ Tim Lạnh",
       "ar": "القلب البارد"
     }
   },
   "Tactical Blueprint": {
     "key": "OfficerSkillDesc#skill_name#13540",
     "labels": {
+      "fr": "Plan tactique",
       "en": "Tactical Blueprint",
       "ru": "Тактический чертеж",
       "pl": "Plan taktyczny",
       "pt": "Esquema Tático",
-      "vi": "Thiết Kế Chiến Thuật",
+      "vi": "Thiết Kế Chiến Thuật",
       "ar": "خطة تكتيكية"
     }
   },
   "Meld Into Shadows": {
     "key": "OfficerSkillDesc#skill_name#21530",
     "labels": {
+      "fr": "Se fondre dans l'ombre",
       "en": "Meld Into Shadows",
       "ru": "Раствориться в тенях",
       "pl": "W objęciach cieni",
       "pt": "Oculto nas Sombras",
-      "vi": "Hòa Mình Vào Bóng Tối",
+      "vi": "Hòa Mình Vào Bóng Tối",
       "ar": "الانغماس في الظلال"
     }
   },
   "Combat Focus": {
     "key": "OfficerSkillDesc#skill_name#31840",
     "labels": {
+      "fr": "Concentration au combat",
       "en": "Combat Focus",
       "ru": "Боевой фокус",
       "pl": "Koncentracja bojowa",
       "pt": "Foco no Combate",
-      "vi": "Tập Trung Chiến Đấu",
+      "vi": "Tập Trung Chiến Đấu",
       "ar": "تركيز القتال"
     }
   },
   "Adaptive Sight": {
     "key": "OfficerSkillDesc#skill_name#13430",
     "labels": {
+      "fr": "Viseur adaptatif",
       "en": "Adaptive Sight",
       "ru": "Адаптивный прицел",
       "pl": "Adaptacyjny celownik",
       "pt": "Mira Adaptativa",
-      "vi": "Trang Bị Ngắm Thích Ứng",
+      "vi": "Trang Bị Ngắm Thích Ứng",
       "ar": "المنظار المتكيف"
     }
   },
   "Ruthless Takedown": {
     "key": "OfficerSkillDesc#skill_name#13620",
     "labels": {
+      "fr": "Neutralisation impitoyable",
       "en": "Ruthless Takedown",
       "ru": "Дерзкий отъем",
       "pl": "Bezwzględne powalenie",
       "pt": "Derrubada Implacável",
-      "vi": "Mưu Trí Cướp Đoạt",
+      "vi": "Mưu Trí Cướp Đoạt",
       "ar": "الإطاحة القاسية"
     }
   },
   "Deadeye": {
     "key": "OfficerSkillDesc#skill_name#11030",
     "labels": {
+      "fr": "Œil-Mort",
       "en": "Deadeye",
       "ru": "Орлиный глаз",
       "pl": "Strzelec wyborowy",
@@ -288,318 +314,347 @@
   "Brave Companion": {
     "key": "OfficerSkillDesc#skill_name#12040",
     "labels": {
+      "fr": "Compagnon courageux",
       "en": "Brave Companion",
       "ru": "Отважный компаньон",
       "pl": "Odważny towarzysz",
       "pt": "Companheiro Corajoso",
-      "vi": "Bạn Đồng Hành Dũng Cảm",
+      "vi": "Bạn Đồng Hành Dũng Cảm",
       "ar": "المساعد الشجاع"
     }
   },
   "Heavy Barrage": {
     "key": "OfficerSkillDesc#skill_name#22040",
     "labels": {
+      "fr": "Barrage lourd",
       "en": "Heavy Barrage",
       "ru": "Шквальный залп",
       "pl": "Nieustający ostrzał",
       "pt": "Barragem Pesada",
-      "vi": "Đại Pháo Oanh Tạc",
+      "vi": "Đại Pháo Oanh Tạc",
       "ar": "الوابل الثقيل"
     }
   },
   "Shaped Charge": {
     "key": "OfficerSkillDesc#skill_name#13420",
     "labels": {
+      "fr": "Charge creuse",
       "en": "Shaped Charge",
       "ru": "Кумулятивный заряд",
       "pl": "Ładunek kumulacyjny",
       "pt": "Carga Moldada",
-      "vi": "Thuốc Nổ Định Hình",
+      "vi": "Thuốc Nổ Định Hình",
       "ar": "الشحنة المتشكلة"
     }
   },
   "Best of the Best": {
     "key": "OfficerSkillDesc#skill_name#11340",
     "labels": {
+      "fr": "L'élite",
       "en": "Best of the Best",
       "ru": "Лучший из лучших",
       "pl": "Najlepsi z najlepszych",
       "pt": "Melhor dos Melhores",
-      "vi": "Vô Địch Thiên Hạ",
+      "vi": "Vô Địch Thiên Hạ",
       "ar": "الأفضل بين الجميع"
     }
   },
   "Armed to the Teeth": {
     "key": "OfficerSkillDesc#skill_name#31020",
     "labels": {
+      "fr": "Armés jusqu'aux dents",
       "en": "Armed to the Teeth",
       "ru": "Вооружены до зубов",
       "pl": "Uzbrojeni po zęby",
       "pt": "Armado até os Dentes",
-      "vi": "Vũ Trang Tận Răng",
+      "vi": "Vũ Trang Tận Răng",
       "ar": "مدججين بالسلاح"
     }
   },
   "Ruthless Outlaw": {
     "key": "OfficerSkillDesc#skill_name#31930",
     "labels": {
+      "fr": "Hors-la-loi impitoyable",
       "en": "Ruthless Outlaw",
       "ru": "Безжалостный изгой",
       "pl": "Bezwzględna banitka",
       "pt": "Proscrita Impiedosa",
-      "vi": "Tội Phạm Liều Mạng",
+      "vi": "Tội Phạm Liều Mạng",
       "ar": "الإجرام الشرس"
     }
   },
   "Sweetheart of the Troops": {
     "key": "OfficerSkillDesc#skill_name#13730",
     "labels": {
+      "fr": "Chouchou des troupes",
       "en": "Sweetheart of the Troops",
       "ru": "Войсковое сердце",
       "pl": "Ulubienica żołnierzy",
       "pt": "Queridinha das Tropas",
-      "vi": "Bóng Hồng Quân Ngũ",
+      "vi": "Bóng Hồng Quân Ngũ",
       "ar": "حبيبة الجنود"
     }
   },
   "Custom Warhead": {
     "key": "OfficerSkillDesc#skill_name#13440",
     "labels": {
+      "fr": "Ogive personnalisée",
       "en": "Custom Warhead",
       "ru": "Специальная боеголовка",
       "pl": "Niestandardowa głowica bojowa",
       "pt": "Ogiva Personalizada",
-      "vi": "Đầu Đạn Cải Tiến",
+      "vi": "Đầu Đạn Cải Tiến",
       "ar": "رأس حربي مخصص"
     }
   },
   "Rapid Reload": {
     "key": "OfficerSkillDesc#skill_name#10940",
     "labels": {
+      "fr": "Rechargement rapide",
       "en": "Rapid Reload",
       "ru": "Быстрая перезарядка",
       "pl": "Szybkie przeładowanie",
       "pt": "Recarga Rápida",
-      "vi": "Nạp Đạn Cấp Tốc",
+      "vi": "Nạp Đạn Cấp Tốc",
       "ar": "تلقيم سريع"
     }
   },
   "Field Observation": {
     "key": "OfficerSkillDesc#skill_name#33140",
     "labels": {
+      "fr": "Observation de terrain",
       "en": "Field Observation",
       "ru": "Полевое наблюдение",
       "pl": "Obserwacja polowa",
       "pt": "Observação de Campo",
-      "vi": "Quan Sát Chiến Trường",
+      "vi": "Quan Sát Chiến Trường",
       "ar": "المراقبة الميدانية"
     }
   },
   "Declared Strike": {
     "key": "OfficerSkillDesc#skill_name#31940",
     "labels": {
+      "fr": "Frappe annoncée",
       "en": "Declared Strike",
       "ru": "Объявленный удар",
       "pl": "Zapowiedziany atak",
       "pt": "Agressão Declarada",
-      "vi": "Công Kích Báo Trước",
+      "vi": "Công Kích Báo Trước",
       "ar": "الهجوم المعلن"
     }
   },
   "Heat Core": {
     "key": "OfficerSkillDesc#skill_name#32520",
     "labels": {
+      "fr": "Noyau thermique",
       "en": "Heat Core",
       "ru": "Тепловое ядро",
       "pl": "Jądro skwaru",
       "pt": "Centro de Calor",
-      "vi": "Pháo Cát Sục Sôi",
+      "vi": "Pháo Cát Sục Sôi",
       "ar": "مصدر الحرارة"
     }
   },
   "Loyal Battalion": {
     "key": "OfficerSkillDesc#skill_name#32120",
     "labels": {
+      "fr": "Bataillon loyal",
       "en": "Loyal Battalion",
       "ru": "Преданный батальон",
       "pl": "Lojalny batalion",
       "pt": "Batalhão Leal",
-      "vi": "Vệ Đội Trung Thành",
+      "vi": "Vệ Đội Trung Thành",
       "ar": "الكتيبة الموالية"
     }
   },
   "Animosity": {
     "key": "OfficerSkillDesc#skill_name#21540",
     "labels": {
+      "fr": "Animosité",
       "en": "Animosity",
       "ru": "Вражда",
       "pl": "Animozja",
       "pt": "Animosidade",
-      "vi": "Hận Thù Chất Chứa",
+      "vi": "Hận Thù Chất Chứa",
       "ar": "العداء"
     }
   },
   "Tactical Knife": {
     "key": "OfficerEquitment#equitment_name#10001",
     "labels": {
+      "fr": "Couteau tactique",
       "en": "Tactical Knife",
       "ru": "Тактический нож",
       "pl": "Nóż taktyczny",
       "pt": "Faca Tática",
-      "vi": "Dao Găm Chiến Thuật",
+      "vi": "Dao Găm Chiến Thuật",
       "ar": "سكين تكتيكي"
     }
   },
   "Tiger Knuckles": {
     "key": "OfficerEquitment#equitment_name#10002",
     "labels": {
+      "fr": "Poings de tigre",
       "en": "Tiger Knuckles",
       "ru": "Тигриный кастет",
       "pl": "Tygrysi kastet",
       "pt": "Soco do Tigre",
-      "vi": "Tay Đấm Hổ Sắt",
+      "vi": "Tay Đấm Hổ Sắt",
       "ar": "سكين النمر"
     }
   },
   "Sheriff Shotgun": {
     "key": "OfficerEquitment#equitment_name#20003",
     "labels": {
+      "fr": "Fusil de shérif",
       "en": "Sheriff Shotgun",
       "ru": "Дробовик «Шериф»",
       "pl": "Strzelba szeryfa",
       "pt": "Espingarda do Xerife",
-      "vi": "Súng Shotgun Cảnh Sát Trưởng",
+      "vi": "Súng Shotgun Cảnh Sát Trưởng",
       "ar": "بندقية المأمور"
     }
   },
   "All-Seer Drone": {
     "key": "OfficerEquitment#equitment_name#20001",
     "labels": {
+      "fr": "Drone omnivoyant",
       "en": "All-Seer Drone",
       "ru": "Дрон «Всевидящий»",
       "pl": "Dron Wszechwidzący",
       "pt": "Drone que Tudo Vê",
-      "vi": "Drone Mắt Pháo Binh",
+      "vi": "Drone Mắt Pháo Binh",
       "ar": "طائرة المراقبة لكل شيء المسيّرة"
     }
   },
   "Sand Table Kit": {
     "key": "OfficerEquitment#equitment_name#10003",
     "labels": {
+      "fr": "Mallette tactique",
       "en": "Sand Table Kit",
       "ru": "Набор песочной карты",
       "pl": "Pustynny zestaw",
       "pt": "Kit de Mesa Tática",
-      "vi": "Sa Bàn Di Động",
+      "vi": "Sa Bàn Di Động",
       "ar": "عدة الطاولة الرملية"
     }
   },
   "Bulwark Shield": {
     "key": "OfficerEquitment#equitment_name#20004",
     "labels": {
+      "fr": "Bouclier anti-émeute",
       "en": "Bulwark Shield",
       "ru": "Щит «Бастион»",
       "pl": "Tarcza Bastion",
       "pt": "Escudo Baluarte",
-      "vi": "Khiên Bất Khuất",
+      "vi": "Khiên Bất Khuất",
       "ar": "درع الحصن"
     }
   },
   "Painter Rocket Launcher": {
     "key": "OfficerEquitment#equitment_name#20002",
     "labels": {
+      "fr": "Lance-roquettes Marqueur",
       "en": "Painter Rocket Launcher",
       "ru": "Ракетница «Художник»",
       "pl": "Wyrzutnia rakietowa Malarz",
       "pt": "Lança-foguetes Pintor",
-      "vi": "Súng Phóng Tên Lửa Chiến Ấn",
+      "vi": "Súng Phóng Tên Lửa Chiến Ấn",
       "ar": "قاذفة صواريخ الرسام"
     }
   },
   "Omni Keycard": {
     "key": "OfficerEquitment#equitment_name#10004",
     "labels": {
+      "fr": "Carte passe-partout",
       "en": "Omni Keycard",
       "ru": "Универсальная ключ-карта",
       "pl": "Uniwersalna karta",
       "pt": "Chave Omni",
-      "vi": "Thẻ Khóa Quân Dụng",
+      "vi": "Thẻ Khóa Quân Dụng",
       "ar": "المفتاح المدمج"
     }
   },
   "Helios-I Exo Gloves": {
     "key": "OfficerEquitment#equitment_name#30001",
     "labels": {
+      "fr": "Gants exo Helios-I",
       "en": "Helios-I Exo Gloves",
       "ru": "Экзоперчатки «Гелиос-I»",
       "pl": "Egzorękawice Helios-I",
       "pt": "Luvas Exo Helios-I",
-      "vi": "Găng Khung Xương Helios-I",
+      "vi": "Găng Khung Xương Helios-I",
       "ar": "قفازات Helios-I Exo"
     }
   },
   "Sky Eye Holographic Field Map": {
     "key": "OfficerEquitment#equitment_name#30004",
     "labels": {
+      "fr": "Carte holographique tactique Œil céleste",
       "en": "Sky Eye Holographic Field Map",
       "ru": "Голографическая карта «Небесный взор»",
       "pl": "Holograficzna mapa terenowa Sky Eye",
       "pt": "Mapa de Campo Holográfico Olho dos Céus",
-      "vi": "Bản Đồ Chiến Trường Hologram Thiên Nhãn",
+      "vi": "Bản Đồ Chiến Trường Hologram Thiên Nhãn",
       "ar": "خريطة المجال الهولوغرافي لعين السماء"
     }
   },
   "War Cry Tactical Air Throat Mic": {
     "key": "OfficerEquitment#equitment_name#20011",
     "labels": {
+      "fr": "Laryngophone tactique Cri de guerre",
       "en": "War Cry Tactical Air Throat Mic",
       "ru": "Тактический ларингофон «Боевой клич»",
       "pl": "Taktyczny mikrofon krtaniowy Zew bitwy",
       "pt": "Laringofone Tático Grito de Guerra",
-      "vi": "Micro Áp Họng Chiến Thuật Tiếng Thét Xung Trận",
+      "vi": "Micro Áp Họng Chiến Thuật Tiếng Thét Xung Trận",
       "ar": "ميكروفون صرخة الحرب التكتيكي الجوي"
     }
   },
   "Underworld Protection": {
     "key": "OfficerSkillDesc#skill_name#21620",
     "labels": {
+      "fr": "Protection clandestine",
       "en": "Underworld Protection",
       "ru": "Подпольная защита",
       "pl": "Ochrona półświatka",
       "pt": "Proteção do Submundo",
-      "vi": "Bảo Vệ Thế Giới Ngầm",
+      "vi": "Bảo Vệ Thế Giới Ngầm",
       "ar": "حماية العالم السفلي"
     }
   },
   "Formidable Defense": {
     "key": "OfficerSkillDesc#skill_name#11930",
     "labels": {
+      "fr": "Défense incroyable",
       "en": "Formidable Defense",
       "ru": "Эффективная защита",
       "pl": "Nieprzełamana obrona",
       "pt": "Defesa Formidável",
-      "vi": "Phòng Thủ Ghê Gớm",
+      "vi": "Phòng Thủ Ghê Gớm",
       "ar": "الدفاع المحكم"
     }
   },
   "Resilient Charge": {
     "key": "OfficerSkillDesc#skill_name#13020",
     "labels": {
+      "fr": "Charge résiliente",
       "en": "Resilient Charge",
       "ru": "Стойкая атака",
       "pl": "Nieustępliwy szturm",
       "pt": "Investida Resiliente",
-      "vi": "Xung Kích Bền Bỉ",
+      "vi": "Xung Kích Bền Bỉ",
       "ar": "الهجوم المرن"
     }
   },
   "Relentless Salvos": {
     "key": "OfficerSkillDesc#skill_name#22220",
     "labels": {
+      "fr": "Salves implacables",
       "en": "Relentless Salvos",
       "ru": "Непрерывные залпы",
       "ar": "قصف متواصل",
-      "vi": "Loạt Pháo Không Ngớt",
+      "vi": "Loạt Pháo Không Ngớt",
       "pt": "Salvas implacáveis",
       "pl": "Nieustępliwe salwy"
     }
@@ -607,10 +662,11 @@
   "Intel Master": {
     "key": "OfficerSkillDesc#skill_name#21721",
     "labels": {
+      "fr": "Maître des renseignements",
       "en": "Intel Master",
       "ru": "Мастер разведки",
       "ar": "خبيرة الاستخبارات",
-      "vi": "Bậc Thầy Tình Báo",
+      "vi": "Bậc Thầy Tình Báo",
       "pt": "Mestre em Inteligência",
       "pl": "Mistrz wywiadu"
     }
@@ -618,6 +674,7 @@
   "Fortified": {
     "key": "OfficerSkillDesc#skill_name#20320",
     "labels": {
+      "fr": "Fortifié",
       "en": "Fortified",
       "ru": "Укрепление",
       "ar": "محصَّن",
@@ -629,10 +686,11 @@
   "Steel Bloom": {
     "key": "OfficerSkillDesc#skill_name#32340",
     "labels": {
+      "fr": "Fleur d'acier",
       "en": "Steel Bloom",
       "ru": "Стальной цветок",
       "ar": "زهرة الصلب",
-      "vi": "Hoa Hồng Sắt Thép",
+      "vi": "Hoa Hồng Sắt Thép",
       "pt": "Florescer de Aço",
       "pl": "Stalowy kwiat"
     }
@@ -640,10 +698,11 @@
   "Armor Havoc": {
     "key": "OfficerSkillDesc#skill_name#12930",
     "labels": {
+      "fr": "Chaos blindé",
       "en": "Armor Havoc",
       "ru": "Разрушение бронемашин",
       "ar": "خراب الدروع",
-      "vi": "Hủy Hoại Thiết Giáp",
+      "vi": "Hủy Hoại Thiết Giáp",
       "pt": "Caos na Blindagem",
       "pl": "Zniszczenie pancerza"
     }
@@ -651,10 +710,11 @@
   "Paint Shells": {
     "key": "OfficerSkillDesc#skill_name#31730",
     "labels": {
+      "fr": "Obus de peinture",
       "en": "Paint Shells",
       "ru": "Снаряды с краской",
       "ar": "قذائف الطلاء",
-      "vi": "Đầu Đạn Tô Vẽ",
+      "vi": "Đầu Đạn Tô Vẽ",
       "pt": "Projéteis de Tinta",
       "pl": "Pociski barwiące"
     }
@@ -662,6 +722,7 @@
   "Viper's Cunning": {
     "key": "OfficerSkillDesc#skill_name#11440",
     "labels": {
+      "fr": "Ruse de la vipère",
       "en": "Viper's Cunning",
       "ru": "Змеиная хитрость",
       "ar": "مكر الأفعى",
@@ -673,6 +734,7 @@
   "Bring 'Em Home": {
     "key": "OfficerSkillDesc#skill_name#13330",
     "labels": {
+      "fr": "Ramenez-les à la maison",
       "en": "Bring 'Em Home",
       "ru": "Верни их домой",
       "ar": "أعدهم إلى الوطن",
@@ -684,6 +746,7 @@
   "Cool Volition": {
     "key": "OfficerSkillDesc#skill_name#20620",
     "labels": {
+      "fr": "Volition froide",
       "en": "Cool Volition",
       "ru": "Хладнокровный выбор",
       "ar": "إرادة كبيرة",
@@ -695,6 +758,7 @@
   "Electronic Interference": {
     "key": "OfficerSkillDesc#skill_name#21320",
     "labels": {
+      "fr": "Interférence électronique",
       "en": "Electronic Interference",
       "ru": "Электронные помехи",
       "ar": "التدخل الإلكتروني",
@@ -706,6 +770,7 @@
   "Mystery Course": {
     "key": "OfficerSkillDesc#skill_name#20640",
     "labels": {
+      "fr": "Parcours mystérieux",
       "en": "Mystery Course",
       "ru": "Загадочный курс",
       "ar": "دورة الغموض",
@@ -717,6 +782,7 @@
   "Steel Resilience": {
     "key": "OfficerSkillDesc#skill_name#12130",
     "labels": {
+      "fr": "Résilience d'acier",
       "en": "Steel Resilience",
       "ru": "Стальная стойкость",
       "ar": "المقاومة الفولاذية",
@@ -728,6 +794,7 @@
   "Standardized Gear": {
     "key": "OfficerSkillDesc#skill_name#12330",
     "labels": {
+      "fr": "Équipement standardisé",
       "en": "Standardized Gear",
       "ru": "Стандартное оснащение",
       "ar": "المعدات الموحدة",
@@ -739,6 +806,7 @@
   "Night-Sweeper Helm": {
     "key": "OfficerEquitment#equitment_name#20006",
     "labels": {
+      "fr": "Heaume Fauche-nuit",
       "en": "Night-Sweeper Helm",
       "ru": "Шлем «Ночной дозорный»",
       "ar": "خوذة كاسحة الليل",
@@ -750,6 +818,7 @@
   "Flare Gun": {
     "key": "OfficerEquitment#equitment_name#10006",
     "labels": {
+      "fr": "Pistolet de détresse",
       "en": "Flare Gun",
       "ru": "Сигнальный пистолет",
       "ar": "مسدس الإشارة",
@@ -761,6 +830,7 @@
   "Legacy's Bulwark": {
     "key": "OfficerSkillDesc#skill_name#32630",
     "labels": {
+      "fr": "Rempart de l'héritage",
       "en": "Legacy's Bulwark",
       "ru": "Оплот наследия",
       "ar": "حصن الإرث",
@@ -772,6 +842,7 @@
   "No Retreat": {
     "key": "OfficerSkillDesc#skill_name#10840",
     "labels": {
+      "fr": "Dos au mur",
       "en": "No Retreat",
       "ru": "Не отступать",
       "ar": "لا تتراجعوا",
@@ -783,6 +854,7 @@
   "Venomous Bite": {
     "key": "OfficerSkillDesc#skill_name#11420",
     "labels": {
+      "fr": "Morsure venimeuse",
       "en": "Venomous Bite",
       "ru": "Ядовитый укус",
       "ar": "العضة السامة",
@@ -794,6 +866,7 @@
   "Adaptive Weaponry": {
     "key": "OfficerSkillDesc#skill_name#12320",
     "labels": {
+      "fr": "Armement adaptatif",
       "en": "Adaptive Weaponry",
       "ru": "Адаптивное вооружение",
       "ar": "الأسلحة التكيفية",
@@ -805,6 +878,7 @@
   "Light Armaments": {
     "key": "OfficerSkillDesc#skill_name#30620",
     "labels": {
+      "fr": "Armements légers",
       "en": "Light Armaments",
       "ru": "Легкое вооружение",
       "ar": "التسلح الخفيف",
@@ -816,6 +890,7 @@
   "Silver-Star Handgun": {
     "key": "OfficerEquitment#equitment_name#20005",
     "labels": {
+      "fr": "Pistolet Silver Star",
       "en": "Silver-Star Handgun",
       "ru": "Пистолет «Серебряная звезда»",
       "ar": "مسدس النجمة الفضية",
@@ -827,6 +902,7 @@
   "Military Map": {
     "key": "OfficerEquitment#equitment_name#10005",
     "labels": {
+      "fr": "Carte militaire",
       "en": "Military Map",
       "ru": "Военная карта",
       "ar": "خريطة عسكرية",
@@ -838,6 +914,7 @@
   "Moon Shadow Air Force NVG": {
     "key": "OfficerEquitment#equitment_name#20009",
     "labels": {
+      "fr": "Vision nocturne des forces aériennes Ombre lunaire",
       "en": "Moon Shadow Air Force NVG",
       "ru": "ПНВ для ВВС «Лунная тень»",
       "ar": "نظارات ظل القمر للقوات الجوية",
@@ -849,6 +926,7 @@
   "Hunter's Instinct": {
     "key": "OfficerSkillDesc#skill_name#11640",
     "labels": {
+      "fr": "Instinct de chasseur",
       "en": "Hunter's Instinct",
       "ru": "Охотничий инстинкт",
       "ar": "غريزة الصياد",
@@ -860,6 +938,7 @@
   "Fiery Punch": {
     "key": "OfficerSkillDesc#skill_name#13120",
     "labels": {
+      "fr": "Poing ardent",
       "en": "Fiery Punch",
       "ru": "Огненный удар",
       "ar": "لكمة نارية",
@@ -871,6 +950,7 @@
   "Peregrine Air Tactical Kneeboard": {
     "key": "OfficerEquitment#equitment_name#30005",
     "labels": {
+      "fr": "Planchette tactique aérienne Peregrine",
       "en": "Peregrine Air Tactical Kneeboard",
       "ru": "Авиационный тактический планшет «Сапсан»",
       "ar": "اللوح التكتيكي للطيران",
@@ -882,6 +962,7 @@
   "Directed Threat": {
     "key": "OfficerSkillDesc#skill_name#10520",
     "labels": {
+      "fr": "Menace dirigée",
       "en": "Directed Threat",
       "ru": "Прямая угроза",
       "ar": "التهديد الموجه",
@@ -893,6 +974,7 @@
   "System Override": {
     "key": "OfficerSkillDesc#skill_name#22420",
     "labels": {
+      "fr": "Prise de contrôle",
       "en": "System Override",
       "ru": "Перехват системы",
       "ar": "تجاوز النظام",
@@ -904,6 +986,7 @@
   "Fortified Mast": {
     "key": "OfficerSkillDesc#skill_name#32220",
     "labels": {
+      "fr": "Mât fortifié",
       "en": "Fortified Mast",
       "ru": "Укрепленная мачта",
       "ar": "الصاري المحصّن",
@@ -915,6 +998,7 @@
   "Endurance Surge": {
     "key": "OfficerSkillDesc#skill_name#12730",
     "labels": {
+      "fr": "Montée d'endurance",
       "en": "Endurance Surge",
       "ru": "Волна стойкости",
       "ar": "انفجار الصلابة",
@@ -926,6 +1010,7 @@
   "Bastion Fleet": {
     "key": "OfficerSkillDesc#skill_name#12640",
     "labels": {
+      "fr": "Flotte bastion",
       "en": "Bastion Fleet",
       "ru": "Бастион флота",
       "ar": "أسطول الحصن",
@@ -937,6 +1022,7 @@
   "Sea Ghost": {
     "key": "OfficerSkillDesc#skill_name#13830",
     "labels": {
+      "fr": "Fantôme des mers",
       "en": "Sea Ghost",
       "ru": "Морской призрак",
       "ar": "شبح البحر",
@@ -948,6 +1034,7 @@
   "Blood of Del Rio": {
     "key": "OfficerSkillDesc#skill_name#33020",
     "labels": {
+      "fr": "Sang de Del Rio",
       "en": "Blood of Del Rio",
       "ru": "Кровь Дель Рио",
       "ar": "دماء ديل ريو",
@@ -959,6 +1046,7 @@
   "Wavebreaker": {
     "key": "OfficerSkillDesc#skill_name#12740",
     "labels": {
+      "fr": "Brise-vagues",
       "en": "Wavebreaker",
       "ru": "Волнорез",
       "ar": "مخترق الأمواج",
@@ -970,6 +1058,7 @@
   "Battle-Hardened": {
     "key": "OfficerSkillDesc#skill_name#32440",
     "labels": {
+      "fr": "Insubmersible",
       "en": "Battle-Hardened",
       "ru": "Боевая закалка",
       "ar": "متمرس المعارك",
@@ -981,6 +1070,7 @@
   "Like Fish to Water": {
     "key": "OfficerSkillDesc#skill_name#33040",
     "labels": {
+      "fr": "Comme un poisson dans l'eau",
       "en": "Like Fish to Water",
       "ru": "Как рыба в воде",
       "ar": "مثل سمكة في الماء",
@@ -992,6 +1082,7 @@
   "Final Defense": {
     "key": "OfficerSkillDesc#skill_name#21820",
     "labels": {
+      "fr": "Défense finale",
       "en": "Final Defense",
       "ru": "Финальная защита",
       "ar": "الدفاع الأخير",
@@ -1003,6 +1094,7 @@
   "Abyssal Echo": {
     "key": "OfficerSkillDesc#skill_name#22530",
     "labels": {
+      "fr": "Écho abyssal",
       "en": "Abyssal Echo",
       "ru": "Эхо пустоты",
       "ar": "صدى الأعماق",
@@ -1014,6 +1106,7 @@
   "Bold Stratagem": {
     "key": "OfficerSkillDesc#skill_name#12620",
     "labels": {
+      "fr": "Stratagème audacieux",
       "en": "Bold Stratagem",
       "ru": "Смелая уловка",
       "ar": "الحيلة الجريئة",
@@ -1025,6 +1118,7 @@
   "Mariner's Resolve": {
     "key": "OfficerSkillDesc#skill_name#12430",
     "labels": {
+      "fr": "Résolution du marin",
       "en": "Mariner's Resolve",
       "ru": "Решительность моряка",
       "ar": "عزم البحارة",
@@ -1036,6 +1130,7 @@
   "Waterproof Handheld": {
     "key": "OfficerEquitment#equitment_name#10008",
     "labels": {
+      "fr": "Radio VHF marine",
       "en": "Waterproof Handheld",
       "ru": "Водозащищенная радиостанция",
       "ar": "جهاز محمول مقاوم للماء",
@@ -1047,6 +1142,7 @@
   "Devil Ray Drone": {
     "key": "OfficerEquitment#equitment_name#30003",
     "labels": {
+      "fr": "Drone Devil Ray",
       "en": "Devil Ray Drone",
       "ru": "Дрон «Дьявольский луч»",
       "ar": "مسيّرة الشيطان",
@@ -1058,6 +1154,7 @@
   "Frogman Handheld Sonar Detector": {
     "key": "OfficerEquitment#equitment_name#20010",
     "labels": {
+      "fr": "Détecteur sonar portatif de nageur de combat",
       "en": "Frogman Handheld Sonar Detector",
       "ru": "Ручной гидролокатор «Водолаз»",
       "ar": "جهاز سونار \\\"فروغمان\\\" المحمول",
@@ -1069,6 +1166,7 @@
   "Sawtooth Harpoon": {
     "key": "OfficerEquitment#equitment_name#20007",
     "labels": {
+      "fr": "Harpon dents-de-scie",
       "en": "Sawtooth Harpoon",
       "ru": "Гарпун «Пилозубая акула»",
       "ar": "الحربة المسننة",
@@ -1080,6 +1178,7 @@
   "Seafox Goggles": {
     "key": "OfficerEquitment#equitment_name#20008",
     "labels": {
+      "fr": "Jumelles Seafox",
       "en": "Seafox Goggles",
       "ru": "Бинокль «Морская лисица»",
       "ar": "نظارات ثعلب البحر",
@@ -1091,6 +1190,7 @@
   "Tactical Watch": {
     "key": "OfficerEquitment#equitment_name#10007",
     "labels": {
+      "fr": "Montre tactique",
       "en": "Tactical Watch",
       "ru": "Тактические часы",
       "ar": "الساعة التكتيكية",

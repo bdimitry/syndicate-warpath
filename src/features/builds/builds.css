@@ -1,0 +1,29 @@
+.build-page{max-width:72rem;margin-inline:auto;padding-block:3rem;color:#eeeae1;overflow-wrap:anywhere}
+.build-page h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;margin-bottom:1rem}
+.build-page h2{margin-block:1.5rem .6rem}.build-page p{line-height:1.55}
+.build-page label,.build-form,.build-page fieldset{display:grid;gap:.45rem;min-width:0}
+.build-page button,.build-page select,.build-page input:not([type=checkbox]),.build-action{font:inherit;color:#f1e6d2;background:#27231e;border:1px solid #766751;border-radius:.4rem;padding:.65rem;max-width:100%}
+.build-page button,.build-action{cursor:pointer}.build-page button:disabled{opacity:.55}
+.build-page fieldset,.published-build,.build-form,#officer-detail{border:1px solid #51483c;border-radius:.65rem;padding:1rem}
+.build-page legend{padding-inline:.4rem;font-weight:bold}.build-page label:has(input[type=checkbox]){display:flex;align-items:center;gap:.5rem}
+.build-form,.build-filters,.published-build,.build-tools,#officer-detail{margin-block:1.3rem}
+.build-filters,.build-roles{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))}
+.build-tools{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}.build-tools a,.build-page h2 a{color:#e3c18c}
+.build-form{gap:1rem}.build-form>button{justify-self:start}.published-build .build-portrait{width:5rem;height:6rem;object-fit:contain}
+.officer-roster{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(7rem,1fr))}
+.officer-roster button{display:grid;align-content:start;justify-items:center;gap:.45rem}
+.officer-roster img{width:4rem;height:5rem;object-fit:contain}.officer-roster button[aria-pressed=true]{border-color:#f1c56e}
+.skill-detail{display:flex;gap:1rem;align-items:flex-start;padding-block:1rem;border-bottom:1px solid #4d4436}
+.skill-detail img{width:3.5rem;height:3.5rem}.skill-detail p{white-space:pre-line}
+.build-page details{margin-block:1rem}.build-page summary{cursor:pointer}
+.build-page .picker-slot{display:flex;align-items:center;gap:.8rem;width:100%;text-align:start;background:#182128}
+.picker-slot>img,.slot-plus{width:3rem;height:3.4rem;object-fit:contain;flex:none}
+.slot-plus{display:grid;place-items:center;color:#eac88d;border:1px dashed #8a785e;border-radius:.35rem;font-size:1.5rem}
+.picker-slot strong,.picker-slot small{display:block}.picker-slot small,.picker-grid small{color:#d7c19e}
+.picker-dialog{width:min(52rem,94vw);max-height:85dvh;box-sizing:border-box;color:#f7f1e4;background:#131b20;border:1px solid #73644c;border-radius:.8rem;padding:1rem}
+.picker-dialog::backdrop{background:#06090dcc}.picker-dialog header,.picker-controls{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin-bottom:.8rem}.picker-dialog header{justify-content:space-between}
+.picker-controls input{min-width:0;flex:1}.picker-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,9rem),1fr));gap:.5rem;max-height:52dvh;overflow:auto;align-items:stretch}
+.build-page .picker-grid button{display:flex;flex-direction:column;align-items:center;gap:.35rem;background:#202a30;text-align:center}.picker-grid button[aria-pressed=true]{outline:2px solid #e1bf85;outline-offset:-2px}.picker-grid img{width:4rem;height:4rem;object-fit:contain}.picker-grid button span{font-size:.79rem;line-height:1.35}.build-roles fieldset{align-content:start;background:#10181d}.build-page select{width:100%;min-width:0}
+/* Game portraits have transparent edges and should keep the complete head in frame. */
+.picker-grid button:has(img[src*="/catalog/heads/"]) img{width:min(100%,7rem);height:6.5rem;object-fit:contain}
+.officer-roster img[src*="/catalog/heads/"]{width:min(100%,6rem);height:5.5rem}

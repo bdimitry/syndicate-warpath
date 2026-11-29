@@ -1,0 +1,32 @@
+{
+  "assembly": [
+    "Ghép đơn vị: thẻ phe và số sao trên thẻ đơn vị",
+    "Màn hình ghép đơn vị đang chọn phe Martyrs’ Watch.",
+    "Dùng thẻ phe phía trên danh sách để tìm đơn vị đúng phe. Kiểm tra tên mẫu trên thẻ khi tìm bản sao giống hệt.",
+    "Số sao nằm ở dưới thẻ. Ví dụ, tàu ngầm lớp Kit có hai sao vàng và không có vạch: bậc 7.0."
+  ],
+  "faction": [
+    "Hòm: hòm phe đang khóa",
+    "Hòm Vanguard Division đang khóa được chọn trong danh sách.",
+    "Biểu tượng ổ khóa cho biết hòm phe chưa mở. Trước khi mở, hãy kiểm tra phe đã chọn có phù hợp với kế hoạch đội hình không.",
+    "Bên dưới thanh tiến độ có bộ đếm thời gian và giá mở sớm. Nếu không cần gấp, hãy đợi hết giờ và kiểm tra giá trong trò chơi."
+  ],
+  "progress": [
+    "Hòm: tiến độ dùng phiếu và tổng quan phần thưởng",
+    "Hòm lực lượng mặt đất và hải quân với thanh tiến độ 43 trên 100.",
+    "Thanh này hiển thị tiến độ hiện tại trên màn hình hòm. Mức 43 trên 100 là ví dụ trong trò chơi.",
+    "Xem tổng quan phần thưởng để kiểm tra hòm đã chọn có gì trước khi dùng phiếu."
+  ],
+  "disassembly": [
+    "Nơi lấy mảnh nguyên mẫu",
+    "Xưởng tháo dỡ với tàu đã chọn và danh sách hoàn trả.",
+    "Mở mục tháo dỡ nâng cao trong xưởng tháo dỡ.",
+    "Kiểm tra phe của các mảnh trong danh sách hoàn trả trước khi xác nhận."
+  ],
+  "prototypes": [
+    "Cách nhận biết màn hình nghiên cứu nguyên mẫu",
+    "Màn hình nghiên cứu với bản vẽ theo phe và bản vẽ phổ dụng.",
+    "Các bản vẽ và dòng chữ nghiên cứu nguyên mẫu phổ dụng giúp phân biệt màn hình này với hòm phe.",
+    "Tránh dùng Nghiên cứu nguyên mẫu làm nguồn mảnh chính. Giữ phiếu cho hòm phe chủ lực."
+  ]
+}

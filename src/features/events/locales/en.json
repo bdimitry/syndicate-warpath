@@ -1,0 +1,93 @@
+{
+  "title": "Resource calendar & Jurisdiction",
+  "intro": "Save with a purpose. Spend on the right day and stage to earn more rewards from the same action.",
+  "tag": "ECONOMY / EVENTS",
+  "back": "Back to home",
+  "toc": "In this guide",
+  "ready": "Read the guide",
+  "headings": [
+    "Weekly calendar",
+    "How Jurisdiction works",
+    "Why Battle Honors",
+    "Before you spend",
+    "Sources"
+  ],
+  "note": "A planning reference for the normal weekly cycle, not a server-specific schedule. Days follow the game reset. Check the active event before spending; new cities and updates may have different tasks.",
+  "columns": [
+    "Day",
+    "Plan your spending",
+    "Check in Jurisdiction"
+  ],
+  "days": [
+    [
+      "Monday",
+      "Gather funds, steel and oil on the map. Keep trucks busy.",
+      "Gathering points. Do not assume opening resource items counts as gathering."
+    ],
+    [
+      "Tuesday",
+      "Building power and material production rushes. Gear keys only for a matching task.",
+      "Building power, production rushes or key use. Check the first stage, but never open keys based on the calendar alone."
+    ],
+    [
+      "Wednesday",
+      "Complete technologies and use research rushes.",
+      "Technology power and rush minutes are separate scoring conditions."
+    ],
+    [
+      "Thursday",
+      "Universal and faction coupons; eligible universal unit fragments.",
+      "Check the exact coupon or assembly task. Keep investing in your main faction."
+    ],
+    [
+      "Friday",
+      "Building and technology power: finish useful upgrades.",
+      "Match the stage to the power increase you have planned."
+    ],
+    [
+      "Saturday",
+      "Material production and research rushes.",
+      "The correct rush type. Material production is not building power."
+    ],
+    [
+      "Sunday",
+      "Mixed day: useful upgrades, gathering and Raven loot as listed.",
+      "Match your action to the stage. Not every weekly task counts in every stage."
+    ]
+  ],
+  "definition": "Jurisdiction is a separate event with four-hour stages. Each has its own scoring actions and three reward thresholds. Tasks, points and rewards reset at the next stage; points do not carry over.",
+  "clock": "Stage boundaries",
+  "utc": "UTC",
+  "local": "Your local time",
+  "timeNote": "Converted using your browser time zone for today. Local times may change with daylight saving time. The in-game timer takes priority.",
+  "steps": [
+    [
+      "Check both events",
+      "Read the Battle Honors or Daily Arms Race theme and the active Jurisdiction scoring list. Similar names do not guarantee matching tasks."
+    ],
+    [
+      "Choose an affordable reward",
+      "Calculate how many points your stockpile can earn. Aim at a specific threshold."
+    ],
+    [
+      "Align the scoring",
+      "For example, finish a technology on Wednesday during a stage that scores research power. If rush minutes also count, eligible rushes earn points too."
+    ],
+    [
+      "Stop and keep the remainder",
+      "After your target reward, assess the cost of going further. Split supplies across later matching stages instead of overspending in one."
+    ]
+  ],
+  "why": "With limited supplies, planned major spending is usually better saved for Battle Honors: unlike the normal Daily Arms Race, it adds officer statues at relevant reward milestones. These help develop officers without a separate purchase.",
+  "overlap": "One useful spend → account progress + Battle Honors points + matching Jurisdiction points.",
+  "whyMore": "This works when the action scores in both active events and your stockpile reaches the rewards you want. Do not treat Battle Honors and the ordinary weekly race as two simultaneous reward layers. Check statue amounts, points and reward access in game; City Honors research and event rules may affect them.",
+  "exception": "Do not delay critical base progress, City Honors research or alliance operations just for the calendar. Keep gathering daily. Prioritize saving controllable supplies: coupons, keys and rushes.",
+  "checks": [
+    "I have a useful development goal, not just a points target.",
+    "The active weekly event scores my action.",
+    "The current Jurisdiction scores the same resource or result.",
+    "I can reach my chosen reward and keep the remainder."
+  ],
+  "caution": "There is no universal rule to always spend 80 coupons or always take the third crate. Use your current thresholds and account bonuses.",
+  "sources": "Checked 29 October 2026. Community sources; some schedules are old and conflict. This guide does not promise an exact hourly task rotation or a guaranteed reward total."
+}

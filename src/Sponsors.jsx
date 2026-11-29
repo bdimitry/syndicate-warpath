@@ -1,14 +1,8 @@
+import {loadLocales} from './loadLocales';
 import React from 'react';
 import './sponsors.css';
 
-export const sponsors = {
-  ru: {title: 'Спонсоры', intro: 'Спасибо первым игрокам, которые поддержали SyndiCate.'},
-  en: {title: 'Sponsors', intro: 'Thank you to the first players who supported SyndiCate.'},
-  vi: {title: 'Nhà tài trợ', intro: 'Cảm ơn những người chơi đầu tiên đã ủng hộ SyndiCate.'},
-  ar: {title: 'الرعاة', intro: 'شكرًا لأوائل اللاعبين الذين دعموا SyndiCate.'},
-  pl: {title: 'Sponsorzy', intro: 'Dziękujemy pierwszym graczom, którzy wsparli SyndiCate.'},
-  pt: {title: 'Patrocinadores', intro: 'Agradecemos aos primeiros jogadores que apoiaram a SyndiCate.'},
-};
+export const sponsors = loadLocales(import.meta.glob('./features/sponsors/locales/*.json', {eager:true, import:'default'}));
 
 const players = ['MARCCUUSS', 'Hmkd~Astartes'];
 

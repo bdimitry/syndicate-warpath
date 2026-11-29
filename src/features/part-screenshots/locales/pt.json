@@ -1,0 +1,91 @@
+{
+  "zoom": "Ampliar captura de tela",
+  "close": "Fechar",
+  "original": "Abrir original",
+  "note": "Capturas de tela fornecidas pelo jogador. A IU do jogo está em russo; preços, estoque e descontos ilustram essa conta, e não condições permanentes de loja.",
+  "items": {
+    "perfect-ak190": {
+      "title": "Resultado da fabricação perfeita: AK-190",
+      "alt": "Janela de peça aprimorada com selo Perfect e atributos do AK-190.",
+      "points": [
+        "O selo Perfect e a qualidade Ouro++ mostram o resultado da fabricação.",
+        "Confira o encaixe, o tipo de unidade e os atributos para saber se a peça serve à sua unidade principal.",
+        "A nota inferior indica um bônus para Martyrs’ Watch. Confira a facção da unidade ao avaliar a peça."
+      ]
+    },
+    "conversion-filter": {
+      "title": "Passo 2. Filtrar projetos indesejados",
+      "alt": "Filtro de conversão do projeto com todos os acampamentos e tipos de unidades exibidos selecionados.",
+      "points": [
+        "Entrada de filtro. Esta janela controla quais plantas são mostradas; a filtragem não converte nada.",
+        "Categorias camp e universais. Revise os projetos universais separadamente: universal não significa indesejado.",
+        "Tipo de unidade. Cada tipo está atualmente verificado. Por exemplo, para manter os projetos dos obuses, exiba apenas os tipos indesejados e desmarque “Гаубицы” (Obuses). Verifique a qualidade da prata nos cartões; esta tela não possui filtro de qualidade separado.",
+        "Pressione “ОК”, retorne aos cartões e inspecione a seleção real antes de confirmar a conversão. Um filtro de exibição não protege contra uma seleção em massa incorreta."
+      ]
+    },
+    "conversion-store": {
+      "title": "Passo 3. Gaste pontos na Loja de Conversão",
+      "alt": "Loja de conversão com saldos separados de 650 e 2.000, projetos e baús de materiais e chaves de armeiro.",
+      "points": [
+        "Após a conversão, abra “Магазин конверсии” à esquerda. Aqui você escolhe as recompensas, não os projetos a serem sacrificados.",
+        "As duas moedas são separadas. Esta conta possui 650 pontos azuis e 2.000 pontos marrons. Não os adicione; combine o ícone de preço com o ícone de saldo.",
+        "O baú de materiais custa 800 pontos azuis; o baú de planta adjacente custa 1.800. Um saldo de 650 é insuficiente. Leia a descrição: um baú não garante a seleção de uma peça específica.",
+        "O baú de planta de tanque médio custa 6.000 pontos marrons, então 2.000 são insuficientes. Escolha o tipo de unidade que você precisa e compare custo e estoque. A chave mostrada aqui é para o Mecânico, não uma chave de engrenagem do calendário de eventos."
+      ]
+    },
+    "dismantling": {
+      "title": "Desmontagem: retornos e perdas",
+      "alt": "Planta de desmontagem, guia de desmontagem de peças e regra de devolução de material e projeto do jogo.",
+      "points": [
+        "Abra a Central de Desmontagem → “Разборка детали” (Desmontagem de peças). Isso difere da desmontagem da unidade, da reinicialização e da guia “Executar o trabalho”.",
+        "A regra do jogo: ouro ++ retorna 50% dos materiais gastos; outras peças devolvem todos os materiais. Os projetos não são devolvidos.",
+        "Três partes são visíveis aqui. Estar listado não significa que todas as partes sejam indesejadas. Sempre revise a Seleção Rápida, especialmente para peças raras e duplicatas úteis.",
+        "“Разобрать” confirma a destruição. Exemplo: de 100 materiais gastos em ouro++, 50 retornam; a reconstrução precisa dos materiais que faltam e de um novo projeto. Este cálculo ilustra a regra, não uma visualização do retorno mostrada nesta captura de tela."
+      ]
+    },
+    "alliance-store": {
+      "title": "Loja da Aliança: compre para o seu exército",
+      "alt": "Loja de contribuições da Aliança com diferentes baús de projetos de unidades.",
+      "points": [
+        "As moedas de contribuição pagam por essas ofertas. O saldo do exemplo é 173; compare-o com o preço do peito.",
+        "O baú do projeto do obus custa 2.360 aqui, enquanto muitos outros tipos de unidades custam 4.720. Não compre um tipo de unidade irrelevante só porque está disponível.",
+        "Baús de materiais e baús de projetos resolvem diferentes carências. “Распродано” significa esgotado; verifique o cronômetro de atualização."
+      ]
+    },
+    "arena-store": {
+      "title": "Arena Store: plantas, materiais e mecânica",
+      "alt": "Arena Store com baús, Chaves de Armeiro, preços e etiquetas esgotadas.",
+      "points": [
+        "Vários baús têm nomes semelhantes. Abra cada descrição antes de comprar: planta ou materiais, qual qualidade, aleatória ou selecionável?",
+        "As Chaves do Armeiro desenvolvem Mecânica em vez de fabricar peças diretamente. As engrenagens abaixo são componentes de unidades e não materiais de fabricação de peças.",
+        "Os descontos, o estoque e o cronômetro pertencem a esse rodízio de lojas. Priorize seu exército principal em vez de comprar tudo à venda."
+      ]
+    },
+    "base-workshop": {
+      "title": "Encontre a oficina e a planta de desmontagem",
+      "alt": "Base com a Oficina de Peças próxima ao centro e a Planta de Desmontagem no canto superior esquerdo.",
+      "points": [
+        "O edifício denominado “Мастерская запчастей” é a Oficina de Peças. Procure aqui a elaboração e a entrada para a conversão do projeto.",
+        "O “Разборочный комплекс” é um edifício separado: a Planta de Desmontagem com a guia de desmontagem de peças mostrada anteriormente. Esses edifícios e operações são diferentes."
+      ]
+    },
+    "campaign-auto-disassembly": {
+      "title": "Campanha: habilite a desmontagem automática de peças de cobre",
+      "alt": "Tela da campanha com a caixa de seleção de desmontagem automática da peça de cobre habilitada no canto inferior esquerdo.",
+      "points": [
+        "A caixa de seleção está diretamente no canto inferior esquerdo da tela principal da campanha: “Автоматически разбирать детали уровня Медь”. Está habilitado aqui. “Медь” significa Cobre, o nível de bronze discutido neste guia.",
+        "A área de recompensas acumuladas está à direita do centro e atualmente indica todas as recompensas reivindicadas. A caixa de seleção recicla o saque relevante; não transforma itens em ouro, não melhora a qualidade das gotas nem compra energia."
+      ]
+    },
+    "conversion-selection": {
+      "title": "Passo 1. Abra a conversão e inspecione os cartões",
+      "alt": "Tela principal de conversão de blueprint com dois cartões de blueprint, filtro e botão de confirmação.",
+      "points": [
+        "Abra “Converter”. A descrição à esquerda explica que os projetos se tornam pontos de pesquisa ou pesquisa avançada para a Loja de Conversão.",
+        "As cartas mostram um canhão de aeronave NS-37 e um projeto de lançador de foguetes de 48 tiros. Eles ilustram a interface, não uma recomendação para destruir esses itens específicos. Verifique cada um em relação ao seu plano de unidade.",
+        "Abra “Фильтр” para filtrar por acampamento e tipo de unidade. A próxima captura de tela explica essas configurações.",
+        "Use “Конвертировать” somente após revisar sua seleção real. Verifique os projetos gastos e a moeda ganha antes de confirmar; visite a loja após a conversão."
+      ]
+    }
+  }
+}

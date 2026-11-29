@@ -1,0 +1,59 @@
+{
+  "title": "Construction priorities",
+  "intro": "SyndiCate’s plan: Command Center → Engineering Center → required defenses → needed Barracks. Each cycle targets the next Command Center level without leveling the entire Base equally.",
+  "tag": "BASE / CONSTRUCTION",
+  "back": "Home",
+  "toc": "Development plan",
+  "ready": "Open guide",
+  "headings": [
+    "Upgrade only what serves the plan",
+    "01 · Command Center",
+    "02 · Engineering Center",
+    "03 · Wall and defenses",
+    "04 · Needed Barracks",
+    "Repeat the cycle",
+    "Verify requirements"
+  ],
+  "principle": "Open the next Command Center (CC) level requirements. Upgrade buildings that meet those conditions and maintain material production. Do not level the entire Base equally simply for tidiness.",
+  "principleWhy": "Each unnecessary upgrade takes materials from your next goal. A focused plan reduces avoidable spending, but does not exclude upgrades needed to keep production, research or your main army progressing.",
+  "stages": [
+    {
+      "title": "Command Center sets the direction",
+      "text": "Upgrade the CC as soon as the displayed conditions are met and materials are ready. If it is unavailable, resolve the specific missing requirement rather than upgrading random buildings.",
+      "why": "The CC guides Base development and unlocks further opportunities. Do not delay a ready CC upgrade simply to bring secondary buildings to the same level.",
+      "check": "Before spending: check the requirements and cost of the actual next CC level."
+    },
+    {
+      "title": "Develop Engineering alongside the CC",
+      "text": "Keep the Engineering Center, your construction-material producer, progressing with the CC. Prepare the next cycle’s materials and use available production lines. “Alongside” means planning both development tracks together.",
+      "why": "Manufactured materials take time: a stockpile of ordinary resources cannot replace a missing finished material. Complex production can become a constraint at middle and higher levels. Produce what your next upgrade lacks instead of equal quantities of everything.",
+      "check": "Before spending: compare stock and production queues with the next stage’s needs."
+    },
+    {
+      "title": "Wall, turrets and defensive buildings",
+      "text": "Check the Wall upgrade screen and CC requirements. If the game requires a turret, Watchtower or another defensive building, raise that building to the displayed level. Do not treat a “Defense Center” as mandatory at every stage without an in-game requirement.",
+      "why": "Required dependencies must be completed to advance the target upgrade. However, a fixed Wall → turret → Defense Center chain for every level is unverified; unnecessary upgrades may simply consume materials.",
+      "check": "Before spending: follow the displayed dependency rather than a universal building list."
+    },
+    {
+      "title": "Barracks for the current job",
+      "text": "Upgrade the Barracks needed for the current stage or your main army. Focus on one or two relevant Barracks where appropriate; do not automatically level the others equally. Upgrade the airfield and Research Center when required by the game or your development plan.",
+      "why": "Upgrading every Barracks spreads materials across directions you may not use yet. “Minimum” must not block needed research, units or replenishment: a useful upgrade can be justified by its role even when it is not a direct CC prerequisite.",
+      "check": "Before spending: identify the dependency or function the upgrade unlocks."
+    }
+  ],
+  "checkLabel": "Upgrade checkpoint",
+  "cycleTitle": "One cycle, one next goal",
+  "cycle": [
+    "Inspect the next CC level and note missing conditions.",
+    "Compare required materials with stock and queue the shortage.",
+    "Complete required defenses, Barracks or other buildings if shown by the game.",
+    "Upgrade the CC, then check requirements and production again."
+  ],
+  "cycleWhy": "Checking after every level prevents spending against an outdated list. If a Build Index threshold is required instead of a specific building, reach the displayed threshold with useful upgrades rather than inventing a mandatory building.",
+  "verification": "These are SyndiCate priorities, not a dependency table for every version and level. Lilith’s Base-redesign posts concern update 3.0 and provide historical context. Check exact dependencies, Build Index, names and costs in the current client.",
+  "verificationWhy": "Mechanics and names have changed, so an old guide does not establish a mandatory turret, Barracks or airfield at your level. The upgrade screen shows the condition you need to meet now.",
+  "sourceLabel": "Verification material",
+  "researchLink": "Research order →",
+  "eventsLink": "Resource calendar →"
+}

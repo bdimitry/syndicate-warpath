@@ -1,0 +1,53 @@
+{
+  "nav": [
+    "Knowledge base",
+    "Our approach",
+    "About the alliance"
+  ],
+  "label": "FIELD MANUAL • WARPATH",
+  "title": [
+    "Strength in knowledge.",
+    "Victory in unity."
+  ],
+  "intro": "One player’s knowledge is the alliance’s advantage. Warpath guides for SyndiCate members and everyone who wants to play with purpose.",
+  "cta": "Explore the manual",
+  "secondary": "The SyndiCate mindset",
+  "strip": [
+    "One alliance",
+    "Seven languages",
+    "A shared objective"
+  ],
+  "eyebrow": "YOUR NEXT MOVE",
+  "heading": "Prepare for the next battle",
+  "desc": "From your first decisions to coordinated operations. Choose what matters to you now.",
+  "soon": "Coming to the manual",
+  "cards": [
+    [
+      "01",
+      "Base development",
+      "Build the foundation of a strong army.",
+      "Building priorities, research and thoughtful resource management."
+    ],
+    [
+      "02",
+      "Army & officers",
+      "Build a force for your objective.",
+      "Unit types, officer roles and the principles of effective combinations."
+    ],
+    [
+      "03",
+      "Combat & tactics",
+      "Turn preparation into results.",
+      "Positioning, target selection and coordinated action on the battlefield."
+    ]
+  ],
+  "principle": "STRENGTH · STRATEGY · UNITY",
+  "manifest": "A strong player wins a battle. A strong alliance changes the outcome of the war.",
+  "body": "We are building a shared home for SyndiCate’s experience: clear explanations, practical decisions and knowledge worth sharing. In seven languages. With one objective: growing stronger together.",
+  "about": "Built for SyndiCate. Open to everyone.",
+  "footer": "Unofficial fan project. Not affiliated with the developers of Warpath.",
+  "close": "Close",
+  "notice": "This section is being prepared. You can explore the topics on the homepage; guides will be added after the material is reviewed.",
+  "dialog": "Section in development",
+  "skip": "Skip to content"
+}

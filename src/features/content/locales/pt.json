@@ -1,0 +1,53 @@
+{
+  "nav": [
+    "Base de conhecimento",
+    "Nossa abordagem",
+    "Sobre a aliança"
+  ],
+  "label": "MANUAL DE CAMPO • WARPATH",
+  "title": [
+    "Força no conhecimento.",
+    "Vitória na unidade."
+  ],
+  "intro": "O conhecimento de um jogador é a vantagem da aliança. Guias Warpath para membros SyndiCate e todos que desejam jogar com propósito.",
+  "cta": "Explorar o manual",
+  "secondary": "A mentalidade SyndiCate",
+  "strip": [
+    "Uma aliança",
+    "Sete idiomas",
+    "Um objetivo compartilhado"
+  ],
+  "eyebrow": "SEU PRÓXIMO MOVIMENTO",
+  "heading": "Prepare-se para a próxima batalha",
+  "desc": "Desde suas primeiras decisões até operações coordenadas. Escolha o que é importante para você agora.",
+  "soon": "Chegando ao manual",
+  "cards": [
+    [
+      "01",
+      "Desenvolvimento básico",
+      "Construa a base de um exército forte.",
+      "Construindo prioridades, pesquisa e gestão criteriosa de recursos."
+    ],
+    [
+      "02",
+      "Exército e oficiais",
+      "Construa uma força para o seu objetivo.",
+      "Tipos de unidades, funções dos oficiais e princípios de combinações eficazes."
+    ],
+    [
+      "03",
+      "Combate e táticas",
+      "Transforme preparação em resultados.",
+      "Posicionamento, seleção de alvos e ação coordenada no campo de batalha."
+    ]
+  ],
+  "principle": "FORÇA · ESTRATÉGIA · UNIDADE",
+  "manifest": "Um jogador forte vence uma batalha. Uma aliança forte muda o desfecho da guerra.",
+  "body": "Estamos construindo um lar compartilhado para a experiência de SyndiCate: explicações claras, decisões práticas e conhecimento que vale a pena compartilhar. Em sete idiomas. Com um objetivo: fortalecer-nos juntos.",
+  "about": "Construído para SyndiCate. Aberto a todos.",
+  "footer": "Projeto de fã não oficial. Não afiliado aos desenvolvedores do Warpath.",
+  "close": "Fechar",
+  "notice": "Esta seção está sendo preparada. Você pode explorar os tópicos da página inicial; guias serão adicionados após a revisão do material.",
+  "dialog": "Seção em desenvolvimento",
+  "skip": "Pular para o conteúdo"
+}

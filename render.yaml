@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: syndicate-builds
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    autoDeployTrigger: "off"
+    envVars:
+      - key: DATABASE_JDBC_URL
+        sync: false
+      - key: DATABASE_USER
+        sync: false
+      - key: DATABASE_PASSWORD
+        sync: false
+      - key: SITE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: SUPABASE_ADMIN_ID
+        sync: false
+      - key: IMPORT_RECOMMENDATIONS
+        value: "true"

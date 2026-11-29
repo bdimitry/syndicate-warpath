@@ -1,0 +1,29 @@
+{
+  "title": "Tua lại nhiệm vụ trong Jurisdiction",
+  "intro": "Tua lại nhiệm vụ cho phép tiếp tục một giai đoạn chưa hoàn thành trong danh sách khả dụng. Mỗi lần chỉ có một giai đoạn Jurisdiction hoạt động. Hãy chọn giai đoạn phù hợp với việc bạn sắp làm.",
+  "steps": [
+    [
+      "1. Kiểm tra giai đoạn hiện tại",
+      "Màn hình Jurisdiction có nút tua lại, thanh phần thưởng và danh sách nhiệm vụ.",
+      "Mở mục tua lại nhiệm vụ bên trái để xem các giai đoạn chưa hoàn thành có thể tiếp tục.",
+      "So sánh điểm hiện có với mốc rương bạn muốn. Ảnh có 119.000 điểm, hai rương đầu đã được đánh dấu và rương thứ ba cần 600.000. Nếu hai rương đầu đã đủ, hãy cân nhắc giai đoạn khác.",
+      "Đọc điều kiện hiện tại. Ví dụ trong ảnh tính các loại tăng tốc, thẻ và chip tính toán được liệt kê. Nếu định dùng chúng, hãy kiểm tra giai đoạn này trước khi đổi."
+    ],
+    [
+      "2. So sánh thẻ và chọn giai đoạn",
+      "Menu tua lại có giai đoạn hiện tại, giai đoạn Raven khả dụng và tùy chọn thông báo.",
+      "Thẻ thông thường đang diễn ra là giai đoạn hiện tại. Kiểm tra thời gian còn lại và phần thưởng bạn muốn đạt.",
+      "Trên thẻ tua lại, kiểm tra nhiệm vụ, hạn và số điểm đã có. Giai đoạn Raven trong ảnh có 7.600 trên 10.000 điểm cho rương đầu, còn thiếu 2.400. Nếu định làm nhiệm vụ phù hợp, bấm Chọn và kiểm tra đúng giai đoạn đã mở.",
+      "Biểu tượng thùng rác thuộc thẻ trong danh sách. Nếu muốn bỏ thẻ, hãy đọc thông báo của trò chơi trước khi xác nhận vì giai đoạn có thể còn hữu ích.",
+      "Ô bên dưới bật hoặc tắt thông báo về Jurisdiction chưa hoàn thành. Bật để nhận nhắc nhở hoặc tắt nếu bạn tự kiểm tra danh sách."
+    ],
+    [
+      "3. Đối chiếu với sự kiện tuần",
+      "Tổng quan Battle Honors với danh sách chủ đề theo ngày.",
+      "Mở chủ đề trong ngày để xem hành động nào được tính điểm trong sự kiện đang chạy.",
+      "Tổng quan hiển thị chủ đề và hiệu ứng trong ngày. Để nhận thưởng ở cả hai sự kiện, cùng một hành động phải phù hợp với chủ đề ngày và Jurisdiction đã chọn."
+    ]
+  ],
+  "check": "Trước khi chi nhiều, hãy kiểm tra thẻ đang hoạt động và thời gian còn lại. Nếu có hành động phù hợp ít tốn kém, thử trước rồi kiểm tra điểm. Khi đạt rương mục tiêu, hãy xem mốc tiếp theo trước khi chi thêm.",
+  "source": "Nguồn: ảnh trò chơi của SyndiCate. Điểm và thời gian là ví dụ. Xem trợ giúp trong trò chơi để biết hạn tua lại và điều kiện chuyển giai đoạn."
+}

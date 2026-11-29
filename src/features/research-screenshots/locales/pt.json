@@ -1,0 +1,31 @@
+{
+  "deferTitle": "Defesa Flexível e Ataque de Precisão podem esperar",
+  "defer": "Defesa Flexível e Ataque de Precisão não são necessários para acessar a pesquisa do limite de nível 200. Libere primeiro o limite da facção da sua unidade principal para que os gastos nesses dois nós laterais não atrasem a meta. Volte a eles depois de abrir o limite da primeira facção ou mais tarde, conforme a necessidade da formação.",
+  "industry": [
+    "Indústria",
+    "Início da árvore de Indústria com vários nós no nível máximo.",
+    "Confira o nível máximo em toda a árvore. A captura mostra a parte inicial."
+  ],
+  "advanced": [
+    "Indústria Avançada",
+    "Trecho avançado da árvore com nós nos níveis 4/5 e 3/4.",
+    "O nó de logística de materiais ainda está em 3/4. Nós assim continuam no plano se a meta for concluir toda a árvore."
+  ],
+  "city": [
+    "Honras da Cidade: caminho até Liberator",
+    "Trecho final com a carta Liberator e nós em 6/10 à esquerda.",
+    "Use Liberator como marco final. Depois de alcançá-lo, volte aos nós abaixo do máximo, como os de 6/10 da captura."
+  ],
+  "military": [
+    "Árvore militar: cartas de facção no caminho ao nível 120",
+    "Três cartas de facção na árvore militar.",
+    "Localize a coluna de emblemas e abra a carta da sua facção. Confira o limite na descrição antes de iniciar a pesquisa."
+  ],
+  "level200": [
+    "Árvore militar: nós laterais e cartas de facção",
+    "Defesa Flexível e Ataque de Precisão ao lado de três cartas de facção.",
+    "Defesa Flexível. O nível 2/10 é o progresso da conta na captura.",
+    "Ataque de Precisão. O nível 7/10 é o progresso da conta na captura.",
+    "As cartas de facção ficam à direita. Para abrir o primeiro limite 200, escolha a carta da facção da unidade principal."
+  ]
+}

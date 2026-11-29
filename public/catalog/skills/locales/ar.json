@@ -1,0 +1,3495 @@
+{
+  "21610": {
+    "name": "ملحقات غير مصرح بها",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nمنح قوات هذا الضابط درع (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني. إذا كان هذا الضابط ضمن قوات دبابات أو مروحيات، تتم زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> القوات بمقدار ${skill_preview_num_2} لكل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "21620": {
+    "name": "حماية العالم السفلي",
+    "description": "زيادة <wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> لقوات هذه الضابط بمقدار ${skill_preview_num_1}. عندما تكون القوات في حامية عند القاعدة، تزداد <wiki|param=normal_attack_resilience_base>مرونة الهجوم العادي الأساسي</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة الهجوم العادي",
+      "skill_preview_num_2": "تعزيز مرونة الهجوم العادي"
+    }
+  },
+  "21630": {
+    "name": "ترسانة لا نهائية",
+    "description": "تزيد قوة النيران لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "21640": {
+    "name": "عملة الحظ",
+    "description": "عندما تبدأ قوات هذا الضابط الهجوم، يقلب عملة معدنية كل ${skill_display_num_1} من الثواني. إذا سقطت العملة متجهة للأعلى، فستتم زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> للقوات بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}. يمكن أن يتراكم هذا التأثير حتى ${skill_display_num_2} من المرات وتنتهي الصلاحية بعد مغادرة القوات للقتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "21650": {
+    "name": "الملك المهرب",
+    "description": "عندما تكون قوات هذه الضابط في حامية عند قاعدتك، تزداد <wiki|param=officerskill_resilience_base>مرونة مهارة الضابط الأساسية</wiki> بمقدار ${skill_display_num_1} ومعدل استرداد نقاط صحة القاعدة بمقدار ${skill_display_num_2}.",
+    "levelLabels": {}
+  },
+  "10110": {
+    "name": "الإصلاح في حالات الطوارئ",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتبدأ إصلاحات سريعة وتعالج القوات (معامل الشفاء ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات، فستزيد هذه المهارة أيضًا من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الشفاء",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "10120": {
+    "name": "ناسف المباني",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} عند مهاجمة <wiki|param=fortification>التحصينات</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "10130": {
+    "name": "مُعدِل الدبابات",
+    "description": "تزيد نقاط صحة لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "10140": {
+    "name": "السيطرة على الأضرار",
+    "description": "تستعيد قوات هذا الضابط ${skill_preview_num_1} من نقاط الصحة في كل ثانية في أثناء <wiki|param=field_deployment>النشر في الميدان</wiki> وليس في أثناء القتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "الاسترداد الميداني"
+    }
+  },
+  "10150": {
+    "name": "لا يقهر",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتبدأ إصلاحات سريعة وتعالج القوات (معامل الشفاء ${skill_display_num_2}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات، فستزيد هذه المهارة أيضًا من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_display_num_3} لمدة ${skill_display_num_4} من الثواني وتستعيد نقاط الصحة الإضافية (معامل الشفاء ${skill_display_num_5} لكل ثانية) لمدة ${skill_display_num_6} من الثواني القادمة.",
+    "levelLabels": {}
+  },
+  "13210": {
+    "name": "النيران المحيطة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيلحق ضرر المهارة بعدو (معامل الضرر ${skill_preview_num_1}). إذا كانت قوات سلاح المدفعية لهذا الضابط محصنة في الحامية، يزداد معامل الضرر هذا بمقدار ${skill_display_num_2}، وسيتم <wiki|param=officer_dmg_share>مشاركة</wiki> ضرر المهارة المعزز مع قوات عدو واحدة ضمن نطاق ${skill_display_num_3} من شبكات الخريطة. إذا لم تكن هناك قوات معادية ضمن هذا المدى، فلن تتم مشاركة الضرر.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "13220": {
+    "name": "النيران المعايرة",
+    "description": "عند التواجد في قوات سلاح المدفعية، تزداد قوة النيران للقوات بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "13230": {
+    "name": "تعزيز التجويف",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. إذا كانت قواتهم في الحامية بقاعدتك، تزداد <wiki|param=amplify_dmg>حدة الضرر</wiki> أكثر بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "13240": {
+    "name": "طلقة اختراق",
+    "description": "عندما تهاجم قوات هذا الضابط عدوًا، تقلل من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للعدو بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1} من الثواني. إذا كانت قوات هذا الضابط في الحامية بالقاعدة، يزداد تقليل <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> أكثر بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل مقاومة الضرر",
+      "skill_preview_num_2": "تقليل مقاومة الضرر"
+    }
+  },
+  "13250": {
+    "name": "الطلقة المعجزة",
+    "description": "عندما تهاجم قوات سلاح المدفعية لهذا الضابط عدوًا محميًا بالدرع، تلحق ضرر المهارة الذي يتجاهل درع العدو (معامل الضرر ${skill_display_num_1}). يمكن تفعيلها مرة واحدة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {}
+  },
+  "20310": {
+    "name": "قيادة المعركة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتُلهم بيرسي قواتها، مما يجعلها تتسبب في ضرر بالعدو (معامل الضرر ${skill_preview_num_1}) وزيادة قوة النيران لقواتها بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "20320": {
+    "name": "محصَّن",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1} عندما يكون في حامية في قاعدتك.\nيمكنك الحصول على ${skill_preview_num_2} من الدقائق من عناصر تسريع مواد البناء مجاناً كل يوم.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تسريع مواد البناء اليومي"
+    }
+  },
+  "20330": {
+    "name": "الساحر",
+    "description": "تزيد نقاط صحة قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "20340": {
+    "name": "خط الإمداد",
+    "description": "تزيد <wiki|param=blast_guard>الحد من الانفجار</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز الحد من الانفجار"
+    }
+  },
+  "20350": {
+    "name": "نيران الجبهة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتُلهم بيرسي قواتها، مما يجعلها تتسبب في ضرر بالعدو (معامل الضرر ${skill_display_num_2}) وزيادة القوة النارية لكل القوات الصديقة ضمن نطاق ${skill_display_num_3} من شبكات الخريطة بمقدار ${skill_display_num_4} لمدة ${skill_display_num_5} من الثواني.",
+    "levelLabels": {}
+  },
+  "20210": {
+    "name": "الاغتيال",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nاستهداف العدو بقصف دقيق، ما يلحق الضرر بإحدى قوات العدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات المدفعية، فسوف يزيد معامل الضرر لهذه المهارة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز معامل الضرر"
+    }
+  },
+  "20220": {
+    "name": "الهجوم المضاد",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1} عندما يكون في حامية في قاعدتك.\nيمكنك الحصول على ${skill_preview_num_2} من الطاقة مجاناً كل يوم.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "الطاقة اليومية"
+    }
+  },
+  "20230": {
+    "name": "نطاق كبير",
+    "description": "تزيد قوة النيران لسلاح مدفعية هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "20240": {
+    "name": "الجاذبية",
+    "description": "زيادة <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "20250": {
+    "name": "الوطن",
+    "description": "زيادة المدى الفعال لقوات سلاح المدفعية لهذا الضابط بشبكة خريطة واحدة (يمكن زيادة المدى الفعال لقوات الضابط بما يصل إلى شبكة خريطة واحدة).",
+    "levelLabels": {}
+  },
+  "11910": {
+    "name": "الوابل العظيم",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلحاق ضرر بعدو (معامل الضرر ${skill_preview_num_1}). تزيد معامل الضرر لهذه المهارة بمقدار ${skill_display_num_2} عندما تكون قوات هذا الضابط في حامية.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "11920": {
+    "name": "قوة لا تقهر",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات سلاح المدفعية لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "11930": {
+    "name": "الدفاع المحكم",
+    "description": "عندما تكون قوات هذا الضابط في حامية في قاعدتك، تزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> بمقدار ${skill_preview_num_1} و<wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقاعدتك بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة ضرر القاعدة"
+    }
+  },
+  "11940": {
+    "name": "الهجمات الاستباقية",
+    "description": "عندما تهاجم قوات هذا الضابط، فإنها تتسبب في دخول قوات الهدف إلى حالة الضعف، مما يقلل من درع الهدف بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1} ثانية. يمكن تفعيلها مرة واحدة كل ${skill_display_num_2} ثوانٍ.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل نقاط صحة الدرع"
+    }
+  },
+  "11950": {
+    "name": "أمطار الدمار",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتسبب ضررًا للعدو (معامل الضرر ${skill_display_num_2}). إذا كان هذا الضابط ضمن قوات سلاح المدفعية، فإن هذه المهارة تسبب <wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> لما يصل إلى ${skill_display_num_3} من القوات البرية الإضافية داخل النطاق (معامل الضرر ${skill_display_num_4}). تزيد هذه المهارة معامل الضرر للمهارة بمقدار ${skill_display_num_5} عندما تكون قوات هذا الضابط في الحامية.",
+    "levelLabels": {}
+  },
+  "21710": {
+    "name": "المطاردة الصامتة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nالتسبب في ضرر المهارة للعدو (معامل الضرر ${skill_preview_num_1}). إذا لم يكن هناك أعداء في نطاق 1 من شبكة الخريطة من قوات هذا الضابط، يتم التسبب في ضرر مهارة إضافي للهدف (معامل الضرر ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "21720": {
+    "name": "خبيرة الاستخبارات",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. أثناء وجودها في الميدان، تزداد <wiki|param=amplify_dmg>حدة ضرر</wiki> قواته بمقدار إضافي ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "21730": {
+    "name": "الاتصالات السرية",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "21740": {
+    "name": "الهيمنة المميتة",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "21750": {
+    "name": "الجبهة الصامتة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nالتسبب في ضرر المهارة للعدو (معامل الضرر ${skill_display_num_2}). إذا لم يكن هناك أعداء في نطاق 1 شبكة خريطة من قوات هذا الضابط، يتم التسبب في ضرر مهارة إضافي لذلك العدو (معامل الضرر ${skill_display_num_3}).\nاستدعاء غارة جوية، تسبب <wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> (معامل الضرر ${skill_display_num_6}) لما يصل إلى ${skill_display_num_5} من الأعداء ضمن ${skill_display_num_4} شبكات خريطة من الهدف الأولي. لا يمكن أن يتجاوز ضرر منطقة التأثير ${skill_display_num_7} من الحد الأقصى لنقاط الصحة للعدو المصاب.",
+    "levelLabels": {}
+  },
+  "21711": {
+    "name": "المطاردة الصامتة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nالتسبب في ضرر المهارة للعدو (معامل الضرر ${skill_preview_num_1}). إذا لم يكن هناك أعداء في نطاق 1 من شبكة الخريطة من قوات هذا الضابط، يتم التسبب في ضرر مهارة إضافي للهدف (معامل الضرر ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "21721": {
+    "name": "خبيرة الاستخبارات",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. أثناء وجودها في الميدان، تزداد <wiki|param=amplify_dmg>حدة ضرر</wiki> قواته بمقدار إضافي ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "21731": {
+    "name": "الاتصالات السرية",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "21741": {
+    "name": "الهيمنة المميتة",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "21751": {
+    "name": "الجبهة الصامتة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nالتسبب في ضرر المهارة للعدو (معامل الضرر ${skill_display_num_2}). إذا لم يكن هناك أعداء في نطاق 1 شبكة خريطة من قوات هذا الضابط، يتم التسبب في ضرر مهارة إضافي لذلك العدو (معامل الضرر ${skill_display_num_3}).\nاستدعاء غارة جوية، تسبب <wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> (معامل الضرر ${skill_display_num_6}) لما يصل إلى ${skill_display_num_5} من الأعداء ضمن ${skill_display_num_4} شبكات خريطة من الهدف الأولي. لا يمكن أن يتجاوز ضرر منطقة التأثير ${skill_display_num_7} من الحد الأقصى لنقاط الصحة للعدو المصاب.",
+    "levelLabels": {}
+  },
+  "13410": {
+    "name": "ضربة متعددة المجالات",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتسبب ضرر المهارة لعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات، فستزيد هذه المهارة من <wiki|param=amplify_dmg>حدة الضرر</wiki> للقوات بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "13420": {
+    "name": "الشحنة المتشكلة",
+    "description": "عندما تهاجم قوات الدبابات أو المروحيات التابعة لهذا الضابط قوات برية معادية، فإنها تطبق <wiki|param=armor_breaking>الخرق</wiki> على القوات المستهدفة لمدة ${skill_display_num_1} من الثواني، مما يقلل من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للهدف بنسبة ${skill_preview_num_1}. يمكن تفعيلها مرة واحدة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل مقاومة الضرر"
+    }
+  },
+  "13430": {
+    "name": "المنظار المتكيف",
+    "description": "عندما يكون هذا الضابط ضمن قوات الدبابات أو المروحيات، يزيد معدل الضربة الحاسمة للهجوم العادي للقوات بنسبة ${skill_preview_num_1}. بعد أن تتفادى القوات هجومًا بالتمويه، تزداد قوة النيران بنسبة ${skill_preview_num_2} لمدة ${skill_display_num_1} من الثواني، وتتراكم حتى ${skill_display_num_2} من المرات.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة",
+      "skill_preview_num_2": "قوة النيران"
+    }
+  },
+  "13440": {
+    "name": "رأس حربي مخصص",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "13450": {
+    "name": "فرز المسارات",
+    "description": "عندما يكون هذا الضابط ضمن قوات صائد الدبابات أو المروحيات، تكتسب القوات فرصة إضافية للتمويه بنسبة ${skill_display_num_1}. عندما يكون هذا الضابط ضمن قوات الدبابات أو المروحيات، تحصل القوات على تعزيز فرصة تمويه <wiki|param=diminishing>متناقص</wiki> بنسبة ${skill_display_num_2} لمدة ${skill_display_num_3} من الثواني عند دخول المعركة.",
+    "levelLabels": {}
+  },
+  "31210": {
+    "name": "المحقق",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nعند نشر قوات هذا الضابط <wiki|param=field_deployment>في الميدان</wiki>، تزيد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للقوات ولكل القوات البرية ضمن شبكة خريطة واحدة بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_3} من الثواني. عندما تكون القوات ضمن حامية في قاعدتك، فإنها تزيد مقاومة الضرر لقاعدتك بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_4} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة ضرر القاعدة"
+    }
+  },
+  "31220": {
+    "name": "التشجيع",
+    "description": "عندما تكون قوات هذا الضابط في حامية في قاعدتك، تزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "31230": {
+    "name": "أنت ظاهر في الكاميرا",
+    "description": "عندما تهاجم قوات الضابط قوات برية معادية، فهناك احتمالية ${skill_display_num_1} أن يسبب الهجوم تأثير التعب بالهدف لمدة 4 ثوانٍ، ويقلل قوة نيران الهدف بمقدار ${skill_preview_num_1}. ويمكن تفعيله مرة كل ${skill_display_num_2} ثوانٍ.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل قوة النيران"
+    }
+  },
+  "31240": {
+    "name": "روح معنوية مرتفعة",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "31250": {
+    "name": "عقلية الفوز",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nعند نشر قوات هذا الضابط <wiki|param=field_deployment>في الميدان</wiki>، تزيد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط وكل قواتك البرية ضمن ${skill_display_num_2} من شبكات الخريطة بمقدار ${skill_display_num_3} لمدة ${skill_display_num_4} من الثواني. عندما تكون قوات هذا الضابط ضمن حامية في قاعدتك، تزيد مقاومة الضرر للقاعدة بمقدار ${skill_display_num_5} لمدة ${skill_display_num_6} من الثواني ويقلل وقت إعداد مهارات الضباط المحصنين بمقدار ${skill_display_num_7} من الثواني.",
+    "levelLabels": {}
+  },
+  "20110": {
+    "name": "الانفجار العنقودي",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nرمي القنابل اليدوية المضادة للدروع، ما يلحق الضرر بالعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن قوة مشاة، فسوف يزيد معامل الضرر لهذه المهارة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز معامل الضرر"
+    }
+  },
+  "20120": {
+    "name": "شجاع",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "20130": {
+    "name": "تعزيز الروح المعنوية",
+    "description": "تزيد قوة النيران لمشاة هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "20140": {
+    "name": "تعزيز القبو",
+    "description": "زيادة <wiki|param=bunker_dmg_resist_coefficient>معامل مقاومة المخبأ للضرر</wiki> لقوات المشاة للضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل مقاومة المخبأ للضرر"
+    }
+  },
+  "20150": {
+    "name": "الانتقام",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nرمي القنابل اليدوية المضادة للدروع، ما يلحق الضرر (معامل الضرر ${skill_display_num_2}) بقوات العدو و<wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> (معامل الضرر ${skill_display_num_4}) لقوات عدو عشوائية ضمن ${skill_display_num_3} من شبكات الخريطة. إذا كان هذا الضابط ضمن إحدى قوات المشاة، فسيزيد معامل الضرر للضربة الأساسية للقنبلة اليدوية لهذه المهارة بمقدار ${skill_display_num_5}.",
+    "levelLabels": {}
+  },
+  "30310": {
+    "name": "امرأة قاتلة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلقاء قنبلة ضوئية على عدو، ما يلحق الضرر بالهدف (معامل الضرر ${skill_preview_num_1}) ويزيد وقت الإعداد لمهارات ضباطهم بمقدار ثانية واحدة.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "30320": {
+    "name": "نقطة ضعف الهدف",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "30330": {
+    "name": "العفريت السريع",
+    "description": "تزيد سرعة قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز سرعة القوات"
+    }
+  },
+  "30340": {
+    "name": "العناية القتالية",
+    "description": "تستعيد قوات هذا الضابط ${skill_preview_num_1} من نقاط الصحة في كل ثانية في أثناء <wiki|param=field_deployment>النشر في الميدان</wiki> وليس في أثناء القتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "الاسترداد الميداني"
+    }
+  },
+  "30350": {
+    "name": "الوميض البراق",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلقاء قنبلة ضوئية وامضة على العدو، ما يلحق الضرر بالهدف (معامل الضرر ${skill_display_num_2}) وزيادة وقت الإعداد لمهارات ضباطهم بمقدار ثانية واحدة. يتم أيضًا <wiki|param=officer_shocked>صعق</wiki> قوات العدو لمدة ثانية واحدة.",
+    "levelLabels": {}
+  },
+  "10410": {
+    "name": "أمطار الرصاص",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتصيب العدو بنيران المدفع الرشاش المستمرة، مما يلحق به الضرر (معامل الضرر ${skill_preview_num_1}) ويقلل وقت تلقيم أسلحة قوات هذا الضابط بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تقليل وقت التحميل"
+    }
+  },
+  "10420": {
+    "name": "بطل الحرب",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "10430": {
+    "name": "إخماد الحرائق",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "10440": {
+    "name": "إطلاق حسب تقديرك",
+    "description": "تقلل وقت التحميل لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل وقت التحميل"
+    }
+  },
+  "10450": {
+    "name": "قائد مراعي لجنوده",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتصيب العدو بنيران المدفع الرشاش المستمرة، مما يلحق به الضرر (معامل الضرر ${skill_display_num_2}) ويقلل وقت تلقيم أسلحة قوات هذا الضابط بمقدار ${skill_display_num_3} لمدة ${skill_display_num_4} من الثواني.",
+    "levelLabels": {}
+  },
+  "20510": {
+    "name": "نيران التشبع",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nقصف العدو بقذائف الهاون، ما يلحق الضرر بالعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات سلاح المدفعية، فستزيد من <wiki|param=blast_radius>نطاق القتل</wiki> للقوات بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز نطاق القتل"
+    }
+  },
+  "20520": {
+    "name": "ضربة القبو",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} عند مهاجمة <wiki|param=fortification>التحصينات</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "20530": {
+    "name": "الغطاء الباليستي",
+    "description": "تزيد قوة النيران لسلاح مدفعية هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "20540": {
+    "name": "سيد التفجيرات",
+    "description": "زيادة <wiki|param=blast_radius>نطاق قتل</wiki> قوات سلاح المدفعية لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز نطاق القتل"
+    }
+  },
+  "20550": {
+    "name": "عاصفة اللهب",
+    "description": "تقليل وقت التحميل لقوات سلاح المدفعية لهذا الضابط بمقدار ${skill_display_num_1}.",
+    "levelLabels": {}
+  },
+  "13010": {
+    "name": "الدرع المقدس",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيمنح قوات هذا الضابط درعًا (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني. إذا كان الضابط في قوات دبابة أو مروحية، يتم زيادة معامل درع المهارة بمقدار ${skill_display_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "13020": {
+    "name": "الهجوم المرن",
+    "description": "يزيد من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> الخاصة بقوات دبابة أو مروحية هذا الضابط بنسبة ${skill_preview_num_1} عند تلقي الضرر من القوات المتمركزة في الحامية.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "13030": {
+    "name": "حيوية المحارب",
+    "description": "تزيد نقاط صحة لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "13040": {
+    "name": "صلابة القبيلة",
+    "description": "عندما تدخل قوات هذا الضابط في القتال، تزداد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط وجميع القوات الحليفة القريبة ضمن ${skill_display_num_1} من شبكات الخريطة بنسبة ${skill_preview_num_1} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "13050": {
+    "name": "حماس زاندوني",
+    "description": "إذا فقدت دبابة أو قوات المروحيات لهذا الضابط ${skill_display_num_1} من نقاط الصحة القصوى عند مهاجمة قاعدة، فستزداد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لجميع قوات سلاح المدفعية الحليفة ضمن ${skill_display_num_2} من شبكات الخريطة بنسبة ${skill_display_num_3} لمدة ${skill_display_num_4} من الثواني. يمكن تفعيل هذه المهارة مرة واحدة فقط في كل معركة.",
+    "levelLabels": {}
+  },
+  "10710": {
+    "name": "أولاً في المعركة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإطلاق صيحة حشد، ما يزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_2} من الثواني. تزيد أيضًا قوة النيران لجميع القوات البرية الحليفة داخل نطاق ${skill_display_num_3} من شبكات الخريطة بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_4} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "10720": {
+    "name": "القيادة الحكيمة",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "10730": {
+    "name": "ما من مجال للتراجع للخلف",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "10740": {
+    "name": "الجدار الفولاذي",
+    "description": "تزيد <wiki|param=blast_guard>الحد من الانفجار</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز الحد من الانفجار"
+    }
+  },
+  "10751": {
+    "name": "بسالة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإطلاق صيحة حشد، ما يزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> للقوات بمقدار ${skill_display_num_2} لمدة ${skill_display_num_3} من الثواني. وتتعزز قوة النيران لجميع القوات البرية الحليفة ضمن نطاق ${skill_display_num_4} من شبكات الخريطة بمقدار ${skill_display_num_5} لمدة ${skill_display_num_6}من الثواني. كما سيقل وقت إعداد المهارات للضباط الذين يقودون هذه القوات لمدة ${skill_display_num_7} من الثواني.",
+    "levelLabels": {}
+  },
+  "21110": {
+    "name": "مخالب النمر",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيستدعي دفعة من ${skill_display_num_2} إلى ${skill_display_num_3} من الصواريخ التي تلحق الضرر بعدو (معامل الضرر ${skill_preview_num_1} لكل صاروخ).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "21120": {
+    "name": "الدفاع عن الأمة",
+    "description": "زيادة قوة نيران قوات الضابط بمقدار ${skill_preview_num_1}. يزيد قوة النيران بمقدار ${skill_display_num_1} إضافي في <wiki|param=active_alliance_territory>أراضي تحالف نشطة</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "21130": {
+    "name": "غاية مبررة",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "21140": {
+    "name": "عميل مخضرم",
+    "description": "تستعيد قوات هذا الضابط ${skill_preview_num_1} من نقاط الصحة لكل ثانية في أثناء <wiki|param=field_deployment>النشر في الميدان</wiki> وليس في أثناء القتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "الاسترداد الميداني"
+    }
+  },
+  "21150": {
+    "name": "أطلق عنان النمر",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيستدعي دفعة من ${skill_display_num_2} من الصواريخ التي تلحق الضرر بعدو (معامل الضرر ${skill_display_num_3} لكل صاروخ).",
+    "levelLabels": {}
+  },
+  "10310": {
+    "name": "مكافحة الإسعافات الأولية",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتقوم بالإسعافات الأولية في ساحة المعركة، وتشفي قواتهم (معامل الشفاء ${skill_preview_num_1} في الثانية) لـ ${skill_display_num_2} من الثواني القادمة. إذا كان هذا الضابط في فرقة مشاة، فإن هذه المهارة تستعيد ${skill_preview_num_2} من نقاط الصحة الإضافية.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الشفاء",
+      "skill_preview_num_2": "الشفاء الإضافي"
+    }
+  },
+  "10320": {
+    "name": "هادئ",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "10330": {
+    "name": "الصيدلة",
+    "description": "تزيد نقاط صحة مشاة هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "10340": {
+    "name": "مضاد للرصاص",
+    "description": "تزيد <wiki|param=blast_guard>الحد من الانفجار</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز الحد من الانفجار"
+    }
+  },
+  "10350": {
+    "name": "الملاك الحارس",
+    "description": "عند مهاجمة قوات المشاة لهذا الضابط باستخدام مهارة، تكون لديها فرصة قدرها ${skill_display_num_1} للحد من الضرر المُتلقى بمقدار ${skill_display_num_2}. يمكن تفعيله ${skill_display_num_4} من المرات كل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {}
+  },
+  "20410": {
+    "name": "العقل المدبر",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتفجر ألغامًا أرضية موضوعة مسبقًا وإلحاق الضرر بالعدو (معامل الضرر ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "20420": {
+    "name": "سيد التنكر",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "20430": {
+    "name": "الصمود الصعب",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "20440": {
+    "name": "كاشف الأعشاب",
+    "description": "تستعيد قوات هذا الضابط ${skill_preview_num_1} من نقاط الصحة في كل ثانية في أثناء <wiki|param=field_deployment>النشر في الميدان</wiki> وليس في أثناء القتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "الاسترداد الميداني"
+    }
+  },
+  "20450": {
+    "name": "مفجر الألغام",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتفجير ألغام أرضية موضوعة مسبقًا، ما يلحق الضرر بالعدو (معامل الضرر ${skill_display_num_2}). <wiki|param=officer_trapped>تحاصر</wiki> الألغام الأرضية أهداف القوات البرية لمدة ${skill_display_num_3} من الثواني وتمنعها من التحرك.",
+    "levelLabels": {}
+  },
+  "30210": {
+    "name": "ضربة البرق",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلحاق الضرر بالعدو (معامل الضرر ${skill_preview_num_1}) وزيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "30220": {
+    "name": "بسيوار",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "30230": {
+    "name": "سيد التكتيك",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "30240": {
+    "name": "إطلاق نيران دقيق",
+    "description": "تزيد ضرر الاختراق لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير ضرر الاختراق"
+    }
+  },
+  "30250": {
+    "name": "الطاقة الوهمية",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضررًا بقوات العدو (معامل الضرر ${skill_display_num_2}) وتطبق <wiki|param=armor_breaking>الخرق</wiki>، مما يقلل من مقاومة الضرر للقوات المستهدفة بنسبة ${skill_display_num_3} لمدة ${skill_display_num_4} من الثواني. بالإضافة إلى ذلك، تزيد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بنسبة ${skill_display_num_5} لمدة ${skill_display_num_6} من الثواني، وتعزز سرعة القوات بنسبة ${skill_display_num_7}.",
+    "levelLabels": {}
+  },
+  "32910": {
+    "name": "عقوبة الإغلاق",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتسبب ضرر المهارة للهدف (معامل الضرر ${skill_preview_num_1}).\nبالإضافة إلى ذلك، عند استهداف قاعدة العدو، يقلل وقت إعداد مهارة الضابط بمقدار ${skill_preview_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تقليل وقت إعداد مهارة الضابط"
+    }
+  },
+  "32920": {
+    "name": "الفريسة المحددة",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "32930": {
+    "name": "الإخوة المتعاهدون",
+    "description": "عند دخول المعركة، تزيد قوات سلاح المدفعية لهذا الضابط من <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_2} لجميع القوات البرية الصديقة، بما في ذلك الحلفاء، ضمن ${skill_display_num_1} من شبكات الخريطة لمدة ${skill_display_num_2} من الثواني.\nهذه التعزيزات تكون أكثر فاعلية بمقدار ${skill_display_num_3} لقوات هذا الضابط.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "32940": {
+    "name": "محطم القفص",
+    "description": "عندما يكون هذا الضابط ضمن قوات سلاح المدفعية، تكتسب القوات ${skill_preview_num_1} من <wiki|param=amplify_dmg>حدة الضرر</wiki> الإضافية عند مهاجمة التحصينات. إذا كان الهدف قاعدة القائد، يتم تفعيل الخرق.\nالخرق: يزيد من <wiki|param=amplify_dmg>حدة الضرر</wiki> للقوات بناءً على الحد الأقصى لنقاط صحة التحصين المستهدف، بحد أقصى ${skill_preview_num_2} <wiki|param=amplify_dmg>حدة ضرر</wiki> إضافية. مقابل كل ${skill_display_num_1}00 مليون من الحد الأقصى لنقاط صحة التحصين، تكتسب القوات ${skill_preview_num_3} <wiki|param=amplify_dmg>حدة ضرر</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "حدة الضرر القصوى",
+      "skill_preview_num_3": "تعزيز حدة الضرر"
+    }
+  },
+  "32950": {
+    "name": "النار المستمرة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتسبب ضرر المهارة للهدف (معامل الضرر ${skill_display_num_2}). عندما يكون هذا الضابط ضمن قوات سلاح المدفعية، فإن إصابة نفس الهدف بشكل متكرر تزيد من معامل ضرر المهارة بمقدار ${skill_display_num_3} لكل ضربة، ويتراكم حتى ${skill_display_num_4} من المرات. التبديل إلى هدف مختلف يعيد ضبط معامل الضرر الإضافي إلى صفر. بالإضافة إلى ذلك، عند استهداف قاعدة العدو، يقلل وقت إعداد مهارة الضابط بمقدار ${skill_display_num_5} من الثواني.",
+    "levelLabels": {}
+  },
+  "11110": {
+    "name": "ضربة دقيقة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nالتسبب في ضرر للعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن قوة سلاح المدفعية، فسيزيد معامل الضرر للمهارة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز معامل الضرر"
+    }
+  },
+  "11120": {
+    "name": "اعرف نفسك",
+    "description": "زيادة سرعة إطلاق مهارة الضابط بمقدار ${skill_preview_num_1} عند قيادة أحد قوات سلاح المدفعية.",
+    "levelLabels": {
+      "skill_preview_num_1": "سرعة تنشيط المهارة"
+    }
+  },
+  "11130": {
+    "name": "توجيه دقيق",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} عند مهاجمة <wiki|param=fortification>التحصينات</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "11140": {
+    "name": "الوعي بالموقف",
+    "description": "زيادة قوة النيران لقوات سلاح المدفعية لهذا الضابط بمقدار ${skill_preview_num_1}. زيادة قوة النيران بمقدار ${skill_display_num_1} إضافي عند القتال خارج <wiki|param=active_alliance_territory>منطقة أراضي تحالفك</wiki> النشطة.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "11150": {
+    "name": "يد الدمار",
+    "description": "زيادة <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط ضد القواعد المعادية بمقدار ${skill_display_num_1} عند قيادة أحد قوات سلاح المدفعية.",
+    "levelLabels": {}
+  },
+  "33110": {
+    "name": "أرض مواتية",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلحاق ضرر مهارة بالعدو (معامل الضرر ${skill_preview_num_1}). إلحاق ضرر إضافي بناءً على سُمك درع العدو (لكل ${skill_display_num_2}مم من سُمك الدرع، يزداد المعامل بمقدار ${skill_display_num_3}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "33120": {
+    "name": "مستشارة المدفعية",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} وضرر الاختراق بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "تعزيز تأثير ضرر الاختراق"
+    }
+  },
+  "33130": {
+    "name": "تحليل التضاريس",
+    "description": "تزداد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات سلاح المدفعية المُوجهة بمقدار ${skill_preview_num_1}، وتزداد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> ضد قاذفات القنابل بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر",
+      "skill_preview_num_2": "مقاومة الضرر ضد قاذفات القنابل"
+    }
+  },
+  "33140": {
+    "name": "المراقبة الميدانية",
+    "description": "يقل وقت التحميل لقوات الضابط بمقدار ${skill_preview_num_1}، وتزداد <wiki|param=amplify_dmg>حدة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل وقت التحميل",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "33150": {
+    "name": "همسات الريح",
+    "description": "عندما تهاجم قوات سلاح المدفعية المُوجهة، هناك احتمال ${skill_display_num_1} لإلحاق ضرر مهارة بالقوات المستهدفة (معامل الضرر ${skill_display_num_2}). يتم التفعيل مرة واحدة على الأكثر كل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {}
+  },
+  "13510": {
+    "name": "إطار مقوى",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتمنح قوات هذه الضابطة درعًا (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني. أثناء وجود هذه القوات في الحامية، تزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات الحامية الخاصة بك بمقدار ${skill_display_num_3} لمدة ${skill_display_num_4} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "13520": {
+    "name": "توجيه المهندسة الخبيرة",
+    "description": "تزيد قوة النيران لدبابات ومروحيات هذه الضابطة بمقدار ${skill_preview_num_1} و<wiki|param=amplify_dmg>حدة الضرر</wiki> الخاصة بها بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "13530": {
+    "name": "خط لا يتزعزع",
+    "description": "زيادة نقاط الصحة لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "13540": {
+    "name": "خطة تكتيكية",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذه الضابطة بمقدار ${skill_preview_num_1} و<wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> الخاصة بها بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "تعزيز مرونة الهجوم العادي"
+    }
+  },
+  "13550": {
+    "name": "بروتوكول العوائق",
+    "description": "تزيد <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> للدبابات والمروحيات التابعة لهذه الضابطة بمقدار ${skill_display_num_1} و<wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> الخاصة بها بمقدار ${skill_display_num_2}. عندما تكون قوات هذه الضابطة في الحامية، تزيد <wiki|param=officerskill_resilience_base>مرونة مهارة الضابط الأساسية</wiki> بمقدار ${skill_display_num_3} و<wiki|param=normal_attack_resilience_base>مرونة الهجوم العادي الأساسي</wiki> بمقدار ${skill_display_num_4}.",
+    "levelLabels": {}
+  },
+  "30110": {
+    "name": "الفارس المغوار",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإطلاق وابل من قذائف الدبابات، ما يلحق الضرر بالعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات، فستزداد معامل الضرر لهذه المهارة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز معامل الضرر"
+    }
+  },
+  "30120": {
+    "name": "الإرادة الحديدية",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.\nيمكنك الحصول على ${skill_preview_num_2} من الدقائق من عناصر تسريع التقنية مجاناً كل يوم.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر",
+      "skill_preview_num_2": "تسريع التقنية اليومي"
+    }
+  },
+  "30130": {
+    "name": "المفجر",
+    "description": "تزيد قوة النيران لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "30140": {
+    "name": "المقذوفات",
+    "description": "تزيد ضرر الاختراق لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير ضرر الاختراق"
+    }
+  },
+  "30150": {
+    "name": "سيد الحرب",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات الدبابات والمروحيات لهذا الضابط في أثناء القتال بمقدار ${skill_display_num_1}. ليس له تأثير خارج المعركة.",
+    "levelLabels": {}
+  },
+  "22210": {
+    "name": "طريق الانتقام",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيلحق ضرر المهارة بعدو (معامل الضرر ${skill_preview_num_1}). ثم تلحق هذه المهارة ضررًا إضافيًا بناءً على المسافة بين قوات هذا الضابط والهدف (${skill_display_num_2} من معامل الضرر لكل شبكة خريطة إضافية من المسافة).",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز معامل الضرر"
+    }
+  },
+  "22220": {
+    "name": "قصف متواصل",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات المدفعية لهذا الضابط بمقدار ${skill_preview_num_1}. أثناء مهاجمة قوات العدو <wiki|param=field_deployment>في الميدان</wiki>، تزداد حدة الضرر بمقدار إضافي ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "22230": {
+    "name": "الهيمنة المزدوجة",
+    "description": "تزيد من <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "22240": {
+    "name": "مقدمة الانتقام",
+    "description": "عند مهاجمة قوات المدفعية لهذا الضابط باستخدام مهارة، تكون لديها فرصة قدرها ${skill_display_num_1} للحد من الضرر المُتلقى من هذا الهجوم بمقدار ${skill_preview_num_1}. يمكن تفعيلها مرة واحدة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل ضرر المهارة"
+    }
+  },
+  "22250": {
+    "name": "قذيفة الانتقام",
+    "description": "إذا كان هذا الضابط في قوات المدفعية، فإن كل قذيفة تطلقها القوات لديها فرصة ${skill_display_num_1} لإلحاق ضرر مهارة إضافي (معامل الضرر ${skill_display_num_2}) بالقوات المستهدفة. يمكن تفعيل هذا التأثير مرة واحدة كل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {}
+  },
+  "10910": {
+    "name": "إذا ضربت فأوجع",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتسبب ضررًا للعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات، فستزيد هذه المهارة من <wiki|param=amplify_dmg>حدة الضرر</wiki> للقوات بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "10920": {
+    "name": "عميل سري",
+    "description": "تزيد قوة النيران لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1} والسرعة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز سرعة القوات"
+    }
+  },
+  "10930": {
+    "name": "الضربة الدقيقة",
+    "description": "عندما تهاجم قوات دبابات أو مروحيات هذا الضابط قوات برية معادية، يكون للهجوم فرصة ${skill_display_num_1} لتطبيق <wiki|param=armor_breaking>الخرق</wiki> على الهدف لمدة ${skill_display_num_2} من الثواني، مما يقلل من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للهدف بنسبة ${skill_preview_num_1}. يمكن تفعيلها مرة واحدة كل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل مقاومة الضرر"
+    }
+  },
+  "10940": {
+    "name": "تلقيم سريع",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. إذا كنت تقود قوات صائدة دبابات أو مروحيات، فسينخفض وقت التلقيم بمقدار ${skill_display_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "10950": {
+    "name": "من يجرؤ على الفوز",
+    "description": "عندما تهاجم قوات دبابات أو مروحيات هذا الضابط قوات برية معادية، يكون للهجوم فرصة ${skill_display_num_1} لتطبيق <wiki|param=armor_breaking>الخرق</wiki> على الهدف لمدة ${skill_display_num_2} من الثواني، مما يقلل من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للهدف بنسبة ${skill_display_num_3}. يمكن تفعيلها مرة واحدة كل ${skill_display_num_4} من الثواني. إذا كان الهدف متأثرًا بالفعل بالخرق، فإن هذه المهارة تسبب ضررًا للهدف بدلاً من ذلك (معامل الضرر ${skill_display_num_5}).",
+    "levelLabels": {}
+  },
+  "30910": {
+    "name": "هجوم تعاوني",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإطلاق قذيفة سلاح مدفعية على عدو (معامل الضرر ${skill_preview_num_1}). إذا كان يعمل زعيمًا للقوات، فسيزيد <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لمساعده بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "30920": {
+    "name": "محصن جيدًا",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "30930": {
+    "name": "استنفاد القوى",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1} عندما يكون في حامية في قاعدتك.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "30940": {
+    "name": "عقيدة قوة النيران",
+    "description": "تزيد قوة النيران لسلاح مدفعية هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "30950": {
+    "name": "الدمار",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتطلق قذيفة مدفعية على العدو (معامل الضرر ${skill_display_num_2}). إذا كان هذا الضابط ضمن قوات سلاح المدفعية، فسيتم إلحاق <wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> إضافي بما يصل إلى ${skill_display_num_3} من القوات البرية للعدو ضمن نطاق شبكة خريطة واحدة من الهدف (معامل الضرر ${skill_display_num_4}، ينخفض بمقدار ${skill_display_num_5} لكل هدف إضافي). إذا كان يعمل زعيمًا للقوات، فإنه يزيد <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لمساعده بمقدار ${skill_display_num_6}.",
+    "levelLabels": {}
+  },
+  "21910": {
+    "name": "التحكم الذكي",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر مهارة بالعدو (معامل الضرر ${skill_preview_num_1}). وإذا كان هذا الضابط في فرقة بسلاح المدفعية، فستكون هناك فرصة ${skill_preview_num_2} للمهارة لتقليل وقت إعداد مهارات ضابط القوات بمقدار ثانية واحدة.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "الاحتمالات"
+    }
+  },
+  "21920": {
+    "name": "بروتوكولات التشغيل الآلي",
+    "description": "تزيد من <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "21930": {
+    "name": "قنبلة شديدة الانفجار",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} عند مهاجمة <wiki|param=fortification>التحصينات</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "21940": {
+    "name": "المواضع المحصنة",
+    "description": "تزداد <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات سلاح المدفعية التابعة لهذا الضابط بمقدار ${skill_preview_num_1}. إذا كان هذا الضابط في قوات قاذفة صواريخ، تزداد حدة الضرر للقوات بمقدار إضافي يبلغ ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "21950": {
+    "name": "ضربة الإبادة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر مهارة بالعدو (معامل الضرر ${skill_display_num_2}). وتسبب ضررًا إضافيًا للمهارة إذا كان الهدف ضمن <wiki|param=fortification>التحصين</wiki> (معامل الضرر ${skill_display_num_3}). إذا كان هذا الضابط في فرقة مدفعية، فستكون للمهارة فرصة ${skill_display_num_4} لتقليل وقت إعداد مهارات ضابط القوات بمقدار ثانية واحدة.",
+    "levelLabels": {}
+  },
+  "22010": {
+    "name": "الجدار الحديدي",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيمنح قوات هذا الضابط درعًا (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني. إذا كان هذا الضابط ضمن قوات دبابة ثقيلة جدًا، تزيد <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> للقوات بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع",
+      "skill_preview_num_2": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "22020": {
+    "name": "القلب الفولاذي",
+    "description": "تزيد نقاط صحة لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "22030": {
+    "name": "الصفائح المحصنة",
+    "description": "يزيد من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> الخاصة بقوات دبابة أو مروحية هذا الضابط بنسبة ${skill_preview_num_1} عند تلقي الضرر من القوات المتمركزة في الحامية.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "22040": {
+    "name": "الوابل الثقيل",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "22050": {
+    "name": "محطم الحصار",
+    "description": "يقلل ضرر الاختراق الذي تتعرض له قوات دبابة أو مروحية لهذا الضابط بنسبة ${skill_display_num_1} لمدة ${skill_display_num_2} من الثواني عند الدخول في القتال.",
+    "levelLabels": {}
+  },
+  "31710": {
+    "name": "التفاعل المتسلسل",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلحاق ضرر مهارة بعدو (معامل الضرر ${skill_preview_num_1}). إذا كان العدو ملطخًا، فإنه يتعرض لتأثير <wiki|param=officer_burning>الحرق</wiki> (معامل الضرر ${skill_preview_num_2}) لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "31720": {
+    "name": "السريالي",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} وضرر الاختراق بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "تعزيز تأثير ضرر الاختراق"
+    }
+  },
+  "31730": {
+    "name": "قذائف الطلاء",
+    "description": "كل هجوم من قوات المدفعية التابعة لهذا الضابط يلطخ قوات العدو، ما يقلل من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1} من الثواني. إذا كان الهدف ملطخًا بالفعل، فسيتم تلطيخ أي قوات عدو إضافية عشوائيًا ضمن شبكة خريطة واحدة. يمكن تفعيل هذه المهارة مرة واحدة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل مقاومة الضرر"
+    }
+  },
+  "31740": {
+    "name": "التعبير المتفجر",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "31750": {
+    "name": "التدمير الدادائي",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلحاق ضرر مهارة بالعدو (معامل الضرر ${skill_display_num_2}). إذا كان الهدف ملطخًا، فسيتم إلحاق تأثير <wiki|param=officer_burning>الحرق</wiki> بجميع القوات الملطخة الموجودة ضمن شبكة خريطة واحدة منهم (معامل الضرر ${skill_display_num_3}) لمدة ${skill_display_num_4}من الثواني.",
+    "levelLabels": {}
+  },
+  "31910": {
+    "name": "الهجوم الخاطف",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر مهارة بعدو (معامل الضرر ${skill_display_num_2}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات، فسيزداد معامل الضرر لهذه المهارة بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "31920": {
+    "name": "صيد الغنائم",
+    "description": "تزيد قوة النيران لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "31930": {
+    "name": "الإجرام الشرس",
+    "description": "يزيد من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات دبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1} ثانية عند دخول القتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "31940": {
+    "name": "الهجوم المعلن",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "31950": {
+    "name": "نية القتل",
+    "description": "يمنح تأثيرًا قابل للتكديس لقوات دبابات أو مروحيات هذا الضابط كلما هاجمت العدو لمدة ${skill_display_num_1} ثانية بما يصل إلى ${skill_display_num_2} تكديس. يؤدي استخدام المهارة التكتيكية لهذا الضابط إلى استهلاك جميع التكديسات الموجودة، مما يزيد من معامل الضرر للمهارة بمقدار ${skill_display_num_3} لكل تكديس.",
+    "levelLabels": {}
+  },
+  "20810": {
+    "name": "انفجار متسلسل",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلقاء عبوات متفجرة، ما يلحق الضرر بالعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات المشاة، فستزداد معامل ضرر المهارات المُلقاة على <wiki|param=fortification>التحصينات</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز معامل الضرر"
+    }
+  },
+  "20820": {
+    "name": "تدريب القنبلة اليدوية",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} عند مهاجمة <wiki|param=fortification>التحصينات</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "20830": {
+    "name": "القلعة السائرة",
+    "description": "تزيد نقاط صحة قوات هذا الضابط بمقدار ${skill_preview_num_1} ولكنها تقلل سرعتها بمقدار ${skill_display_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "20840": {
+    "name": "الهجوم الأفضل",
+    "description": "تزيد قوة النيران لقوات مشاة هذا الضابط بمقدار ${skill_preview_num_1}. يزيد قوة النيران للمشاة بمقدار ${skill_preview_num_2} إضافية عند اللعب في وضع المخبأ.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "قوة النيران الإضافية"
+    }
+  },
+  "20850": {
+    "name": "هجوم الاختراق",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتنفيذ تدمير وإلقاء عبوات ناسفة على قوات العدو، ما يلحق الضرر بالعدو (معامل الضرر ${skill_display_num_2}). إذا كان هذا الضابط ضمن إحدى قوات المشاة، فسيزداد معامل ضرر المهارات المنفذة على <wiki|param=fortification>التحصينات</wiki> بمقدار ${skill_display_num_3}. تنفجر مجددًا العبوات المُلقاة بعد ${skill_display_num_4} من الثواني، ما يلحق <wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> بالهدف وجميع قوات العدو ضمن شبكة خريطة واحدة (معامل الضرر ${skill_display_num_5}). يتم تقليل الضرر الناتج عن التفجير الثاني بمقدار ${skill_display_num_6} لكل إصابة إضافية للقوات.",
+    "levelLabels": {}
+  },
+  "31510": {
+    "name": "الدرع القطبي",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيمنح قواته درعًا (معامل الدرع ${skill_preview_num_1}) لـ${skill_display_num_2} من الثواني. إذا كان الضابط في قوات دبابة أو مروحية، يتم زيادة معامل درع المهارة بمقدار ${skill_display_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "31520": {
+    "name": "الملاذ الجليدي",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للدبابات أو المروحيات لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "31530": {
+    "name": "الروح العنيدة",
+    "description": "تزيد نقاط صحة لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "31540": {
+    "name": "القلب البارد",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي"
+    }
+  },
+  "31550": {
+    "name": "عضة الجليد",
+    "description": "عندما تنخفض نقاط صحة دبابات الضابط أو المروحيات إلى أقل من ${skill_display_num_1} في معركة، تزيد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_display_num_2}. إذا كان هذا الضابط في فرقة دبابة ثقيلة جدًا، فإن مقاومة الضرر تزيد أكثر بمقدار ${skill_display_num_3} لمدة 10 ثوانٍ. يمكن تفعيل هذه المهارة مرة واحدة فقط في المعركة.",
+    "levelLabels": {}
+  },
+  "11010": {
+    "name": "في خدمة العدالة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتفجر عدوًا باستخدام بندقيتها، مما يسبب ضررًا (معامل الضرر ${skill_preview_num_1}) لقوات العدو البرية وتقليل سرعتها بمقدار ${skill_display_num_2} لمدة ${skill_display_num_3} ثانية.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "11020": {
+    "name": "بيت في النطاق",
+    "description": "زيادة قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1}. زيادة قوة النيران بمقدار ${skill_display_num_1} إضافي أثناء القتال في <wiki|param=active_alliance_territory>منطقة أراضي تحالفك</wiki> النشطة.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "11030": {
+    "name": "رامٍ ماهر",
+    "description": "زيادة فرصة قوات هذا الضابط لإلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجوم العادي بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة"
+    }
+  },
+  "11040": {
+    "name": "محطم الجريمة",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "11050": {
+    "name": "الملاك الحارس",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتفجير عدو باستخدام البندقية، ما يلحق ضررًا (معامل الضرر ${skill_display_num_2}) ويقلل سرعة القوات البرية للعدو بمقدار ${skill_display_num_3} لمدة ${skill_display_num_4} ثانية. تزيد أيضًا <wiki|param=amplify_dmg>حدة الضرر</wiki> وسرعة قوات هذا الضابط بمقدار ${skill_display_num_5} لمدة ${skill_display_num_6} ثانية.",
+    "levelLabels": {}
+  },
+  "12010": {
+    "name": "القوة الوحشية",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nزيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}، <wiki|param=normal_attack_boost>وتعزيز الهجوم العادي</wiki> بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_1} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "معزز تعزيز الهجوم العادي"
+    }
+  },
+  "12020": {
+    "name": "الزئير الملهم",
+    "description": "تزيد قوة النيران لمشاة هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "12030": {
+    "name": "العواء المرعب",
+    "description": "تؤدي هجمات قوات المشاة التابعة لهذا الضابط إلى إبطاء هدفها، مما يقلل من سرعة قوات الهدف بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1} ثانية. يمكن تفعيل هذا التأثير مرة واحدة كل ${skill_display_num_2} ثانية.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل سرعة القوات"
+    }
+  },
+  "12040": {
+    "name": "المساعد الشجاع",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "12050": {
+    "name": "الغضب البدائي",
+    "description": "تتمتع هجمات قوات مشاة هذا الضابط بفرصة قدرها ${skill_display_num_1} لتوجيه ضرر المهارة إلى هدفها (معامل الضرر ${skill_display_num_2}). يمكن تفعيل هذا التأثير مرة واحدة كل ${skill_display_num_3} ثانية.",
+    "levelLabels": {}
+  },
+  "20910": {
+    "name": "نيران التشبع",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتنهمر نيران سلاح المدفعية من السماء، ما يلحق الضرر بالعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات سلاح المدفعية، فستزيد من <wiki|param=blast_boost>تعزيز الانفجار</wiki> للقوات بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_1} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تقوية تعزيز الانفجار"
+    }
+  },
+  "20920": {
+    "name": "راسخ لا يتزعزع",
+    "description": "تزيد نقاط صحة مدفعية هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "20930": {
+    "name": "ندوب المعركة",
+    "description": "تزيد قوة النيران لمدفعية هذا الضابط ${skill_preview_num_1}. إذا كان هذا الضابط ضمن قوة قاذفة صواريخ، فستزيد المهارة من قوة النيران بنسبة ${skill_display_num_1} إضافية.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "20940": {
+    "name": "المذبحة",
+    "description": "عندما تدمر قوات هذا الضابط إحدى قوات العدو، يكون لديها فرصة بنسبة ${skill_preview_num_1} لتقصير وقت إعداد مهاراتها بمقدار ${skill_display_num_1} من الثواني. ويمكن تفعيل هذه المهارة ${skill_display_num_3} من المرات ٍكل ${skill_display_num_2} ثانية.",
+    "levelLabels": {
+      "skill_preview_num_1": "الاحتمالات"
+    }
+  },
+  "20950": {
+    "name": "النيازك المشتعلة",
+    "description": "تتمتع هجمات قوات مدفعية هذا الضابط بفرصة قدرها ${skill_display_num_1} لإلحاق تأثير <wiki|param=officer_burning>الحرق</wiki> بالهدف لمدة ${skill_display_num_3} من الثواني (معامل الضرر ${skill_display_num_2}).",
+    "levelLabels": {}
+  },
+  "21410": {
+    "name": "مستكشف الغابة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيمنح قوات هذا الضابط درعًا (معامل الدرع ${skill_preview_num_1}) لـ${skill_display_num_2} من الثواني. إذا كان الضابط في قوات مشاة، يتم زيادة معامل درع المهارة بمقدار ${skill_display_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "21420": {
+    "name": "دليل البقاء",
+    "description": "زيادة <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "21430": {
+    "name": "الخنادق الخفية",
+    "description": "زيادة نقاط صحة قوات المشاة لهذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=blast_guard>والحد من الانفجار</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "تعزيز الحد من الانفجار"
+    }
+  },
+  "21440": {
+    "name": "الدعم السريع",
+    "description": "عندما تدخل قوات مشاة هذا الضابط في القتال، تزداد قوة النيران لديها وما يصل إلى 2 من القوات البرية الصديقة القريبة بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "21450": {
+    "name": "عش يومًا آخر",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لمشاة هذا الضابط بمقدار ${skill_display_num_1}. مقابل كل ${skill_display_num_2} من نقاط الصحة التي تخسرها تتم زيادة مقاومة الضرر بمقدار ${skill_display_num_3} إضافي (تصل إلى ${skill_display_num_4}).",
+    "levelLabels": {}
+  },
+  "21510": {
+    "name": "استعراض القوة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلحاق ضرر بمهارة لعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات، تتم زيادة فرصة إلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki> للهجوم العادي بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معدل الضربات الحاسمة"
+    }
+  },
+  "21520": {
+    "name": "التنقل التكتيكي",
+    "description": "تزيد قوة النيران لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1}. إذا كان هذا الضابط ضمن قوات الدبابات الخفيفة، فستتم زيادة قوة النيران بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "21530": {
+    "name": "الانغماس في الظلال",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} لإلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجوم العادي بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "معدل الضربات الحاسمة"
+    }
+  },
+  "21540": {
+    "name": "العداء",
+    "description": "عندما تقوم قوات دبابات أو المروحيات لهذا الضابط <wiki|param=officer_critical>بضربة حاسمة</wiki> بهجمات عادية، فإنها تزيد <wiki|param=amplify_dmg>حدة الضرر</wiki>بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1} من الثواني. يمكن أن تتراكم حتى ${skill_display_num_2} من المرات.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "21550": {
+    "name": "احمل السيف ذو الحدين",
+    "description": "عندما تقوم قوات دبابات أو المروحيات لهذا الضابط بإلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki> بهجمات عادية، فإنها تزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> بمقدار ${skill_display_num_1} لمدة ${skill_display_num_2} من الثواني. يمكن أن تتراكم حتى ${skill_display_num_3} من المرات. عند الحد الأقصى للمراكمة، تسبب قواتهم ضررًا إضافيًا للمهارة كلما سددت ضربة حاسمة (معامل الضرر ${skill_display_num_4}). يمكن التفعيل مرة واحدة كل ${skill_display_num_5} من الثواني.",
+    "levelLabels": {}
+  },
+  "22810": {
+    "name": "الفرقة المدرعة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتكتسب قوات هذا الضابط درعًا (معامل الدرع ${skill_preview_num_1})، وتزيد من قوة النيران لهذه القوات بمقدار ${skill_display_num_2} لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "22820": {
+    "name": "الغطاء المحمول",
+    "description": "زيادة نقاط الصحة لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "22830": {
+    "name": "قائد دبابة",
+    "description": "زيادة <wiki|param=firing_accuracy>دقة إطلاق النيران</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}، و<wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز دقة إطلاق النيران",
+      "skill_preview_num_2": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "22840": {
+    "name": "قمع كامل",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "22850": {
+    "name": "ابتعد عن طريقي!",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nمنح درع لقوات هذا الضابط (معامل الدرع ${skill_display_num_2})، وزيادة قوة النيران لديها ولكل القوات البرية الحليفة ضمن نطاق نصف قطره ${skill_display_num_3} شبكة بمقدار ${skill_display_num_4}. يستمر لمدة ${skill_display_num_5} من الثواني.",
+    "levelLabels": {}
+  },
+  "31010": {
+    "name": "بيلا دونا",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nمنح درع لقوات هذا الضابط (معامل الدرع ${skill_preview_num_1})، والزيادة أيضًا من قوة النيران لديها ولكل القوات البرية الحليفة ضمن نطاق شبكة واحدة بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "31020": {
+    "name": "مدججين بالسلاح",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "31030": {
+    "name": "بطريقة أو بأخرى",
+    "description": "زيادة <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "31040": {
+    "name": "دم أزرق",
+    "description": "تزيد نقاط صحة لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "31050": {
+    "name": "الجمال يستحق الحفاظ عليه",
+    "description": "عندما تكون قوات هذه الضابط في حامية في القاعدة، فإن أي درع تكتسبه القوات من مهارات ضباطها يزداد بمقدار ${skill_display_num_1} ويطبق مباشرة على القاعدة. كما تزداد <wiki|param=normal_attack_resilience_base>مرونة الهجوم العادي الأساسي</wiki> بمقدار ${skill_display_num_2}.",
+    "levelLabels": {}
+  },
+  "11310": {
+    "name": "قاتل العمالقة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتطلق النار من قاذفة صواريخ لإلحاق ضرر بعدو (معامل الضرر ${skill_preview_num_1}). تلحق هذه المهارة ضررًا إضافيًا بناءً على سمك درع العدو (${skill_preview_num_2} معامل ضرر لكل ${skill_display_num_2} مم من سمك الدروع).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "11320": {
+    "name": "الطلقات شديدة الانفجار المضادة للدبابات",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> الذي تلحقه قوات هذا الضابط بالدبابات والمروحيات بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "11330": {
+    "name": "التجزئة",
+    "description": "زيادة فرصة قوات هذا الضابط لإلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجوم العادي بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة"
+    }
+  },
+  "11340": {
+    "name": "الأفضل بين الجميع",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. تزيد مقاومة الضرر لقاعدتك بمقدار ${skill_preview_num_2} عندما يتمركز هذا الضابط في حامية هناك.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة ضرر القاعدة"
+    }
+  },
+  "11350": {
+    "name": "العاصفة النارية",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_display_num_1}، وتتجاهل هجماته العادية ${skill_display_num_2} من إجمالي <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للعدو، مع تحديد القيمة المتجاهلة بـ ${skill_display_num_3}.",
+    "levelLabels": {}
+  },
+  "12910": {
+    "name": "الاختراق الوحشي",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر مهارة بالقوات المستهدفة (معامل الضرر ${skill_preview_num_1}) وتطبق <wiki|param=armor_breaking>الخرق</wiki>، مما يقلل من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للهدف بنسبة ${skill_display_num_2} لمدة ${skill_display_num_3} من الثواني. إذا كان الهدف متأثرًا بالفعل بالخرق، ستقوم هذه المهارة بإعادة تعيين مدة التأثير وإلحاق ضرر مهارة مرة أخرى (معامل الضرر ${skill_display_num_4}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "12920": {
+    "name": "القتال الساحق",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات المشاة لهذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "تعزيز مرونة الهجوم العادي"
+    }
+  },
+  "12930": {
+    "name": "خراب الدروع",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> التي تلحقها قوات هذا الضابط بالدبابات والمروحيات بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "12940": {
+    "name": "الوتيرة الدقيقة",
+    "description": "زيادة <wiki|param=firing_accuracy>دقة إطلاق النيران</wiki> لقوات المشاة لهذا الضابط بمقدار ${skill_preview_num_1} وسرعة القوات بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز دقة إطلاق النيران",
+      "skill_preview_num_2": "تعزيز سرعة القوات"
+    }
+  },
+  "12950": {
+    "name": "رد الفعل السريع",
+    "description": "عند مهاجمة قوات العدو، يكون لدى قوات المشاة لهذا الضابط فرصة بنسبة ${skill_display_num_1} لتقليل وقت إعداد مهارة ضباطها بمقدار ${skill_display_num_2} من الثواني. يمكن تفعيل هذا التأثير مرة واحدة كل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {}
+  },
+  "20710": {
+    "name": "معزز الدرع",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيعزز درع قوات هذا الضابط، مما يمنح درعًا (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "20720": {
+    "name": "مضخم الضرر",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "20730": {
+    "name": "الكسوة",
+    "description": "زيادة <wiki|param=blast_guard>الحد من الانفجار</wiki> للدبابات أو المروحيات لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز الحد من الانفجار"
+    }
+  },
+  "20740": {
+    "name": "دون خوف",
+    "description": "زيادة نقاط صحة الدبابات أو المروحيات لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "20750": {
+    "name": "لا يمكن اختراقه",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتعزز درع قوات هذه الضابط، مما يمنحها درعًا (معامل الدرع ${skill_display_num_2}) لمدة ${skill_display_num_3} من الثواني. عندما تكون القوات في حامية في القاعدة، تزيد من <wiki|param=officerskill_resilience_base>مرونة مهارة الضابط الأساسية</wiki> بمقدار ${skill_display_num_4}.",
+    "levelLabels": {}
+  },
+  "21210": {
+    "name": "هجوم الفرسان",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلحاق الضرر بالعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات، فستزيد هذه المهارة من <wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز مرونة الهجوم العادي"
+    }
+  },
+  "21220": {
+    "name": "تدريب من جحيم",
+    "description": "زيادة نقاط صحة الدبابات أو المروحيات لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "21230": {
+    "name": "تدريبات التنين",
+    "description": "تزيد سرعة دبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1} وسرعة تدريبها بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز سرعة القوات",
+      "skill_preview_num_2": "سرعة التدريب"
+    }
+  },
+  "21240": {
+    "name": "انقلاب معتدل",
+    "description": "عند مهاجمة دبابات أو مروحيات هذا الضابط باستخدام مهارة، تكون هناك فرصة قدرها${skill_display_num_1} للحد من الضرر المُتلقى بمقدار${skill_preview_num_1}. يمكن تفعيله مرة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل ضرر المهارة"
+    }
+  },
+  "21250": {
+    "name": "الحرب هي الحياة",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لدبابات أو مروحيات قوات هذا الضابط بمقدار ${skill_display_num_1}. كلما دخلت القوات معركة عند <wiki|param=field_deployment>نشرها في الميدان</wiki>، تكتسب درعًا (معامل الدرع ${skill_display_num_2}) لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {}
+  },
+  "13710": {
+    "name": "عازفة جاز",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر المهارة بالعدو (معامل الضرر ${skill_preview_num_1}) وتزيد قوة النيران لفرقة الضابط وجميع فرق القوات البرية الحليفة ضمن ${skill_display_num_2} من مربعات الخريطة بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "13720": {
+    "name": "ليلة الكرنفال",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "13730": {
+    "name": "حبيبة الجنود",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "13740": {
+    "name": "إعادة تعبئة مجانية",
+    "description": "عندما تدخل فرقة الضابط في القتال، تزيد <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_1}. بالإضافة إلى ذلك، تزيد مقاومة الضرر الحرج لمهارة الضابط لفرقة الضابط وجميع فرق القوات البرية الحليفة ضمن ${skill_display_num_1} من مربعات الخريطة بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة مهارة الضابط",
+      "skill_preview_num_2": "تزيد مرونة ضرر مهارة الضابط الحاسم"
+    }
+  },
+  "13750": {
+    "name": "لا تنام",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر المهارة بالعدو (معامل الضرر ${skill_display_num_2})، وتزيد قوة النيران لفرقة الضابط وجميع فرق القوات البرية الحليفة ضمن ${skill_display_num_3} من مربعات الخريطة بمقدار ${skill_display_num_4} لمدة ${skill_display_num_5} من الثواني، وتجعل فرقة قوات برية واحدة تابعة للضابط أو لحليف ضمن ${skill_display_num_6} من مربعات الخريطة تستخدم فوراً المهارة التكتيكية للزعيم على الفرقة المستهدفة. يمكن لكل فرقة تفعيل هذا التأثير مرة واحدة كل ${skill_display_num_7} من الثواني.",
+    "levelLabels": {}
+  },
+  "13711": {
+    "name": "عازفة جاز",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر المهارة بالعدو (معامل الضرر ${skill_preview_num_1}) وتزيد قوة النيران لفرقة الضابط وجميع فرق القوات البرية الحليفة ضمن ${skill_display_num_2} من مربعات الخريطة بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "13721": {
+    "name": "ليلة الكرنفال",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "13731": {
+    "name": "حبيبة الجنود",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "13741": {
+    "name": "إعادة تعبئة مجانية",
+    "description": "عندما تدخل فرقة الضابط في القتال، تزيد <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_1}. بالإضافة إلى ذلك، تزيد <wiki|param=officerskill_critical_damage_resist>مقاومة الضرر الحرج لمهارة الضابط</wiki> لفرقة الضابط وجميع فرق القوات البرية الحليفة ضمن ${skill_display_num_1} من مربعات الخريطة بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة مهارة الضابط",
+      "skill_preview_num_2": "تزيد مرونة ضرر مهارة الضابط الحاسم"
+    }
+  },
+  "13751": {
+    "name": "لا تنام",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر المهارة بالعدو (معامل الضرر ${skill_display_num_2})، وتزيد قوة النيران لفرقة الضابط وجميع فرق القوات البرية الحليفة ضمن ${skill_display_num_3} من مربعات الخريطة بمقدار ${skill_display_num_4} لمدة ${skill_display_num_5} من الثواني، وتجعل فرقة قوات برية واحدة تابعة للضابط أو لحليف ضمن ${skill_display_num_6} من مربعات الخريطة تستخدم فوراً المهارة التكتيكية للزعيم على الفرقة المستهدفة. يمكن لكل فرقة تفعيل هذا التأثير مرة واحدة كل ${skill_display_num_7} من الثواني.",
+    "levelLabels": {}
+  },
+  "31310": {
+    "name": "منطقة محظورة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيلحق الضرر بالعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط في قوات المشاة، تزرع هذه المهارة أيضًا ألغامًا أرضية حول قواته. وهذه الألغام لديها فرصة قدرها ${skill_display_num_2} لتوجيه <wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> (معامل الضرر ${skill_preview_num_2}) لقوات العدو على بعد ${skill_display_num_3} من شبكات الخريطة (حتى ${skill_display_num_4} من قوات العدو).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "31320": {
+    "name": "بذلة الانفجارات",
+    "description": "عندما تتعرض قوات هذا الضابط للهجوم، يكون لديها فرصة ${skill_display_num_1} لكسب درع (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني. يمكن تشغيله مرة كل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "31330": {
+    "name": "فرقة القنابل",
+    "description": "زيادة نقاط صحة قوات المشاة لهذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=blast_guard>والحد من الانفجار</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "تعزيز الحد من الانفجار"
+    }
+  },
+  "31340": {
+    "name": "الأسلحة الثقيلة",
+    "description": "إذا كان هذا الضابط ضمن قوات المشاة، يزيد <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لديه بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "31350": {
+    "name": "المخضرم الدامي",
+    "description": "زيادة <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> لقوات المشاة لهذا الضابط بمقدار ${skill_display_num_1}. الحلفاء من النوع غير <wiki|param=fortification>المحصن</wiki> المحمي بقوات المشاة هذه سيتلقون ضررًا أقل بنسبة ${skill_display_num_2}.",
+    "levelLabels": {}
+  },
+  "32310": {
+    "name": "الإغراء المميت",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nالتسبب في ضرر المهارة للعدو (معامل الضرر ${skill_preview_num_1}). إذا كانت نقاط الصحة للهدف أقل من ${skill_display_num_2}، يتم التسبب في ضرر مهارة إضافي للهدف (معامل الضرر ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "32320": {
+    "name": "الكاريزما القاتلة",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. أثناء وجودها <wiki|param=field_deployment>في الميدان</wiki>، تزداد قوة النيران لقواته بمقدار إضافي ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "32330": {
+    "name": "خطوات المراوغة",
+    "description": "لدى قوات هذا الضابط فرصة ${skill_preview_num_1} للتمويه ضد هجمات الأعداء القادمة.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل التمويه"
+    }
+  },
+  "32340": {
+    "name": "زهرة الصلب",
+    "description": "تزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "32350": {
+    "name": "المناورة الشبحية",
+    "description": "لدى قوات هذا الضابط فرصة بنسبة ${skill_display_num_1} لنشر إما قنبلة صوتية أو قنبلة غاز مسيل للدموع.\nستصعِق القنبلة الصوتية الهدف لمدة <wiki|param=officer_shocked>ثانية واحدة</wiki>، بينما سيؤخر الغاز المسيل للدموع وقت التحضير لمهارة الضابط الحالية للهدف بمقدار ثانية واحدة. يمكن تفعيل هذه المهارة مرة واحدة كل ${skill_display_num_2} ثانية، مع فرصة متساوية لنشر أي من نوعي القنابل.",
+    "levelLabels": {}
+  },
+  "13610": {
+    "name": "تأثير التسلسل",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر المهارة بعدو مستهدف (معامل الضرر ${skill_preview_num_1}). عند التواجد في قوات الدبابات أو المروحيات، تلحق أيضًا ضرر منطقة التأثير إضافيًا بما يصل إلى ${skill_display_num_3} من الأعداء الآخرين ضمن ${skill_display_num_2} من شبكات الخريطة من الهدف (معامل الضرر ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز معامل ضرر منطقة التأثير"
+    }
+  },
+  "13620": {
+    "name": "الإطاحة القاسية",
+    "description": "أثناء التواجد في الميدان، تزيد <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> بنسبة ${skill_preview_num_1} و<wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> بنسبة ${skill_preview_num_2} لقوات الدبابات أو المروحيات التابعة لهذه الضابطة.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "تعزيز مرونة الهجوم العادي"
+    }
+  },
+  "13630": {
+    "name": "السارقة البارعة",
+    "description": "تزيد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذه الضابطة بمقدار ${skill_preview_num_2}، وتعزز فرصة الضربة الحاسمة للهجمات العادية ومهارات الضابط في القوات بنسبة ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز معدل الضربات الحاسمة",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "13640": {
+    "name": "رشاقة القطط",
+    "description": "عندما تدخل قوات الدبابات أو طائرات الهليكوبتر التابعة لهذه الضابطة معركة دون حصار، تحصل على درع لمدة ${skill_display_num_1} من الثواني (معامل الدرع ${skill_preview_num_1}). يمكن تفعيل هذا كل ${skill_display_num_2} من الثواني. يتم إزالة الدرع فورًا عند الاشتباك مع قاعدة العدو.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "13650": {
+    "name": "السرقة المثالية",
+    "description": "أثناء التواجد في الميدان، كلما ألحقت قوات الدبابات أو المروحيات التابعة لهذه الضابطة ضرر الهجوم العادي أو ضرر المهارة بقوات برية معادية، فإنها تطبق <wiki|param=steal_buff>الخطف</wiki>، مما يمنحها ${skill_display_num_1} من حدة الضرر و${skill_display_num_2} من مقاومة الضرر من الهدف لمدة ${skill_display_num_3} من الثواني. يمكن تكديسه حتى ${skill_display_num_4} من المرات.",
+    "levelLabels": {}
+  },
+  "11210": {
+    "name": "مدرب جيدًا",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتطلق وابلًا من القذائف، مما يسبب الضرر للعدو (معامل الضرر ${skill_preview_num_1}إذا كان هذا الضابط ضمن قوة مدفعية، فستقلل هذه المهارة أيضًا من وقت تلقيم قواتها بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تقليل وقت التحميل"
+    }
+  },
+  "11220": {
+    "name": "تلميذ المدفعية",
+    "description": "تزيد قوة النيران لسلاح مدفعية هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "11230": {
+    "name": "الصدمة والرهبة",
+    "description": "لدى قوات سلاح المدفعية لهذا الضابط فرصة بمقدار ${skill_preview_num_1} <wiki|param=officer_silenced>لحجب</wiki> القوات البرية المعادية لمدة ${skill_display_num_1}. يمكن التفعيل مرة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "الاحتمالات"
+    }
+  },
+  "11240": {
+    "name": "رغم كل الصعاب",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات سلاح المدفعية لهذا الضابط بمقدار ${skill_preview_num_1} إذا كانت نقاط الصحة الحالية أقل من نقاط صحة الهدف الذي تهاجمه.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "11250": {
+    "name": "فن الحرب",
+    "description": "زيادة المدى الفعال لقوات سلاح المدفعية لهذا الضابط بشبكة خريطة واحدة (يمكن زيادة المدى الفعال لقوات الضابط بما يصل إلى شبكة خريطة واحدة).",
+    "levelLabels": {}
+  },
+  "11510": {
+    "name": "قذائف انفجارية",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإطلاق قذيفة حارقة، ما يلحق الضرر بعدو (معامل الضرر ${skill_preview_num_1})، ويسبب <wiki|param=officer_burning>الحرق</wiki> لـ${skill_display_num_2} من القوات المعادية ضمن شبكة خريطة واحدة لمدة ${skill_display_num_3} من الثواني (معامل الضرر ${skill_preview_num_2}). يتسبب تأثير الحرق في إلحاق <wiki|param=damage_spatter>ضرر منطقة التأثير</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "11520": {
+    "name": "المقاومة المسلحة",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات سلاح المدفعية لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "11530": {
+    "name": "أعواد الحريق",
+    "description": "عندما تتسبب قوات هذا الضابط في <wiki|param=officer_burning>حرق</wiki> العدو، يزيد معامل الضرر لتأثير الحرق بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز معامل الضرر"
+    }
+  },
+  "11540": {
+    "name": "مهيمن",
+    "description": "زيادة <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "11550": {
+    "name": "لهيب الحرب",
+    "description": "عندما تهاجم قوات سلاح المدفعية لهذا الضابط، فلديها فرصة قدرها ${skill_display_num_1} لتقليل وقت إعداد المهارة لجميع الضباط في قواتهم بمقدار ${skill_display_num_2} من الثواني. إذا كان الهدف <wiki|param=officer_burning>يحترق</wiki>، فسيتم تقليل وقت الإعداد بمقدار ${skill_display_num_3} من الثواني الإضافية. يمكن التفعيل مرة كل ${skill_display_num_4} من الثواني.",
+    "levelLabels": {}
+  },
+  "11710": {
+    "name": "القناص المحترف",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nماركو يرش العدو بالرصاص، موجهًا الضرر إلى العدو (معامل الضرر ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "11720": {
+    "name": "صقور الشاهين",
+    "description": "زيادة فرصة قوات هذا الضابط لإلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجوم العادي بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة"
+    }
+  },
+  "11730": {
+    "name": "المخترق الخبير",
+    "description": "عندما تهاجم قوات هذا الضابط إحدى قوات القوة البرية للعدو، تكون لديها فرصة ${skill_preview_num_1} لإعادة ضبط وقت تحميل الهدف ومنعهم من الهجوم لمدة ${skill_display_num_1} من الثواني. يمكن أن تنشط هذه القدرة مرة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "الاحتمالات"
+    }
+  },
+  "11740": {
+    "name": "كل طلقة تُردي قتيلًا",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. يزيد حدة ضرر القوات بمقدار ${skill_preview_num_2} إضافي إذا كانت القوات بعيدة على الأقل ${skill_display_num_1} من شبكات الخرائط عن هدفها.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "11750": {
+    "name": "الوابل الأعمى",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيطلق ماركو على العدو وابل من النيران، ما يلحق الضرر بالعدو (معامل الضرر ${skill_display_num_2}). يقود أيضًا SV-001 Metal Slug نحو القوات المستهدفة، ما يلحق الضرر (معامل الضرر ${skill_display_num_3}) ويقلل من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_display_num_4} ويدوم لمدة ${skill_display_num_5} من الثواني.",
+    "levelLabels": {}
+  },
+  "11810": {
+    "name": "رمية القنبلة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nرمي قنبلة يدوية، ما يتسبب في ضرر للهدف (معامل الضرر ${skill_preview_num_1}) و<wiki|param=damage_spatter>ضرر منطقة تأثير</wiki> إضافي (معامل الضرر ${skill_preview_num_2}) لقوتي عدو عشوائيتين أخرتين داخل ${skill_display_num_2} من شبكات الخريطة للهدف.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "الضرر الإضافي"
+    }
+  },
+  "11820": {
+    "name": "سباروز",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. عند إقرانه مع ضابط بمهارة صقور الشاهين، ستزيد أيضًا فرصة إلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki>للهجوم العادي بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر",
+      "skill_preview_num_2": "معدل الضربات الحاسمة"
+    }
+  },
+  "11830": {
+    "name": "وهمي",
+    "description": "هذا الضابط لديه فرصة ${skill_preview_num_1} للتمويه ضد هجمات الأعداء القادمة.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل التمويه"
+    }
+  },
+  "11840": {
+    "name": "السفاح المتطرف",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}. عندما تنخفض نقاط صحة العدو لأقل من ${skill_display_num_1}، تزيد حدة الضرر أكثر بمقدار ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "11850": {
+    "name": "ممفيس باربيكيو",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nرمي قنبلة يدوية، ما يلحق الضرر (معامل الضرر ${skill_display_num_2}) بالهدف و<wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> (معامل الضرر ${skill_display_num_4}) بعدوين عشوائيين آخرين داخل شبكة خريطة واحدة للهدف. ستلحق هذه المهارة التكتيكية أيضًا تأثير <wiki|param=officer_burning>الحرق</wiki> بالقوات المعادية، ما يسبب ضرر منطقة التأثير لمدة ${skill_display_num_6} من الثواني (معامل الضرر ${skill_display_num_5}).",
+    "levelLabels": {}
+  },
+  "12210": {
+    "name": "اسحب السلاح إذا كنت تجرؤ!",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\n<wiki|param=officer_provoked>تحفيز</wiki> القوات البرية للعدو لمدة ${skill_display_num_2} من الثواني، ما يزيد من <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "12220": {
+    "name": "ضربة دقيقة!",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}، و<wiki|param=firing_accuracy>دقة إطلاق النيران</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضرر تعزيز الهجوم العادي",
+      "skill_preview_num_2": "تعزيز دقة إطلاق النيران"
+    }
+  },
+  "12230": {
+    "name": "لنرقص يا شريكي!",
+    "description": "عندما تتعرض قوات هذا الضابط للهجوم، تكون لديه فرصة ${skill_display_num_1} لاكتساب ${skill_preview_num_1} من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لمدة ${skill_display_num_2} من الثواني. يمكن المراكمة حتى ${skill_display_num_3} من المرات.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "12240": {
+    "name": "أقوم بالإحماء وحسب!",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1} كل ${skill_display_num_1} من الثواني في أثناء القتال. يمكن المراكمة حتى ${skill_display_num_2} من المرات وتنتهي الصلاحية بعد مغادرة القتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "12250": {
+    "name": "الآن أو أبدًا!",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_display_num_2} لكل ${skill_display_num_1} من الثواني في أثناء القتال. يمكن أن يتراكم هذا التأثير حتى ${skill_display_num_3} من المرات، الصلاحية بعد مغادرة القتال. عند الوصول إلى أقصى عدد من التراكمات، فإنه لدى هجمات قوات هذا الضابط فرصة ${skill_display_num_4} لإحداث ضرر مهارة إضافي للهدف (معامل الضرر ${skill_display_num_5})، والذي يمكن تفعيله مرة واحدة كل ${skill_display_num_6} من الثواني.",
+    "levelLabels": {}
+  },
+  "12810": {
+    "name": "حصانة رجل القانون",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nمنح قوات هذا الضابط درع (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني. إذا كانت نقاط الصحة لقوات هذا الضابط أقل من ${skill_display_num_3}، تتم زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لديها بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_4} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "12820": {
+    "name": "الدفاع الحق",
+    "description": "تزيد <wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة الهجوم العادي",
+      "skill_preview_num_2": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "12830": {
+    "name": "العدالة المطلقة",
+    "description": "عندما تهاجم قوات الحامية في قاعدة العدو قوات هذا الضابط، تزيد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لديها بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "12840": {
+    "name": "المرسوم القضائي",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "12850": {
+    "name": "ترخيص للقتل",
+    "description": "عند مهاجمة قاعدة، تطبق المهارة التكتيكية للقاضي حالة <wiki|param=officer_pk>التحدي</wiki> على جميع قوات العدو في الحامية، وتستمر لمدة ${skill_display_num_1} من الثواني.",
+    "levelLabels": {}
+  },
+  "22310": {
+    "name": "مسار العاصفة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر المهارة بعدو واحد (معامل الضرر ${skill_preview_num_1}). عند التواجد في قوات سلاح المدفعية، تلحق أيضًا ضرر منطقة التأثير إضافيًا بالهدف وما يصل إلى ${skill_display_num_3} من الأعداء ضمن ${skill_display_num_2} من شبكات الخريطة (معامل الضرر ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "22320": {
+    "name": "ضربات مدروسة",
+    "description": "تزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "22330": {
+    "name": "شجاعة رجل الجبال",
+    "description": "أثناء التواجد في الميدان، يزيد من سرعة إلقاء المهارات بمقدار ${skill_preview_num_1} وفرصة الضربة الحاسمة بمقدار ${skill_preview_num_2} للهجوم العادي ومهارات الضابط لقوات هذا الضابط.",
+    "levelLabels": {
+      "skill_preview_num_1": "سرعة طرح مهارات الضابط",
+      "skill_preview_num_2": "معدل الضربات الحاسمة"
+    }
+  },
+  "22340": {
+    "name": "آفاق شاسعة",
+    "description": "يزيد من ضرر الضربة الحاسمة بمقدار ${skill_preview_num_1} للهجوم العادي ومهارات الضابط لقوات سلاح المدفعية لهذا الضابط. يزيد من ضرر الضربة الحاسمة بمقدار إضافي ${skill_display_num_2} مقابل كل ${skill_display_num_1} من شبكات الخريطة بين القوات وهدفها.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضرر الضربة الحاسمة"
+    }
+  },
+  "22350": {
+    "name": "العزم الصارم",
+    "description": "تزيد <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> لقوات سلاح المدفعية لهذا الضابط بمقدار ${skill_display_num_1} وسرعة القوات بمقدار ${skill_display_num_2}. عند الدخول في المعركة، تمنح القوات درعًا (معامل الدرع ${skill_display_num_3}) لمدة ${skill_display_num_4} من الثواني. يمكن تفعيلها مرة واحدة كل ${skill_display_num_5} من الثواني.",
+    "levelLabels": {}
+  },
+  "22610": {
+    "name": "الحصار الناري",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتكتسب قوات سلاح المدفعية للضابط <wiki|param=order_26_hot_state>مشتعل</wiki> لمدة ${skill_display_num_2} من الثواني. بعد هجوم عادي، تطبق <wiki|param=officer_burning>حرق</wiki> (معامل الضرر ${skill_preview_num_1}) لمدة ${skill_display_num_3} من الثواني. يتم التفعيل مرة واحدة على الأكثر كل ${skill_display_num_4} من الثواني. في أول هجوم ضد قوات، تكتسب قوات سلاح المدفعية للضابط فوراً <wiki|param=order_26_hot_state>مشتعل</wiki> لمدة ${skill_display_num_5} من الثواني. (تتم إزالة تأثير مشتعل فوراً قبل مهاجمة قاعدة.)",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "22620": {
+    "name": "الرصاصة الحارقة",
+    "description": "<wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات سلاح المدفعية للضابط تزداد بمقدار ${skill_preview_num_1}. معامل ضرر <wiki|param=officer_burning>حرق</wiki> يزداد بمقدار إضافي ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز ضرر الحرق"
+    }
+  },
+  "22630": {
+    "name": "منارة الهدف",
+    "description": "يقل وقت تحميل قوات سلاح المدفعية للضابط بمقدار ${skill_preview_num_1}، وتزيد <wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل وقت التحميل",
+      "skill_preview_num_2": "تعزيز مرونة الهجوم العادي"
+    }
+  },
+  "22640": {
+    "name": "عين كوران",
+    "description": "تزيد من <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "22650": {
+    "name": "مخترق السماء",
+    "description": "المدى الفعال لقوات سلاح المدفعية التابعة للضابط يزداد بمقدار ${skill_display_num_1} من شبكات الخريطة الإضافية (حتى حد أقصى ${skill_display_num_1} من شبكات الخريطة).",
+    "levelLabels": {}
+  },
+  "30710": {
+    "name": "القصف الثقيل",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتصويب، إطلاق! إلحاق ضرر بعدو (معامل الضرر ${skill_preview_num_1}). تزيد معامل الضرر للمهارة بمقدار ${skill_display_num_3} لكل شبكة خريطة إضافية بين القوات وهدفها.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "30720": {
+    "name": "أكثر قوة كلما تقدم بالعمر",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "30730": {
+    "name": "مدمر الدرع",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> الذي تلحقه قوات سلاح المدفعية لهذا الضابط بالدبابات والمروحيات بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "30740": {
+    "name": "استهدف الضعفاء",
+    "description": "عندما تهاجم قوات سلاح المدفعية لهذا الضابط عدوًا بأقل من ${skill_display_num_1} من نقاط الصحة، تزداد <wiki|param=amplify_dmg>حدة الضرر</wiki> للقوات بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "30750": {
+    "name": "وابل الشفرات",
+    "description": "تمتلك هجمات قوات سلاح المدفعية لهذا الضابط فرصة ${skill_display_num_1} لتفعيل المهارة التكتيكية لسيف الأمة على الفور.",
+    "levelLabels": {}
+  },
+  "31110": {
+    "name": "الحافز",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلحاق ضرر بالعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات وكانت نقاط الصحة الخاصة بالقوات أكبر من ${skill_display_num_2}، فتلحق ضررًا إضافيًا بالهدف (معامل الضرر ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "31120": {
+    "name": "المضادات الحيوية",
+    "description": "عندما تتعرض قوات هذا الضابط للهجوم، تكون هناك احتمالية قدرها ${skill_display_num_1} لاستعادة نقاط الصحة (معامل الشفاء ${skill_preview_num_1}). يمكن تفعيله مرة واحدة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الشفاء"
+    }
+  },
+  "31130": {
+    "name": "أعصاب فولاذية",
+    "description": "تزيد قوة النيران لدبابات ومروحيات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "31140": {
+    "name": "الأدرينالين",
+    "description": "زيادة <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "31150": {
+    "name": "أمل بائس",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لدبابات أو مروحيات هذا الضابط بمقدار ${skill_display_num_1} في أثناء القتال، لكنها تقلل من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_display_num_2}. ليس لها تأثير خارج المعركة.",
+    "levelLabels": {}
+  },
+  "31410": {
+    "name": "صخب المعركة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتسبب ضررًا للعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات، فستكتسب درعًا قيمته ${skill_preview_num_2} للضرر المُلحق لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "نسبة تحويل الدرع"
+    }
+  },
+  "31420": {
+    "name": "شفرات مسننة",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. عند مهاجمة عدو بدرع، يزيد حدة ضرر قواته بمقدار إضافي ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "31430": {
+    "name": "نطاق السيد",
+    "description": "إذا كان هذا الضابط في قوات دبابات أو مروحيات، تزيد نقاط الصحة لديه بمقدار ${skill_preview_num_1} وتستعيدها بمعدل ${skill_preview_num_2} في الثانية في أثناء <wiki|param=field_deployment>النشر في الميدان</wiki> وليس في القتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "الاسترداد الميداني"
+    }
+  },
+  "31440": {
+    "name": "معركة الجنون",
+    "description": "زيادة <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> لقوات الدبابات أو المروحيات لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "31450": {
+    "name": "القوة تصنع الحق",
+    "description": "عندما يكون هذا الضابط في قوات دبابة أو مروحية، تزيد فرصة توجيه <wiki|param=officer_critical>الضربة الحاسمة</wiki> لمهارات الضابط التي تلحق الضرر بمقدار ${skill_display_num_1} لجميع الضباط في القوات.",
+    "levelLabels": {}
+  },
+  "31810": {
+    "name": "اللهيب الانتقامي",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتسبب ضررًا للعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن إحدى قوات الدبابات أو المروحيات، فستزيد هذه المهارة من <wiki|param=amplify_dmg>حدة الضرر</wiki> للقوات بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "31820": {
+    "name": "الروح القوية",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} ووقت التحميل بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "تقليل وقت التحميل"
+    }
+  },
+  "31830": {
+    "name": "المقاتل الحازم",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> وحدات الدبابات والمروحيات لهذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "31840": {
+    "name": "تركيز القتال",
+    "description": "زيادة فرصة إلحاق قوات هذا الضابط <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجمات العادية بمقدار ${skill_preview_num_1}، وضرر الضربة الحاسمة لهجماتها العادية بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة",
+      "skill_preview_num_2": "تعزيز الضرر الحرج"
+    }
+  },
+  "31850": {
+    "name": "عمد بالنار",
+    "description": "بينما تهاجم قوات الدبابات أو المروحيات لهذا الضابط هدفها <wiki|param=field_deployment>في الميدان</wiki>، تستعيد نقاط الصحة كل ${skill_display_num_1} من الثواني، ما يعادل ${skill_display_num_3} من الضرر الذي تسببه القوات خلال ${skill_display_num_2} من الثواني. سيتم تحويل نقاط الصحة الزائدة التي تم استردادها إلى نقاط صحة درع للقوات، وتستمر حتى ${skill_display_num_5} من الثواني. (لا يمكن أن تتجاوز نقاط صحة الدرع ${skill_display_num_4} من الحد الأقصى من صحة القوات.)",
+    "levelLabels": {}
+  },
+  "32110": {
+    "name": "طلقة العقاب",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nالتسبب في ضرر المهارة للعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن قوات سلاح المدفعية، فسيزيد معامل الضرر لهذه المهارة بمقدار ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "32120": {
+    "name": "الكتيبة الموالية",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. أثناء وجودها <wiki|param=field_deployment>في الميدان</wiki>، تزداد حدة ضرر قواته بمقدار إضافي ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "32130": {
+    "name": "المخلب الحديدي",
+    "description": "إذا كان هذا الضابط في سلاح المدفعية، فإنه يزيد من قوة النيران للقوات بنسبة ${skill_preview_num_2} ويعزز فرصة <wiki|param=officer_critical>الضربة الحاسمة</wiki> للمهارات المستخدمة من قِبل الضباط في قواته بنسبة ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "32140": {
+    "name": "الإرادة الصلبة",
+    "description": "إذا كان هذا الضابط في سلاح المدفعية، فإنه يوجه ضررًا إضافيًا للمهارة (معامل الضرر ${skill_preview_num_1}) للهدف كلما حققت القوات الخاصة به <wiki|param=officer_critical>ضربة حاسمة</wiki> بمهارة تسبب ضررًا. يمكن تفعيل هذا التأثير مرة واحدة كل ثانية.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "32150": {
+    "name": "التدابير النهائية",
+    "description": "زيادة المدى الفعال لقوات سلاح المدفعية لهذا الضابط بشبكة خريطة واحدة (يمكن زيادة المدى الفعال لقوات الضابط بما يصل إلى شبكة خريطة واحدة).",
+    "levelLabels": {}
+  },
+  "32510": {
+    "name": "العاصفة الشنيعة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيلحق ضرر المهارة بعدو (معامل الضرر ${skill_preview_num_1})، ثم يمنح قوات هذا الضابط تأثير الكمين لمدة 8 ثوانٍ.\nالكمين: عندما تحقق القوات ضربة حاسمة بهجوم عادي، فإنها تلحق أيضًا ضرر المهارة (معامل الضرر ${skill_preview_num_2}). يمكن أن يحدث هذا حتى ${skill_display_num_2} مرات خلال مدة التأثير.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "32520": {
+    "name": "مصدر الحرارة",
+    "description": "إذا كان هذا الضابط في قوات الدبابات أو المروحيات، يقلل من وقت تحميل القوات بمقدار ${skill_preview_num_1} ويزيد معدل الضربة الحاسمة للهجمات العادية بنسبة ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل وقت التحميل",
+      "skill_preview_num_2": "معدل الضربات الحاسمة"
+    }
+  },
+  "32530": {
+    "name": "غطاء السراب",
+    "description": "يزيد <wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> لدبابات ومروحيات هذا الضابط بنسبة ${skill_preview_num_1} ويمنح قواته فرصة بنسبة ${skill_preview_num_2} لتفادي هجمات العدو.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة الهجوم العادي",
+      "skill_preview_num_2": "معدل التمويه"
+    }
+  },
+  "32540": {
+    "name": "علامة المفترس",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. عندما تكون نقاط صحة العدو المستهدف أعلى من ${skill_display_num_1}، تزداد حدة الضرر أكثر بمقدار ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "32550": {
+    "name": "شبح الكثبان الرملية",
+    "description": "عندما لا تكون في المعركة، تستعيد دبابات ومروحيات هذا الضابط ${skill_display_num_1} من نقاط الصحة في الثانية. عند دخول المعركة، تدخل قوات هذا الضابط فورًا في حالة <wiki|param=officer_hidden>كمين</wiki> لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {}
+  },
+  "13310": {
+    "name": "أجنحة المطرقة",
+    "description": "عند التواجد في قوات قاذفات القنابل، تلحق كل غارة قصف ضرر المهارة مرتين بالهدف (معامل الضرر ${skill_preview_num_1}). كلما ألحقت قوات هذا الضابط ضررًا، يصبح الهدف <wiki|param=officer_trapped>محاصرًا</wiki> لمدة ${skill_preview_num_2} من الثواني. تؤدي التنشيطات المتكررة إلى إعادة ضبط مدة الحصار.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "وقت المحاصرة"
+    }
+  },
+  "13320": {
+    "name": "رمح السماء",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات قاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1}. عند مهاجمة قوات العدو، تزداد <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات قاذفات القنابل بمقدار إضافي ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "13330": {
+    "name": "أعدهم إلى الوطن",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "13340": {
+    "name": "مشرف مميز",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "13350": {
+    "name": "دورة النصر",
+    "description": "عند التواجد في قوات قاذفات القنابل، تلحق كل غارة قصف ضرر المهارة مرتين بالهدف (معامل الضرر ${skill_display_num_1}) وتلحق ضرر منطقة التأثير بما يصل إلى ${skill_display_num_2} من قوات العدو في <wiki|param=officer_bomb_range>الشبكات المحيطة</wiki> بالهدف (معامل الضرر ${skill_display_num_3}). كلما ألحقت قوات هذا الضابط ضررًا، يصبح الهدف <wiki|param=officer_trapped>محاصرًا</wiki> لمدة ${skill_display_num_4} من الثواني. تؤدي التنشيطات المتكررة إلى إعادة ضبط مدة الحصار.",
+    "levelLabels": {}
+  },
+  "12110": {
+    "name": "الهجوم الشرس",
+    "description": "عند الطيران مع قاذفات الطليعة أو الشهداء، توجه قوات هذا الضابط ضرر المهارة إلى الهدف (معامل الضرر ${skill_preview_num_1}).\nإذا كان الضابط ضمن قوات قاذفات قنابل معسكر ليبرتي، فسيتم زيادة <wiki|param=bombing_efficiency>فعالية القصف</wiki> بمقدار ${skill_preview_num_2} و<wiki|param=amplify_dmg>وحدة الضرر</wiki> بمقدار ${skill_preview_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز فاعلية القصف",
+      "skill_preview_num_3": "تعزيز حدة الضرر"
+    }
+  },
+  "12120": {
+    "name": "عيون النسر",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "12130": {
+    "name": "المقاومة الفولاذية",
+    "description": "زيادة <wiki|param=intercept_resilience>مرونة الاعتراض الجوي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة الاعتراض الجوي"
+    }
+  },
+  "12140": {
+    "name": "قوة المفترس",
+    "description": "زيادة <wiki|param=stability>ثبات</wiki> قوات قاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1}، وقوة النيران بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير الثبات",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "12150": {
+    "name": "الدمار المجنح",
+    "description": "عند الطيران مع قاذفات الطليعة أو الشهداء، توجه قوات هذا الضابط ضرر المهارة إلى الهدف (معامل الضرر ${skill_display_num_1}). تسبب ضرر مهارة للهدف مرة أخرى إذا لم تكن هناك قوات متحالفة أو قوات رابطة ضمن شبكة خريطة واحدة (معامل الضرر ${skill_display_num_2}).\nعند الطيران مع قاذفات ليبرتي، يتم زيادة <wiki|param=bombing_efficiency>فعالية القصف</wiki> لقوات الضابط بمقدار ${skill_display_num_3} و<wiki|param=amplify_dmg>حدة الدمار</wiki> بمقدار ${skill_display_num_4}. تتم زيادة حدة الضرر بمقدار ${skill_display_num_5} إذا كان الهدف ثابتًا.",
+    "levelLabels": {}
+  },
+  "11410": {
+    "name": "سلطة لا تقهر",
+    "description": "عندما تتم مهاجمة الطائرة المقاتلة لهذا الضابط، فإن <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> تزداد بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1}من الثواني. يمكن أن تتراكم حتى ${skill_display_num_2} من المرات.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "11420": {
+    "name": "العضة السامة",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. عند مهاجمة عدو بدرع، يزيد حدة ضرر قواته بمقدار إضافي ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "11430": {
+    "name": "التسلل المتخفي",
+    "description": "زيادة نقاط صحة قوات الطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "11440": {
+    "name": "مكر الأفعى",
+    "description": "عندما تتعرض قوات هذا الضابط للهجوم، يكون لديها فرصة ${skill_display_num_1} لكسب درع (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني. يمكن تشغيله مرة كل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "11450": {
+    "name": "سرب الثعبان",
+    "description": "إذا كان تأثير المهارة التكتيكية للضابط في أقصى عدد من التراكمات، فإنه يزيد <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات الضابط بمقدار ${skill_display_num_1}. ليس له تأثير خارج القتال.",
+    "levelLabels": {}
+  },
+  "30610": {
+    "name": "الخطوة الأخيرة",
+    "description": "عند تعرض طائرة الضابط المقاتلة هذه، تمتلك فرصة ${skill_display_num_1} للحصول على مراكمة لـ${skill_preview_num_1} من <wiki|param=amplify_dmg>حدة الضرر</wiki> الإضافية لمدة ${skill_display_num_2} من الثواني. يمكن المراكمة حتى ${skill_display_num_3} من المرات).",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "30620": {
+    "name": "التسلح الخفيف",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات الطائرة المقاتلة لهذا الضابط ضد الطائرات المقاتلة للعدو بمقدار ${skill_preview_num_1}، لكنه يقلل من حدة الضرر ضد قاذفات قنابل العدو بمقدار ${skill_display_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "30630": {
+    "name": "رحلة بحرية سريعة",
+    "description": "تزيد سرعة طيران قوات هذا الضابط بمقدار ${skill_preview_num_1} عند عدم القتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز سرعة الطيران"
+    }
+  },
+  "30640": {
+    "name": "عصر الأبطال",
+    "description": "تزيد نقاط صحة الطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "30650": {
+    "name": "هجوم مضاد يائس",
+    "description": "عند تعرض الطائرة المقاتلة لهذا الضابط للهجوم، تمتلك فرصة ${skill_display_num_1} للحصول على تأثير إضافي بمقدار ${skill_display_num_2} من <wiki|param=amplify_dmg>حدة الضرر</wiki> لمدة ${skill_display_num_3} من الثواني. يمكن تكديس هذا التأثير حتى ${skill_display_num_4} من المرات. بعد الوصول إلى ${skill_display_num_5} من التكديسات، سيؤدي تفعيل هذا التأثير إلى إلحاق <wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> بما يصل إلى ${skill_display_num_6} من القوات الجوية للعدو ضمن نطاق الهجوم (معامل الضرر ${skill_display_num_7}). يمكن تفعيلها مرة واحدة كل ${skill_display_num_8} من الثواني.",
+    "levelLabels": {}
+  },
+  "32810": {
+    "name": "صقر الصيد",
+    "description": "أثناء انخراط قوات الطائرة المقاتلة لهذا الضابط في قتال مع قوات العدو، فإنها تُلحِق ضرر مهارة بالعدو كل ${skill_display_num_1} من الثواني (معامل الضرر ${skill_preview_num_1})، وتوجد فرصة بنسبة ${skill_display_num_2} لتقليل سرعة طيران العدو بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_3} من الثواني. إذا كانت نقاط الصحة لقوات هذا الضابط أقل من ${skill_display_num_4}، يزداد معامل ضرر المهارة بمقدار ${skill_display_num_5}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تقليل سرعة الطيران"
+    }
+  },
+  "32820": {
+    "name": "الأجنحة السرية",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "32830": {
+    "name": "العاصفة العنيدة",
+    "description": "يزيد <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. إذا كانت نقاط الصحة للقوات أقل من ${skill_display_num_1}، يزداد <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> الخاص بها بمقدار إضافي بقيمة ${skill_preview_num_2}. ",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "32840": {
+    "name": "انقضاض المفترس",
+    "description": "تزيد <wiki|param=intercept>الاعتراض الجوي</wiki> لقوات الطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=intercept_resilience>مرونة الاعتراض الجوي</wiki> الخاصة بها بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير الاعتراض الجوي",
+      "skill_preview_num_2": "تعزيز مرونة الاعتراض الجوي"
+    }
+  },
+  "32850": {
+    "name": "قبضة الصقر",
+    "description": "عندما تهاجم قوات الطائرة المقاتلة لهذا الضابط عدوًا، تقلل <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للعدو بمقدار ${skill_display_num_1} لمدة ${skill_display_num_2} من الثواني. إذا كانت القوات المستهدفة مبطأة، تقلل <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> الخاصة بها بمقدار إضافي ${skill_display_num_3}.",
+    "levelLabels": {}
+  },
+  "32811": {
+    "name": "صقر الصيد",
+    "description": "أثناء انخراط قوات الطائرة المقاتلة لهذا الضابط في قتال مع قوات العدو، فإنها تُلحِق ضرر مهارة بالعدو كل ${skill_display_num_1} من الثواني (معامل الضرر ${skill_preview_num_1})، وتوجد فرصة بنسبة ${skill_display_num_2} لتقليل سرعة طيران العدو بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_3} من الثواني. إذا كانت نقاط الصحة لقوات هذا الضابط أقل من ${skill_display_num_4}، يزداد معامل ضرر المهارة بمقدار ${skill_display_num_5}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تقليل سرعة الطيران"
+    }
+  },
+  "32821": {
+    "name": "الأجنحة السرية",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "32831": {
+    "name": "العاصفة العنيدة",
+    "description": "يزيد <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. إذا كانت نقاط الصحة للقوات أقل من ${skill_display_num_1}، يزداد <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> الخاص بها بمقدار إضافي بقيمة ${skill_preview_num_2}. ",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "32841": {
+    "name": "انقضاض المفترس",
+    "description": "تزيد <wiki|param=intercept>الاعتراض الجوي</wiki> لقوات الطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=intercept_resilience>مرونة الاعتراض الجوي</wiki> الخاصة بها بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير الاعتراض الجوي",
+      "skill_preview_num_2": "تعزيز مرونة الاعتراض الجوي"
+    }
+  },
+  "32851": {
+    "name": "قبضة الصقر",
+    "description": "عندما تهاجم قوات الطائرة المقاتلة لهذا الضابط عدوًا، تقلل <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للعدو بمقدار ${skill_display_num_1} لمدة ${skill_display_num_2} من الثواني. إذا كانت القوات المستهدفة مبطأة، تقلل <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> الخاصة بها بمقدار إضافي ${skill_display_num_3}.",
+    "levelLabels": {}
+  },
+  "21010": {
+    "name": "قاتل هيكل الطائرة",
+    "description": "في أثناء انخراط قوات الطائرات المقاتلة لهذا الضابط في قتال مع القوات الجوية للعدو، فإنها تسبب ضررًا بالعدو (معامل الضرر ${skill_display_num_2})، وفرصة بنسبة ${skill_preview_num_2} للتسبب بضرر بنفسها (معامل الضرر ${skill_display_num_1} كل ${skill_preview_num_1} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "21020": {
+    "name": "غريزة القاتل",
+    "description": "زيادة قوة النيران لقوات الطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=intercept>والاعتراض الجوي</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير الاعتراض الجوي"
+    }
+  },
+  "21030": {
+    "name": "وحشي",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "21040": {
+    "name": "التعطش للدماء الخامد",
+    "description": "لدى قوات الطائرات المقاتلة لهذا الضابط فرصة قدرها ${skill_display_num_1} لاستعادة نقاط الصحة بعد قتل وحدة عدو (معامل الشفاء ${skill_preview_num_1}). يمكن تفعيله مرة واحدة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الشفاء"
+    }
+  },
+  "21050": {
+    "name": "النجم الساقط",
+    "description": "في أثناء انخراط قوات الطائرات المقاتلة لهذا الضابط في قتال مع القوات الجوية للعدو، فإنها تسبب ضررًا في كل ${skill_display_num_1} من الثواني بالعدو (معامل الضرر ${skill_display_num_2})، وتوجد فرصة بنسبة ${skill_display_num_3} لتقليل سرعة طيران العدو بمقدار ${skill_display_num_4} لمدة ${skill_display_num_5} من الثواني وفرصة بنسبة ${skill_display_num_6} للتسبب بضرر بنفسها (معامل الضرر ${skill_display_num_7}).",
+    "levelLabels": {}
+  },
+  "20610": {
+    "name": "طائرة شراعية صامتة",
+    "description": "زيادة <wiki|param=maneuverability>القدرة على المناورة</wiki> <wiki|param=stability>والثبات</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. عندما تتعرض قوات هذا الضابط للهجوم، فإن لديها فرصة بمقدار ${skill_display_num_1} للحصول على درع (معامل الدرع ${skill_preview_num_2}) لمدة ${skill_display_num_2} من الثواني. يمكن تفعيله ${skill_display_num_4} من المرات كل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز القدرة على المناورة والثبات",
+      "skill_preview_num_2": "معامل الدرع"
+    }
+  },
+  "20620": {
+    "name": "إرادة كبيرة",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "20630": {
+    "name": "الدرع",
+    "description": "تزيد نقاط صحة قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "20640": {
+    "name": "دورة الغموض",
+    "description": "زيادة <wiki|param=maneuverability>القدرة على المناورة</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز القدرة على المناورة"
+    }
+  },
+  "20650": {
+    "name": "التخفي في الليل",
+    "description": "عندما تتفادى قوات هذا الضابط هجومًا، تزداد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> الخاصة بها بمقدار ${skill_display_num_1} لمدة ${skill_display_num_2} من الثواني. يمكن المراكمة حتى ${skill_display_num_3} من المرات.",
+    "levelLabels": {}
+  },
+  "10510": {
+    "name": "غريزة نقية",
+    "description": "زيادة فرصة قوات هذا الضابط لإلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجوم العادي بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة"
+    }
+  },
+  "10520": {
+    "name": "التهديد الموجه",
+    "description": "تزيد الضرر الحاسم لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضرر حاسم إضافي"
+    }
+  },
+  "10530": {
+    "name": "الاهتياج",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "10540": {
+    "name": "مناورة المدافع المضادة",
+    "description": "تزيد سرعة الطيران لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز سرعة الطيران"
+    }
+  },
+  "10550": {
+    "name": "لا يمكن المساس بها",
+    "description": "بعد توجيه <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجوم العادي، لا تتلقى قوات هذا الضابط أي ضرر لمدة ${skill_display_num_1} من الثواني. يمكن تفعيله ${skill_display_num_3} من المرات كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {}
+  },
+  "10610": {
+    "name": "راعي السماء",
+    "description": "إذا كان هذا الضابط ضمن قوة طائرة مقاتلة، تفقد كل الطائرات المقاتلة للعدو ضمن نطاق ${skill_display_num_1} من شبكات الخريطة ${skill_preview_num_1} من قوة النيران المضادة للطائرات و${skill_preview_num_2} من <wiki|param=raid>القدرة على المضايقة</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "إضعاف تعزيزات قوة النيران المضادة للطائرات",
+      "skill_preview_num_2": "إزالة تعزيز القدرة على المضايقة"
+    }
+  },
+  "10620": {
+    "name": "الوقاية الفائقة",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} في أثناء التعرض للهجوم من قاعدة.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "10630": {
+    "name": "الناجي الحقيقي",
+    "description": "تزيد نقاط صحة الطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "10640": {
+    "name": "المتحدي",
+    "description": "زيادة <wiki|param=intercept>الاعتراض الجوي</wiki> للطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير الاعتراض الجوي"
+    }
+  },
+  "10650": {
+    "name": "الأشعة السماوية",
+    "description": "إذا كان هذا الضابط ضمن قوة طائرة مقاتلة، تفقد كل الطائرات المقاتلة للعدو ضمن نطاق ${skill_display_num_1} من شبكات الخريطة ${skill_display_num_2} من <wiki|param=raid>القدرة على المضايقة</wiki> بمقدار ${skill_display_num_3}. تزيد هذه المهارة أيضًا من قوة النيران الأرضية لجميع قاذفات القنابل الحليفة ضمن نطاق ${skill_display_num_4} على شبكة الخريطة بمقدار ${skill_display_num_5}.",
+    "levelLabels": {}
+  },
+  "10810": {
+    "name": "الكر والفر",
+    "description": "تكسب قوات الطائرة المقاتلة لهذا ضابط تأثير <wiki|param=amplify_dmg>حدة الضرر</wiki> إضافية بمقدار ${skill_preview_num_1} بعد بدء قتال، بالإضافة إلى تأثير إضافي بمقدار ${skill_preview_num_2} <wiki|param=maneuverability>للقدرة على المناورة</wiki> بعد ${skill_display_num_1} من الثواني. تفقد هذه التأثيرات الإضافية بعد إنهاء القتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز القدرة على المناورة"
+    }
+  },
+  "10820": {
+    "name": "جيش الرجل الواحد",
+    "description": "زيادة <wiki|param=intercept>الاعتراض الجوي</wiki> للطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير الاعتراض الجوي"
+    }
+  },
+  "10830": {
+    "name": "الهجوم السريع المضاد",
+    "description": "تكسب قوات الطائرة المقاتلة لهذا الضابط ${skill_preview_num_1} من قوة النيران لمدة ${skill_display_num_1} من الثواني بعد تجنب هجوم العدو.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "10840": {
+    "name": "لا تتراجعوا",
+    "description": "زيادة فرصة قوات الطائرة المقاتلة لهذا الضابط لإلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجوم العادي بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة"
+    }
+  },
+  "10850": {
+    "name": "الأنياب المزدوجة",
+    "description": "بعد مراوغة هجوم العدو، تمتلك قوات الطائرة المقاتلة لهذا الضابط فرصة بمقدار ${skill_display_num_1} لإطلاق صاروخ على قوة جوية للعدو (معامل الضرر ${skill_display_num_2}). يمكن تفعيل هذه المهارة كل ${skill_display_num_3} من الثواني. يزداد معامل الضرر لهذه المهارة بمقدار ${skill_display_num_4} إذا كان رأس الرمح منشورًا كضابط قوة برية.",
+    "levelLabels": {}
+  },
+  "30410": {
+    "name": "القصف السريع",
+    "description": "تزيد <wiki|param=bombing_efficiency>فعالية القصف</wiki> لقاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز فاعلية القصف"
+    }
+  },
+  "30420": {
+    "name": "قصف الغوص",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "30430": {
+    "name": "مركز الهدف",
+    "description": "تزيد قوة النيران لقاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "30440": {
+    "name": "تحكم دقيق",
+    "description": "زيادة <wiki|param=stability>الثبات</wiki> لقاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير الثبات"
+    }
+  },
+  "30450": {
+    "name": "العدالة المطلقة",
+    "description": "مقابل كل ${skill_display_num_1} من القنابل تسقطها قوات القاذفات التابعة لهذا الضابط، فإنها تسقط ${skill_display_num_2} من القنابل الإضافية.",
+    "levelLabels": {}
+  },
+  "10210": {
+    "name": "المتابعة الحماسية",
+    "description": "يزيد من القوة النارية المضادة للطائرات بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1} من الثواني في كل مرة تُسقط قواتهم طائرة معادية. يمكن تجميعها إلى ما يصل إلى ${skill_display_num_2} من المرات.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "10220": {
+    "name": "وابل من النيران",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "10230": {
+    "name": "الطائرة العجيبة",
+    "description": "تزيد قوة النيران للطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "10240": {
+    "name": "هدف مغلق",
+    "description": "زيادة <wiki|param=raid>القدرة على المضايقة</wiki> للطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز المضايقة"
+    }
+  },
+  "10250": {
+    "name": "راقصو السماء",
+    "description": "يزيد من قوة النيران المضادة للطائرات بمقدار ${skill_display_num_2} لمدة ${skill_display_num_1} من الثواني في كل مرة تُسقط قواتهم طائرة معادية. يمكن تجميعها إلى ما يصل إلى ${skill_display_num_3} من المرات.",
+    "levelLabels": {}
+  },
+  "21310": {
+    "name": "على أتم استعداد",
+    "description": "تزيد <wiki|param=bombing_efficiency>فعالية القصف</wiki> لقاذفات هذا الضابط بمقدار ${skill_preview_num_1}. بالإضافة إلى ذلك، تسبب كل عملية قصف ضرر مهارة إضافيًا لأهدافها (معامل الضرر ${skill_preview_num_2}). يتم تقليل ضرر المهارة بمقدار ${skill_display_num_1} لكل إصابة هدف إضافية.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز فاعلية القصف",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "21320": {
+    "name": "التدخل الإلكتروني",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "21330": {
+    "name": "الإقلاع السريع",
+    "description": "زيادة <wiki|param=maneuverability>القدرة على المناورة</wiki> لقوات قاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1} وسرعة الطيران بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز القدرة على المناورة",
+      "skill_preview_num_2": "تعزيز سرعة الطيران"
+    }
+  },
+  "21340": {
+    "name": "بصمة انفجارية",
+    "description": "تزيد قوة النيران لقاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "21350": {
+    "name": "الموت من أعلى",
+    "description": "تزيد <wiki|param=bombing_efficiency>فعالية القصف</wiki> لقاذفات هذا الضابط بمقدار ${skill_display_num_1}. بالإضافة إلى ذلك، تسبب كل عملية قصف ضرر مهارة إضافيًا للأهداف (معامل الضرر ${skill_display_num_2}). يتم تقليل ضرر المهارة بمقدار ${skill_display_num_3} لكل إصابة هدف إضافية.",
+    "levelLabels": {}
+  },
+  "22110": {
+    "name": "التركيز على الهدف",
+    "description": "تقوم قوات قاذفات القنابل لهذا الضابط بإلحاق ضرر المهارة بالهدف مع كل غارة قصف (معامل الضرر ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز معامل الضرر"
+    }
+  },
+  "22120": {
+    "name": "قنبلة خارقة",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "22130": {
+    "name": "الضربة الجوية المركزة",
+    "description": "تزيد قوة النيران لقاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "22140": {
+    "name": "المهاجمة الحازمة",
+    "description": "عندما تتعرض قوات قاذفات القنابل لهذا الضابط للهجوم، يكون لديها فرصة ${skill_display_num_1} لكسب درع (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني. يمكن تفعيلها مرة كل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "22150": {
+    "name": "القتل الدقيق",
+    "description": "تقوم قوات قاذفات القنابل لهذا الضابط بإلحاق ضرر المهارة بالهدف مع كل غارة قصف (معامل الضرر ${skill_display_num_1}). يتم إلحاق ضرر مهارة إضافي لكل واحدة من قوات العدو المحيطة بالهدف (معامل الضرر ${skill_display_num_2}).",
+    "levelLabels": {}
+  },
+  "30510": {
+    "name": "نفخة التنين",
+    "description": "قنابل قاذفات القنابل لهذا الضابط مشتعلة، مما يسبب ضررًا إضافيًا للأهداف (معامل الضرر ${skill_preview_num_1}، ${skill_display_num_1} أقل ضررًا لكل هدف إضافي) <wiki|param=officer_trapped>ويحاصرهم</wiki> لمدة ${skill_preview_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "وقت المحاصرة"
+    }
+  },
+  "30520": {
+    "name": "قنابل محلية الصنع",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> الذي تلحقه قوات قاذفات القنابل لهذا الضابط بالدبابات والمروحيات بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "30530": {
+    "name": "لا ثلج ولا مطر",
+    "description": "تزيد نقاط صحة قاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "30540": {
+    "name": "تحرير ساحة المعركة",
+    "description": "تزيد سرعة الطيران لقاذفات قنابل هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز سرعة الطيران"
+    }
+  },
+  "30550": {
+    "name": "موقف حرج",
+    "description": "إطلاق قذائف مشتعلة، ما يلحق الضرر بكل هدف يصيبه (معامل الضرر ${skill_display_num_1}، ضرر أقل بمقدار ${skill_display_num_2} لكل هدف إضافي) <wiki|param=officer_trapped>ويحاصرهم</wiki> لمدة ${skill_display_num_3} من الثواني. يلحق التفجير أيضًا تأثير <wiki|param=officer_burning>الحرق</wiki> بالأعداء المصابين (معامل الضرر ${skill_display_num_4}) لمدة ${skill_display_num_5} من الثواني.",
+    "levelLabels": {}
+  },
+  "12310": {
+    "name": "حد النصل",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات الطائرة المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1} لإلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجوم العادي بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "معدل الضربات الحاسمة"
+    }
+  },
+  "12320": {
+    "name": "الأسلحة التكيفية",
+    "description": "تزيد <wiki|param=intercept>الاعتراض الجوي</wiki> لقوات الطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=amplify_dmg>حدة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير الاعتراض الجوي:",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "12330": {
+    "name": "المعدات الموحدة",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "12340": {
+    "name": "المعدات التكتيكية",
+    "description": "يزيد <wiki|param=maneuverability>القدرة على المناورة</wiki> لقوات الطائرة المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز القدرة على المناورة",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "12350": {
+    "name": "نصل الإبادة",
+    "description": "ستضرب فرقة الطائرات المقاتلة التابعة لهذا الضابط العدو مرة أخرى بعد توجيه <wiki|param=officer_critical>ضربة حاسمة</wiki> بهجماتها العادية، مما يسبب ضرر مهارة (معامل الضرر ${skill_display_num_1}). يمكن أن ينشط مرة واحدة كل ${skill_display_num_2} ثانية.",
+    "levelLabels": {}
+  },
+  "22710": {
+    "name": "السرعة هي الحل",
+    "description": "عندما تتعرض قوات الطائرة المقاتلة لهذا الضابط للهجوم، تكتسب درعًا (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_1} من الثواني. يمكن تفعيلها مرة واحدة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "22720": {
+    "name": "الشبح في السحاب",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "22730": {
+    "name": "سيدة الراليات",
+    "description": "تزيد <wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة الهجوم العادي",
+      "skill_preview_num_2": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "22740": {
+    "name": "بطلة السباقات",
+    "description": "تزيد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات الطائرة المقاتلة للضابط بمقدار ${skill_preview_num_1}، ويقل تأثير البطء بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر",
+      "skill_preview_num_2": "تخفيض البطء"
+    }
+  },
+  "22750": {
+    "name": "الضوء العابر",
+    "description": "يزيد معدل التمويه لقوات الطائرة المقاتلة للضابط بمقدار ${skill_display_num_1}. بعد كل تمويه، تزيد <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_display_num_2} لمدة ${skill_display_num_3} من الثواني، وتتراكم حتى ${skill_display_num_4} من المرات.",
+    "levelLabels": {}
+  },
+  "31610": {
+    "name": "الانفجار الناري",
+    "description": "تلحق القنابل التي ترميها قوات القاذفات لهذا الضابط تأثير <wiki|param=officer_burning>الحرق</wiki> بالأهداف (معامل الضرر ${skill_preview_num_1}، ${skill_display_num_1} أقل لكل هدف إضافي) لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "31620": {
+    "name": "علاقات عائلية",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "31630": {
+    "name": "مُشعل الحرائق",
+    "description": "عندما تتسبب قوات قاذفات القنابل لهذا الضابط في <wiki|param=officer_burning>حرق</wiki> العدو، يزيد معامل الضرر لتأثير الحرق بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز معامل الضرر"
+    }
+  },
+  "31640": {
+    "name": "الظل الوحيد",
+    "description": "عندما تهاجم القوات البرية قوات هذا الضابط في الوضع المضاد للطائرات، تزيد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لديها بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "31650": {
+    "name": "حفل النيران",
+    "description": "في كل مرة تقوم قوات القاذفات لهذا الضابط بإلحاق تأثير <wiki|param=officer_burning>الحرق</wiki> بهدف، تكون لديها فرصة ${skill_display_num_1} لإلحاق ضرر إضافي (معامل الضرر ${skill_display_num_2}) بالهدف. يمكن التفعيل مرة واحدة كل ثانية.",
+    "levelLabels": {}
+  },
+  "32610": {
+    "name": "المقاتل العتيق",
+    "description": "عندما تتعرض قوات الطائرة المقاتلة لهذا الضابط للهجوم، تكتسب درعًا (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_1} من الثواني. يمكن تفعيلها مرة واحدة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "32620": {
+    "name": "غضب الطائرة الحربية",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات الطائرة المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "تعزيز مرونة الهجوم العادي"
+    }
+  },
+  "32630": {
+    "name": "حصن الإرث",
+    "description": "زيادة نقاط الصحة لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "32640": {
+    "name": "الاعتراض التكتيكي",
+    "description": "زيادة <wiki|param=intercept>الاعتراض الجوي</wiki> للطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير الاعتراض الجوي"
+    }
+  },
+  "32650": {
+    "name": "الأجنحة الصامدة",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات الطائرات المقاتلة لهذا الضابط بمقدار ${skill_display_num_1}. مقابل كل ${skill_display_num_2} من نقاط الصحة التي تخسرها القوات، تتم زيادة مقاومة الضرر بمقدار ${skill_display_num_3} إضافية (تصل إلى ${skill_display_num_4}).",
+    "levelLabels": {}
+  },
+  "32010": {
+    "name": "حماية جوية",
+    "description": "يزيد من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات الطائرة المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1} ويمنح القوات فرصة ${skill_preview_num_2} لتفادي هجمات العدو.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر",
+      "skill_preview_num_2": "معدل التمويه"
+    }
+  },
+  "32020": {
+    "name": "مناورات الاصطياد",
+    "description": "عندما تتفادى قوات الطائرة المقاتلة لهذا الضابط هجومًا، تزداد <wiki|param=amplify_dmg>حدة الضرر</wiki> الخاصة بها بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1} من الثواني. يمكن التكديس حتى ${skill_display_num_2} من المرات.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "32030": {
+    "name": "محاربة السحاب",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "32040": {
+    "name": "الانقسام الدفاعي",
+    "description": "زيادة <wiki|param=intercept_resilience>مرونة الاعتراض الجوي</wiki> للطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة الاعتراض الجوي"
+    }
+  },
+  "32050": {
+    "name": "غضب أرتميس",
+    "description": "عندما تتفادى قوات الطائرة المقاتلة التابعة لهذا الضابط هجومًا من قوات الطائرات المقاتلة للعدو، تكون لديها فرصة ${skill_display_num_1} لإلحاق ضرر مهارة إضافي بالمهاجم (معامل الضرر ${skill_display_num_2}). يمكن تفعيل هذا التأثير مرة واحدة كل ${skill_display_num_3} ثانية.",
+    "levelLabels": {}
+  },
+  "30810": {
+    "name": "مبعوث الموت",
+    "description": "عند إرسال قوة قاذفة القنابل الخاصة بهذا الضابط، تسبب ضررًا إضافيًا للأعداء الذين أصيبوا في أول عملية قصف لها (معامل الضرر ${skill_preview_num_1}، ${skill_display_num_1} أقل لكل هدف إضافي). يزيد انتهاء القصف من <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات الضابط بمقدار ${skill_preview_num_2} (يتراكم التأثير حتى ${skill_display_num_2} من المرات).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "30820": {
+    "name": "ناقوس الموت",
+    "description": "تزيد قوة النيران لقاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "30830": {
+    "name": "الضحك بجنون",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "30840": {
+    "name": "إثارة الصيد",
+    "description": "لقوات قنابل هذا الضابط فرصة ${skill_display_num_1} لاستعادة نقاط الصحة بعد قتل وحدة العدو (معامل الشفاء ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الشفاء"
+    }
+  },
+  "30850": {
+    "name": "الأنفاس الأخيرة",
+    "description": "بعد الانتهاء من القصف، تُسقط قوات قاذفة القنابل لهذا الضابط قنبلة إضافية، وتسبب دمارًا شاملاً (معامل الضرر ${skill_display_num_1}، أقل بنسبة ${skill_display_num_2} لكل هدف إضافي)، وزيادة سرعة الطيران بنسبة ${skill_display_num_3} لمدة ${skill_display_num_4} من الثواني.",
+    "levelLabels": {}
+  },
+  "22410": {
+    "name": "الحلقة الساخنة",
+    "description": "عندما يكون هذا الضابط في قوات الطائرة المقاتلة، يزيد الهجوم الأساسي للقوات ومعدل الضربة الحاسمة للمهارة بنسبة ${skill_preview_num_1}، ويلحق ضرر المهارة بالهدف كل ${skill_display_num_1} من الثواني (معامل الضرر ${skill_preview_num_2}) أثناء القتال.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "22420": {
+    "name": "تجاوز النظام",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "22430": {
+    "name": "طيار موهوب",
+    "description": "زيادة <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "معزز تعزيز الهجوم العادي"
+    }
+  },
+  "22440": {
+    "name": "كسر جدار الحماية",
+    "description": "عندما يكون هذا الضابط في قوات الطائرة المقاتلة، تزداد قوة النيران للقوات بمقدار ${skill_preview_num_1}. كلما ألحقت القوات ضرر المهارة، تقلل <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للهدف بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_1} من الثواني. يمكن لكل طائرة مقاتلة تفعيل هذا التأثير ${skill_display_num_3} مرة كل ${skill_display_num_2} من الثواني، ويتراكم حتى ${skill_display_num_4} مرات.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تقليل مقاومة الضرر"
+    }
+  },
+  "22450": {
+    "name": "حقن الحمولة",
+    "description": "عندما يكون هذا الضابط في قوات الطائرة المقاتلة، تزداد مقاومة الضرر للقوات بنسبة ${skill_display_num_1}. كلما نفذت القوات ضربة حاسمة باستخدام مهارة الضابط أو هجوم عادي، تزداد حدة الضرر بنسبة ${skill_display_num_2} لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {}
+  },
+  "13110": {
+    "name": "مفاجأة القنبلة",
+    "description": "تلحق قوات قاذفات القنابل لهذا الضابط ضرر مهارة بالهدف مع كل غارة قصف (معامل الضرر ${skill_preview_num_1}). أيضًا، كلما ألحقت هذه القوات ضررًا، يكون لديها فرصة بنسبة ${skill_display_num_1} لإلحاق ضرر مهارة بهدف عشوائي (معامل الضرر ${skill_preview_num_2}). يمكن تفعيل هذا التأثير حتى ${skill_display_num_2} مرات لكل غارة قصف.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "13120": {
+    "name": "لكمة نارية",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} عند مهاجمة قوات العدو.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "13130": {
+    "name": "ضيافة عدائية",
+    "description": "زيادة <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات قاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "معزز تعزيز الهجوم العادي"
+    }
+  },
+  "13140": {
+    "name": "القفز الجوي",
+    "description": "تزيد <wiki|param=bombing_efficiency>فعالية القصف</wiki> لقاذفات القنابل لهذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة الخاصة بها بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز فاعلية القصف",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "13150": {
+    "name": "حصن الهجوم",
+    "description": "عندما تلحق قوات قاذفات القنابل لهذا الضابط ضررًا، سيتم تحويل ${skill_display_num_1} من ذلك الضرر إلى درع لمدة ${skill_display_num_3} من الثواني. لا يمكن أن تتجاوز نقاط صحة الدرع ${skill_display_num_2} من الحد الأقصى لنقاط صحة القوات.",
+    "levelLabels": {}
+  },
+  "11610": {
+    "name": "ضربة الظل",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات الطائرة المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1} لإلحاق <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجوم العادي بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "معدل الضربات الحاسمة"
+    }
+  },
+  "11620": {
+    "name": "اعتراض البرق",
+    "description": "زيادة <wiki|param=intercept>الاعتراض الجوي</wiki> للطائرات المقاتلة لهذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير الاعتراض الجوي"
+    }
+  },
+  "11630": {
+    "name": "قوة النيران المفرطة",
+    "description": "زيادة قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg>وحدة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "11640": {
+    "name": "غريزة الصياد",
+    "description": "كلما دمرت قوات الطائرة المقاتلة لهذا الضابط وحدة طائرة خاصة بالعدو، لديها فرصة ${skill_display_num_1} لزيادة معدل <wiki|param=officer_critical> الضربة الحاسمة</wiki> للهجوم العادي بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة"
+    }
+  },
+  "11650": {
+    "name": "الغضب ضد الآلة",
+    "description": "عندما تلحق قوات الطائرة المقاتلة لهذا الضابط <wiki|param=officer_critical>ضربة حاسمة</wiki> بالهجوم العادي، فلديها فرصة ${skill_display_num_1} للدخول في وضع الثائر لمدة ${skill_display_num_4} من الثواني، ما يزيد فرصة إلحاق ضربة حاسمة لهجماتها العادية بمقدار ${skill_display_num_2} والضرر الحاسم بمقدار ${skill_display_num_3}.",
+    "levelLabels": {}
+  },
+  "33010": {
+    "name": "هجرة الأسماك",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر المهارة بالعدو (معامل الضرر ${skill_preview_num_1}). <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات الضابط تزيد بنسبة ${skill_preview_num_2}، و<wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات الضابط تقل بنسبة ${skill_display_num_2}. تستمر لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "33020": {
+    "name": "دماء ديل ريو",
+    "description": "زيادة قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg>وحدة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "33030": {
+    "name": "هامس العواصف",
+    "description": "تزيد من <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "33040": {
+    "name": "مثل سمكة في الماء",
+    "description": "قوات مدمرة إطلاق الصواريخ الموجهة المقودة تحصل على +${skill_preview_num_1} سرعة إطلاق مهارة الضابط و+${skill_preview_num_2} قوة النيران.",
+    "levelLabels": {
+      "skill_preview_num_1": "مكافأة سرعة استخدام المهارة",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "33050": {
+    "name": "بالخطاف!",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتلحق ضرر المهارة بالعدو (معامل الضرر ${skill_display_num_2}). <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات الضابط تزيد بنسبة ${skill_display_num_3}، و<wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات الضابط تزيد بنسبة ${skill_display_num_4}. تستمر لمدة ${skill_display_num_5} من الثواني.",
+    "levelLabels": {}
+  },
+  "32210": {
+    "name": "هجوم الأشرعة الكاملة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nالتسبب في ضرر المهارة للعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن قوات مدمرة إطلاق الصواريخ الموجهة، فسيزيد معامل الضرر لهذه المهارة بمقدار ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "32220": {
+    "name": "الصاري المحصّن",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "32230": {
+    "name": "وابل المدّ",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} عند مهاجمة <wiki|param=fortification>التحصينات</wiki>.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "32240": {
+    "name": "غضب المدفع",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "32250": {
+    "name": "هيمنة المضيق",
+    "description": "يزيد من <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات مدمرة إطلاق الصواريخ الموجهة لهذا الضابط بمقدار ${skill_display_num_1} ويقلل من وقت إعداد المهارة بمقدار 1 ثانية للضباط في القوات.",
+    "levelLabels": {}
+  },
+  "12410": {
+    "name": "التركيز على الهدف",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلحاق ضرر المهارة بالعدو (معامل الضرر ${skill_preview_num_1}). زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "12420": {
+    "name": "البعثة البحرية",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "12430": {
+    "name": "عزم البحارة",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز الهجوم العادي"
+    }
+  },
+  "12440": {
+    "name": "طليعة الأسطول",
+    "description": "تزيد من سرعة السفن الحربية لهذا الضابط بنسبة ${skill_preview_num_1} وتقلل من وقت التحميل بنسبة ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز سرعة القوات",
+      "skill_preview_num_2": "تقليل وقت التحميل"
+    }
+  },
+  "12450": {
+    "name": "البسالة البطولية",
+    "description": "عند دخول قوات هذا الضابط في المعركة، تزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_display_num_1} و<wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_display_num_2}.",
+    "levelLabels": {}
+  },
+  "22510": {
+    "name": "رثاء الحورية",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتطلق طوربيدات على العدو، مسببةً ضرر مهارة 3 مرات (معامل الضرر ${skill_preview_num_1})، مع فاصل زمني ${skill_display_num_2} من الثواني بين كل إصابة. عندما يخدم هذا الضابط كمساعد للقوات، يزداد معامل ضرر هذه المهارة بمقدار ${skill_display_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "22520": {
+    "name": "التنقل الشبحي",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذه الضابطة بمقدار ${skill_preview_num_1} و<wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> الخاصة بها بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "تعزيز مرونة الهجوم العادي"
+    }
+  },
+  "22530": {
+    "name": "صدى الأعماق",
+    "description": "تزيد قوة النيران لقوات هذه الضابط مقدار ${skill_preview_num_2} وتعزز فرصة الضربة الحاسمة للمهارات المستخدمة من قِبل الضباط في قواتها بنسبة ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
+    }
+  },
+  "22540": {
+    "name": "الاختراق العميق",
+    "description": "عندما تهاجم قوات هذه الضابط عدوًا، تقلل من <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للهدف بمقدار ${skill_preview_num_1} لمدة ${skill_display_num_1} من الثواني. كما تزيد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقليل مقاومة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "22550": {
+    "name": "التيار الضاغط",
+    "description": "كلما حققت قوات هذه الضابطة ضربة حاسمة باستخدام مهارة ضابط، يزداد ضرر المهارات الحاسمة لهذه الضابطة بمقدار ${skill_display_num_1} لمدة ${skill_display_num_2} من الثواني. يمكن تكديس هذا التأثير حتى ${skill_display_num_3} من المرات.",
+    "levelLabels": {}
+  },
+  "12510": {
+    "name": "التباهي",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتمنح السفن الحربية لهذا الضابط درعًا (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني؛ وتزيد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "12520": {
+    "name": "تكتيكات النجاة",
+    "description": "تزيد نقاط صحة قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "12530": {
+    "name": "الحظ المفيد",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "12540": {
+    "name": "الدفاع الذكي",
+    "description": "تزيد من <wiki|param=intercept_ability_show>الدفاع الصاروخي</wiki> لسفن هذا الضابط الحربية بنسبة ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز الدفاع الصاروخي"
+    }
+  },
+  "12550": {
+    "name": "أسطورة حية",
+    "description": "عندما تتعرض السفن الحربية لهذا الضابط للهجوم، تكون هناك احتمالية قدرها ${skill_display_num_1} لاستعادة نقاط الصحة (معامل الشفاء ${skill_display_num_2}). يمكن تفعيلها مرة واحدة كل ${skill_display_num_3} من الثواني.",
+    "levelLabels": {}
+  },
+  "21810": {
+    "name": "الموقف الجريء",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتستدعي ضربة جوية وتوجه الضرر للعدو (معامل الضرر ${skill_preview_num_1}). إذا كانت نقاط صحة الهدف تزيد عن ${skill_display_num_2}، فإن الضربة الجوية تسبب ضررًا إضافيًا (معامل الضرر ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "21820": {
+    "name": "الدفاع الأخير",
+    "description": "تزيد <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لسفن هذا الضابط الحربية بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "21830": {
+    "name": "حصن المحيط",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "21840": {
+    "name": "الضربة المضادة",
+    "description": "تزيد من <wiki|param=intercept_ability_show>الدفاع الصاروخي</wiki> لسفن هذا الضابط الحربية بنسبة ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز الدفاع الصاروخي"
+    }
+  },
+  "21850": {
+    "name": "مخترق الأمواج",
+    "description": "عندما تدمر قوات هذا الضابط إحدى قوات العدو، يكون لديها فرصة بنسبة ${skill_display_num_1} لتقصير وقت إعداد مهاراتها بمقدار ثانية. يمكن تفعيل هذه المهارة مرة واحدة كل ${skill_display_num_2} من الثواني.",
+    "levelLabels": {}
+  },
+  "32710": {
+    "name": "مخترق الأمواج",
+    "description": "وقت التحضير: ${skill_display_num_1} من الثواني\nيلحق ضرر مهارة بعدو (معامل الضرر ${skill_preview_num_1}). كما يقلل <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للقوات المستهدفة بمقدار ${skill_display_num_2} لمدة ${skill_display_num_3} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "32720": {
+    "name": "الأمواج الكاسرة",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. عند مهاجمة عدو بدرع نشط، يزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> قواته بمقدار إضافي بقيمة ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "32730": {
+    "name": "روح سانت مالو",
+    "description": "زيادة <wiki|param=normal_attack_resilience>مرونة الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة الهجوم العادي"
+    }
+  },
+  "32740": {
+    "name": "القوة البحرية",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "32750": {
+    "name": "التيار المزدوج",
+    "description": "وقت التحضير: ${skill_display_num_1} من الثواني\nيلحق ضرر مهارة بعدو (معامل الضرر ${skill_display_num_2}). كما يقلل <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> للقوات المستهدفة بمقدار ${skill_display_num_3} لمدة ${skill_display_num_4} من الثواني. إذا كان لدى القوات المستهدفة درع نشط، يلحق ضرر مهارة مجددًا (معامل الضرر ${skill_display_num_5}).",
+    "levelLabels": {}
+  },
+  "12710": {
+    "name": "واجب الإنقاذ",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيمنح سفن الحرب لهذا الضابط درعًا (معامل الدرع ${skill_preview_num_1}) لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الدرع"
+    }
+  },
+  "12720": {
+    "name": "الأمواج القوية",
+    "description": "تزيد نقاط صحة قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "12730": {
+    "name": "انفجار الصلابة",
+    "description": "زيادة <wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "12740": {
+    "name": "مخترق الأمواج",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "12750": {
+    "name": "موجة القطع",
+    "description": "عندما تفقد السفن الحربية لهذا الضابط درعها، يتم منح ${skill_display_num_1} <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {}
+  },
+  "32410": {
+    "name": "ضربة بلوبورن",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nالتسبب في ضرر المهارة للعدو (معامل الضرر ${skill_preview_num_1}). إذا كان هذا الضابط ضمن قوات حاملة الطائرات، فسيزيد معامل الضرر لهذه المهارة بمقدار ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "32420": {
+    "name": "أرمادا الصلب",
+    "description": "تزيد نقاط الصحة لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة لطائرة قائمة على الناقلة لهذا الضابط بمقدار إضافي ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "32430": {
+    "name": "الاندفاع الدفاعي",
+    "description": "عندما تكون قوات هذا الضابط في حامية في قاعدتك، تزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "32440": {
+    "name": "متمرس المعارك",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "32450": {
+    "name": "حافة الناقلة",
+    "description": "تكتسب الهجمات من قوات حاملة الطائرات لهذا الضابط ${skill_display_num_1} <wiki|param=amplify_dmg>حدة الضرر</wiki> إضافية لكل شبكة خريطة بينها وبين الهدف.",
+    "levelLabels": {}
+  },
+  "13810": {
+    "name": "خبير الإنقاذ",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nإلحاق ضرر المهارة بالعدو (معامل الضرر ${skill_preview_num_1}). زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_2} من الثواني.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
+    }
+  },
+  "13820": {
+    "name": "المياه العميقة",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "13830": {
+    "name": "شبح البحر",
+    "description": "زيادة <wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز الهجوم العادي",
+      "skill_preview_num_2": "معزز تعزيز مهارة الضابط"
+    }
+  },
+  "13840": {
+    "name": "صائد الكنوز",
+    "description": "مقابل كل شبكة خريطة إضافية بين قوات الغواصة لهذا الضابط والهدف، تزداد <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لديها بمقدار ${skill_preview_num_1}؛ ومقابل كل شبكة خريطة إضافية بين قوات الفرقاطة المضادة للغواصات لهذا الضابط والهدف، تزداد <wiki|param=amplify_dmg>حدة الضرر</wiki> لديها بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "زيادة مقاومة الضرر للغواصة لكل شبكة خريطة",
+      "skill_preview_num_2": "زيادة حدة الضرر للفرقاطة المضادة للغواصات لكل شبكة خريطة"
+    }
+  },
+  "13850": {
+    "name": "السرقة الكبرى",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_display_num_2} و<wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_display_num_3}؛ عند قيادة قوات الفرقاطة المضادة للغواصات، تزداد <wiki|param=amplify_dmg>حدة الضرر</wiki> بمقدار إضافي يبلغ ${skill_display_num_4}؛ وعند قيادة قوات الغواصة، يتم تقليل مدى الكشف المضاد للغواصات لقوات العدو ضد غواصات هذا الضابط بمقدار ${skill_display_num_1} من شبكات الخريطة.",
+    "levelLabels": {}
+  },
+  "12610": {
+    "name": "الوابل المدوي",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتزيد من فرصة الضربة الحاسمة لمهارات الضابط بنسبة ${skill_preview_num_1} لمدة ${skill_display_num_2} من الثواني. تطلق ${skill_display_num_2} من الطلقات على العدو، مسببة ضرر المهارة مع كل طلقة (معامل الضرر ${skill_preview_num_2} لكل طلقة).",
+    "levelLabels": {
+      "skill_preview_num_1": "معدل الضربات الحاسمة",
+      "skill_preview_num_2": "معامل الضرر"
+    }
+  },
+  "12620": {
+    "name": "الحيلة الجريئة",
+    "description": "تزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. لكل مسافة شبكة خريطة بين هذه القوات وهدفها، تزيد حدة الضرر أكثر بمقدار ${skill_display_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر"
+    }
+  },
+  "12630": {
+    "name": "التفوق التكتيكي",
+    "description": "تزيد من <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=officerskill_resilience>مرونة مهارة الضابط</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "تعزيز مرونة مهارة الضابط"
+    }
+  },
+  "12640": {
+    "name": "أسطول الحصن",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
+    }
+  },
+  "12650": {
+    "name": "القلب الشجاع",
+    "description": "عندما تقوم قوات هذا الضابط بتنفيذ ضربة حاسمة باستخدام مهارة الضابط، فإنها تلحق ضررًا إضافيًا بالهدف (معامل الضرر ${skill_display_num_1}). يمكن تفعيل هذا التأثير مرة كل 0.5 ثانية.",
+    "levelLabels": {}
+  }
+}

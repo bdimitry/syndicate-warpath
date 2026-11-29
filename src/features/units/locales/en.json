@@ -1,0 +1,68 @@
+{
+  "title": "Upgrade units with a plan",
+  "intro": "Choose your core army, keep the copies you need and plan every promotion.",
+  "back": "Back to home",
+  "tag": "TRAINING / ARMY",
+  "toc": "In this guide",
+  "headings": [
+    "Reading unit tiers",
+    "Assembly rules",
+    "Coupons & faction",
+    "Before you upgrade"
+  ],
+  "definition": "5.0, 5.1 and 6.0 describe star tiers, not experience levels. The number before the dot is the main tier; the number after it is an additional promotion within that tier.",
+  "columns": [
+    "Tier",
+    "Symbols on the unit card"
+  ],
+  "stars": [
+    "Five silver stars, no stripe",
+    "Five silver stars and one stripe",
+    "One gold star, no stripe",
+    "One gold star and one stripe",
+    "Two gold stars, no stripe",
+    "Two gold stars and one stripe",
+    "Two gold stars and two stripes"
+  ],
+  "rules": [
+    [
+      "Do not spread your materials thin",
+      "Do not assemble many different 5.0, 6.0 and 7.0 units just in case. Choose your core combat units and use materials to advance them."
+    ],
+    [
+      "Keep identical copies",
+      "The steps 5.0 → 5.1, 6.0 → 6.1 and 7.0 → 7.1 require identical units. Do not consume a needed copy when another eligible unit from the same camp can be used."
+    ],
+    [
+      "Plan intermediate assemblies",
+      "For 5.1 → 6.0 and 6.1 → 7.0, use eligible materials from the same camp. Check the assembly requirements in the game first."
+    ]
+  ],
+  "callout": "Build 7.0 only with a plan to turn it into 7.1.",
+  "example": "A 7.1 requires three identical 7.0 units: the main unit and two copies. Three different 7.0 units will not work.",
+  "same": "The same unit model",
+  "coupons": [
+    [
+      "600 gold",
+      "In the armory, you can select a faction for draws for 600 gold. Decide on your main faction before spending coupons."
+    ],
+    [
+      "One faction",
+      "Invest gold coupons in one chosen main faction. Do not switch for individual random cards."
+    ],
+    [
+      "Every 100 coupons",
+      "Choose your main faction for the reward: one random 5-star unit card. You choose the faction, not the specific unit."
+    ]
+  ],
+  "warning": "Use Advanced Unit Disassembly as your main source of prototype pieces",
+  "checks": [
+    "I know which core unit I am developing.",
+    "I know how I will obtain identical copies.",
+    "I am not consuming a needed copy as ordinary material.",
+    "This assembly advances my core army toward its next tier."
+  ],
+  "end": "Unsure about an assembly? Ask in the alliance chat first.",
+  "source": "Based on alliance training letters from 27 October 2026. Check current prices and rewards in the game.",
+  "ready": "Read the guide"
+}

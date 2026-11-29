@@ -1,0 +1,91 @@
+{
+  "zoom": "Agrandir la capture d'écran",
+  "close": "Fermer",
+  "original": "Ouvrir l'original",
+  "note": "Captures d'écran fournies par le joueur. L'interface utilisateur du jeu est en russe ; les prix, les stocks et les remises illustrent ce récit, et non les conditions permanentes du magasin.",
+  "items": {
+    "perfect-ak190": {
+      "title": "Résultat artisanal parfait : AK-190",
+      "alt": "Fenêtre de pièce améliorée avec le tampon Perfect et les statistiques AK-190.",
+      "points": [
+        "Le tampon Perfect et l’étiquette Gold++ montrent le résultat de la fabrication.",
+        "Vérifiez l'emplacement, le type d'unité et les statistiques pour voir si la pièce correspond à votre unité principale.",
+        "La note du bas montre un bonus pour Martyrs’ Watch. Vérifiez la faction de votre unité lorsque vous jugez la pièce."
+      ]
+    },
+    "conversion-filter": {
+      "title": "Étape 2. Filtrer les plans indésirables",
+      "alt": "Filtre de conversion de plan avec tous les camps et types d'unités affichés sélectionnés.",
+      "points": [
+        "Filtrer l'entrée. Cette fenêtre contrôle quels plans sont affichés ; le filtrage ne convertit rien.",
+        "Camp et catégories universelles. Examinez séparément les plans universels : universel ne signifie pas indésirable.",
+        "Type d'unité. Chaque type est actuellement vérifié. Par exemple, pour conserver les plans des obusiers, affichez uniquement les types indésirables et décochez « Гаубицы » (obusiers). Vérifiez la qualité de l'argent sur les cartes ; cet écran n'a pas de filtre de qualité séparé.",
+        "Appuyez sur «ОК», revenez aux cartes et inspectez la sélection réelle avant de confirmer la conversion. Un filtre d’affichage ne protège pas contre une sélection groupée incorrecte."
+      ]
+    },
+    "conversion-store": {
+      "title": "Étape 3. Dépensez des points dans le magasin de conversion",
+      "alt": "Magasin de conversion avec des balances séparées de 650 et 2000, des coffres de plans et de matériaux et des clés d'armurier.",
+      "points": [
+        "Après la conversion, ouvrez « Магазин конверсии » sur la gauche. Ici, vous choisissez les récompenses, pas les plans à sacrifier.",
+        "Les deux monnaies sont distinctes. Ce compte compte 650 points bleus et 2000 points marron. Ne les additionnez pas; faites correspondre l'icône de prix à l'icône de solde.",
+        "Le coffre de matériaux coûte 800 points bleus ; le coffre à plans adjacent coûte 1 800. Un solde de 650 est insuffisant. Lisez la description : un coffre ne garantit pas la sélection d'une pièce spécifique.",
+        "Le coffre de plan de char moyen coûte 6 000 points marron, donc 2 000 sont insuffisants. Choisissez le type d'unité dont vous avez besoin et comparez le coût et le stock. La clé présentée ici est destinée au mécanicien, et non à une clé d'engrenage du calendrier des événements."
+      ]
+    },
+    "dismantling": {
+      "title": "Démantèlement : rendements et pertes",
+      "alt": "Usine de démontage, onglet de démontage des pièces et règle de retour du matériel et du plan du jeu.",
+      "points": [
+        "Ouvrez l'usine de démontage → « Разборка детали » (Démontage de pièces). Ceci diffère du démontage de l'unité, de la réinitialisation et de l'onglet « Улучшенный разбор ».",
+        "La règle du jeu : l'or ++ restitue 50 % des matériaux dépensés ; les autres pièces renvoient tous les matériaux. Les plans ne sont pas retournés.",
+        "Trois parties sont visibles ici. Être répertorié ne signifie pas que chaque pièce est indésirable. Consultez toujours Quick Select, en particulier pour les pièces rares et les doublons utiles.",
+        "« Разобрать » confirme la destruction. Exemple : sur 100 matériaux dépensés en or ++, 50 en retour ; la recréation a besoin des matériaux manquants et d’un nouveau plan. Ce calcul illustre la règle, et non un aperçu de retour présenté dans cette capture d'écran."
+      ]
+    },
+    "alliance-store": {
+      "title": "Alliance Store : achetez pour votre armée",
+      "alt": "Magasin de contributions de l'Alliance avec différents coffres de plans d'unités.",
+      "points": [
+        "Les pièces de contribution paient ces offres. L'exemple de solde est 173 ; comparez-le avec le prix du coffre.",
+        "Le coffre à plans d'obusier est au prix de 2360 ici, tandis que de nombreux autres types d'unités coûtent 4720. Ce sont les prix de cette offre. N'achetez pas un type d'unité non pertinent simplement parce qu'il est disponible.",
+        "Les coffres de matériaux et les coffres de plans résolvent différentes pénuries. « Распродано » signifie épuisé ; vérifiez la minuterie de rafraîchissement."
+      ]
+    },
+    "arena-store": {
+      "title": "Arena Store : plans, matériaux et mécanique",
+      "alt": "Arena Store avec des coffres, des clés d'armurier, des prix et des étiquettes épuisées.",
+      "points": [
+        "Plusieurs coffres portent des noms similaires. Ouvrez chaque description avant d'acheter : plan ou matériaux, quelle qualité, aléatoire ou sélectionnable ?",
+        "Les clés d'armurier développent la mécanique plutôt que de fabriquer directement des pièces. Les rouages ​​ci-dessous sont des composants d'unité, et non des matériaux de fabrication de pièces.",
+        "Les remises, le stock et le minuteur font partie de cette rotation de magasin. Donnez la priorité à votre armée de base plutôt que de tout acheter en solde."
+      ]
+    },
+    "base-workshop": {
+      "title": "Trouver l'atelier et l'usine de démontage",
+      "alt": "Base avec l'atelier de pièces détachées près du centre et l'usine de démontage en haut à gauche.",
+      "points": [
+        "Le bâtiment intitulé « Мастерская запчастей » est l'atelier de pièces détachées. Regardez ici pour l'artisanat et l'entrée dans la conversion de plans.",
+        "Le « Разборочный комплекс » est un bâtiment séparé : l'usine de démontage avec l'onglet de démontage des pièces montré plus haut. Ces bâtiments et opérations diffèrent."
+      ]
+    },
+    "campaign-auto-disassembly": {
+      "title": "Campagne : activer le démontage automatique des pièces en cuivre",
+      "alt": "Écran de campagne avec la case à cocher Démontage automatique des pièces en cuivre activée en bas à gauche.",
+      "points": [
+        "La case à cocher se trouve directement en bas à gauche de l'écran principal de la campagne : « Автоматически разбирать детали уровня Медь ». Il est activé ici. « Медь » signifie Cuivre, le niveau de bronze abordé dans ce guide.",
+        "La zone de récompense accumulée est à droite du centre et indique actuellement toutes les récompenses réclamées. La case à cocher recycle le butin concerné ; il ne transforme pas les objets en or, n'améliore pas la qualité des chutes et n'achète pas d'énergie."
+      ]
+    },
+    "conversion-selection": {
+      "title": "Étape 1. Ouvrez la conversion et inspectez les cartes",
+      "alt": "Écran principal de conversion de plan avec deux cartes de plan, filtre et bouton de confirmation.",
+      "points": [
+        "Ouvrez « Конвертировать ». La description de gauche explique que les plans deviennent des points de recherche ou de recherche avancée pour le magasin de conversion.",
+        "Les cartes montrent un canon d'avion NS-37 et un plan de lance-roquettes de 48 cartouches. Ils illustrent l'interface et non une recommandation de détruire ces éléments particuliers. Vérifiez chacun par rapport à votre plan d’unité.",
+        "Ouvrez « Фильтр » pour filtrer par camp et type d'unité. La capture d'écran suivante explique ces paramètres.",
+        "Utilisez « Конвертировать » uniquement après avoir examiné votre sélection actuelle. Vérifiez les plans dépensés et la monnaie gagnée avant de confirmer ; visitez le magasin après la conversion."
+      ]
+    }
+  }
+}

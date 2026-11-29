@@ -1,15 +1,9 @@
+import {loadLocales} from './loadLocales';
 import {pageUrl} from './siteRoutes';
 import React, {useEffect, useRef, useState} from 'react';
 import './siteNavigation.css';
 
-const labels = {
-  ru: ['Разделы','Поиск по разделам','На этой странице','Закрыть','Ничего не найдено','Развитие базы','Офицерские сборки','Калькулятор строительства','Наверх'],
-  en: ['Explore','Search guides','On this page','Close','No results','Base progression','Officer builds','Building calculator','Back to top'],
-  pl: ["Sekcje","Szukaj w poradnikach","Na tej stronie","Zamknij","Brak wyników","Podstawowa progresja","Zestawy oficerów","Kalkulator budowy","Wróć na górę"],
-  pt: ["Seções","Pesquisar guias","Nesta página","Fechar","Nenhum resultado","Progressão básica","Formações de oficiais","Calculadora de construção","Voltar ao topo"],
-  vi: ['Khám phá','Tìm hướng dẫn','Trên trang này','Đóng','Không có kết quả','Phát triển căn cứ','Đội hình sĩ quan','Máy tính xây dựng','Về đầu trang'],
-  ar: ['الأقسام','ابحث في الأدلة','في هذه الصفحة','إغلاق','لا توجد نتائج','تطوير القاعدة','تشكيلات الضباط','حاسبة البناء','العودة إلى الأعلى'],
-};
+const labels = loadLocales(import.meta.glob('./features/site-navigation/locales/*.json', {eager:true, import:'default'}));
 
 export default function SiteNavigation({lang, page, guides, homeLabels}) {
   const [explore, search, onPage, close, empty, progression, officers, calculator, top] = labels[lang];
@@ -55,8 +49,8 @@ export default function SiteNavigation({lang, page, guides, homeLabels}) {
     return () => window.removeEventListener('keydown', onShortcut);
   }, []);
   const groups = [
-    [progression, ['construction','calculator','units','research','parts','events','combat']],
-    [officers, ['recommendations','tanks','infantry','artillery','aircraft','naval']],
+    [progression, ['construction','calculator','units','research','parts','events','combat','quiz']],
+    [officers, ['officers','builds','recommendations','tanks','infantry','artillery','aircraft','naval']],
     [homeLabels[2], ['sponsors']],
   ];
   const items = {...guides, calculator: {title: calculator}};
@@ -75,7 +69,7 @@ export default function SiteNavigation({lang, page, guides, homeLabels}) {
             const visible = ids.filter(matches);
             return visible.length > 0 && <div key={heading}><h3>{heading}</h3><ul>{visible.map(id => <li key={id}><a aria-current={id === page ? 'page' : undefined} href={id === 'calculator' ? `${pageUrl(lang, 'construction')}#construction-calculator` : pageUrl(lang, id)} onClick={() => dialog.current.close()}>{items[id].title}<span aria-hidden="true">↗</span></a></li>)}</ul></div>;
           })}</div>
-          {!Object.keys(items).some(matches) && <p role="status">{empty}</p>}
+          {!groups.some(([, ids]) => ids.some(matches)) && <p role="status">{empty}</p>}
           {!query.trim() && <div className="site-nav-home">{['manual','approach','alliance'].map((id,index) => <a key={id} href={`${pageUrl(lang)}#${id}`} onClick={() => dialog.current.close()}>{homeLabels[index]}</a>)}</div>}
         </> : <ul className="site-nav-sections">{sections.map(({href, title}) => <li key={href}><a href={href} aria-current={href === active ? 'location' : undefined} onClick={() => dialog.current.close()}>{title}</a></li>)}</ul>}
       </div>

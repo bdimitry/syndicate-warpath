@@ -1,0 +1,31 @@
+{
+  "deferTitle": "La défense flexible et la frappe de précision peuvent attendre",
+  "defer": "La défense flexible et la frappe de précision ne sont pas requises pour accéder à la recherche de niveau 200. Débloquez d’abord le plafond de la faction de votre unité principale afin que les dépenses sur ces deux nœuds secondaires ne le retardent pas. Revenez-y une fois que le premier plafond de faction est ouvert ou plus tard, en fonction des besoins de votre liste.",
+  "industry": [
+    "Industrie",
+    "Arbre de l'industrie ancienne avec plusieurs nœuds marqués Max.",
+    "Recherchez Max dans tout l’arbre. Cette capture d'écran montre sa première section."
+  ],
+  "advanced": [
+    "Industrie avancée",
+    "Nœuds Advanced Industry ultérieurs affichant les rangs 4/5 et 3/4.",
+    "Le nœud logistique des matériaux est toujours au 3/4. Des nœuds comme celui-ci restent sur votre liste si vous souhaitez compléter l'arbre entier."
+  ],
+  "city": [
+    "Honneurs de la ville : la route vers Liberator",
+    "Arbre des honneurs de la ville tardive avec la carte Libérateur et 6/10 nœuds à gauche.",
+    "Utilisez Liberator comme point de terminaison. Après l'avoir atteint, revenez aux nœuds en dessous de leur maximum, comme les nœuds 6/10 montrés ici."
+  ],
+  "military": [
+    "Arbre militaire : cartes de faction en route vers 120",
+    "Les cartes de faction des gardes soviétiques, des troupes de chars et des divisions mécanisées.",
+    "Trouvez la colonne des emblèmes de faction et ouvrez la carte de votre faction. Vérifiez le bouchon dans sa description avant de commencer la recherche."
+  ],
+  "level200": [
+    "Arbre militaire : nœuds secondaires et cartes de faction",
+    "Défense flexible et frappe de précision à côté de trois cartes de faction.",
+    "Défense flexible. Le 2/10 affiché correspond à la progression de ce compte.",
+    "Frappe de précision. Le 7/10 affiché correspond à la progression de ce compte.",
+    "Les cartes de faction sont à droite. Pour votre premier plafond de niveau 200, choisissez la carte de faction de votre unité principale."
+  ]
+}

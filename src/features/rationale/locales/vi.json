@@ -1,0 +1,63 @@
+{
+  "label": "Vì sao nên làm vậy",
+  "home": "Bắt đầu từ điểm nghẽn: thiếu bản sao thì xem đơn vị, thiếu vật liệu thì xem linh kiện, chưa rõ thứ tự thì xem nghiên cứu. Giải quyết nhu cầu cụ thể rồi kết hợp lịch để nhận thêm thưởng từ việc vốn cần làm.",
+  "research": [
+    "Thưởng kinh tế hỗ trợ nhiều nâng cấp về sau: nguồn tài nguyên và tốc độ phát triển quyết định tần suất tăng sức mạnh. SyndiCate ưu tiên nền tảng đó, đồng thời giữ tiến độ City Honors và một đơn vị dùng được ở cấp 120. Nếu chỉ có một hàng nghiên cứu, luân phiên các hướng; không bắt buộc mua thêm hàng.",
+    "City Honors cải thiện tính điểm và mở thưởng sự kiện. Sau khi đi tới mục tiêu chính, hoàn thiện cả nhánh giúp các hoạt động khác hiệu quả hơn. Thưởng các chu kỳ sau hỗ trợ phát triển trước khi đào sâu quân sự.",
+    "Mở giới hạn 200 không tự tăng cấp đơn vị; nâng thật vẫn cần tài nguyên. Lộ trình xây kinh tế và hỗ trợ sự kiện trước, rồi đầu tư một đơn vị chủ lực. Mở nhiều giới hạn cùng lúc tạo nhiều nhu cầu đắt đỏ.",
+    "Một hướng hoàn tất tiến tới thẻ cụ thể. Chia cùng lượng tài nguyên cho nhiều loại có thể khiến mọi hướng đều dang dở. Thẻ mục tiêu đầu tiên là mốc rõ ràng để xét lại ưu tiên.",
+    "Sau mốc chủ lực, chỉ đầu tư một nhánh có thể bỏ sót điểm yếu khác. So lợi ích nghiên cứu kế tiếp với nhu cầu đội hình và kinh tế. Cân bằng là giải quyết điểm nghẽn hữu ích, không phải mọi nhánh cùng cấp."
+  ],
+  "researchTracks": [
+    "Kinh tế hỗ trợ tài khoản, không chỉ một loại quân. Thưởng hữu ích hoạt động sớm sẽ giúp nhiều hành động về sau hơn.",
+    "Yêu cầu tối thiểu giữ tài nguyên cho đường tới hiệu quả cuối. Nâng tối đa từng nút trước sẽ trì hoãn kết quả đó; hoàn thiện cả nhánh làm sau.",
+    "Trong lúc phát triển kinh tế vẫn cần đơn vị chiến đấu và làm nhiệm vụ. Một mục tiêu cấp đủ dùng tránh phân tán cho nhiều loại."
+  ],
+  "units": {
+    "tiers": "Bậc sao quyết định yêu cầu ghép; cấp kinh nghiệm là phần khác. Đơn vị cấp cao vẫn có thể sai bậc sao để làm nguyên liệu.",
+    "rules": [
+      "Mẫu khác không thay thế bản sao giống nhau khi công thức yêu cầu. Nguyên liệu phân tán bị giữ trong đơn vị trung gian.",
+      "Nguyên liệu cùng phe phù hợp có thể thay thẻ thường, còn bản sao cần thiết sẽ phải kiếm lại nếu tiêu mất. Giữ nó để tránh điểm nghẽn mới.",
+      "Kế hoạch nối lần ghép hiện tại với bước sau. Nếu không, có thể tạo đơn vị trung gian mà thiếu bản sao để đi tiếp."
+    ],
+    "assembly": "Một đơn vị chính cộng hai bản sao giải thích quy tắc 7.0: lần ghép đắt phải hướng tới 7.1 cần dùng. Đây là kế hoạch tài nguyên, không cấm tạm dùng 7.0 sẵn có.",
+    "coupons": [
+      "Chọn phe hữu ích khi đã quyết định đội hình. Chi phí chọn phục vụ một kế hoạch thay vì đổi liên tục.",
+      "Một phe tập trung thẻ theo hướng đã chọn. Không bảo đảm đúng mẫu nhưng tránh chia phiếu hạn chế cho nhiều kế hoạch.",
+      "Chọn cùng phe ở mốc thưởng để hỗ trợ kế hoạch. Đơn vị vẫn ngẫu nhiên, không tính là bản sao còn thiếu chắc chắn."
+    ],
+    "warning": "SyndiCate khuyên tháo dỡ đơn vị dư bậc 7.0–7.2 của phe có mảnh nguyên mẫu bạn cần. Giữ phiếu cho hòm phe chủ lực. Kiểm tra mục hoàn trả trước. Tháo dỡ làm mất đơn vị, nên giữ đơn vị chiến đấu và bản sao cần để ghép.",
+    "checks": "Kiểm tra trước xác nhận ít tốn hơn sửa sau khi đã mất thẻ. Hỏi liên minh khi một bản sao vừa có thể dùng chiến đấu vừa làm nguyên liệu."
+  },
+  "events": {
+    "days": [
+      "Thu thập vốn đã có ích; giai đoạn khớp thêm thưởng mà không cần phiếu hay tăng tốc. Vẫn thu thập các ngày khác.",
+      "Tăng lực chiến và dùng tăng tốc tính khác nhau. Ghép nâng cấp hữu ích với đúng giai đoạn; giữ chìa khóa đến khi nhiệm vụ ghi rõ.",
+      "Bắt đầu nghiên cứu trước và hoàn tất lúc tính sức mạnh. Hàng vẫn chạy; xét riêng điểm phút tăng tốc.",
+      "Phiếu dễ để dành đúng ngày. Quay vừa lấy thẻ vừa có thưởng, nhưng đừng đổi phe hay ghép đồ không cần chỉ để lấy điểm.",
+      "Hai hướng cho phép hoàn tất việc hữu ích hơn. Công trình đắt không cần có thể tốn hơn thưởng nhận được.",
+      "Điểm phụ thuộc tăng tốc đúng loại. Dùng cho sản xuất hoặc nghiên cứu cần thiết, không tiêu chỉ vì đến thứ Bảy.",
+      "Ngày tổng hợp là thêm cơ hội làm việc hữu ích, không phải lý do dùng hết kho cuối tuần."
+    ],
+    "steps": [
+      "Một sự kiện có thể tính còn sự kiện kia không. Kiểm tra cả hai tránh chỉ nhận một phần thưởng dự kiến.",
+      "Thưởng theo mốc. Tài nguyên chưa đủ mốc tiếp có thể hữu ích hơn nếu giữ sang lượt khác.",
+      "Khớp nhiệm vụ giúp nhận thêm thưởng từ cùng hành động cần làm, không yêu cầu tiêu thêm vô ích.",
+      "Điểm không chuyển giai đoạn. Sau mục tiêu, phần dư có thể đủ thưởng khác ở khung phù hợp sau."
+    ],
+    "honors": "Battle Honors có thêm tượng sĩ quan nên cùng khoản dự định có thể nhận thưởng hữu ích hơn. Không phải lần tiêu nào cũng đáng: so mốc đạt được, thưởng thật và nâng cấp phải hoãn.",
+    "plan": "Có kho tài nguyên không tự khiến việc tiêu là đúng. Bốn điều kiện giúp phát triển và thưởng hỗ trợ nhau thay vì tranh cùng tài nguyên.",
+    "sources": "Sự kiện thay đổi và lịch cũ có thể trông thuyết phục. Nguồn cho biết xuất xứ; ưu tiên nhiệm vụ và giờ hiện tại trong game."
+  },
+  "parts": {
+    "materials": "Bản vẽ và vật liệu hạn chế chế tạo riêng. Rương chọn và vật liệu đa dụng bù thiếu tương lai; dùng thiếu mục tiêu có thể thừa sai loại.",
+    "campaign": "Đồng không cần cung cấp vật liệu cho lần chế tạo sau, trong khi đồ yếu không còn nâng chủ lực. Tự tháo giải phóng vật liệu đều đặn. Ngoại lệ là tài khoản mới còn cần đồng lấp ô trống.",
+    "blueprints": "Bản vẽ không dùng nằm kho không tăng chiến đấu. Chuyển đổi đưa giá trị vào mục tiêu hiện tại nhưng mất bản gốc; đội tương lai, ô đa dụng hoặc đổi hiện đại có thể vẫn cần nó.",
+    "perfect": "Bộ trang bị hữu ích hoạt động ngay; chế tạo lặp tiêu bản vẽ mà không bảo đảm kết quả tốt hơn. Lấp ô cần trước giảm phụ thuộc may mắn. Tính cả mất mát khi tháo vàng ++.",
+    "choice": "Chỉ số hữu ích khi giải quyết nhiệm vụ đơn vị. Tổng lực cao chưa chứng minh hiệu quả đúng mục tiêu. So vai trò và chỉ số thực với cùng sĩ quan, hiệu ứng.",
+    "mechanic": "Thợ máy chỉ tăng chỉ số được hỗ trợ. Nếu thiếu xuyên giáp, cơ động hoặc dòng đặc biệt khác, thêm cờ lê không tự sửa được. Xác định điểm yếu trước khi chọn nâng hoặc thay đồ.",
+    "dismantle": "Tháo trả vật liệu nhưng hủy đồ và không hoàn bản vẽ. Vàng ++ còn mất nửa vật liệu. Chuyển món hữu ích sang đơn vị khác có thể tốt hơn tháo rồi chế tạo lại.",
+    "sources": "Nguồn đều và sự kiện liên minh giúp bớt mua ngẫu nhiên. Tiền cửa hàng còn dùng cho nhu cầu khác nên so thưởng thật với phần thiếu. Hỗ trợ đồng đội trong lính dù cũng giúp kết quả chung.",
+    "routine": "Thói quen nối thu nhập với bộ đồ có kế hoạch: chiến lợi phẩm thành vật liệu, bản vẽ dư thành mua đúng mục tiêu, thao tác không thể hoàn tác được kiểm tra. Giảm đồ thừa và chi phí sửa sai."
+  }
+}

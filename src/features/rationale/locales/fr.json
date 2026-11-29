@@ -1,0 +1,63 @@
+{
+  "label": "Pourquoi cela aide",
+  "home": "Commencez par votre contrainte actuelle : les copies manquantes signifient le guide des unités ; les matériaux manquants désignent les pièces ; des priorités floues signifient recherche. Résolvez un problème spécifique, puis utilisez le calendrier pour gagner des récompenses supplémentaires grâce aux actions dont vous avez déjà besoin.",
+  "research": [
+    "Les bonus économiques soutiennent de nombreuses améliorations ultérieures : les revenus en ressources et la vitesse de développement déterminent la fréquence à laquelle vous pouvez améliorer l'armée. SyndiCate donne la priorité à cette fondation, tandis que les City Honors et le niveau 120 préservent la progression de l'événement et une unité de combat utilisable. Avec une file d'attente, des chemins alternés ; les objectifs parallèles ne nécessitent pas d'achat de files d'attente.",
+    "City Honors améliore le score des événements et l’accès aux récompenses. Après avoir atteint le chemin clé, terminer la branche renforce d’autres actions utiles. Les récompenses des cycles ultérieurs peuvent alors soutenir le développement avant que les fournitures ne soient utilisées dans la recherche militaire approfondie.",
+    "Un plafond de niveau 200 ne nivelle pas l'unité à votre place ; les mises à niveau réelles coûtent toujours des ressources. Ce plan construit d’abord un soutien économique et événementiel, puis investit dans une unité principale. Débloquer les plafonds pour de nombreuses unités crée plusieurs demandes coûteuses à la fois.",
+    "Un chemin cible terminé atteint une carte spécifique. Répartir les mêmes fournitures entre plusieurs types peut laisser chaque chemin inachevé. La première carte cible est une étape claire à laquelle il faut réévaluer les priorités.",
+    "Une fois que l’unité centrale a atteint son objectif, de nouvelles dépenses dans une seule branche pourraient laisser d’autres faiblesses sans surveillance. Comparez les prochains avantages de la recherche avec les contraintes actuelles de votre armée et de votre économie. L’équilibre signifie répondre à des besoins utiles, et non à des niveaux égaux partout."
+  ],
+  "researchTracks": [
+    "Le progrès économique soutient ce compte, et pas seulement un type de troupes. Les bonus utiles antérieurs profitent davantage aux actions qui suivent.",
+    "Les conditions préalables minimales permettent aux fournitures d'avancer vers l'effet utile final. Maximiser chaque nœud intermédiaire en premier retarde ce résultat ; l'achèvement complet vient ensuite.",
+    "Une unité utilisable est toujours nécessaire pour le combat et les tâches liées au développement économique. Un objectif de niveau maximum fournit ce minimum sans répartir les ressources sur plusieurs types."
+  ],
+  "units": {
+    "tiers": "Les niveaux Star définissent les exigences d’assemblage ; les niveaux d’expérience servent un objectif différent. Une unité avec une grande expérience peut toujours ne pas avoir le bon niveau d'étoile pour le matériel requis.",
+    "rules": [
+      "Des modèles différents ne peuvent pas remplacer des copies identiques lorsque cela est nécessaire. Les matériaux dispersés restent enfermés dans les unités intermédiaires au lieu de faire avancer l'unité centrale.",
+      "Une autre unité éligible du même camp peut servir de matériel ordinaire, tandis qu'une copie identique nécessaire devra être obtenue à nouveau. Le conserver évite de créer une nouvelle pénurie.",
+      "La planification relie l’assemblée d’aujourd’hui à la suivante. Sinon vous pouvez créer une unité intermédiaire sans les copies nécessaires pour continuer."
+    ],
+    "assembly": "L'unité principale plus deux copies identiques expliquent la règle 7.0 : un assemblage intermédiaire coûteux doit supporter la cible 7.1. Il s'agit d'un plan de dépenses de l'alliance, et non d'une interdiction d'utiliser temporairement une version 7.0 existante.",
+    "coupons": [
+      "Choisir une faction est utile lorsque l'armée cible est déjà décidée. Le coût de sélection prend alors en charge un seul plan plutôt que des changements répétés.",
+      "Une faction concentre les cartes entrantes dans la direction que vous avez choisie. Il ne garantit pas un modèle spécifique, mais évite de diviser les coupons limités entre les forfaits concurrents.",
+      "Choisissez la même faction pour la récompense d'étape afin de soutenir le plan. L'unité individuelle reste aléatoire, ne la comptez donc pas comme une copie manquante garantie."
+    ],
+    "warning": "SyndiCate recommande de démanteler les unités 7.0 à 7.2 excédentaires de la faction dont vous avez besoin des prototypes. Enregistrez des coupons pour les caisses de votre faction principale. Vérifiez d'abord l'aperçu du retour. Le démontage consomme l'unité, conservez donc les unités de combat et les copies nécessaires au montage.",
+    "checks": "Vérifier avant confirmation coûte moins cher que corriger une carte consommée. Demandez à l'alliance quand la même copie pourrait être une cible de combat ou du matériel pour une autre assemblée."
+  },
+  "events": {
+    "days": [
+      "La collecte fournit de toute façon des ressources utiles ; une étape de correspondance ajoute des récompenses sans coupons ni rushes. Continuez à vous rassembler les autres jours également.",
+      "Les gains de puissance et l’utilisation précipitée ont des scores différents. Faites correspondre la progression de base utile à l’étape ; conserver des clés limitées jusqu'à ce que la liste de notation les inclue explicitement.",
+      "Commencez la recherche à l’avance et alignez son achèvement sur une étape de notation de puissance. La file d'attente continue d'avancer ; évaluer séparément les scores de pointe.",
+      "Les coupons sont faciles à conserver pour leur journée de notation. Le dessin peut alors également rapporter des récompenses d'événement, mais ne changez jamais de faction ni n'assemblez des unités indésirables juste pour des points.",
+      "Deux options de développement vous permettent de terminer celle qui est la plus utile. Un bâtiment inutilement coûteux peut coûter plus cher que sa récompense d'événement.",
+      "Les points ici dépendent des dépenses urgentes éligibles. Accélérez la production ou la recherche utile au lieu de consommer des fournitures simplement parce que c'est samedi.",
+      "La journée mixte est une autre fenêtre pour des tâches et des récompenses utiles, pas une raison pour vider les stocks avant la fin du week-end."
+    ],
+    "steps": [
+      "Un événement peut marquer une action alors que l'autre ne le fait pas. Cocher les deux évite de gagner seulement une partie des récompenses attendues.",
+      "Les récompenses ont des seuils. Les fournitures qui ne peuvent pas atteindre la prochaine récompense choisie peuvent être plus utiles conservées pour une autre étape.",
+      "Le score correspondant rapporte plus de récompenses pour la même action utile. Cela permet d'économiser des fournitures plutôt que d'exiger des dépenses supplémentaires inutiles.",
+      "Les points d’étape ne sont pas reportés. Après votre objectif, le reste peut atteindre une autre récompense dans une fenêtre de correspondance ultérieure."
+    ],
+    "honors": "Battle Honors ajoute des statues d'officiers, de sorte que les mêmes dépenses prévues peuvent rapporter un ensemble de récompenses plus utiles. Cela ne rend pas chaque dépense rentable : comparez les étapes réalisables, les récompenses réelles et le développement que vous retarderiez.",
+    "plan": "Avoir des fournitures ne justifie pas en soi une dépense. Les quatre contrôles alignent le développement du compte sur les récompenses plutôt que de les mettre en concurrence pour la même ressource.",
+    "sources": "Les événements changent et les anciens horaires peuvent sembler convaincants. Les sources montrent d'où viennent les conseils ; la liste de scores et le chronomètre de votre événement en cours sont prioritaires."
+  },
+  "parts": {
+    "materials": "Les plans et les matériaux limitent la fabrication séparément. Des coffres de choix et des matériaux universels peuvent résoudre une future pénurie ; les dépenser sans objectif peut vous laisser avec beaucoup de mauvais types.",
+    "campaign": "Le cuivre inutile peut fournir le prochain vaisseau, tandis qu'une pièce finie faible n'améliore plus votre unité de base. Le démontage automatique libère régulièrement les matériaux sans travail manuel. Les premiers comptes qui ont encore besoin de cuivre pour les emplacements vides sont l'exception.",
+    "blueprints": "Un plan inutilisé n’offre aucun avantage de combat lorsqu’il est stocké. La conversion redirige sa valeur vers un objectif actuel, mais consomme l'original : les unités futures, les emplacements universels ou la conversion moderne peuvent encore en avoir besoin.",
+    "perfect": "Un chargement fonctionnel fonctionne maintenant ; les métiers répétés consomment des plans limités sans garantir un meilleur résultat. Remplir d’abord les emplacements utiles réduit le recours à la chance. Incluez les pertes de démantèlement Gold ++ dans la comparaison.",
+    "choice": "Une statistique est précieuse lorsqu’elle résout la tâche de cette unité. Une puissance totale plus élevée ne prouve pas de meilleures performances contre la cible. Comparez les statistiques et les rôles réels sous les mêmes officiers et buffs.",
+    "mechanic": "Le mécanicien améliore uniquement ses statistiques prises en charge. Si la pénétration, la mobilité ou une autre statistique spéciale est la contrainte, davantage de clés ne la résoudront pas automatiquement. Identifiez la faiblesse avant de choisir un mécanicien ou une pièce de rechange.",
+    "dismantle": "Le démontage recycle les matériaux mais détruit l'objet et ne restitue pas son plan. Gold ++ perd également la moitié de ses matériaux. Déplacer une pièce utile vers une autre unité peut donc éviter le démontage et la refonte ultérieurs.",
+    "sources": "Les sources stables et les événements d'alliance offrent des opportunités sans achats aléatoires. La monnaie du magasin répond également à d’autres besoins, alors faites correspondre la récompense réelle à votre pénurie. Aider les alliés des parachutistes soutient également le résultat partagé.",
+    "routine": "Ces habitudes lient le revenu quotidien à un chargement planifié : le butin devient du matériel, les plans excédentaires financent des achats ciblés et les actions irréversibles sont vérifiées. Moins de fournitures sont utilisées pour des articles non désirés ou pour corriger des erreurs."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Bài kiểm tra hướng dẫn",
+  "intro": "Xem ảnh trong trò chơi và xác định chi tiết được đánh dấu. Bạn có thể bỏ qua câu hỏi.",
+  "general": "Bài tổng hợp",
+  "start": "Bắt đầu",
+  "prompt": "Lời giải thích nào mô tả vị trí được đánh dấu?",
+  "submit": "Nộp bài",
+  "correct": "Đúng",
+  "incorrect": "Sai",
+  "skipped": "Bỏ qua",
+  "solution": "Đáp án đúng",
+  "restart": "Bài mới",
+  "topic": "Chủ đề"
+}

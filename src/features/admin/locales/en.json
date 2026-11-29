@@ -1,0 +1,10 @@
+{
+  "title": "Administrator sign-in",
+  "email": "Email",
+  "password": "Password",
+  "submit": "Sign in",
+  "logout": "Sign out",
+  "unavailable": "Configure Supabase to enable sign-in.",
+  "error": "Request failed. Check your details and connection.",
+  "pending": "Please wait…"
+}

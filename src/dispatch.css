@@ -105,3 +105,5 @@ footer {background:#171917;color:#d5d1c6} footer .footer-brand {color:#fff}
 .guide-layout article .parts-example p {color:#e9e1d6}
 .guide-layout aside {max-height:calc(100dvh - 115px);overflow:auto;top:90px}
 @media(max-width:900px){.guide-layout aside{max-height:none}}
+.quiz-controls label,.quiz-controls select {min-width:0;max-width:100%}
+@media(max-width:650px){.quiz-controls label{display:grid;width:100%;gap:6px}.quiz-controls select{width:100%}}

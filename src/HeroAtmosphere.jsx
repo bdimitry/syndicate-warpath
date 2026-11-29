@@ -1,12 +1,8 @@
+import {loadLocales} from './loadLocales';
 import React,{useState} from 'react';
 import LivingBanner from './LivingBanner';
 
-const labels={
-  ru:['Приостановить анимацию','Включить анимацию'],
-  en:['Pause animation','Play animation'],
-  vi:['Tạm dừng hiệu ứng','Bật hiệu ứng'],
-  ar:['إيقاف الحركة مؤقتًا','تشغيل الحركة']
-};
+const labels=loadLocales(import.meta.glob('./features/banner/locales/*.json', {eager:true, import:'default'}));
 export default function HeroAtmosphere({lang}){
   const [paused,setPaused]=useState(false);
   return <>

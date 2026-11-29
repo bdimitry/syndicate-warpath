@@ -1,0 +1,206 @@
+{
+  "title": "Peças: transforme o bronze em um carregamento mais forte",
+  "intro": "Construa um suprimento constante de materiais, converta projetos excedentes e equipe sua unidade principal para o trabalho real.",
+  "tag": "EQUIPAMENTO / DESENVOLVIMENTO",
+  "back": "De volta para casa",
+  "toc": "Neste guia",
+  "ready": "Leia o guia",
+  "sourceLabel": "Leia mais",
+  "summary": [
+    "Ative a desmontagem automática da campanha bronze.",
+    "Converta prata excedente e projetos indesejados após verificá-los.",
+    "Construa um carregamento útil antes de perseguir artesanato perfeito."
+  ],
+  "sections": [
+    {
+      "id": "materials",
+      "title": "Plantas, materiais e peças acabadas",
+      "paragraphs": [
+        "Um projeto define o que você pode criar. Os materiais pagam pela elaboração. Uma peça finalizada equipa uma unidade e fornece estatísticas. Possuir projetos não significa que você tenha materiais suficientes para um carregamento completo.",
+        "Os materiais das peças são diferentes das engrenagens de modificação da unidade e dos materiais de construção. Leia as descrições dos itens. Materiais de qualidade inferior podem ser sintetizados em qualidades superiores; verifique a relação atual e o custo extra antes de confirmar."
+      ],
+      "bullets": [
+        "Abra baús de escolha para uma escassez específica.",
+        "Guarde materiais universais para o tipo que falta.",
+        "Não sintetize todo o seu estoque sem um plano de elaboração."
+      ]
+    },
+    {
+      "id": "campaign",
+      "title": "A caixa de seleção de desmontagem automática bronze da campanha",
+      "paragraphs": [
+        "Na tela principal da campanha, habilite “Автоматически разбирать детали уровня Медь” no canto inferior esquerdo. “Медь” é Cobre, o nível bronze discutido aqui. Isso recicla as peças recebidas elegíveis em materiais, em vez de armazenar itens acabados; não melhora a qualidade da gota.",
+        "Depois de usar um equipamento mais forte, este é um hábito diário útil. Com a caixa desmarcada, os materiais não se perdem: eles ficam amarrados em partes até serem desmontados manualmente."
+      ],
+      "bullets": [
+        "Abra a tela principal da campanha.",
+        "Ative a desmontagem automática da peça de cobre no canto inferior esquerdo.",
+        "Reivindique as recompensas disponíveis e verifique seus materiais e se a configuração persiste.",
+        "Inspecione o bronze mais antigo separadamente; não presuma que a caixa de seleção limpa todo o inventário."
+      ],
+      "callout": "No início, preencha primeiro os slots de equipamento vazios. Guarde o bronze que ainda precisar antes de ativar a reciclagem automática."
+    },
+    {
+      "id": "blueprints",
+      "title": "Converter projetos excedentes",
+      "paragraphs": [
+        "Quando as peças de prata não servirem mais ao seu exército principal, converta os projetos de prata excedentes. Faça o mesmo com tipos de unidades fora do seu plano de desenvolvimento. Não acumule itens que você não tem utilidade.",
+        "Caminho: base → Oficina de peças → Conversão/Conversão de Blueprint. A entrada pode estar acima do edifício ou dentro do seu menu, dependendo da versão. A conversão transforma projetos em pontos de pesquisa, que você gasta na Loja de Conversão. Não é uma troca direta de projetos um por um."
+      ],
+      "bullets": [
+        "Abra a conversão do Blueprint no Workshop de peças.",
+        "Filtre por acampamento e tipo de unidade. Esta captura de tela não possui filtro de qualidade separado; inspecione a qualidade da prata nos cartões de planta.",
+        "Selecione itens indesejados e inspecione projetos raros e a visualização do ponto individualmente.",
+        "Confirme a conversão e abra sua loja.",
+        "Compre plantas ou materiais necessários. Um baú aleatório é diferente de um seletor."
+      ],
+      "example": {
+        "title": "Exemplo: um exército focado em artilharia",
+        "text": "Converta o excedente de prata e projetos para unidades que você não planeja usar e, em seguida, direcione os pontos para a artilharia. Mantenha os projetos necessários para um futuro segundo exército ou uma conversão moderna. Inspecione ouro + e ++ individualmente."
+      },
+      "callout": "Nunca selecione cegamente cada projeto dourado. Verifique primeiro a compatibilidade atual e futura, slots universais e opções de conversão modernas.",
+      "sources": [
+        "conversion",
+        "workshop"
+      ]
+    },
+    {
+      "id": "perfect",
+      "title": "Compreendendo o artesanato “perfeito”",
+      "paragraphs": [
+        "“Perfeito” é um termo comunitário para um resultado de elaboração bem-sucedido. Distinga o nível de qualidade (ouro, ouro +, ouro ++) do valor estatístico dentro de sua faixa possível. As cores correspondentes não garantem estatísticas correspondentes.",
+        "Para peças clássicas, um resultado de fabricação aprimorado pode significar uma peça dourada + de um projeto dourado ou uma peça dourada ++ de um projeto dourado +. Esses são possíveis resultados bem-sucedidos, não uma receita garantida para atualizar um item equipado. Uma estatística máxima dentro de um nível é diferente de passar para o próximo nível.",
+        "O artesanato pode produzir um resultado melhorado. Um modelo relevante de ouro comum pode, portanto, ainda ser útil para outra tentativa. Uma atualização não é garantida: use as informações atuais do jogo para probabilidades e condições, e não afirmações de que um número fixo de falhas garante o sucesso.",
+        "Primeiro equipe um carregamento funcional. Em seguida, escolha uma peça importante e compare o custo de uma nova tentativa com a prévia da desmontagem. Obter um projeto aprimorado e um melhor resultado de elaboração são resultados separados, não uma cadeia garantida."
+      ],
+      "example": {
+        "title": "Um exemplo sem probabilidades inventadas",
+        "text": "Se você já possui uma arma de ouro útil, compare outra tentativa com a criação de uma proteção ou motor ausente. A elaboração repetida não deve deixar sua unidade principal sem um equipamento funcional."
+      },
+      "callout": "Os sinais de qualidade plus não são níveis mecânicos. Gold ++ ainda precisa das estatísticas corretas e da compatibilidade de unidades.",
+      "sources": [
+        "perfect"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "Escolha as peças para a função da unidade",
+      "paragraphs": [
+        "Comece com a função, depois estatísticas, compatibilidade, acampamento e custo. A potência total e os pontos vermelhos são dicas, não uma decisão completa. Compare na mesma unidade com os mesmos oficiais e buffs.",
+        "Leia cada linha de estatísticas. Os bônus fixos e as porcentagens diferem. Dano ao alvo, recarga, precisão, penetração, alcance, mobilidade e resistência importam apenas onde eles realmente existem e se aplicam a essa unidade."
+      ],
+      "rows": [
+        [
+          "Artilharia / negociante de danos",
+          "Priorize estatísticas ofensivas úteis, mantendo ao mesmo tempo sobrevivência e mobilidade suficientes para continuar atirando."
+        ],
+        [
+          "Tanque / linha de frente",
+          "Sobrevivência contra os ataques necessários: HP, armadura e resistências apropriadas."
+        ],
+        [
+          "Unidade móvel",
+          "Equilibre dano, velocidade e sobrevivência para a missão."
+        ],
+        [
+          "Força Aérea e Marinha",
+          "Use peças específicas de classe compatíveis; um carregamento terrestre não é um modelo universal."
+        ]
+      ],
+      "callout": "Verifique os bônus do acampamento e as restrições de slots no cartão. Não escolha apenas pela cor.",
+      "sources": [
+        "workshop"
+      ]
+    },
+    {
+      "id": "mechanic",
+      "title": "Mecânico: Poder de Fogo e HP",
+      "paragraphs": [
+        "Part Mechanic aumenta os bônus de poder de fogo e HP das peças equipadas. Também não multiplica penetração, profundidade de armadura, alcance, precisão, velocidade de movimento ou recarga.",
+        "O poder de fogo não é o dano final mostrado em um relatório de batalha: alvos, resistência e outros multiplicadores ainda são importantes. “Dano e HP” é uma abreviação; Poder de fogo e HP são mais precisos.",
+        "Priorize as chaves inglesas para sua unidade de combate principal. O progresso aplica-se a essa unidade e não automaticamente a todo o exército. As unidades modernas possuem sistemas ofensivos e defensivos separados; seus ganhos diretos e bônus parciais não correspondem ao nível de qualidade do item equipado."
+      ],
+      "example": {
+        "title": "Leia o efeito corretamente",
+        "text": "Para uma parte com Poder de Fogo e penetração, o Mecânico fortalece o bônus de Poder de Fogo aplicável, e não a penetração na mesma porcentagem. Para uma parte com HP e velocidade, melhora o HP, não a velocidade."
+      },
+      "sources": [
+        "mechanic",
+        "modern"
+      ]
+    },
+    {
+      "id": "dismantle",
+      "title": "Desmontagem e reutilização de materiais",
+      "paragraphs": [
+        "A desmontagem destrói uma peça acabada e devolve os recursos mostrados em sua visualização. Libera materiais de itens desatualizados, cópias excedentes e tentativas frustradas. A conversão do projeto, a desmontagem de peças e a restauração da unidade são operações diferentes.",
+        "Abra a Oficina de Peças ou Central de Desmontagem, escolha a desmontagem da peça, filtre e selecione um item indesejado. Verifique se outra unidade precisa e leia toda a lista de devoluções. Desequipe-o primeiro, se necessário, e depois confirme.",
+        "A captura de tela do jogo fornecida pelo jogador afirma: desmontar ouro ++ retorna 50% dos materiais gastos; outras peças devolvem todos os materiais. Os projetos não são devolvidos. A reconstrução, portanto, precisa de um novo plano, mesmo quando todos os materiais retornam. Verifique a visualização separadamente para quaisquer outros custos."
+      ],
+      "bullets": [
+        "O bronze desnecessário é uma matéria-prima comum.",
+        "Substitua uma peça funcional antes de decidir o que fazer com a antiga.",
+        "Exclua ouro raro +/++ e duplicatas úteis da seleção em massa.",
+        "Compare uma nova embarcação com o retorno real, não com o custo de fabricação original."
+      ],
+      "sources": [
+        "recycling",
+        "workshop"
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Onde obter plantas e materiais",
+      "paragraphs": [
+        "Verifique se a recompensa é uma peça acabada, projeto, fragmentos de projeto ou materiais. Eles não são intercambiáveis. O estoque da loja, os limites e os desbloqueios dependem do progresso e do evento ativo."
+      ],
+      "rows": [
+        [
+          "Loja da Aliança",
+          "Procure baús de projetos úteis. Algumas ações requerem pesquisa de aliança."
+        ],
+        [
+          "Loja Arena",
+          "Verifique os projetos e baús disponíveis em relação a outros usos importantes da moeda da arena."
+        ],
+        [
+          "Loja de conversão",
+          "Transforme projetos excedentes em pontos de pesquisa para compras direcionadas. Os níveis de qualidade podem ter diferentes condições de troca."
+        ],
+        [
+          "Campanha",
+          "Progrida em missões, colete recompensas e recicle bronze indesejado para obter uma base material estável."
+        ],
+        [
+          "Invasão de pára-quedistas",
+          "Uma prioridade SyndiCate para peças: as recompensas incluem projetos e materiais. Participe do início combinado, ajude os aliados a defender e reivindique recompensas pessoais e de aliança disponíveis. Esta é uma recomendação de aliança, não um cálculo de lucro universal."
+        ],
+        [
+          "Outros eventos e lojas",
+          "Trocas sazonais e eventos de projeto; Jurisdiction e recompensas semanais por materiais. Verifique as ofertas atuais da Campanha, VIP e Mercado Negro."
+        ]
+      ],
+      "callout": "Não perca os pára-quedistas enquanto espera por uma queda perfeita. Confira as recompensas de acordo com sua dificuldade e contribua para a defesa compartilhada.",
+      "sources": [
+        "invasion",
+        "workshop",
+        "conversion"
+      ]
+    },
+    {
+      "id": "routine",
+      "title": "Lista de verificação SyndiCate",
+      "bullets": [
+        "Reivindique recompensas de campanha e mantenha a desmontagem automática do bronze configurada.",
+        "Escolha sua unidade principal e parte alvo antes de abrir baús de escolha.",
+        "Converta prata excedente e tipos de unidades indesejadas após a verificação.",
+        "A função e a carga funcional são mais importantes do que a cor e a potência total.",
+        "Leia a declaração de desmontagem, especialmente para ouro ++.",
+        "Armazene com um propósito, atenda aos pára-quedistas e verifique as lojas.",
+        "Se um evento for pontuado por elaboração ou desmontagem, alinhe-o com o calendário; não crie itens inúteis apenas para ganhar pontos."
+      ],
+      "callout": "Verifique a compatibilidade da peça resultante antes da conversão moderna. Planeje antes de uma troca irreversível."
+    }
+  ],
+  "evidence": "Locais de construção, desmontagem automática de campanha, conversão, desmontagem e lojas usam capturas de tela fornecidas pelo jogador. O mecânico foi verificado nos postos de Lilith; a elaboração perfeita usa fontes da comunidade. A captura do AK-190 mostra um resultado de fabricação perfeita. Preços e estoque são exemplos de contas, não condições permanentes de armazenamento."
+}

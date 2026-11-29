@@ -1,0 +1,65 @@
+{
+  "title": "Mecânicas de combate",
+  "back": "Manual de campo",
+  "intro": "Saídas de artilharia, alvos da base e desgaste de reservas: ações, motivos e testes.",
+  "caution": "Os algoritmos completos do servidor não são públicos. Esta é a teoria da conversa fornecida, não uma estratégia universal ideal comprovada da SyndiCate. Tempos antigos e hipóteses precisam de testes na versão atual.",
+  "test": "O que testar",
+  "source": "Fonte e limites",
+  "sourceLink": "Conversa original sobre mecânicas de combate",
+  "sourceNote": "Adaptado da conversa fornecida. As referências a guias antigos não comprovam mecânicas ocultas atuais; números não verificados não são regras.",
+  "sections": [
+    [
+      "Ciclo e eficácia",
+      [
+        "Modelo conceitual: ordem → verificar alvo e alcance → aproximação e preparação → ataque e processamento do dano → próxima ação. Não é uma sequência confirmada do servidor.",
+        "Avalie juntos o dano por tiro, frequência, tempo real de disparo e sobrevivência."
+      ],
+      "Aproximação e espera reduzem o tempo de dano. Uma cobertura resistente pode permitir que a artilharia dispare; dano alto não ajuda se ela for destruída antes do primeiro tiro.",
+      "Com formações e condições iguais, registre a ordem, primeiro tiro, ataques seguintes e retirada."
+    ],
+    [
+      "Saídas curtas de artilharia",
+      [
+        "Mantenha a artilharia na base até uma oportunidade adequada. Escolha um alvo perigoso ou vulnerável, confira o alcance, ordene o ataque e observe o disparo e o fogo recebido. Após atacar ou diante de ameaça, avalie o retorno.",
+        "Contra um tanque leve pronto para atacar, distância e cobertura são essenciais. Não persiga um inimigo em retirada com artilharia lenta."
+      ],
+      "A saída curta reduz exposição, mas voltar cedo demais pode interromper o ataque. Um alvo distante exige movimento; uma base próxima não garante fuga segura.",
+      "Não presuma que retornar cancela projéteis em voo ou habilidades. Grave o que acontece após entrar na guarnição."
+    ],
+    [
+      "Recarga e alcance",
+      [
+        "Compare disparos contínuos fora da base, saída → tiro → retorno e nova saída antes do fim esperado da recarga. Manter o progresso na guarnição ainda é uma hipótese.",
+        "A fonte cita uma antiga tática de alcance de cinco casas com Antonina. Confira a descrição atual da habilidade e o alcance real; um defensor ativo pode sair com artilharia."
+      ],
+      "Se a recarga continuar dentro, saídas curtas podem reduzir exposição entre tiros. Se reiniciar, retornos frequentes reduzem o ritmo de fogo. A vantagem de alcance depende das capacidades reais do defensor.",
+      "Meça os intervalos nos três casos com os mesmos oficiais e condições. Teste o movimento separadamente."
+    ],
+    [
+      "Assalto e seleção de alvo",
+      [
+        "Um tanque resistente ataca primeiro → observe o alvo da defesa → envie a artilharia → acompanhe mudanças e retirada. Use o fogo visível, não um atraso fixo.",
+        "Primeiro atacante, alvo mais próximo, manutenção do alvo, reavaliação de ameaça e mudança por evento são modelos possíveis, não regras confirmadas; podem coexistir."
+      ],
+      "Entradas em sequência permitem verificar se o tanque recebe fogo antes de expor a artilharia. Se a base mudar o alvo, a ordem inicial deixa de garantir cobertura.",
+      "Inverta a ordem, depois altere apenas a distância. Teste separadamente retirada, destruição e retorno do primeiro alvo à guarnição. Repita e grave; uma batalha não prova uma regra."
+    ],
+    [
+      "Desgaste das reservas",
+      [
+        "Separe dano em combate, restauração da unidade e consumo das reservas. Não converta o contador de abates em reservas na proporção de um para um.",
+        "Escolha um alvo aceitável, lute brevemente, retire unidades danificadas e avalie antes de repetir. Compare perdas dos dois lados, suas reservas e capacidade de continuar; estoque e recuperação inimigos podem ser desconhecidos."
+      ],
+      "Muitos abates não garantem uma troca favorável se suas perdas impedirem você de lutar primeiro. Pare repetições desfavoráveis; atacar uma base forte pelas estatísticas pode esgotar suas reservas.",
+      "Registre reservas antes e após a restauração. O exemplo numérico da fonte é ilustrativo, não um coeficiente de conversão."
+    ],
+    [
+      "Próximos testes",
+      [
+        "Estude separadamente penetração, blindagem, preparação de habilidades, concentração ou divisão do fogo, cancelamento por ordem manual, alvos após retorno, medição de alcance, salvas, posição da base e efeitos dos oficiais."
+      ],
+      "Alterar vários fatores esconde a causa. Vídeo e condições repetíveis ajudam a separar observação de suposição antes de recomendar ao grupo.",
+      "Mude um fator por vez. Salve versão, formação, oficiais, habilidades, posições e vídeo com tempo; registre o ataque inicial do tanque, a saída da artilharia e a manutenção ou troca do alvo pela base."
+    ]
+  ]
+}
