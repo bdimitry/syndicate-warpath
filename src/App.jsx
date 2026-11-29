@@ -23,13 +23,13 @@ import {research} from './research';
 import {parts} from './parts';
 import {events} from './events';
 import {units} from './units';
-
+import './polish.css';
 import SiteNavigation from './SiteNavigation';
 import FieldHub from './FieldHub';
 import Sponsors, {sponsors} from './Sponsors';
 import CombatGuide from './CombatGuide';
 import {combat} from './combat';
-import './dispatch.css';
+import './fieldHub.css';
 import {pageUrl} from './siteRoutes';
 import Quiz, {quizCopy} from './features/quiz/Quiz';
 import OfficerCatalog, {catalogCopy} from './features/builds/OfficerCatalog';
@@ -99,7 +99,7 @@ export default function App({initialLanguage, page}) {
   return <>
     <a className="skip" href={Guide ? '#guide' : '#manual'}>{t.skip}</a>
     <header className="header">
-      <a className="brand" href={home} aria-label="SyndiCate"><span>SyndiCate<small>WARPATH ALLIANCE</small></span></a>
+      <a className="brand" href={home} aria-label="SyndiCate"><span className="brand-mark">S</span><span>SyndiCate<small>WARPATH ALLIANCE</small></span></a>
       <nav aria-label={t.nav[0]}>
         {['manual','approach','alliance'].map((id,index) => <a key={id} href={`${home}#${id}`}>{t.nav[index]}</a>)}
       </nav>
@@ -110,7 +110,7 @@ export default function App({initialLanguage, page}) {
         </select>
       </div>
     </header>
-    {Guide ? (['tanks','infantry','artillery','aircraft','naval','recommendations'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/></GuideAdminProvider>:<Guide lang={lang} guides={guides}/>) : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
+    {Guide ? (['tanks','infantry','artillery','aircraft','naval','recommendations'].includes(page)?<GuideAdminProvider><Guide lang={lang}/></GuideAdminProvider>:<Guide lang={lang}/>) : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
     <footer>
       <a className="footer-brand" href={home}>SyndiCate<span>Strength · Strategy · Unity</span></a>
       <p>{t.footer}</p>
