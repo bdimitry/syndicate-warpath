@@ -82,5 +82,6 @@
   "analogs": "Alternatives",
   "choose": "Choose",
   "noMatches": "No matches",
-  "filterBuilds": "Find published builds"
+  "filterBuilds": "Find published builds",
+  "guideBuilds": "Officer builds from the guide"
 }

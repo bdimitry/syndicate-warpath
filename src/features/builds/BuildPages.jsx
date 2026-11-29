@@ -1,4 +1,5 @@
 import React,{useEffect,useState} from 'react';
+import GuideBuilds from './GuideBuilds';
 import ImagePicker,{officerOption} from './ImagePicker';
 import Editor,{Select,TaskFields} from './Editor';
 import {copy,metadata,readBuilds,useAdmin,useCatalog,writeApi} from './data';
@@ -70,7 +71,7 @@ function Builds({lang,recommended=false}){
     <nav className="build-tools"><a href={pageUrl(lang,recommended?'builds':'recommendations')}>{recommended?t.builds:t.recommendations}</a>
       <a href={pageUrl(lang,'officers')}>{t.catalog}</a>
       {id&&<a href={pageUrl(lang,'builds')}>{t.all}</a>}</nav>
-    {recommended&&<nav className="build-tools">{Object.entries(guides).map(([k,g])=><a key={k} href={pageUrl(lang,k)}>{g[lang].title}</a>)}</nav>}
+    {recommended&&<nav className="build-tools">{!id&&<a href="#guide-builds">{t.guideBuilds}</a>}{Object.entries(guides).map(([k,g])=><a key={k} href={pageUrl(lang,k)}>{g[lang].title}</a>)}</nav>}
     {c&&!c.error?<><button aria-expanded={editor} onClick={()=>setEditor(!editor)}>{editor?t.close:t.newBuild}</button>
       {editor&&<Editor c={c} t={t} lang={lang} token={token} onSaved={()=>refresh(n=>n+1)}/>}
       {!id&&<h2>{t.filterBuilds}</h2>}{!id&&<div className="build-filters"><Select label={t.unit} value={unit} onChange={setUnit} options={Object.keys(c.rules.units).map(k=>[k,t.units[k]])}/>
@@ -79,6 +80,7 @@ function Builds({lang,recommended=false}){
         <Select label={t.taskFilter} value={task} onChange={setTask} options={c.rules.tasks.map(k=>[k,t[k]])}/>
         {!recommended&&<label><input type="checkbox" checked={approved} onChange={e=>setApproved(e.target.checked)}/>{t.approved}</label>}</div>}
       {state?<p role="status">{t[state]}</p>:filtered.length?filtered.map(row=><Card key={row.id} {...{row,c,t,lang,token}} refresh={()=>refresh(n=>n+1)}/>):<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
+    {recommended&&id===''&&<GuideBuilds lang={lang} t={t}/>}
   </main>;
 }
 export const Community=({lang})=><Builds lang={lang}/>;
