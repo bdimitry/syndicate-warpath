@@ -84,5 +84,7 @@
   "noMatches": "Brak wyników",
   "filterBuilds": "Szukaj opublikowanych zestawów",
   "guideBuilds": "Zestawy oficerów z poradnika",
-  "donated": "Dowódca korzysta z własnej umiejętności adiutanta. Wszystkie dodatkowe sloty adiutanta są zablokowane."
+  "donated": "Dowódca korzysta z własnej umiejętności adiutanta. Wszystkie dodatkowe sloty adiutanta są zablokowane.",
+  "manageBuild": "Zarządzaj zestawem",
+  "retry": "Ponów"
 }

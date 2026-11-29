@@ -1,3 +1,4 @@
+import {GuideBuildActions} from './features/builds/GuideBuildActions';
 import React,{useState} from 'react';
 import {workbookLoadouts,workbookCopy} from './workbookLoadouts';
 import SkillItem from './SkillItem';
@@ -28,6 +29,7 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
       <div className="build-tags"><span>{t.types[context.type]}</span>{context.mode&&<span>{t.modes[context.mode]}</span>}</div>
       {loadout?.title&&<p className="build-loadout-title" lang="en" dir="ltr">{loadout.title}</p>}
       <h3 className="build-pair-title"><bdi>{names[0]}</bdi><span aria-hidden="true"> + </span><bdi>{names[1]}</bdi></h3>
+      {original&&selected===0&&<GuideBuildActions lang={lang} anchor={`pair-${groupId}-${pair.join('-')}`}/>}
       <p className="build-requirements-title">{t.requirements}</p>
       {options.length>1&&<label className="build-variant-select">{workbookCopy[lang].variant}<select value={selected} onChange={event=>setSelected(Number(event.target.value))}>{options.map((option,i)=><option key={i} value={i}>{option===original?workbookCopy[lang].original:`${workbookCopy[lang].variant} ${i+(original?0:1)}`}</option>)}</select></label>}
       <div className="build-role-grid">{pair.map((id,index)=><div className={`build-role-panel build-role-${index}`} key={id}>

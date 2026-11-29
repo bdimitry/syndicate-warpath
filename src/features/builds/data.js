@@ -69,13 +69,14 @@ export async function writeApi(path,method,body,token) {
   if(!response.ok && value.code!=='DUPLICATE_BUILD')throw Error(value.field || String(response.status));
   return value;
 }
-export async function readBuilds({id,recommended,signal}) {
+export async function readBuilds({id,recommended,sourceBuilds=false,signal}) {
   const url=import.meta.env.VITE_SUPABASE_URL, key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
   const root=import.meta.env.VITE_PUBLIC_REST_URL || (url?url+'/rest/v1':local()?'http://127.0.0.1:4787':'');
   if(!root)throw Error('REST');
   const endpoint=new URL(root+'/builds');
   endpoint.searchParams.set('select','id,data');
   if(id)endpoint.searchParams.set('id','eq.'+id);
+  else if(sourceBuilds)endpoint.searchParams.set('data->>status','in.(official,official_outdated)');
   else endpoint.searchParams.set('data->>status',recommended?'in.(community_approved,official)':'in.(community,community_approved,official_outdated)');
   endpoint.searchParams.set('order','id');
   const rows=[];
