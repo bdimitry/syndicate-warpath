@@ -33,6 +33,7 @@ try{
   await page.route('**/api/**',route=>route.abort());
   await page.goto(new URL('ru/builds/',base).href);
   
+  await page.locator('.library-heading button').click();
   const form=page.locator('.build-form');
   await form.getByLabel('Тип подразделения').selectOption(fixture.unit);
   for(const [key,label] of [['commander','Командующий'],['adjutant','Адъютант']]){

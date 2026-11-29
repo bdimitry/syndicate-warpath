@@ -29,3 +29,23 @@
 .officer-roster img[src*="/catalog/heads/"]{width:min(100%,6rem);height:5.5rem}
 
 .build-roles fieldset legend{background:#10181d;color:#f7f1e4;border-radius:.25rem}
+.build-library.section {max-width:86rem;padding-inline:clamp(1rem,4vw,4rem)}
+.library-heading {display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1rem 2rem;border-bottom:2px solid var(--carbon)}
+#guide .library-heading h1 {font:normal clamp(2.5rem,5vw,5rem)/1.08 Georgia,serif;letter-spacing:-.045em;margin:0}
+.library-heading p {font-size:1.1rem;max-width:60ch;margin-bottom:0}
+.library-heading button {flex:none;background:#923324;border-color:#923324;color:white;padding:.85rem 1.25rem;font-weight:700}
+.build-library>.build-tools a {text-underline-offset:.26em}
+.build-library>.build-filters,.build-library>.build-form {background:#fffcf5;padding:clamp(1rem,2vw,2rem);border:1px solid #c7bfae;border-radius:12px}
+.build-library>.build-filters {grid-template-columns:repeat(4,minmax(0,1fr));align-items:end}
+.build-filters>label:has(input[type=checkbox]) {grid-column:1/-1}
+.build-library .published-build {color:#f2ede4;margin-block:2rem}
+.published-build.officer-build-card .build-portrait {width:100%}
+.published-build .build-pair-title a {color:#fff0d4;text-decoration:none}
+.published-build .build-pair-title a:hover {text-decoration:underline}
+.published-build .build-role-label {color:#ffacaa;font-weight:700;margin:0 0 .5rem}
+.published-build .build-role-1 .build-role-label {color:#a1d3ff}
+.published-build .build-field-label {color:#cabeab;font-size:.88rem;margin:1.25rem 0 .5rem}
+.published-build .build-body>a {display:inline-block;margin:1rem .8rem 0 0;color:#ffdaa0;text-decoration:underline}
+.build-library .officer-build-card {color:#f2ede4}
+@media(max-width:850px){.build-library>.build-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.library-heading{align-items:start;flex-direction:column}.build-library>.build-filters{grid-template-columns:minmax(0,1fr)}}
