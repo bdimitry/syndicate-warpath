@@ -11,7 +11,6 @@ const directions=[
   ['tanks',tanks,tankGroups],['infantry',infantry,infantryGroups],
   ['artillery',artillery,artilleryGroups],['aircraft',aircraft,aircraftGroups],['naval',naval,navalGroups]
 ];
-const awaitingAuthor='pair-artillery-b2b-f2p-futurus-venturer-eye-of-providence';
 
 export default function GuideBuilds({lang,t}){
   return <section id="guide-builds" className="guide-builds"><h2>{t.guideBuilds}</h2>
@@ -22,7 +21,6 @@ export default function GuideBuilds({lang,t}){
           {group.pairs.map((pair,j)=>{
             const anchor='pair-'+group.id+'-'+pair.join('-');
             const link=<a href={pageUrl(lang,route)+'#'+anchor}>{t.original}</a>;
-            if(anchor===awaitingAuthor)return <p key={anchor}>{pair.map(id=>officers[id][lang]??officers[id].en).join(' + ')} · {link}</p>;
             return <div key={anchor}><OfficerPair pair={pair} officers={officers} lang={lang} groupId={group.id}
               label={group.badge?.[lang]||group.category?.toUpperCase()||text.garrison} reason={text.reasons[i][j]}/>{link}</div>;
           })}
