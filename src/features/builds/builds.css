@@ -24,3 +24,6 @@
 .picker-dialog::backdrop{background:#06090dcc}.picker-dialog header,.picker-controls{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin-bottom:.8rem}.picker-dialog header{justify-content:space-between}
 .picker-controls input{min-width:0;flex:1}.picker-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,9rem),1fr));gap:.5rem;max-height:52dvh;overflow:auto;align-items:stretch}
 .build-page .picker-grid button{display:flex;flex-direction:column;align-items:center;gap:.35rem;background:#202a30;text-align:center}.picker-grid button[aria-pressed=true]{outline:2px solid #e1bf85;outline-offset:-2px}.picker-grid img{width:4rem;height:4rem;object-fit:contain}.picker-grid button span{font-size:.79rem;line-height:1.35}.build-roles fieldset{align-content:start;background:#10181d}.build-page select{width:100%;min-width:0}
+/* Game portraits have transparent edges and should keep the complete head in frame. */
+.picker-grid button:has(img[src*="/catalog/heads/"]) img{width:min(100%,7rem);height:6.5rem;object-fit:contain}
+.officer-roster img[src*="/catalog/heads/"]{width:min(100%,6rem);height:5.5rem}
