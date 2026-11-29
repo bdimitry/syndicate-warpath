@@ -1,4 +1,4 @@
-import {GuideBuildActions} from './features/builds/GuideBuildActions';
+import {GuideBuildActions,useDirectionBuilds} from './features/builds/GuideBuildActions';
 import React,{useState} from 'react';
 import {workbookLoadouts,workbookCopy} from './workbookLoadouts';
 import SkillItem from './SkillItem';
@@ -13,7 +13,14 @@ import './officerCards.css';
 export default function OfficerPair({ pair, officers, lang, label, reason, groupId, featured = false }) {
   const t=cardCopy[lang], context=cardContext(groupId), key=`${groupId}:${pair.join('+')}`, original=referenceLoadouts[key];
   const stagedGear=workbookGear[key], gearCopy=workbookGearCopy[lang];
-  const options=[...(original?[original]:[]),...(workbookLoadouts[key]||[])], [selected,setSelected]=useState(0), loadout=options[selected];
+  const directory=useDirectionBuilds();
+  const anchor='pair-'+groupId+'-'+pair.join('-');
+  const published=directory?.index?.get(anchor)??[];
+  const archived=published.length>0&&published.every(row=>row.data.status==='official_outdated');
+  const showOriginal=original&&(!archived||directory?.token);
+  const options=[...(showOriginal?[original]:[]),...(workbookLoadouts[key]||[])];
+  const [choice,setSelected]=useState(0),selected=choice<options.length?choice:0,loadout=options[selected];
+  if(archived&&!directory?.token&&!options.length)return null;
   const names=pair.map(id=>officers[id][lang] ?? officers[id].en);
   const portraitSize=id=>officers[id].portrait||(id==='scavenger'?{width:136,height:192}:{width:216,height:180});
   return <div id={`pair-${groupId}-${pair.join('-')}`} className={`tank-pair officer-build-card${featured ? ' tank-pair-featured' : ''}`} data-pair={pair.join('+')}>
@@ -29,9 +36,9 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
       <div className="build-tags"><span>{t.types[context.type]}</span>{context.mode&&<span>{t.modes[context.mode]}</span>}</div>
       {loadout?.title&&<p className="build-loadout-title" lang="en" dir="ltr">{loadout.title}</p>}
       <h3 className="build-pair-title"><bdi>{names[0]}</bdi><span aria-hidden="true"> + </span><bdi>{names[1]}</bdi></h3>
-      {original&&selected===0&&<GuideBuildActions lang={lang} anchor={`pair-${groupId}-${pair.join('-')}`}/>}
+      {original&&loadout===original&&<GuideBuildActions lang={lang} anchor={`pair-${groupId}-${pair.join('-')}`}/>}
       <p className="build-requirements-title">{t.requirements}</p>
-      {options.length>1&&<label className="build-variant-select">{workbookCopy[lang].variant}<select value={selected} onChange={event=>setSelected(Number(event.target.value))}>{options.map((option,i)=><option key={i} value={i}>{option===original?workbookCopy[lang].original:`${workbookCopy[lang].variant} ${i+(original?0:1)}`}</option>)}</select></label>}
+      {options.length>1&&<label className="build-variant-select">{workbookCopy[lang].variant}<select value={selected} onChange={event=>setSelected(Number(event.target.value))}>{options.map((option,i)=><option key={i} value={i}>{option===original?workbookCopy[lang].original:`${workbookCopy[lang].variant} ${i+(showOriginal?0:1)}`}</option>)}</select></label>}
       <div className="build-role-grid">{pair.map((id,index)=><div className={`build-role-panel build-role-${index}`} key={id}>
         <p className="build-role-label"><span aria-hidden="true"/>{loadout&&loadout.rolesAssigned!==false?(index===0?t.leader:t.aide):`${t.officer} ${String(index+1).padStart(2,'0')}`}</p>
         <strong className="build-role-name"><bdi>{names[index]}</bdi></strong>
