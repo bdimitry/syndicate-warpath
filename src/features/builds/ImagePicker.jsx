@@ -1,6 +1,6 @@
 import React,{useId,useRef,useState} from 'react';
 
-export default function ImagePicker({label,value,options,onChange,t,clearable=false}) {
+export default function ImagePicker({label,value,options,onChange,t,clearable=false,renderIcon}) {
   const dialog=useRef(null);
   const title=useId();
   const [query,setQuery]=useState('');
@@ -14,7 +14,7 @@ export default function ImagePicker({label,value,options,onChange,t,clearable=fa
     <button type="button" className="picker-slot" aria-haspopup="dialog" onClick={()=>{
       setQuery('');setGroup('');dialog.current.showModal();
     }}>
-      {selected?<img src={import.meta.env.BASE_URL+selected.image} alt=""/>:<span className="slot-plus" aria-hidden="true">+</span>}
+      {selected?(renderIcon?renderIcon(selected):<img src={import.meta.env.BASE_URL+selected.image} alt=""/>):<span className="slot-plus" aria-hidden="true">+</span>}
       <span><small>{label}</small><strong>{selected?.name|| (clearable?t.all:t.choose)}</strong></span>
     </button>
     <dialog ref={dialog} className="picker-dialog" aria-labelledby={title}>
@@ -23,7 +23,7 @@ export default function ImagePicker({label,value,options,onChange,t,clearable=fa
         {groups.length>1&&<select aria-label={t.tier} value={group} onChange={e=>setGroup(e.target.value)}><option value="">{t.all}</option>{groups.map(g=><option key={g}>{g}</option>)}</select>}
         {clearable&&<button type="button" onClick={()=>pick('')}>{t.all}</button>}</div>
       <div className="picker-grid">{filtered.map(o=><button type="button" key={o.id} data-choice={o.id} aria-pressed={value===o.id} onClick={()=>pick(o.id)}>
-        <img loading="lazy" src={import.meta.env.BASE_URL+o.image} alt=""/><strong>{o.name}</strong><small>{o.group}</small>{o.detail&&<span>{o.detail}</span>}
+        {renderIcon?renderIcon(o):<img loading="lazy" src={import.meta.env.BASE_URL+o.image} alt=""/>}<strong>{o.name}</strong><small>{o.group}</small>{o.detail&&<span>{o.detail}</span>}
       </button>)}</div>{!filtered.length&&<p role="status">{t.noMatches}</p>}
     </dialog>
   </div>;
