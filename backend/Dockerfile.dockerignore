@@ -7,3 +7,4 @@
 !public/
 !public/catalog/
 !public/catalog/*.json
+!backend/supabase-prod-ca.crt
