@@ -78,10 +78,10 @@ function Card({row,c,t,lang,token,refresh}){
 
 function Builds({lang,guides: routeGuides,recommended=false}){
   const t=copy[lang],c=useCatalog(lang),token=useAdmin();
-  const [editor,setEditor]=useState(false),[unit,setUnit]=useState(''),[officer,setOfficer]=useState(''),[tier,setTier]=useState(''),[task,setTask]=useState(''),[approved,setApproved]=useState(false);
+  const [filtersOpen,setFiltersOpen]=useState(false),[unit,setUnit]=useState(''),[officer,setOfficer]=useState(''),[tier,setTier]=useState(''),[task,setTask]=useState(''),[approved,setApproved]=useState(false);
   const [rows,setRows]=useState([]),[state,setState]=useState('loading'),[revision,refresh]=useState(0);
   const [id,setId]=useState(null);
-  useEffect(()=>{const target=new URLSearchParams(location.search).get('id')||'';setId(target);if(target)setEditor(false);},[]);
+  useEffect(()=>{const target=new URLSearchParams(location.search).get('id')||'';setId(target);},[]);
   useEffect(()=>{
     if(id===null)return;
     const controller=new AbortController();setState('loading');
@@ -97,23 +97,42 @@ function Builds({lang,guides: routeGuides,recommended=false}){
   },[id,recommended,revision,lang]);
   const filtered=rows.filter(({data:b})=>(!unit||b.unit===unit)&&(!officer||[b.commander.officer,b.adjutant.officer].includes(officer))&&
     (!tier||b.tier===tier)&&(!task||[b.tasks.primary,...b.tasks.additional].includes(task))&&(!approved||b.status==='community_approved'));
+  useEffect(()=>{
+    const header=document.querySelector('.header');
+    const main=document.querySelector('.build-library');
+    if(!header||!main)return;
+    const update=()=>main.style.setProperty('--header-height',header.getBoundingClientRect().height+'px');
+    update();
+    const observer=new ResizeObserver(update);
+    observer.observe(header);
+    return ()=>observer.disconnect();
+  },[]);
   const guides={tanks,infantry,artillery,aircraft,naval};
-  return <main className="section build-page build-library" id="guide"><header className="library-heading"><div><h1>{recommended?t.recommendations:t.builds}</h1><p>{recommended?t.introRec:t.introBuild}</p></div>{c&&!c.error&&<button aria-expanded={editor} onClick={()=>setEditor(!editor)}>{editor?t.close:t.newBuild}</button>}</header>
+  return <main className="section build-page build-library" id="guide"><header className="library-heading"><div><h1>{recommended?t.recommendations:t.builds}</h1><p>{recommended?t.introRec:t.introBuild}</p></div><a className="studio-link" href={pageUrl(lang,'builder')}>{t.newBuild}</a></header>
     {recommended && <OfficerBuildLinks lang={lang} guides={routeGuides}/>}
     <nav className="build-tools"><a href={pageUrl(lang,recommended?'builds':'recommendations')}>{recommended?t.builds:t.recommendations}</a>
       <a href={pageUrl(lang,'officers')}>{t.catalog}</a>
       {id&&<a href={pageUrl(lang,'builds')}>{t.all}</a>}</nav>
     {recommended&&<nav className="build-tools">{!id&&<a href="#guide-builds">{t.guideBuilds}</a>}{Object.entries(guides).map(([k,g])=><a key={k} href={pageUrl(lang,k)}>{g[lang].title}</a>)}</nav>}
     {c&&!c.error?<>
-      {editor&&<Editor c={c} t={t} lang={lang} token={token} onSaved={()=>refresh(n=>n+1)}/>}
-      {!id&&<h2>{t.filterBuilds}</h2>}{!id&&<div className="build-filters"><Select label={t.unit} value={unit} onChange={setUnit} options={Object.keys(c.rules.units).map(k=>[k,t.units[k]])}/>
+      {!id&&<section className="catalog-controls"><h2>{t.filterBuilds}</h2><button type="button" className="filters-toggle" aria-expanded={filtersOpen} aria-controls="catalog-filters" onClick={()=>setFiltersOpen(!filtersOpen)}>{t.filterBuilds} {filtersOpen?"−":"+"}</button><div id="catalog-filters" className="build-filters" data-open={filtersOpen}><Select label={t.unit} value={unit} onChange={setUnit} options={Object.keys(c.rules.units).map(k=>[k,t.units[k]])}/>
         <ImagePicker clearable label={t.officer} t={t} value={officer} onChange={setOfficer} options={c.officers.map(o=>officerOption(o,c))}/>
         <Select label={t.tier} value={tier} onChange={setTier} options={['F2P','P2W'].map(k=>[k,k])}/>
         <Select label={t.taskFilter} value={task} onChange={setTask} options={c.rules.tasks.map(k=>[k,t[k]])}/>
-        {!recommended&&<label><input type="checkbox" checked={approved} onChange={e=>setApproved(e.target.checked)}/>{t.approved}</label>}</div>}
-      {state?<p role="status">{t[state]}</p>:filtered.length?filtered.map(row=><Card key={row.id} {...{row,c,t,lang,token}} refresh={()=>refresh(n=>n+1)}/>):<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
+        {!recommended&&<label><input type="checkbox" checked={approved} onChange={e=>setApproved(e.target.checked)}/>{t.approved}</label>}</div></section>}
+      {state?<p role="status">{t[state]}</p>:filtered.length?<div className={id?"single-result":"build-results"}>{filtered.map(row=><Card key={row.id} {...{row,c,t,lang,token}} refresh={()=>refresh(n=>n+1)}/>)}</div>:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
     {recommended&&id===''&&<GuideBuilds lang={lang} t={t}/>}
   </main>;
 }
 export const Community=({lang})=><Builds lang={lang}/>;
 export const Recommendations=({lang,guides})=><Builds lang={lang} guides={guides} recommended/>;
+
+export const builderCopy=metadata('builder','introBuild');
+export function Builder({lang}){
+  const t=copy[lang], c=useCatalog(lang), token=useAdmin();
+  return <main id="guide" className="section build-page build-studio">
+    <a className="studio-back" href={pageUrl(lang,'builds')}>{t.builds}</a>
+    <h1>{t.builder}</h1>
+    {c&&!c.error?<Editor c={c} t={t} lang={lang} token={token}/>:<p role="status">{c?t.failed:t.loading}</p>}
+  </main>;
+}

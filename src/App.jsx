@@ -32,11 +32,12 @@ import './dispatch.css';
 import {pageUrl} from './siteRoutes';
 import Quiz, {quizCopy} from './features/quiz/Quiz';
 import OfficerCatalog, {catalogCopy} from './features/builds/OfficerCatalog';
-import {Community, Recommendations, communityCopy, recommendedCopy} from './features/builds/BuildPages';
+import {Builder, builderCopy, Community, Recommendations, communityCopy, recommendedCopy} from './features/builds/BuildPages';
 import Admin, {AccountAction, adminCopy} from './features/admin/Admin';
 
 const pages = {
   officers: [OfficerCatalog, catalogCopy],
+  builder: [Builder, builderCopy],
   builds: [Community, communityCopy],
   recommendations: [Recommendations, recommendedCopy],
   admin: [Admin, adminCopy],
