@@ -79,5 +79,8 @@
   "defense": "Defense",
   "balance": "Balance",
   "action": "Action",
-  "analogs": "Alternatives"
+  "analogs": "Alternatives",
+  "choose": "Choose",
+  "noMatches": "No matches",
+  "filterBuilds": "Find published builds"
 }

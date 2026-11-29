@@ -79,5 +79,8 @@
   "defense": "Defesa",
   "balance": "Equilíbrio",
   "action": "Ação",
-  "analogs": "Habilidades semelhantes"
+  "analogs": "Habilidades semelhantes",
+  "choose": "Escolher",
+  "noMatches": "Nenhum resultado",
+  "filterBuilds": "Buscar composições publicadas"
 }

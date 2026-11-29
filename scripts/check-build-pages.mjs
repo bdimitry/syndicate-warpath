@@ -1,3 +1,4 @@
+import {chooseImage} from './choose-build-image.mjs';
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {readFile} from 'node:fs/promises';
@@ -24,22 +25,22 @@ try{
       for (const route of ['builds','recommendations']){
         await page.goto(new URL(lang+'/'+route+'/',base).href);
         await page.locator('.build-filters select').first().waitFor();
-        assert.equal(await page.locator('.build-filters select').count(),4);
+        assert.equal(await page.locator('.build-filters select:visible').count(),3);
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
       }
     }
   }
   await page.route('**/api/**',route=>route.abort());
   await page.goto(new URL('ru/builds/',base).href);
-  await page.getByRole('button',{name:'Создать сборку'}).click();
+  
   const form=page.locator('.build-form');
   await form.getByLabel('Тип подразделения').selectOption(fixture.unit);
   for(const [key,label] of [['commander','Командующий'],['adjutant','Адъютант']]){
     const role=form.getByRole('group',{name:label,exact:true});
-    await role.getByLabel('Офицер',{exact:true}).selectOption(fixture[key].officer);
+    await chooseImage(role,'Офицер',fixture[key].officer);
     await role.getByLabel('Снаряжение').selectOption(fixture[key].item);
-    await role.getByLabel('Дополнительные навыки 1').selectOption(fixture[key].skills[0]);
-    await role.getByLabel('Дополнительные навыки 2').selectOption(fixture[key].skills[1]);
+    await chooseImage(role,'Дополнительные навыки 1',fixture[key].skills[0]);
+    await chooseImage(role,'Дополнительные навыки 2',fixture[key].skills[1]);
     assert.equal(await role.locator('option[value="21610"],option[value="21650"]').count(),0);
   }
   await page.unroute('**/api/**');

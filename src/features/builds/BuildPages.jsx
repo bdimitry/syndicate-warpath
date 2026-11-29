@@ -1,4 +1,5 @@
 import React,{useEffect,useState} from 'react';
+import ImagePicker,{officerOption} from './ImagePicker';
 import Editor,{Select,TaskFields} from './Editor';
 import {copy,metadata,readBuilds,useAdmin,useCatalog,writeApi} from './data';
 import {pageUrl} from '../../siteRoutes';
@@ -45,10 +46,10 @@ function Card({row,c,t,lang,token,refresh}){
 
 function Builds({lang,recommended=false}){
   const t=copy[lang],c=useCatalog(lang),token=useAdmin();
-  const [editor,setEditor]=useState(false),[unit,setUnit]=useState(''),[officer,setOfficer]=useState(''),[tier,setTier]=useState(''),[task,setTask]=useState(''),[approved,setApproved]=useState(false);
+  const [editor,setEditor]=useState(!recommended),[unit,setUnit]=useState(''),[officer,setOfficer]=useState(''),[tier,setTier]=useState(''),[task,setTask]=useState(''),[approved,setApproved]=useState(false);
   const [rows,setRows]=useState([]),[state,setState]=useState('loading'),[revision,refresh]=useState(0);
   const [id,setId]=useState(null);
-  useEffect(()=>{setId(new URLSearchParams(location.search).get('id')||'');},[]);
+  useEffect(()=>{const target=new URLSearchParams(location.search).get('id')||'';setId(target);if(target)setEditor(false);},[]);
   useEffect(()=>{
     if(id===null)return;
     const controller=new AbortController();setState('loading');
@@ -72,8 +73,8 @@ function Builds({lang,recommended=false}){
     {recommended&&<nav className="build-tools">{Object.entries(guides).map(([k,g])=><a key={k} href={pageUrl(lang,k)}>{g[lang].title}</a>)}</nav>}
     {c&&!c.error?<><button aria-expanded={editor} onClick={()=>setEditor(!editor)}>{editor?t.close:t.newBuild}</button>
       {editor&&<Editor c={c} t={t} lang={lang} token={token} onSaved={()=>refresh(n=>n+1)}/>}
-      {!id&&<div className="build-filters"><Select label={t.unit} value={unit} onChange={setUnit} options={Object.keys(c.rules.units).map(k=>[k,t.units[k]])}/>
-        <Select label={t.officer} value={officer} onChange={setOfficer} options={c.officers.map(o=>[o.id,c.names[o.id].name])}/>
+      {!id&&<h2>{t.filterBuilds}</h2>}{!id&&<div className="build-filters"><Select label={t.unit} value={unit} onChange={setUnit} options={Object.keys(c.rules.units).map(k=>[k,t.units[k]])}/>
+        <ImagePicker clearable label={t.officer} t={t} value={officer} onChange={setOfficer} options={c.officers.map(o=>officerOption(o,c))}/>
         <Select label={t.tier} value={tier} onChange={setTier} options={['F2P','P2W'].map(k=>[k,k])}/>
         <Select label={t.taskFilter} value={task} onChange={setTask} options={c.rules.tasks.map(k=>[k,t[k]])}/>
         {!recommended&&<label><input type="checkbox" checked={approved} onChange={e=>setApproved(e.target.checked)}/>{t.approved}</label>}</div>}

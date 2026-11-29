@@ -79,5 +79,8 @@
   "defense": "Phòng thủ",
   "balance": "Cân bằng",
   "action": "Hành động",
-  "analogs": "Kỹ năng tương tự"
+  "analogs": "Kỹ năng tương tự",
+  "choose": "Chọn",
+  "noMatches": "Không có kết quả",
+  "filterBuilds": "Tìm đội hình đã đăng"
 }

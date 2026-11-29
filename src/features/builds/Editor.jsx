@@ -3,6 +3,8 @@ import {writeApi,compatibleOfficer,compatibleSkill,description} from './data';
 import {pageUrl} from '../../siteRoutes';
 import {loadoutName} from '../../loadoutNames';
 
+import ImagePicker,{officerOption} from './ImagePicker';
+
 const blankRole=()=>({officer:'',item:'',skills:[]});
 export function Select({label,value,onChange,options,required=false}) {
   return <label>{label}<select aria-label={label} required={required} value={value??''} onChange={e=>onChange(e.target.value)}>
@@ -14,7 +16,7 @@ export function TaskFields({tasks,setTasks,t,rules}) {
       <input type="checkbox" checked={tasks.additional.includes(k)} onChange={e=>setTasks({...tasks,additional:e.target.checked?[...tasks.additional,k]:tasks.additional.filter(v=>v!==k)})}/>{t[k]}</label>)}</fieldset></>;
 }
 export default function Editor({c,t,lang,token,onSaved}) {
-  const [unitId,setUnit]=useState('');
+  const [unitId,setUnit]=useState('light-tank');
   const [roles,setRoles]=useState({commander:blankRole(),adjutant:blankRole()});
   const [tasks,setTasks]=useState({primary:'field',additional:[]});
   const [nickname,setNick]=useState(''),[official,setOfficial]=useState(false);
@@ -35,8 +37,8 @@ export default function Editor({c,t,lang,token,onSaved}) {
     {unit && <div className="build-roles">{['commander','adjutant'].map(name=>{
       const role=roles[name],other=roles[name==='commander'?'adjutant':'commander'];
       return <fieldset key={name}><legend>{t[name]}</legend>
-        <Select label={t.officer} required value={role.officer} onChange={officer=>update(name,{officer})}
-          options={c.officers.filter(o=>compatibleOfficer(o,unit)&&o.id!==other.officer).map(o=>[o.id,c.names[o.id].name])}/>
+        <ImagePicker t={t} label={t.officer} value={role.officer} onChange={officer=>update(name,{officer})}
+          options={c.officers.filter(o=>compatibleOfficer(o,unit)&&o.id!==other.officer).map(o=>officerOption(o,c))}/>
         <Select label={t.item} required value={role.item} onChange={item=>update(name,{item})}
           options={Object.entries(c.rules.items).filter(([id,g])=>g.category===unit.category&&id!==other.item).map(([id,g])=>[id,loadoutName(g.name,lang)])}/>
         {Array.from({length:unit.category==='naval'?1:2},(_,i)=>{
@@ -44,9 +46,9 @@ export default function Editor({c,t,lang,token,onSaved}) {
           const options=c.skills.filter(s=>compatibleSkill(s,unit,c) && !other.skills.includes(s.id) &&
             s.additionalGroup!==c.skillById[sibling]?.additionalGroup && !(name==='adjutant'&&s.additionalGroup==='action'));
           const selected=c.skillById[role.skills[i]];
-          return <React.Fragment key={i}><Select required label={t.skills+' '+(i+1)} value={role.skills[i]} onChange={id=>{
+          return <React.Fragment key={i}><ImagePicker t={t} label={t.skills+' '+(i+1)} value={role.skills[i]} onChange={id=>{
             const skills=[...role.skills];skills[i]=id;update(name,{skills});
-          }} options={options.map(s=>[s.id,c.descriptions[s.id].name])}/>
+          }} options={options.map(s=>({id:s.id,name:c.descriptions[s.id].name,image:s.icon,group:t[s.additionalGroup],detail:description(s,c.descriptions[s.id],1,lang)}))}/>
             {selected&&<details><summary>{c.descriptions[selected.id].name} · {t[selected.additionalGroup]}</summary>
               <p>{description(selected,c.descriptions[selected.id],1,lang)}</p>
               {Object.entries(selected.levelValues).map(([k,v])=><p key={k}>{c.descriptions[selected.id].levelLabels[k]} · {v.values.map(n=>new Intl.NumberFormat(lang,{style:v.unit==='fraction'?'percent':'decimal',maximumFractionDigits:3}).format(n)).join(' / ')}</p>)}
@@ -58,7 +60,7 @@ export default function Editor({c,t,lang,token,onSaved}) {
     <TaskFields tasks={tasks} setTasks={setTasks} t={t} rules={c.rules}/>
     <label>{t.nickname}<input value={nickname} onChange={e=>setNick(e.target.value)}/></label>
     {token&&<label><input type="checkbox" checked={official} onChange={e=>setOfficial(e.target.checked)}/>{t.publishOfficial}</label>}
-    <p>{t.repeatNote}</p><button disabled={!unit||busy}>{busy?t.loading:t.publish}</button>
+    <p>{t.repeatNote}</p><button disabled={!unit||busy||Object.values(roles).some(r=>!r.officer||!r.item||r.skills.filter(Boolean).length!==(unit.category==='naval'?1:2))}>{busy?t.loading:t.publish}</button>
     {error&&<p role="alert">{error}</p>}{result&&<div role="status"><strong>{result.code?t.duplicate:t.saved}</strong>{' '}
       <a className="build-action" href={pageUrl(lang,'builds')+'?id='+encodeURIComponent(result.id)}>{t.open}</a></div>}
   </form>;

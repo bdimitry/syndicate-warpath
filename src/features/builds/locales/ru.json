@@ -79,5 +79,8 @@
   "defense": "ДЕФ",
   "balance": "Баланс",
   "action": "Акция",
-  "analogs": "Аналоги"
+  "analogs": "Аналоги",
+  "choose": "Выбрать",
+  "noMatches": "Ничего не найдено",
+  "filterBuilds": "Поиск опубликованных сборок"
 }

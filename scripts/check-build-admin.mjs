@@ -1,3 +1,4 @@
+import {chooseImage} from './choose-build-image.mjs';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {randomUUID} from 'node:crypto';
@@ -43,14 +44,14 @@ try{
   const page=await browser.newPage({viewport:{width:390,height:900}});
   await page.goto(site+'/ru/builds/');
   async function submitBuild(nickname,official=false){
-    await page.getByRole('button',{name:'Создать сборку',exact:true}).click();
+    if(official)await page.getByRole('button',{name:'Создать сборку',exact:true}).click();
     const form=page.locator('.build-form');
     await form.getByRole('combobox',{name:'Тип подразделения',exact:true}).selectOption(fixture.unit);
     for(const [key,label] of [['commander','Командующий'],['adjutant','Адъютант']]){
       const role=form.getByRole('group',{name:label,exact:true});
-      await role.getByRole('combobox',{name:'Офицер',exact:true}).selectOption(fixture[key].officer);
+      await chooseImage(role,'Офицер',fixture[key].officer);
       await role.getByLabel('Снаряжение').selectOption(official && key==='commander'?'sheriff-shotgun':fixture[key].item);
-      for(let i=0;i<2;i++)await role.getByLabel('Дополнительные навыки '+(i+1)).selectOption(fixture[key].skills[i]);
+      for(let i=0;i<2;i++)await chooseImage(role,'Дополнительные навыки '+(i+1),fixture[key].skills[i]);
     }
     await form.getByLabel('Ник (необязательно)').fill(nickname);
     if(official)await form.getByLabel('Опубликовать как официальную').check();
@@ -79,7 +80,7 @@ try{
   await page.goto(site+'/ru/recommendations/');
   await page.locator('.published-build').waitFor();assert.equal(await page.locator('.published-build').count(),1);
   await page.getByRole('combobox',{name:'Задача',exact:true}).selectOption('garrison');
-  await page.getByRole('combobox',{name:'Офицер',exact:true}).selectOption('lady-shadow');
+  await chooseImage(page.locator('.build-filters'),'Офицер','lady-shadow');
   await page.getByRole('combobox',{name:'Категория',exact:true}).selectOption('P2W');await page.getByText('Сборок не найдено').waitFor();
   await page.getByRole('combobox',{name:'Категория',exact:true}).selectOption('F2P');await page.locator('.published-build').waitFor();
   await page.getByRole('button',{name:'Снять одобрение'}).click();await page.getByText('Сборок не найдено').waitFor();

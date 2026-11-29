@@ -79,5 +79,8 @@
   "defense": "Obrona",
   "balance": "Równowaga",
   "action": "Akcja",
-  "analogs": "Podobne umiejętności"
+  "analogs": "Podobne umiejętności",
+  "choose": "Wybierz",
+  "noMatches": "Brak wyników",
+  "filterBuilds": "Szukaj opublikowanych zestawów"
 }

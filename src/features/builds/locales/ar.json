@@ -79,5 +79,8 @@
   "defense": "دفاع",
   "balance": "توازن",
   "action": "إجراء",
-  "analogs": "مهارات مماثلة"
+  "analogs": "مهارات مماثلة",
+  "choose": "اختيار",
+  "noMatches": "لا توجد نتائج",
+  "filterBuilds": "البحث عن تشكيلات منشورة"
 }
