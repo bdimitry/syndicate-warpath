@@ -89,6 +89,17 @@ class BuildHttpTest {
             assertEquals(1,db.queryForObject("select count(*) from builds",Integer.class));
         }
     }
+    @Test void adjutantDonatesSkill() {
+        build.put("unit","howitzer");
+        var c=build.withObject("commander").put("officer","futurus-venturer").put("item","sand-table-kit");
+        c.putArray("skills").add("20240").add("11120");
+        var a=build.withObject("adjutant").put("officer","eye-of-providence").put("item","all-seer-drone");
+        a.putArray("skills");
+        assertEquals(201,post(build).getStatus().value());
+        a.putArray("skills").add("13540");assertInvalid(build);
+        a.putArray("skills").add("13540").add("33120");assertInvalid(build);
+    }
+
     @Test void validatesComposition() {
         for(String role:List.of("commander","adjutant")){
             for(String id:List.of("21610","21650","unknown")){

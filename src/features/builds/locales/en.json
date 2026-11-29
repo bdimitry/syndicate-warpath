@@ -83,5 +83,6 @@
   "choose": "Choose",
   "noMatches": "No matches",
   "filterBuilds": "Find published builds",
-  "guideBuilds": "Officer builds from the guide"
+  "guideBuilds": "Officer builds from the guide",
+  "donated": "The commander uses the adjutant’s native skill. All additional skill slots on the adjutant are locked."
 }

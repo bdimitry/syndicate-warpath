@@ -32,7 +32,7 @@ function Card({row,c,t,lang,token,refresh}){
       const r=b[role],o=c.officerById[r.officer];return <section key={role}><small>{t[role]}</small>
         <h3>{c.names[r.officer]?.name??r.officer}</h3>{o&&<img loading="lazy" className="build-portrait" src={base+o.portrait} alt=""/>}
         <p>{loadoutName(c.rules.items[r.item]?.name??r.item,lang)}</p>
-        <ul>{r.skills.map(s=><li key={s}>{c.descriptions[s]?.name??s}</li>)}</ul></section>;
+        {role==='adjutant'&&!r.skills.length&&<p>{t.donated}</p>}<ul>{r.skills.map(s=><li key={s}>{c.descriptions[s]?.name??s}</li>)}</ul></section>;
     })}</div>
     {(b.sourcePages??[]).map((source,index)=>{
       const [route,anchor]=source.split('#');

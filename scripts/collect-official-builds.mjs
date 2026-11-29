@@ -31,13 +31,16 @@ try{
       const roles=source.officers.map((r,i)=>({officer:ids[i],item:Object.keys(rules.items).find(k=>rules.items[k].name===r.gear?.name),
         skills:r.skills.map(s=>names[s.name]?.key?.split('#').at(-1))}));
       const [commander,adjutant]=roles;
-      if(roles.some(r=>r.skills.length!==2||!r.item)){
+      const donor=officers.get(adjutant.officer);
+      const donated=[donor?.skills,donor?.enhancedSkills].some(slots=>slots&&Object.values(slots).flat().some(id=>commander.skills.includes(id)));
+      const counts=[2,donated?0:2];
+      if(roles.some((r,i)=>r.skills.length!==counts[i]||!r.item)){
         fail(source.officers.some(o=>o.noSkillsToTrain)?'keep_in_guide_pending_author':'slots_incomplete');continue;
       }
       if(roles.some(r=>!rules.units[unit].specializations.includes(officers.get(r.officer)?.specialization))){fail('incompatible_officer');continue;}
       if(roles.some(r=>r.skills.some(id=>!skills.get(id)?.additionalEligible))){fail('skill_unconfirmed');continue;}
       const allSkills=roles.flatMap(r=>r.skills);
-      if(new Set(allSkills).size!==4||roles.some(r=>new Set(r.skills.map(id=>skills.get(id).additionalGroup)).size!==2)
+      if(new Set(allSkills).size!==counts[0]+counts[1]||roles.some((r,i)=>new Set(r.skills.map(id=>skills.get(id).additionalGroup)).size!==counts[i])
         ||adjutant.skills.some(id=>skills.get(id).additionalGroup==='action')
         ||allSkills.some(id=>{const labels=skills.get(id).applicableUnits;return labels.length&&!labels.includes(rules.units[unit].clientLabel);})){
         fail('composition_conflicts_with_catalog');continue;

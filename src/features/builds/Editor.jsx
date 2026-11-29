@@ -22,7 +22,18 @@ export default function Editor({c,t,lang,token,onSaved}) {
   const [nickname,setNick]=useState(''),[official,setOfficial]=useState(false);
   const [result,setResult]=useState(null),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const unit=c.rules.units[unitId];
-  function update(name,patch){setResult(null);setRoles({...roles,[name]:{...roles[name],...patch}});}
+  function donated(pair){
+    const officer=c.officerById[pair.adjutant.officer];
+    return [officer?.skills,officer?.enhancedSkills].some(slots=>slots&&Object.values(slots).flat().some(id=>pair.commander.skills.includes(id)));
+  }
+  const locked=donated(roles);
+  function slots(name){return name==='adjutant'&&locked?0:unit.category==='naval'?1:2;}
+  function update(name,patch){
+    setResult(null);
+    const next={...roles,[name]:{...roles[name],...patch}};
+    if(donated(next))next.adjutant={...next.adjutant,skills:[]};
+    setRoles(next);
+  }
   async function submit(e){
     e.preventDefault();setBusy(true);setError('');setResult(null);
     try {
@@ -41,7 +52,8 @@ export default function Editor({c,t,lang,token,onSaved}) {
           options={c.officers.filter(o=>compatibleOfficer(o,unit)&&o.id!==other.officer).map(o=>officerOption(o,c))}/>
         <Select label={t.item} required value={role.item} onChange={item=>update(name,{item})}
           options={Object.entries(c.rules.items).filter(([id,g])=>g.category===unit.category&&id!==other.item).map(([id,g])=>[id,loadoutName(g.name,lang)])}/>
-        {Array.from({length:unit.category==='naval'?1:2},(_,i)=>{
+        {name==='adjutant'&&locked&&<p role="status">{t.donated}</p>}
+        {Array.from({length:slots(name)},(_,i)=>{
           const sibling=role.skills[1-i];
           const options=c.skills.filter(s=>compatibleSkill(s,unit,c) && !other.skills.includes(s.id) &&
             s.additionalGroup!==c.skillById[sibling]?.additionalGroup && !(name==='adjutant'&&s.additionalGroup==='action'));
@@ -60,7 +72,7 @@ export default function Editor({c,t,lang,token,onSaved}) {
     <TaskFields tasks={tasks} setTasks={setTasks} t={t} rules={c.rules}/>
     <label>{t.nickname}<input value={nickname} onChange={e=>setNick(e.target.value)}/></label>
     {token&&<label><input type="checkbox" checked={official} onChange={e=>setOfficial(e.target.checked)}/>{t.publishOfficial}</label>}
-    <p>{t.repeatNote}</p><button disabled={!unit||busy||Object.values(roles).some(r=>!r.officer||!r.item||r.skills.filter(Boolean).length!==(unit.category==='naval'?1:2))}>{busy?t.loading:t.publish}</button>
+    <p>{t.repeatNote}</p><button disabled={!unit||busy||Object.entries(roles).some(([name,r])=>!r.officer||!r.item||r.skills.filter(Boolean).length!==slots(name))}>{busy?t.loading:t.publish}</button>
     {error&&<p role="alert">{error}</p>}{result&&<div role="status"><strong>{result.code?t.duplicate:t.saved}</strong>{' '}
       <a className="build-action" href={pageUrl(lang,'builds')+'?id='+encodeURIComponent(result.id)}>{t.open}</a></div>}
   </form>;

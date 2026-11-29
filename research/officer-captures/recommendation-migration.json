@@ -1,22 +1,12 @@
 {
   "sourceCards": 66,
-  "linkedCards": 11,
+  "linkedCards": 12,
   "workbookVariants": 107,
   "pending": [
     {
       "key": "antitank-garrison:steel-angel+lady-shadow",
       "unit": "anti-tank-artillery",
       "reason": "composition_conflicts_with_catalog"
-    },
-    {
-      "key": "artillery-b2b-f2p:futurus-venturer+eye-of-providence",
-      "unit": "howitzer",
-      "reason": "keep_in_guide_pending_author"
-    },
-    {
-      "key": "artillery-b2b-f2p:futurus-venturer+eye-of-providence",
-      "unit": "rocket-artillery",
-      "reason": "keep_in_guide_pending_author"
     },
     {
       "key": "tank-f2p:everbloom+angel-of-light",
@@ -50,7 +40,6 @@
     "artillery#pair-antitank-garrison-steel-angel-lady-shadow",
     "artillery#pair-antitank-garrison-steel-angel-maestro",
     "artillery#pair-antitank-garrison-steel-angel-terrain-tactician",
-    "artillery#pair-artillery-b2b-f2p-futurus-venturer-eye-of-providence",
     "artillery#pair-artillery-b2b-p2w-silent-thunder-eye-of-providence",
     "artillery#pair-artillery-field-f2p-frostfire-champion-of-the-people",
     "artillery#pair-artillery-field-f2p-lady-shadow-champion-of-the-people",

@@ -16,6 +16,10 @@ class BuildController {
     BuildController(Catalog catalog,BuildStore store,AdminAccess admin,@Value("${syndicate.site-url}") URI site) {
         this.catalog=catalog;this.store=store;this.admin=admin;this.site=site;
     }
+    @GetMapping("/ready")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void ready() {}
+
     @PostMapping("/builds")
     ResponseEntity<?> publish(@RequestBody Catalog.Publication build) {return save(build,"community");}
     @PostMapping("/admin/builds")

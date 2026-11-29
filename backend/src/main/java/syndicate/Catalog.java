@@ -62,8 +62,15 @@ class Catalog {
         var unit = p.unit() == null ? null : rules.get("units").get(p.unit());
         require(unit != null,"UNKNOWN_UNIT","unit");
         var usedSkills = new HashSet<String>();
-        var commander = role("commander", p.commander(), unit, usedSkills);
-        var adjutant = role("adjutant", p.adjutant(), unit, usedSkills);
+        var commander = role("commander", p.commander(), unit, usedSkills, false);
+        var donor = p.adjutant() == null ? null : officers.get(p.adjutant().officer());
+        boolean donated = false;
+        if (donor != null) {
+            for (var key : List.of("skills", "enhancedSkills"))
+                for (var slot : donor.path(key)) for (var id : slot)
+                    if (usedSkills.contains(id.asString())) donated = true;
+        }
+        var adjutant = role("adjutant", p.adjutant(), unit, usedSkills, donated);
         require(!p.commander().officer().equals(p.adjutant().officer()), "REPEATED_OFFICER","adjutant.officer");
         require(!p.commander().item().equals(p.adjutant().item()), "REPEATED_ITEM","adjutant.item");
         var result = new LinkedHashMap<String,Object>();
@@ -77,7 +84,7 @@ class Catalog {
         return result;
     }
 
-    private JsonNode role(String name, Role role, JsonNode unit, Set<String> usedSkills) {
+    private JsonNode role(String name, Role role, JsonNode unit, Set<String> usedSkills, boolean donated) {
         require(role != null,"MISSING_ROLE",name);
         var category = unit.get("category").asString();
         var officer = officers.get(role.officer());
@@ -86,7 +93,7 @@ class Catalog {
         var item = role.item()==null ? null : rules.get("items").get(role.item());
         require(item != null && category.equals(item.get("category").asString()),"INCOMPATIBLE_ITEM",name+".item");
         var field = name+".skills";
-        require(role.skills()!=null && role.skills().size()==(category.equals("naval") ? 1 : 2),"SKILL_COUNT",field);
+        require(role.skills()!=null && role.skills().size()==(donated ? 0 : category.equals("naval") ? 1 : 2),"SKILL_COUNT",field);
         var groups = new HashSet<String>();
         for (var id : role.skills()) {
             var s = skills.get(id);

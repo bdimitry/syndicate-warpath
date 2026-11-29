@@ -123,6 +123,58 @@
   },
   {
     "sources": [
+      "artillery#pair-artillery-b2b-f2p-futurus-venturer-eye-of-providence"
+    ],
+    "build": {
+      "unit": "howitzer",
+      "commander": {
+        "officer": "futurus-venturer",
+        "item": "sand-table-kit",
+        "skills": [
+          "20240",
+          "11120"
+        ]
+      },
+      "adjutant": {
+        "officer": "eye-of-providence",
+        "item": "all-seer-drone",
+        "skills": []
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "siege",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
+      "artillery#pair-artillery-b2b-f2p-futurus-venturer-eye-of-providence"
+    ],
+    "build": {
+      "unit": "rocket-artillery",
+      "commander": {
+        "officer": "futurus-venturer",
+        "item": "sand-table-kit",
+        "skills": [
+          "20240",
+          "11120"
+        ]
+      },
+      "adjutant": {
+        "officer": "eye-of-providence",
+        "item": "all-seer-drone",
+        "skills": []
+      },
+      "nickname": "Ваня Гефесто",
+      "tasks": {
+        "primary": "siege",
+        "additional": []
+      }
+    }
+  },
+  {
+    "sources": [
       "artillery#pair-artillery-garrison-stinger-fist-red-heat"
     ],
     "build": {

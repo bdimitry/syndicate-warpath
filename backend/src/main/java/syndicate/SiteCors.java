@@ -12,7 +12,7 @@ class SiteCors implements WebMvcConfigurer {
         origin=site.getScheme()+"://"+site.getAuthority();
     }
     @Override public void addCorsMappings(CorsRegistry registry) {
-        registry.addMapping("/api/**").allowedOrigins(origin).allowedMethods("POST","PUT","DELETE","PATCH")
+        registry.addMapping("/api/**").allowedOrigins(origin).allowedMethods("GET","POST","PUT","DELETE","PATCH")
             .allowedHeaders("Authorization","Content-Type");
     }
 }

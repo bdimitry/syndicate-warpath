@@ -1,4 +1,5 @@
 import {useEffect,useState} from 'react';
+import {apiOrigin,publish} from '../../publication';
 import {loadLocales} from '../../loadLocales';
 import {adminId,authClient,configured} from '../admin/session';
 
@@ -58,11 +59,12 @@ export function useAdmin() {
 }
 function local() {return ['localhost','127.0.0.1'].includes(location.hostname);}
 export async function writeApi(path,method,body,token) {
-  const endpoint=import.meta.env.VITE_API_URL || (local()?'http://127.0.0.1:4786':'');
+  const endpoint=apiOrigin;
   if(!endpoint) throw Error('API');
+  if(path==='/api/builds'&&method==='POST')return publish(body);
   const headers={'Content-Type':'application/json'};
   if(token)headers.Authorization='Bearer '+token;
-  const response=await fetch(endpoint+path,{method,headers,body:body==null?undefined:JSON.stringify(body)});
+  const response=await fetch(endpoint+path,{method,headers,keepalive:method==='POST',body:body==null?undefined:JSON.stringify(body)});
   const value=response.status===204?{}:await response.json();
   if(!response.ok && value.code!=='DUPLICATE_BUILD')throw Error(value.field || String(response.status));
   return value;

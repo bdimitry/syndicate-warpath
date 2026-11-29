@@ -83,5 +83,6 @@
   "choose": "Choisir",
   "noMatches": "Aucun résultat",
   "filterBuilds": "Rechercher une composition publiée",
-  "guideBuilds": "Compositions du guide"
+  "guideBuilds": "Compositions du guide",
+  "donated": "Le commandant utilise une compétence propre à son adjoint. Tous les emplacements supplémentaires de l’adjoint sont verrouillés."
 }

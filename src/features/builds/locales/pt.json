@@ -83,5 +83,6 @@
   "choose": "Escolher",
   "noMatches": "Nenhum resultado",
   "filterBuilds": "Buscar composições publicadas",
-  "guideBuilds": "Composições de oficiais do guia"
+  "guideBuilds": "Composições de oficiais do guia",
+  "donated": "O comandante usa uma habilidade própria do ajudante. Todos os espaços de habilidades adicionais do ajudante ficam bloqueados."
 }
