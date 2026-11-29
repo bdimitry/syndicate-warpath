@@ -1,3 +1,4 @@
+import {DirectionBuilds} from './features/builds/BuildPages';
 import {pageUrl} from './siteRoutes';
 import React from 'react';
 import Why from './Why';
@@ -10,6 +11,7 @@ export default function OfficerGuide({lang,data,groups,officers,prefix,links}) {
   const related=directionLinks(lang,prefix), headings=t.headings.map((heading,i)=>i===end+1?directions[lang].title:heading);
   return <main id="guide" className={`guide tank-guide ${prefix}-guide`}>
     <div className="guide-cover section"><a className="text-link" href={pageUrl(lang)}>← {t.back}</a><p className="eyebrow">SYNDICATE / {t.tag}</p><h1>{t.title}</h1><p className="intro">{t.intro}</p></div>
+    <DirectionBuilds lang={lang} page={prefix}/>
     <div className="guide-layout section"><aside><p className="eyebrow">{t.toc}</p><nav aria-label={t.toc}>{headings.map((heading,i)=><a href={`#${prefix}-${i}`} key={heading}><span>{String(i+1).padStart(2,'0')}</span>{heading}</a>)}</nav></aside>
       <article><p className="lesson-source">{t.origin}</p>
         <section id={`${prefix}-0`}><h2>{headings[0]}</h2><p>{t.overview}</p><Why lang={lang}>{t.overviewWhy}</Why></section>

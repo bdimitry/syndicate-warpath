@@ -33,7 +33,7 @@ import './dispatch.css';
 import {pageUrl} from './siteRoutes';
 import Quiz, {quizCopy} from './features/quiz/Quiz';
 import OfficerCatalog, {catalogCopy} from './features/builds/OfficerCatalog';
-import {DirectionBuilds,OfficialBuilder,officialBuilderCopy,Builder, builderCopy, Community, Recommendations, communityCopy, recommendedCopy} from './features/builds/BuildPages';
+import {OfficialBuilder,officialBuilderCopy,Builder, builderCopy, Community, Recommendations, communityCopy, recommendedCopy} from './features/builds/BuildPages';
 import Admin, {AccountAction, adminCopy} from './features/admin/Admin';
 
 const pages = {
@@ -112,7 +112,7 @@ export default function App({initialLanguage, page}) {
         </select>
       </div>
     </header>
-    {['tanks','infantry','artillery','aircraft','naval'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/><DirectionBuilds lang={lang} page={page}/></GuideAdminProvider>:Guide ? <Guide lang={lang} guides={guides}/> : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
+    {['tanks','infantry','artillery','aircraft','naval'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/></GuideAdminProvider>:Guide ? <Guide lang={lang} guides={guides}/> : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
     <footer>
       <a className="footer-brand" href={home}>SyndiCate<span>Strength · Strategy · Unity</span></a>
       <p>{t.footer}</p>

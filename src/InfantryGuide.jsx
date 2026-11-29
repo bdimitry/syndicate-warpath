@@ -1,3 +1,4 @@
+import {DirectionBuilds} from './features/builds/BuildPages';
 import {pageUrl} from './siteRoutes';
 import React from 'react';
 import {directionLinks} from './airNaval';
@@ -11,6 +12,7 @@ export default function InfantryGuide({ lang }) {
   const t = infantry[lang];
   return <main id="guide" className="guide tank-guide infantry-guide">
     <div className="guide-cover section"><a className="text-link" href={pageUrl(lang)}>← {t.back}</a><p className="eyebrow">SYNDICATE / {t.tag}</p><h1>{t.title}</h1><p className="intro">{t.intro}</p></div>
+    <DirectionBuilds lang={lang} page={'infantry'}/>
     <div className="guide-layout section"><aside><p className="eyebrow">{t.toc}</p><nav aria-label={t.toc}>{t.headings.map((heading,i)=><a href={`#infantry-${i}`} key={heading}><span>0{i+1}</span>{heading}</a>)}</nav></aside>
       <article><p className="lesson-source">{t.origin}</p>
         <section id="infantry-0"><h2>{t.headings[0]}</h2><p>{t.roles}</p><Why lang={lang}>{t.rolesWhy}</Why></section>
