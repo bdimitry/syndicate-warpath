@@ -76,8 +76,8 @@ export async function readBuilds({id,recommended,sourceBuilds=false,signal}) {
   const endpoint=new URL(root+'/builds');
   endpoint.searchParams.set('select','id,data');
   if(id)endpoint.searchParams.set('id','eq.'+id);
-  else if(sourceBuilds)endpoint.searchParams.set('data->>status','in.(official,official_outdated,community_approved)');
-  else endpoint.searchParams.set('data->>status',recommended?'in.(community_approved,official)':'in.(community,community_approved,official_outdated)');
+  else if(sourceBuilds)endpoint.searchParams.set('data->>status','in.(official,official_outdated)');
+  else endpoint.searchParams.set('data->>status',recommended?'eq.official':'in.(community,community_approved,official_outdated)');
   endpoint.searchParams.set('order','id');
   const rows=[];
   endpoint.searchParams.set('limit','200');

@@ -88,13 +88,13 @@ function Builds({lang,guides: routeGuides,recommended=false}){
     const controller=new AbortController();setState('loading');
     readBuilds({id,recommended,signal:controller.signal}).then(list=>{
       const record=list[0]?.data,status=record?.status;
-      if(id&&(status==='official'||(recommended&&status==='community_approved'))){
+      if(id&&status==='official'){
         const source=record.sourcePages?.[0];
         const route=source?.split('#')[0]||unitDirection(record.unit);
         location.replace(pageUrl(lang,route)+'#'+(source?.split('#')[1]||'build-'+id));return;
       }
-      if(id && ((!recommended&&status==='official')||(recommended&&['community','official_outdated'].includes(status)))){
-        location.replace(pageUrl(lang,recommended?'builds':'recommendations')+'?id='+encodeURIComponent(id));return;
+      if(id&&recommended&&['community','community_approved','official_outdated'].includes(status)){
+        location.replace(pageUrl(lang,'builds')+'?id='+encodeURIComponent(id));return;
       }
       setRows(list);setState('');
     })
@@ -161,7 +161,7 @@ function unitDirection(unit){
 export function DirectionBuilds({lang,page}){
   const t=copy[lang],c=useCatalog(lang),state=useDirectionBuilds();
   const list=c&&!c.error?state.rows.filter(({data:b})=>unitDirection(b.unit)===page&&
-    !b.sourcePages?.some(source=>source.startsWith(page+'#'))&&(b.status!=='official_outdated'||state.token)):[];
+    !b.sourcePages?.some(source=>source.startsWith(page+'#'))&&(b.status==='official'||(b.status==='official_outdated'&&state.token))):[];
   useEffect(()=>{
     if(c&&!c.error&&state.index&&location.hash.startsWith('#build-'))document.getElementById(location.hash.slice(1))?.scrollIntoView();
   },[c,state.index]);
