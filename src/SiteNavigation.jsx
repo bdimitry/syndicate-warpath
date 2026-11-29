@@ -56,7 +56,7 @@ export default function SiteNavigation({lang, page, guides, homeLabels}) {
   }, []);
   const groups = [
     [progression, ['construction','calculator','units','research','parts','events','combat']],
-    [officers, ['tanks','infantry','artillery','aircraft','naval']],
+    [officers, ['recommendations','tanks','infantry','artillery','aircraft','naval']],
     [homeLabels[2], ['sponsors']],
   ];
   const items = {...guides, calculator: {title: calculator}};

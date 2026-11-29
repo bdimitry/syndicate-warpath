@@ -1,3 +1,4 @@
+import RecommendedBuilds, {recommendedCopy} from './RecommendedBuilds';
 import React, {useEffect,useState} from 'react';
 
 import {content,languages} from './content';
@@ -32,6 +33,7 @@ import './fieldHub.css';
 import {pageUrl} from './siteRoutes';
 
 const pages = {
+  recommendations: [RecommendedBuilds, recommendedCopy],
   sponsors: [Sponsors, sponsors],
   combat: [CombatGuide, combat],
   construction: [ConstructionGuide, construction], units: [UnitsGuide, units],
@@ -100,7 +102,7 @@ export default function App({initialLanguage, page}) {
         </select>
       </div>
     </header>
-    {Guide ? <Guide lang={lang}/> : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
+    {Guide ? <Guide lang={lang} guides={guides}/> : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
     <footer>
       <a className="footer-brand" href={home}>SyndiCate<span>Strength · Strategy · Unity</span></a>
       <p>{t.footer}</p>

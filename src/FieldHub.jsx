@@ -13,14 +13,11 @@ const labels = {
   vi: ['Sở chỉ huy','Đội hình sĩ quan','Phát triển và tài nguyên','Công cụ','Chi phí nâng cấp và tài nguyên còn thiếu','Đang chuẩn bị'],
   ar: ['المقر الميداني','تشكيلات الضباط','التطوير والموارد','الأدوات','تكاليف الترقية والموارد الناقصة','قيد الإعداد'],
 };
-const officerRoutes = [
-  ['tanks','mbt'], ['infantry','infantry'], ['artillery','howitzer'], ['aircraft','fighter'], ['naval','carrier'],
-];
 const guideRoutes = ['construction','units','research','parts','events','combat'];
 
 export default function FieldHub({lang, setLang, guides}) {
   const t = content[lang];
-  const [headquarters, builds, progression, tools, calculatorInfo, soon] = labels[lang];
+  const [headquarters, , progression, tools, calculatorInfo, soon] = labels[lang];
   const link = route => pageUrl(lang, route);
   const calculator = `${link('construction')}#construction-calculator`;
   return <main className="field-hub">
@@ -31,24 +28,16 @@ export default function FieldHub({lang, setLang, guides}) {
         <h1 id="hub-title">{t.title[0]} <span>{t.title[1]}</span></h1>
         <p className="intro">{t.intro}</p>
         <div className="hub-actions">
-          <a className="button" href="#officer-builds">{builds} <span aria-hidden="true">↗</span></a>
+          <a className="button" href={link('recommendations')}>{guides.recommendations.title} <span aria-hidden="true">↗</span></a>
           <a className="hub-secondary" href="#manual">{t.nav[0]} <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
 
     <div className="hub-content">
-      <section id="officer-builds" aria-labelledby="hub-builds">
-        <div className="hub-heading"><span>01</span><h2 id="hub-builds">{builds}</h2></div>
-        <div className="hub-builds">{officerRoutes.map(([route, art]) => <a className="hub-build" key={route} href={link(route)}>
-          <img src={`${import.meta.env.BASE_URL}guides/officers/units/${art}.png`} width="300" height="300" alt="" loading="lazy"/>
-          <div><h3>{guides[route].title}</h3><span aria-hidden="true">↗</span></div>
-        </a>)}</div>
-      </section>
-
       <div className="hub-library">
         <section id="manual" aria-labelledby="hub-guides">
-          <div className="hub-heading"><span>02</span><h2 id="hub-guides">{progression}</h2></div>
+          <div className="hub-heading"><span>01</span><h2 id="hub-guides">{progression}</h2></div>
           <div className="hub-guides">{guideRoutes.map((route, index) => <a href={link(route)} key={route}>
             <span className="hub-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
             <div><h3>{guides[route].title}</h3><p>{guides[route].intro}</p></div>
@@ -56,7 +45,7 @@ export default function FieldHub({lang, setLang, guides}) {
           </a>)}</div>
         </section>
         <section aria-labelledby="hub-tools">
-          <div className="hub-heading"><span>03</span><h2 id="hub-tools">{tools}</h2></div>
+          <div className="hub-heading"><span>02</span><h2 id="hub-tools">{tools}</h2></div>
           <a className="hub-tool" href={calculator}>
             <span className="hub-tool-symbol" aria-hidden="true">∑</span>
             <h3>{calculatorTitle(lang)}</h3>
