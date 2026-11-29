@@ -5,13 +5,16 @@ import rules from '../../../public/catalog/build-rules.json';
 
 const GuideAdmin=createContext(null);
 
+export function useDirectionBuilds(){return useContext(GuideAdmin);}
+
 export function GuideAdminProvider({children}){
   const token=useAdmin();
   const [revision,setRevision]=useState(0);
   const [index,setIndex]=useState(null);
+  const [rows,setRows]=useState([]);
   const [failed,setFailed]=useState(false);
   useEffect(()=>{
-    if(!token)return;
+
     const controller=new AbortController();
     setFailed(false);
     readBuilds({sourceBuilds:true,signal:controller.signal}).then(rows=>{
@@ -21,16 +24,16 @@ export function GuideAdminProvider({children}){
         if(!byAnchor.has(anchor))byAnchor.set(anchor,[]);
         byAnchor.get(anchor).push(row);
       }
-      if(!controller.signal.aborted)setIndex(byAnchor);
+      if(!controller.signal.aborted){setIndex(byAnchor);setRows(rows);}
     }).catch(()=>{if(!controller.signal.aborted)setFailed(true)});
     return ()=>controller.abort();
   },[token,revision]);
-  return <GuideAdmin.Provider value={token?{token,index,failed,refresh:()=>setRevision(n=>n+1)}:null}>{children}</GuideAdmin.Provider>;
+  return <GuideAdmin.Provider value={{token,index,rows,failed,refresh:()=>setRevision(n=>n+1)}}>{children}</GuideAdmin.Provider>;
 }
 
 export function GuideBuildActions({anchor,lang}){
   const admin=useContext(GuideAdmin);
-  if(!admin)return null;
+  if(!admin?.token)return null;
   const t=copy[lang];
   if(admin.failed)return <button type="button" onClick={admin.refresh}>{t.failed} · {t.retry}</button>;
   return admin.index?.get(anchor)?.map(({id,data:b})=><section className="guide-admin-actions" key={id}>

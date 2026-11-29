@@ -7,68 +7,49 @@ import Why from './Why';
 import {calculatorTitle} from './BuildingCalculator';
 
 const labels = loadLocales(import.meta.glob('./features/field-hub/locales/*.json', {eager:true, import:'default'}));
-const officerRoutes = [
-  ['tanks','mbt'], ['infantry','infantry'], ['artillery','howitzer'], ['aircraft','fighter'], ['naval','carrier'],
-];
-const guideRoutes = ['officers','builds','recommendations','construction','units','research','parts','events','combat','quiz'];
+const guideRoutes = ['officers','builds','construction','units','research','parts','events','combat','quiz'];
+
+const storyArt = {
+  "construction": "guides/parts/base-workshop.jpg",
+  "units": "guides/units/assembly.webp",
+  "research": "guides/research/industry.webp",
+  "parts": "guides/parts/perfect-ak190.webp",
+  "events": "guides/events/jurisdiction.webp",
+  "combat": "guides/officers/units/superheavy.png",
+  "officers": "officers/liberty-blaze.png",
+  "builds": "guides/officers/units/fighter.png",
+  "quiz": "guides/units/prototype-research.webp"
+};
 
 export default function FieldHub({lang, setLang, guides}) {
   const t = content[lang];
-  const [headquarters, builds, progression, tools, calculatorInfo, soon] = labels[lang];
+  const [headquarters, , , , calculatorInfo] = labels[lang];
   const link = route => pageUrl(lang, route);
   const calculator = `${link('construction')}#construction-calculator`;
-  return <main className="field-hub">
-    <section className="hub-hero" aria-labelledby="hub-title">
-      <img className="hub-banner" src={`${import.meta.env.BASE_URL}syndicate-banner.png`} alt="" width="1984" height="793" fetchPriority="high"/>
-      <div className="hub-hero-content">
-        <p className="hub-kicker">SYNDICATE <span> / </span> {headquarters}</p>
-        <h1 id="hub-title">{t.title[0]} <span>{t.title[1]}</span></h1>
-        <p className="intro">{t.intro}</p>
-        <div className="hub-actions">
-          <a className="button" href="#officer-builds">{builds} <span aria-hidden="true">↗</span></a>
-          <a className="hub-secondary" href="#manual">{t.nav[0]} <span aria-hidden="true">↓</span></a>
-        </div>
+  return <main className="dispatch">
+    <section className="dispatch-cover">
+      <img src={import.meta.env.BASE_URL + 'alliance-cover.jpg'} width="1827" height="861" alt="" fetchPriority="high"/>
+      <div className="dispatch-copy"><p className="imprint">WARPATH / {headquarters}</p>
+        <h1>{t.title[0]} <em>{t.title[1]}</em></h1>
+        <p>{t.intro}</p><a href="#manual">{t.nav[0]} ↓</a>
       </div>
     </section>
-
-    <div className="hub-content">
-      <section id="officer-builds" aria-labelledby="hub-builds">
-        <div className="hub-heading"><span>01</span><h2 id="hub-builds">{builds}</h2></div>
-        <div className="hub-builds">{officerRoutes.map(([route, art]) => <a className="hub-build" key={route} href={link(route)}>
-          <img src={`${import.meta.env.BASE_URL}guides/officers/units/${art}.png`} width="300" height="300" alt="" loading="lazy"/>
-          <div><h3>{guides[route].title}</h3><span aria-hidden="true">↗</span></div>
+    <div className="dispatch-inner">
+      <div className="dispatch-actions">
+        <a className="dispatch-feature" href={link('recommendations')}>
+          <div className="dispatch-faces" aria-hidden="true">{['liberty-blaze','madame-vindicta','steel-commodore'].map(name=><img key={name} alt="" src={import.meta.env.BASE_URL+'officers/'+name+'.png'}/>)}</div>
+          <strong>{guides.recommendations.title}</strong><span aria-hidden="true">↗</span>
+        </a>
+        <a className="dispatch-calc" href={calculator}><div><strong>{calculatorTitle(lang)}</strong><p>{calculatorInfo}</p></div><span aria-hidden="true">↗</span></a>
+      </div>
+      <section id="manual" className="dispatch-manual"><h2>{t.nav[0]}</h2>
+        <div className="dispatch-stories">{guideRoutes.map(route=><a key={route} href={link(route)}>
+          <div className="story-art"><img loading="lazy" alt="" src={import.meta.env.BASE_URL+storyArt[route]}/></div>
+          <h3>{guides[route].title} <span aria-hidden="true">↗</span></h3><p>{guides[route].intro}</p>
         </a>)}</div>
       </section>
-
-      <div className="hub-library">
-        <section id="manual" aria-labelledby="hub-guides">
-          <div className="hub-heading"><span>02</span><h2 id="hub-guides">{progression}</h2></div>
-          <div className="hub-guides">{guideRoutes.map((route, index) => <a href={link(route)} key={route}>
-            <span className="hub-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-            <div><h3>{guides[route].title}</h3><p>{guides[route].intro}</p></div>
-            <span className="hub-arrow" aria-hidden="true">↗</span>
-          </a>)}</div>
-        </section>
-        <section aria-labelledby="hub-tools">
-          <div className="hub-heading"><span>03</span><h2 id="hub-tools">{tools}</h2></div>
-          <a className="hub-tool" href={calculator}>
-            <span className="hub-tool-symbol" aria-hidden="true">∑</span>
-            <h3>{calculatorTitle(lang)}</h3>
-            <p>{calculatorInfo}</p>
-            <span className="hub-arrow" aria-hidden="true">↗</span>
-          </a>
-          <div className="hub-coming"><span>{soon}</span><h3>{t.cards[2][1]}</h3><p>{t.cards[2][3]}</p></div>
-        </section>
-      </div>
-
-      <section id="approach" className="hub-approach">
-        <p className="hub-kicker">{t.principle}</p><h2>{t.manifest}</h2><p>{t.body}</p>
-        <Why lang={lang}>{rationale[lang].home}</Why>
-      </section>
-      <section id="alliance" className="alliance">
-        <p className="hub-kicker">SYNDICATE / WARPATH</p><h2>{t.about}</h2>
-        <div className="language-links">{Object.entries(languages).map(([code, name]) => <button type="button" lang={code} aria-pressed={lang === code} key={code} onClick={() => setLang(code)}>{name}</button>)}</div>
-      </section>
+      <section id="approach" className="dispatch-editorial"><h2>{t.manifest}</h2><div><p>{t.body}</p><Why lang={lang}>{rationale[lang].home}</Why></div></section>
+      <section id="alliance" className="dispatch-alliance"><h2>{t.about}</h2><div className="language-links">{Object.entries(languages).map(([code,name])=><button type="button" key={code} lang={code} aria-pressed={lang===code} onClick={()=>setLang(code)}>{name}</button>)}</div></section>
     </div>
   </main>;
 }

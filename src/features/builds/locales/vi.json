@@ -86,5 +86,7 @@
   "guideBuilds": "Đội hình sĩ quan trong hướng dẫn",
   "donated": "Chỉ huy dùng kỹ năng gốc của sĩ quan phụ tá. Tất cả ô kỹ năng bổ sung của phụ tá đều bị khóa.",
   "manageBuild": "Quản lý đội hình",
-  "retry": "Thử lại"
+  "retry": "Thử lại",
+  "officialBuilder": "Tạo đội hình đề xuất",
+  "adminLogin": "Đăng nhập quản trị"
 }

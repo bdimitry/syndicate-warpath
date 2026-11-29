@@ -1,6 +1,6 @@
 import {languages} from './content';
 
-export const guidePages = ['construction','units','research','parts','events','combat','tanks','infantry','artillery','aircraft','naval','sponsors','quiz','admin','officers','builds','recommendations'];
+export const guidePages = ['construction','units','research','parts','events','combat','tanks','infantry','artillery','aircraft','naval','sponsors','quiz','admin','officers','builds','builder','official-builder','recommendations'];
 export const isLanguage = code => Object.hasOwn(languages, code);
 
 export function pageUrl(lang, page = '') {

@@ -15,11 +15,11 @@ export function TaskFields({tasks,setTasks,t,rules}) {
     <fieldset><legend>{t.additional}</legend>{rules.tasks.filter(k=>k!==tasks.primary).map(k=><label key={k}>
       <input type="checkbox" checked={tasks.additional.includes(k)} onChange={e=>setTasks({...tasks,additional:e.target.checked?[...tasks.additional,k]:tasks.additional.filter(v=>v!==k)})}/>{t[k]}</label>)}</fieldset></>;
 }
-export default function Editor({c,t,lang,token,onSaved}) {
+export default function Editor({c,t,lang,token,official=false}) {
   const [unitId,setUnit]=useState('light-tank');
   const [roles,setRoles]=useState({commander:blankRole(),adjutant:blankRole()});
   const [tasks,setTasks]=useState({primary:'field',additional:[]});
-  const [nickname,setNick]=useState(''),[official,setOfficial]=useState(false);
+  const [nickname,setNick]=useState('');
   const [result,setResult]=useState(null),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const unit=c.rules.units[unitId];
   function donated(pair){
@@ -37,12 +37,12 @@ export default function Editor({c,t,lang,token,onSaved}) {
   async function submit(e){
     e.preventDefault();setBusy(true);setError('');setResult(null);
     try {
-      const r=await writeApi(token&&official?'/api/admin/builds':'/api/builds','POST',{unit:unitId,...roles,tasks,nickname},token&&official?token:null);
-      setResult(r);if (!r.code)onSaved();
+      const r=await writeApi(official?'/api/admin/builds':'/api/builds','POST',{unit:unitId,...roles,tasks,nickname},token&&official?token:null);
+      setResult(r);
     } catch(e){setError(t.failed+' · '+e.message);}
     finally {setBusy(false);}
   }
-  return <form className="build-form" onSubmit={submit}><h2>{t.builder}</h2>
+  return <form className="build-form" onSubmit={submit}>
     <Select label={t.unit} required value={unitId} options={Object.keys(c.rules.units).map(id=>[id,t.units[id]])}
       onChange={id=>{setUnit(id);setRoles({commander:blankRole(),adjutant:blankRole()});setResult(null);}}/>
     {unit && <div className="build-roles">{['commander','adjutant'].map(name=>{
@@ -69,11 +69,11 @@ export default function Editor({c,t,lang,token,onSaved}) {
         })}
       </fieldset>;
     })}</div>}
-    <TaskFields tasks={tasks} setTasks={setTasks} t={t} rules={c.rules}/>
-    <label>{t.nickname}<input value={nickname} onChange={e=>setNick(e.target.value)}/></label>
-    {token&&<label><input type="checkbox" checked={official} onChange={e=>setOfficial(e.target.checked)}/>{t.publishOfficial}</label>}
+    <section className="studio-tasks"><TaskFields tasks={tasks} setTasks={setTasks} t={t} rules={c.rules}/></section>
+    <section className="studio-publish"><label>{t.nickname}<input value={nickname} onChange={e=>setNick(e.target.value)}/></label>
     <p>{t.repeatNote}</p><button disabled={!unit||busy||Object.entries(roles).some(([name,r])=>!r.officer||!r.item||r.skills.filter(Boolean).length!==slots(name))}>{busy?t.loading:t.publish}</button>
     {error&&<p role="alert">{error}</p>}{result&&<div role="status"><strong>{result.code?t.duplicate:t.saved}</strong>{' '}
       <a className="build-action" href={pageUrl(lang,'builds')+'?id='+encodeURIComponent(result.id)}>{t.open}</a></div>}
+    </section>
   </form>;
 }

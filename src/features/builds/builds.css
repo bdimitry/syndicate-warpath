@@ -1,4 +1,4 @@
-.build-page{max-width:72rem;margin-inline:auto;padding-block:3rem;color:#eeeae1;overflow-wrap:anywhere}
+.build-page{max-width:72rem;margin-inline:auto;padding-block:3rem;background:var(--paper);color:var(--carbon);overflow-wrap:anywhere}
 .build-page h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;margin-bottom:1rem}
 .build-page h2{margin-block:1.5rem .6rem}.build-page p{line-height:1.55}
 .build-page label,.build-form,.build-page fieldset{display:grid;gap:.45rem;min-width:0}
@@ -8,7 +8,7 @@
 .build-page legend{padding-inline:.4rem;font-weight:bold}.build-page label:has(input[type=checkbox]){display:flex;align-items:center;gap:.5rem}
 .build-form,.build-filters,.published-build,.build-tools,#officer-detail{margin-block:1.3rem}
 .build-filters,.build-roles{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))}
-.build-tools{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}.build-tools a,.build-page h2 a{color:#e3c18c}
+.build-tools{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}.build-tools a,.build-page h2 a{color:var(--signal);text-decoration:underline;text-underline-offset:.18em}
 .build-form{gap:1rem}.build-form>button{justify-self:start}.published-build .build-portrait{width:5rem;height:6rem;object-fit:contain}
 .officer-roster{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fill,minmax(7rem,1fr))}
 .officer-roster button{display:grid;align-content:start;justify-items:center;gap:.45rem}
@@ -23,7 +23,66 @@
 .picker-dialog{width:min(52rem,94vw);max-height:85dvh;box-sizing:border-box;color:#f7f1e4;background:#131b20;border:1px solid #73644c;border-radius:.8rem;padding:1rem}
 .picker-dialog::backdrop{background:#06090dcc}.picker-dialog header,.picker-controls{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin-bottom:.8rem}.picker-dialog header{justify-content:space-between}
 .picker-controls input{min-width:0;flex:1}.picker-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,9rem),1fr));gap:.5rem;max-height:52dvh;overflow:auto;align-items:stretch}
-.build-page .picker-grid button{display:flex;flex-direction:column;align-items:center;gap:.35rem;background:#202a30;text-align:center}.picker-grid button[aria-pressed=true]{outline:2px solid #e1bf85;outline-offset:-2px}.picker-grid img{width:4rem;height:4rem;object-fit:contain}.picker-grid button span{font-size:.79rem;line-height:1.35}.build-roles fieldset{align-content:start;background:#10181d}.build-page select{width:100%;min-width:0}
+.build-page .picker-grid button{display:flex;flex-direction:column;align-items:center;gap:.35rem;background:#202a30;text-align:center}.picker-grid button[aria-pressed=true]{outline:2px solid #e1bf85;outline-offset:-2px}.picker-grid img{width:4rem;height:4rem;object-fit:contain}.picker-grid button span{font-size:.79rem;line-height:1.35}.build-roles fieldset{align-content:start;background:#10181d;color:#f7f1e4}.build-page select{width:100%;min-width:0}
 /* Game portraits have transparent edges and should keep the complete head in frame. */
 .picker-grid button:has(img[src*="/catalog/heads/"]) img{width:min(100%,7rem);height:6.5rem;object-fit:contain}
 .officer-roster img[src*="/catalog/heads/"]{width:min(100%,6rem);height:5.5rem}
+
+.build-roles fieldset legend{background:#10181d;color:#f7f1e4;border-radius:.25rem}
+.build-library.section {max-width:86rem;padding-inline:clamp(1rem,4vw,4rem)}
+.library-heading {display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1rem 2rem;border-bottom:2px solid var(--carbon)}
+#guide .library-heading h1 {font:normal clamp(2.5rem,5vw,5rem)/1.08 Georgia,serif;letter-spacing:-.045em;margin:0}
+.library-heading p {font-size:1.1rem;max-width:60ch;margin-bottom:0}
+.library-heading button {flex:none;background:#923324;border-color:#923324;color:white;padding:.85rem 1.25rem;font-weight:700}
+.build-library>.build-tools a {text-underline-offset:.26em}
+.build-library>.build-filters,.build-library>.build-form {background:#fffcf5;padding:clamp(1rem,2vw,2rem);border:1px solid #c7bfae;border-radius:12px}
+.build-library>.build-filters {grid-template-columns:repeat(4,minmax(0,1fr));align-items:end}
+.build-filters>label:has(input[type=checkbox]) {grid-column:1/-1}
+.build-library .published-build {color:#f2ede4;margin-block:2rem}
+.published-build.officer-build-card .build-portrait {width:100%}
+.published-build .build-pair-title a {color:#fff0d4;text-decoration:none}
+.published-build .build-pair-title a:hover {text-decoration:underline}
+.published-build .build-role-label {color:#ffacaa;font-weight:700;margin:0 0 .5rem}
+.published-build .build-role-1 .build-role-label {color:#a1d3ff}
+.published-build .build-field-label {color:#cabeab;font-size:.88rem;margin:1.25rem 0 .5rem}
+.published-build .build-body>a {display:inline-block;margin:1rem .8rem 0 0;color:#ffdaa0;text-decoration:underline}
+.build-library .officer-build-card {color:#f2ede4}
+@media(max-width:850px){.build-library>.build-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.library-heading{align-items:start;flex-direction:column}.build-library>.build-filters{grid-template-columns:minmax(0,1fr)}}
+.build-page.build-library {max-width:104rem}
+.studio-link,.build-studio .studio-publish button {background:#913625;color:white;border-radius:.5rem;padding:.85rem 1.35rem;font-weight:700}
+.studio-link {flex:none}
+.catalog-controls {position:sticky;top:var(--header-height,72px);z-index:5;background:#faf7ef;border:1px solid #c7bfae;border-radius:.65rem;padding:.75rem 1rem;box-shadow:0 5px 16px #302e2515;margin-block:1.5rem}
+.catalog-controls h2 {font-size:1.05rem;margin:0 0 .5rem}
+.catalog-controls .build-filters {margin:0;grid-template-columns:repeat(4,minmax(0,1fr)) auto;align-items:end;gap:.75rem}
+.catalog-controls .picker-slot {min-height:44px;padding:.35rem .65rem}
+.catalog-controls .picker-slot .slot-plus,.catalog-controls .picker-slot>img {width:2rem;height:2rem}
+.catalog-controls .build-filters>label:has(input[type=checkbox]) {grid-column:auto;align-self:center}
+.filters-toggle {display:none}
+.build-results {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:clamp(1rem,2vw,2rem)}
+.build-results .published-build {margin:0;min-width:0}
+.build-results .build-body {padding:clamp(1rem,2vw,1.6rem)}
+.build-results .build-role-panel {padding:clamp(.7rem,1.3vw,1.2rem)}
+.build-results .build-portrait-stage {min-height:150px}
+.build-results .build-portrait,.build-results .build-unit>img {height:clamp(125px,13vw,185px)}
+.single-result {max-width:60rem;margin-inline:auto}
+.build-page.build-studio {max-width:78rem;padding-inline:clamp(1rem,5vw,5rem)}
+.studio-back {color:var(--signal);text-decoration:underline;text-underline-offset:.2em}
+.build-studio .build-form {border:none;padding:0;gap:1.35rem}
+.build-studio .build-form>label,.studio-tasks,.studio-publish {background:#fffaf0;border:1px solid #c7bfae;border-radius:12px;padding:clamp(1rem,2vw,1.75rem)}
+.build-studio .build-roles {gap:1.25rem}
+.build-studio .build-roles fieldset {border-top:4px solid #bc7651;padding:clamp(1rem,2vw,1.5rem);gap:1rem}
+.build-studio .build-roles fieldset:nth-child(2) {border-top-color:#6392a8}
+.build-studio .build-roles legend {padding:.4rem .9rem;font-size:1.15rem}
+.studio-tasks,.studio-publish {display:grid;gap:1rem}
+.studio-publish p {margin:0;max-width:65ch}
+.studio-publish button {justify-self:start}
+@media(max-width:900px){.build-results{grid-template-columns:minmax(0,1fr)}.catalog-controls .build-filters{grid-template-columns:repeat(4,minmax(0,1fr))}.catalog-controls .build-filters>label:has(input[type=checkbox]){grid-column:1/-1}}
+@media(max-width:699px){
+ .catalog-controls{padding:.5rem;max-height:calc(90dvh - var(--header-height,72px));overflow:auto}
+ .catalog-controls h2{display:none}
+ .catalog-controls .filters-toggle{display:block;width:100%;text-align:start}
+ .catalog-controls .build-filters{grid-template-columns:repeat(2,minmax(0,1fr));padding:.7rem .2rem .2rem}
+ .catalog-controls .build-filters[data-open=false]{display:none}
+ .build-studio .build-roles{grid-template-columns:minmax(0,1fr)}
+}
