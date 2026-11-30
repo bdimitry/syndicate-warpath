@@ -13,6 +13,7 @@
   "definition": "5.0, 5.1 e 6.0 descrevem níveis de estrelas, não níveis de experiência. O número antes do ponto é o nível principal; o número após é uma promoção adicional dentro desse nível.",
   "columns": [
     "Nível",
+    "Exemplo",
     "Símbolos no cartão da unidade"
   ],
   "stars": [

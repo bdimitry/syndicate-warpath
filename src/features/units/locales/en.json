@@ -13,6 +13,7 @@
   "definition": "5.0, 5.1 and 6.0 describe star tiers, not experience levels. The number before the dot is the main tier; the number after it is an additional promotion within that tier.",
   "columns": [
     "Tier",
+    "Example",
     "Symbols on the unit card"
   ],
   "stars": [

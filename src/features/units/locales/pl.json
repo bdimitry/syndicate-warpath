@@ -13,6 +13,7 @@
   "definition": "5.0, 5.1 i 6.0 opisują poziomy gwiazdek, a nie poziomy doświadczenia. Liczba przed kropką oznacza poziom główny; liczba po nim oznacza dodatkową promocję w ramach tego poziomu.",
   "columns": [
     "Poziom",
+    "Przykład",
     "Symbole na karcie jednostki"
   ],
   "stars": [
