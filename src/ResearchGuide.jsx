@@ -32,8 +32,9 @@ export default function ResearchGuide({ lang }) {
       <article>
         <p className="research-route">{t.summary}</p>
         {t.stages.map((stage, i) => <section id={`research-${i}`} key={stage.title}>
-          <p className="eyebrow">0{i + 1} / SYNDICATE FIELD MANUAL</p>
-          <h2>{stage.title}</h2><p>{stage.text}</p><Why lang={lang}>{why.research[i]}</Why>
+          <h2>{stage.title}</h2><p>{stage.text}</p>
+          <div className="research-gate"><strong>{t.finish}</strong><p>{stage.gate}</p></div>
+          <Why lang={lang}>{why.research[i]}</Why>
           {stage.tracks && <div className="research-parallel"><h3>{t.parallel}</h3><dl>
             {stage.tracks.map(([title, text], index) => <div key={title}>
               <dt>{title}</dt>
@@ -48,7 +49,6 @@ export default function ResearchGuide({ lang }) {
             <div className="lesson-callout"><h3>{visuals.deferTitle}</h3><p>{visuals.defer}</p></div>
             {renderScreenshot('level200')}
           </>}
-          <div className="research-gate"><strong>{t.finish}</strong><p>{stage.gate}</p></div>
         </section>)}
         <p className="lesson-warning">{t.reminder}</p>
         <p className="lesson-source">{t.attribution}</p>

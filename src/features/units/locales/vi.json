@@ -10,7 +10,7 @@
     "Phiếu & phe",
     "Trước khi nâng cấp"
   ],
-  "definition": "5.0, 5.1 và 6.0 là ký hiệu bậc sao, không phải cấp kinh nghiệm. Số trước dấu chấm là bậc chính; số sau dấu chấm là bước nâng cấp bổ sung trong bậc đó.",
+  "definition": "Chữ số trước dấu chấm là bậc sao, chữ số sau là mức nâng trong bậc đó. Cấp kinh nghiệm được tính riêng.",
   "columns": [
     "Bậc",
     "Ví dụ",

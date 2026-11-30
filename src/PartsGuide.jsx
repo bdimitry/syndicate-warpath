@@ -36,12 +36,10 @@ export default function PartsGuide({ lang }) {
             {t.summary.map(item => <li key={item}>{item}</li>)}
           </ul>
           <p className="part-shot-note">{screenshots.note}</p>
-          {t.sections.map((section, i) => (
+          {t.sections.map(section => (
             <section id={`parts-${section.id}`} key={section.id}>
-              <p className="eyebrow">{String(i + 1).padStart(2, '0')} / SYNDICATE FIELD MANUAL</p>
               <h2>{section.title}</h2>
               {section.paragraphs?.map(p => <p key={p}>{p}</p>)}
-              <Why lang={lang}>{rationale[lang].parts[section.id]}</Why>
               {section.bullets && (
                 <ol className="parts-steps">
                   {section.bullets.map(item => <li key={item}>{item}</li>)}
@@ -61,6 +59,7 @@ export default function PartsGuide({ lang }) {
                 </div>
               )}
               {section.callout && <p className="lesson-warning">{section.callout}</p>}
+              <Why lang={lang}>{rationale[lang].parts[section.id]}</Why>
               {partScreenshots.filter(screenshot => screenshot.section === section.id).map(screenshot => (
                 <PartScreenshot key={screenshot.id} screenshot={screenshot} copy={screenshots.items[screenshot.id]}
                   labels={screenshots} width={screenshot.width} height={screenshot.height} />

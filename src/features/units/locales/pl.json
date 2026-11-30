@@ -10,7 +10,7 @@
     "Kupony i frakcja",
     "Zanim dokonasz aktualizacji"
   ],
-  "definition": "5.0, 5.1 i 6.0 opisują poziomy gwiazdek, a nie poziomy doświadczenia. Liczba przed kropką oznacza poziom główny; liczba po nim oznacza dodatkową promocję w ramach tego poziomu.",
+  "definition": "Cyfra przed kropką oznacza stopień gwiazdek, a po kropce — ulepszenie w jego obrębie. Poziom doświadczenia liczy się osobno.",
   "columns": [
     "Poziom",
     "Przykład",

@@ -10,7 +10,7 @@
     "Cupons e facção",
     "Antes de atualizar"
   ],
-  "definition": "5.0, 5.1 e 6.0 descrevem níveis de estrelas, não níveis de experiência. O número antes do ponto é o nível principal; o número após é uma promoção adicional dentro desse nível.",
+  "definition": "O primeiro dígito indica o grau de estrelas. O dígito após o ponto indica a melhoria dentro desse grau. O nível de experiência é separado.",
   "columns": [
     "Nível",
     "Exemplo",

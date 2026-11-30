@@ -10,7 +10,7 @@
     "Coupons et factions",
     "Avant de procéder à la mise à niveau"
   ],
-  "definition": "5.0, 5.1 et 6.0 décrivent les niveaux d'étoiles, pas les niveaux d'expérience. Le nombre avant le point est le niveau principal ; le numéro après est une promotion supplémentaire au sein de ce niveau.",
+  "definition": "Avant le point figure le rang en étoiles, après le point son degré d’amélioration. Le niveau d’expérience est distinct.",
   "columns": [
     "Niveau",
     "Exemple",

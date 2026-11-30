@@ -8,3 +8,31 @@
   .why-box { padding: 14px 16px; }
   .guide-layout article .why-box > p, .why-box > p { font-size: 12px; }
 }
+
+/* Keep the action and its optional explanation together, including on narrow screens. */
+.guide-layout article details.why-box,.dispatch details.why-box,details.why-box {
+  margin-block: .4rem 1rem;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+details.why-box > summary {
+  width: fit-content;
+  max-width: 100%;
+  padding-block: .35rem;
+  color: inherit;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+details.why-box > summary:focus-visible {outline: 2px solid currentColor;outline-offset: 2px}
+details.why-box[open] > p {
+  max-width: 70ch;
+  margin: .25rem 0 .8rem;
+  padding-inline-start: .9rem;
+  border-inline-start: 2px solid currentColor;
+}
+.guide-layout article :is(section > p,.why-box > p) {max-inline-size:70ch}
+.guide-layout article :is(.officer-build-card,.building-calculator) details.why-box,
+.guide-layout article :is(.officer-build-card,.building-calculator) details.why-box p {color:inherit}

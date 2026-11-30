@@ -4,5 +4,5 @@ import './why.css';
 
 export default function Why({ lang, children }) {
   if (!children) return null;
-  return <div className="why-box"><strong>{rationale[lang].label}</strong><p>{children}</p></div>;
+  return <details className="why-box"><summary>{rationale[lang].label}</summary><p>{children}</p></details>;
 }

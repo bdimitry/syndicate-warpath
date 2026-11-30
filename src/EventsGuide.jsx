@@ -47,7 +47,7 @@ export default function EventsGuide({ lang }) {
         <section id="event-0"><h2>{t.headings[0]}</h2><p>{t.note}</p>
           <div className="calendar-days">{t.days.map(([day, action, stage], i) => <div className="calendar-day" key={day}>
             <div className="calendar-day-title"><span>0{i + 1}</span><h3>{day}</h3></div>
-            <p>{action}</p><Why lang={lang}>{why.days[i]}</Why><div className="calendar-stage"><strong>{t.columns[2]}</strong><p>{stage}</p></div>
+            <p>{action}</p><div className="calendar-stage"><strong>{t.columns[2]}</strong><p>{stage}</p></div><Why lang={lang}>{why.days[i]}</Why>
           </div>)}</div>
         </section>
         <section id="event-1"><h2>{t.headings[1]}</h2><p>{t.definition}</p>
