@@ -15,6 +15,10 @@ async function resource(path) {
   }).catch(e=>{cache.delete(path);throw e;}));
   return cache.get(path);
 }
+export async function loadSkillCatalog(lang){
+  const [skills,descriptions,officers,names]=await Promise.all(['skills','skills/locales/'+lang,'officers','officers/locales/'+lang].map(resource));
+  return {skillById:Object.fromEntries(skills.map(s=>[s.id,s])),descriptions,officers,names};
+}
 export function useCatalog(lang) {
   const [state,set]=useState(null);
   useEffect(()=>{

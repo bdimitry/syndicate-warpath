@@ -1,6 +1,7 @@
 import buildRules from '../../../public/catalog/build-rules.json';
 import OfficerBuildLinks from '../../OfficerBuildLinks';
 import React,{useEffect,useState} from 'react';
+import SkillItem from '../../SkillItem';
 import GearIcon from '../../GearIcon';
 import {useDirectionBuilds} from './GuideBuildActions';
 import ImagePicker,{officerOption} from './ImagePicker';
@@ -62,7 +63,7 @@ function Card({row,c,t,lang,token,refresh}){
           <p className="build-field-label">{t.item}</p><div className="build-gear-item"><GearIcon name={gear}/>{loadoutName(gear,lang)}</div>
           <p className="build-field-label">{t.skills}</p>
           {role==='adjutant'&&!r.skills.length&&<p>{t.donated}</p>}
-          <ul className="build-item-list">{r.skills.map(id=><li key={id}>{c.skillById[id]?.icon&&<img width="42" height="42" loading="lazy" alt="" src={base+c.skillById[id].icon}/>}<span>{c.descriptions[id]?.name??id}</span></li>)}</ul>
+          <ul className="build-item-list">{r.skills.map(id=><SkillItem key={id} id={id} catalog={c} lang={lang}/>)}</ul>
         </section>;
       })}</div>
     {(b.sourcePages??[]).map((source,index)=>{
