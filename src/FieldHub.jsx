@@ -7,7 +7,7 @@ import Why from './Why';
 import {calculatorTitle} from './BuildingCalculator';
 
 const labels = loadLocales(import.meta.glob('./features/field-hub/locales/*.json', {eager:true, import:'default'}));
-const guideRoutes = ['officers','builds','construction','units','research','parts','events','combat','quiz'];
+const guideRoutes = ['officers','builds','construction','units','research','parts','events','combat','damage','quiz'];
 
 const storyArt = {
   "construction": "guides/parts/base-workshop.jpg",
@@ -15,6 +15,7 @@ const storyArt = {
   "research": "guides/research/industry.webp",
   "parts": "guides/parts/perfect-ak190.webp",
   "events": "guides/events/jurisdiction.webp",
+  "damage": "guides/officers/units/howitzer.png",
   "combat": "guides/officers/units/superheavy.png",
   "officers": "officers/liberty-blaze.png",
   "builds": "guides/officers/units/fighter.png",
