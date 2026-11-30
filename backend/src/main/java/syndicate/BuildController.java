@@ -16,6 +16,14 @@ class BuildController {
     BuildController(Catalog catalog,BuildStore store,AdminAccess admin,@Value("${syndicate.site-url}") URI site) {
         this.catalog=catalog;this.store=store;this.admin=admin;this.site=site;
     }
+    @RequestMapping(value="/admin/skill-analogs/{a}/{b}",method={RequestMethod.PUT,RequestMethod.DELETE})
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void analog(@PathVariable String a,@PathVariable String b,@RequestHeader(value="Authorization",required=false) String token,
+               jakarta.servlet.http.HttpServletRequest request) {
+        admin.check(token);
+        catalog.validateAnalog(a,b);
+        store.analog(a,b,request.getMethod().equals("PUT"));
+    }
     @GetMapping("/ready")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     void ready() {}

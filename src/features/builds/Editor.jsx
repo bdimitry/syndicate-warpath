@@ -29,25 +29,8 @@ export default function Editor({c,t,lang,token,official=false}) {
   const [nickname,setNick]=useState('');
   const [result,setResult]=useState(null),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const unit=c.rules.units[unitId];
-  const pickerSkills=useMemo(()=>{
-    const skillOwners=new Map(),enhancedVariants=new Set();
-    for(const o of c.officers){
-      for(const [slot,ids] of Object.entries(o.skills)){
-        for(const id of ids)skillOwners.set(id,o.id);
-        for(const id of o.enhancedSkills?.[slot]??[]){
-          if(!ids.includes(id)&&ids.some(base=>c.skillById[base]?.icon===c.skillById[id]?.icon))enhancedVariants.add(id);
-        }
-      }
-    }
-    const skills=unit?c.skills.filter(s=>compatibleSkill(s,unit,c)&&!enhancedVariants.has(s.id)):[];
-    const counts=new Map();
-    for(const s of skills){const n=c.descriptions[s.id].name;counts.set(n,(counts.get(n)??0)+1);}
-    return skills.map(s=>{
-      let name=c.descriptions[s.id].name;
-      if(counts.get(name)>1&&skillOwners.has(s.id))name+=' · '+c.names[skillOwners.get(s.id)].name;
-      return {...s,name,image:s.icon,group:t[s.additionalGroup],detail:t.level+' 5 · '+description(s,c.descriptions[s.id],5,lang)};
-    });
-  },[unit,c,t,lang]);
+  const pickerSkills=useMemo(()=>skillOptions(c,t,lang,unit),[unit,c,t,lang]);
+
   function donated(pair){
     const officer=c.officerById[pair.adjutant.officer];
     return [officer?.skills,officer?.enhancedSkills].some(slots=>slots&&Object.values(slots).flat().some(id=>pair.commander.skills.includes(id)));
@@ -102,4 +85,24 @@ export default function Editor({c,t,lang,token,official=false}) {
       <a className="build-action" href={pageUrl(lang,'builds')+'?id='+encodeURIComponent(result.id)}>{t.open}</a></div>}
     </section>
   </form>;
+}
+
+export function skillOptions(c,t,lang,unit){
+    const skillOwners=new Map(),enhancedVariants=new Set();
+    for(const o of c.officers){
+      for(const [slot,ids] of Object.entries(o.skills)){
+        for(const id of ids)skillOwners.set(id,o.id);
+        for(const id of o.enhancedSkills?.[slot]??[]){
+          if(!ids.includes(id)&&ids.some(base=>c.skillById[base]?.icon===c.skillById[id]?.icon))enhancedVariants.add(id);
+        }
+      }
+    }
+    const skills=c.skills.filter(s=>s.additionalEligible&&(!unit||compatibleSkill(s,unit,c))&&!enhancedVariants.has(s.id));
+    const counts=new Map();
+    for(const s of skills){const n=c.descriptions[s.id].name;counts.set(n,(counts.get(n)??0)+1);}
+    return skills.map(s=>{
+      let name=c.descriptions[s.id].name;
+      if(counts.get(name)>1&&skillOwners.has(s.id))name+=' · '+c.names[skillOwners.get(s.id)].name;
+      return {...s,name,image:s.icon,group:t[s.additionalGroup],detail:t.level+' 5 · '+description(s,c.descriptions[s.id],5,lang)};
+    });
 }

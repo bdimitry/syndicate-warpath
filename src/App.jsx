@@ -35,11 +35,13 @@ import './dispatch.css';
 import {pageUrl} from './siteRoutes';
 import Quiz, {quizCopy} from './features/quiz/Quiz';
 import OfficerCatalog, {catalogCopy} from './features/builds/OfficerCatalog';
+import AnalogBuilder,{analogCopy} from './features/builds/AnalogBuilder';
 import {OfficialBuilder,officialBuilderCopy,Builder, builderCopy, Community, Recommendations, communityCopy, recommendedCopy} from './features/builds/BuildPages';
 import Admin, {AccountAction, adminCopy} from './features/admin/Admin';
 
 const pages = {
   officers: [OfficerCatalog, catalogCopy],
+  'skill-analogs':[AnalogBuilder,analogCopy],
   'official-builder':[OfficialBuilder,officialBuilderCopy],
   builder: [Builder, builderCopy],
   builds: [Community, communityCopy],

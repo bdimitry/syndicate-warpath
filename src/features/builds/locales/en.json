@@ -88,5 +88,11 @@
   "manageBuild": "Manage build",
   "retry": "Retry",
   "officialBuilder": "Recommended build editor",
-  "adminLogin": "Sign in as administrator"
+  "adminLogin": "Sign in as administrator",
+  "analogBuilder": "Additional skill alternatives",
+  "firstSkill": "First skill",
+  "secondSkill": "Second skill",
+  "linkSkills": "Link skills",
+  "removePair": "Remove pair",
+  "noPairs": "No linked skills yet"
 }

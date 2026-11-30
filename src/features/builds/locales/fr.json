@@ -88,5 +88,11 @@
   "manageBuild": "Gérer la composition",
   "retry": "Réessayer",
   "officialBuilder": "Créer une composition recommandée",
-  "adminLogin": "Connexion administrateur"
+  "adminLogin": "Connexion administrateur",
+  "analogBuilder": "Alternatives aux compétences supplémentaires",
+  "firstSkill": "Première compétence",
+  "secondSkill": "Deuxième compétence",
+  "linkSkills": "Associer",
+  "removePair": "Supprimer la paire",
+  "noPairs": "Aucune compétence associée"
 }

@@ -1,6 +1,6 @@
 import React,{useEffect,useId,useRef,useState} from 'react';
 import {skillIcons} from './skillIcons';
-import {copy as buildCopy,description,loadSkillCatalog} from './features/builds/data';
+import {copy as buildCopy,description,loadSkillCatalog,loadPairs} from './features/builds/data';
 import officialNames from './officialLoadoutNames.json';
 import {loadoutName} from './loadoutNames';
 
@@ -29,6 +29,14 @@ export default function SkillItem({item,lang,id,catalog}){
       .catch(()=>{if(active)setLoaded({lang,error:true})});
     return ()=>{active=false};
   },[open,lang,catalog,skillId]);
+  const [guidePairs,setGuidePairs]=useState(null);
+  useEffect(()=>{
+    if(!open||catalog)return;
+    let active=true;
+    loadPairs().then(pairs=>{if(active)setGuidePairs(pairs)}).catch(()=>{});
+    return ()=>{active=false};
+  },[open,catalog]);
+  const analogs=[...((catalog?.analogs??guidePairs)?.get(skillId)??[])].filter(id=>details?.descriptions[id]);
   useEffect(()=>{
     if(!open)return;
     const outside=e=>{if(!root.current?.contains(e.target))setOpen(false)};
@@ -46,6 +54,7 @@ export default function SkillItem({item,lang,id,catalog}){
     {open&&<span className="build-skill-tooltip" role="tooltip" id={tooltipId}>
       {loc&&record?<><strong>{buildCopy[lang].level} 5</strong><bdi>{description(record,loc,5,lang)}</bdi></>:skillId&&<bdi>{details?buildCopy[lang].failed:buildCopy[lang].loading}</bdi>}
       {ownerName&&<><span>{copy[lang].owner}</span><bdi>{ownerName}</bdi></>}
+      {analogs.length>0&&<><strong>{buildCopy[lang].analogs}</strong>{analogs.map(id=><bdi key={id}>{details.descriptions[id].name} — {description(details.skillById[id],details.descriptions[id],5,lang)}</bdi>)}</>}
       {source?.personal&&<small lang="en" dir="ltr">{source.personal}</small>}
     </span>}
   </li>;

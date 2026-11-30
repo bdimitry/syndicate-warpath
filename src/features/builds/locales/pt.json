@@ -88,5 +88,11 @@
   "manageBuild": "Gerenciar composição",
   "retry": "Tentar novamente",
   "officialBuilder": "Criar composição recomendada",
-  "adminLogin": "Entrar como administrador"
+  "adminLogin": "Entrar como administrador",
+  "analogBuilder": "Alternativas de habilidades adicionais",
+  "firstSkill": "Primeira habilidade",
+  "secondSkill": "Segunda habilidade",
+  "linkSkills": "Vincular habilidades",
+  "removePair": "Remover par",
+  "noPairs": "Nenhuma habilidade vinculada"
 }

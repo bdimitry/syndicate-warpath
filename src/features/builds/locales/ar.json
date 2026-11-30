@@ -88,5 +88,11 @@
   "manageBuild": "إدارة التشكيلة",
   "retry": "إعادة المحاولة",
   "officialBuilder": "منشئ التشكيلات الموصى بها",
-  "adminLogin": "تسجيل دخول المسؤول"
+  "adminLogin": "تسجيل دخول المسؤول",
+  "analogBuilder": "بدائل المهارات الإضافية",
+  "firstSkill": "المهارة الأولى",
+  "secondSkill": "المهارة الثانية",
+  "linkSkills": "ربط المهارتين",
+  "removePair": "حذف الزوج",
+  "noPairs": "لا توجد مهارات مرتبطة"
 }

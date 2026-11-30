@@ -149,7 +149,7 @@ export function Builder({lang}){
 export const officialBuilderCopy=metadata('officialBuilder','introRec');
 export function OfficialBuilder({lang}){
   const t=copy[lang],token=useAdmin(),c=useCatalog(lang);
-  return <main id="guide" className="section build-page build-studio"><h1>{t.officialBuilder}</h1>
+  return <main id="guide" className="section build-page build-studio"><h1>{t.officialBuilder}</h1>{token&&<a className="studio-link" href={pageUrl(lang,'skill-analogs')}>{t.analogBuilder}</a>}
     {token?(c&&!c.error?<Editor c={c} t={t} lang={lang} token={token} official/>:<p>{c?t.failed:t.loading}</p>):<a href={pageUrl(lang,'admin')}>{t.adminLogin}</a>}</main>;
 }
 function unitDirection(unit){

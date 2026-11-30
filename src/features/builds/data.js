@@ -15,11 +15,31 @@ async function resource(path) {
   }).catch(e=>{cache.delete(path);throw e;}));
   return cache.get(path);
 }
+export async function loadPairs(){
+  const root=restRoot();
+  if(!root)throw Error('REST');
+  const pairs=new Map();
+  const key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
+  for(let offset=0;;offset+=200){
+    const r=await fetch(root+'/skill_analogs?select=first_id,second_id&order=first_id,second_id&limit=200&offset='+offset,{headers:key?{apikey:key}:{}});
+    if(!r.ok)throw Error(String(r.status));
+    const rows=await r.json();
+    for(const {first_id:a,second_id:b} of rows){
+      for(const [from,to] of [[a,b],[b,a]]){
+        if(!pairs.has(from))pairs.set(from,new Set());
+        pairs.get(from).add(to);
+      }
+    }
+    if(rows.length<200)break;
+  }
+  return pairs;
+}
+
 export async function loadSkillCatalog(lang){
   const [skills,descriptions,officers,names]=await Promise.all(['skills','skills/locales/'+lang,'officers','officers/locales/'+lang].map(resource));
   return {skillById:Object.fromEntries(skills.map(s=>[s.id,s])),descriptions,officers,names};
 }
-export function useCatalog(lang) {
+export function useCatalog(lang,revision=0) {
   const [state,set]=useState(null);
   useEffect(()=>{
     let active=true;
@@ -40,11 +60,15 @@ export function useCatalog(lang) {
             analogs.get(from).add(to);
           }
         }
-        if(active)set({lang,rules,officers,skills,names,descriptions,owners,analogs,
-          officerById:Object.fromEntries(officers.map(o=>[o.id,o])),skillById:Object.fromEntries(skills.map(s=>[s.id,s]))});
+        const base={lang,rules,officers,skills,names,descriptions,owners,analogs,
+          officerById:Object.fromEntries(officers.map(o=>[o.id,o])),skillById:Object.fromEntries(skills.map(s=>[s.id,s]))};
+        if(active)set(base);
+        const root=restRoot();
+        if(!root){if(active)set({...base,analogStatus:'failed'});return;}
+        loadPairs().then(pairs=>{if(active)set({...base,analogs:pairs,analogStatus:'ready'});}).catch(()=>{if(active)set({...base,analogStatus:'failed'});});
       }).catch(()=>{if(active)set({lang,error:true});});
     return ()=>{active=false;};
-  },[lang]);
+  },[lang,revision]);
   return state?.lang===lang?state:null;
 }
 export function useAdmin() {
@@ -73,9 +97,12 @@ export async function writeApi(path,method,body,token) {
   if(!response.ok && value.code!=='DUPLICATE_BUILD')throw Error(value.field || String(response.status));
   return value;
 }
+function restRoot(){
+  const url=import.meta.env.VITE_SUPABASE_URL;
+  return import.meta.env.VITE_PUBLIC_REST_URL || (url?url+'/rest/v1':local()?'http://127.0.0.1:4787':'');
+}
 export async function readBuilds({id,recommended,sourceBuilds=false,signal}) {
-  const url=import.meta.env.VITE_SUPABASE_URL, key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
-  const root=import.meta.env.VITE_PUBLIC_REST_URL || (url?url+'/rest/v1':local()?'http://127.0.0.1:4787':'');
+  const root=restRoot(),key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
   if(!root)throw Error('REST');
   const endpoint=new URL(root+'/builds');
   endpoint.searchParams.set('select','id,data');

@@ -88,5 +88,11 @@
   "manageBuild": "Quản lý đội hình",
   "retry": "Thử lại",
   "officialBuilder": "Tạo đội hình đề xuất",
-  "adminLogin": "Đăng nhập quản trị"
+  "adminLogin": "Đăng nhập quản trị",
+  "analogBuilder": "Kỹ năng bổ sung thay thế",
+  "firstSkill": "Kỹ năng thứ nhất",
+  "secondSkill": "Kỹ năng thứ hai",
+  "linkSkills": "Liên kết kỹ năng",
+  "removePair": "Xóa cặp",
+  "noPairs": "Chưa có kỹ năng liên kết"
 }

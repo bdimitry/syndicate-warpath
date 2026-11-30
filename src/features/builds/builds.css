@@ -124,3 +124,9 @@
 .recommendations-index .hub-build h3 {margin:0}
 @media (max-width:1000px){.recommendations-index .hub-builds{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:650px){.recommendations-index .hub-builds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.analog-fields,.analog-pairs li{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;padding:1rem}
+.analog-fields .image-picker{flex:1 1 14rem;min-width:0}
+.analog-pairs{list-style:none;padding:0}
+.analog-pairs li{border-bottom:1px solid currentColor}
+.analog-pairs img{vertical-align:middle}

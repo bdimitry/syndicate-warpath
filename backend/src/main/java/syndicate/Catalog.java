@@ -108,6 +108,13 @@ class Catalog {
         return officer;
     }
 
+    void validateAnalog(String a,String b) {
+        require(!a.equals(b),"REPEATED_SKILL","skills");
+        for (var id : List.of(a,b)) {
+            var s=skills.get(id);
+            require(s!=null && s.get("additionalEligible").asBoolean(),"INVALID_ADDITIONAL_SKILL","skills");
+        }
+    }
     private boolean matchesUnit(JsonNode skill, JsonNode unit) {
         var labels=skill.get("applicableUnits");
         if(labels.isEmpty() || contains(labels,unit.get("clientLabel").asString())) return true;

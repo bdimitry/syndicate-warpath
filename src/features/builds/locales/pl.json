@@ -88,5 +88,11 @@
   "manageBuild": "Zarządzaj zestawem",
   "retry": "Ponów",
   "officialBuilder": "Kreator zalecanych zestawów",
-  "adminLogin": "Zaloguj się jako administrator"
+  "adminLogin": "Zaloguj się jako administrator",
+  "analogBuilder": "Zamienniki umiejętności dodatkowych",
+  "firstSkill": "Pierwsza umiejętność",
+  "secondSkill": "Druga umiejętność",
+  "linkSkills": "Połącz umiejętności",
+  "removePair": "Usuń parę",
+  "noPairs": "Brak powiązanych umiejętności"
 }
