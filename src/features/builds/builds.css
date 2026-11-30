@@ -86,6 +86,8 @@
  .catalog-controls .build-filters[data-open=false]{display:none}
  .build-studio .build-roles{grid-template-columns:minmax(0,1fr)}
 }
+#root:has(> .recommendations-index) {display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+#root:has(> .recommendations-index) > footer {margin-block-start:auto}
 .build-page.recommendations-index {
   box-sizing:border-box;
   width:min(100%,1440px);
