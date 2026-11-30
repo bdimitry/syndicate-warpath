@@ -1,3 +1,5 @@
+import DamageGuide from './features/damage/DamageGuide';
+import {damageCopy} from './features/damage/data';
 import {GuideAdminProvider} from './features/builds/GuideBuildActions';
 import React, {useEffect,useState} from 'react';
 
@@ -45,6 +47,7 @@ const pages = {
   admin: [Admin, adminCopy],
   quiz: [Quiz, quizCopy],
   sponsors: [Sponsors, sponsors],
+  damage: [DamageGuide,damageCopy],
   combat: [CombatGuide, combat],
   construction: [ConstructionGuide, construction], units: [UnitsGuide, units],
   research: [ResearchGuide, research], parts: [PartsGuide, parts], events: [EventsGuide, events],

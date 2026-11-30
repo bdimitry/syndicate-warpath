@@ -1,3 +1,4 @@
+import {damageQuestion,terms} from '../damage/data';
 import {partScreenshots, screenshotCopy} from '../../partScreenshots';
 import {unitScreenshots, unitScreenshotCopy} from '../../unitScreenshots';
 
@@ -25,7 +26,8 @@ function shuffled(values) {
   return result;
 }
 
-export function createAttempt(topic) {
+export function createAttempt(topic,lang) {
+  if(topic==='synapse')return terms.map((_,i)=>{const item=damageQuestion(lang,i);return {...item,options:shuffled(item.options)};});
   const pool = topic === 'general' ? bank : bank.filter(q => q.topic === topic);
   return shuffled(pool).slice(0, topic === 'general' ? 25 : 10).map(question => {
     const others = bank.filter(q => q.topic === question.topic && q.id !== question.id);
