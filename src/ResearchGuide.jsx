@@ -53,9 +53,7 @@ export default function ResearchGuide({ lang }) {
                       <span className="research-flow-branch-label">{title}</span>
                       <div className="research-flow-links">
                         {trackTargets[index].map((target, targetIndex) => {
-                          const label = index === 0 && targetIndex === 1
-                            ? (lang === 'ru' ? 'Продвинутая промышленность' : title)
-                            : title;
+                          const label = visuals[id]?.[0] || title;
                           return <a className="research-action-link" href={`#${target}`} key={target}>{label}<span aria-hidden="true">↗</span></a>;
                         })}
                       </div>
