@@ -11,3 +11,33 @@
 .card-research { grid-column: 1 / -1; min-height: 210px; background: linear-gradient(120deg, #20272b, #181819); border-top-color: #697c81; }
 .card-research .card-body { margin-top: 20px; }
 .card-research .card-body p { max-width: 700px; }
+
+
+/* Interactive research action map — preserves the SyndiCate dark/red field-manual theme. */
+.research-roadmap { margin: 0 0 56px; padding: 26px; border: 1px solid #ffffff1b; border-top: 2px solid #8e3934; background: linear-gradient(145deg,#211d1c,#151516 68%); }
+.research-roadmap > .eyebrow { color: #bd625a; margin: 0 0 10px; }
+.guide-layout article .research-roadmap .research-route { margin-bottom: 26px; }
+.research-flow { display: grid; gap: 0; }
+.research-flow-stage { display: grid; grid-template-columns: 48px minmax(0,1fr); gap: 16px; padding: 18px 0; border-top: 1px solid #ffffff16; scroll-margin-top: 24px; }
+.research-flow-number { width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid #9a5148; color: #d78a79; font: 700 20px 'Barlow Condensed',sans-serif; background: #291d1c; }
+.research-flow-content h2 { font-size: 19px; margin: 0 0 8px; }
+.research-flow-content > p { margin: 0; color: #aaa39d; font-size: 12px; line-height: 1.8; }
+.research-flow-branches { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; margin-top: 18px; }
+.research-flow-branch { min-width: 0; padding: 13px; border: 1px solid #ffffff18; background: #191819; }
+.research-flow-branch-label { display: block; color: #d8b8a9; font-size: 11px; font-weight: 800; line-height: 1.6; margin-bottom: 10px; }
+.research-flow-links { display: grid; gap: 7px; }
+.research-action-link { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 38px; padding: 9px 11px; border: 1px solid #713a35; background: #271b1a; color: #e7c9bd; font-size: 11px; font-weight: 700; line-height: 1.5; transition: background .18s,border-color .18s,transform .18s; }
+.research-action-link span { color: #d47c6d; font-size: 15px; flex: 0 0 auto; }
+.research-action-link:hover { background: #3a2220; border-color: #bd625a; transform: translateY(-1px); }
+.research-stage-link { display: inline-flex; margin-top: 14px; min-width: min(100%,260px); }
+.research-flow-connector { height: 26px; display: flex; align-items: center; padding-inline-start: 13px; color: #a64c43; font-size: 18px; }
+.research-screenshot-anchor { scroll-margin-top: 22px; }
+@media(max-width:760px) {
+ .research-roadmap { padding: 17px 14px; margin-bottom: 40px; }
+ .research-flow-stage { grid-template-columns: 36px minmax(0,1fr); gap: 11px; padding: 15px 0; }
+ .research-flow-number { width: 34px; height: 34px; font-size: 17px; }
+ .research-flow-content h2 { font-size: 17px; }
+ .research-flow-branches { grid-template-columns: 1fr; gap: 8px; }
+ .research-flow-branch { padding: 11px; }
+ .research-flow-links { grid-template-columns: 1fr; }
+}
