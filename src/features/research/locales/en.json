@@ -1,54 +1,54 @@
 {
-  "title": "Research: the SyndiCate progression plan",
-  "intro": "Economy and City Honors first, then focus on one core unit. Follow the stages in order instead of spreading research across every troop type.",
+  "title": "What to research first",
+  "intro": "At SyndiCate we start with industry. While that’s underway, work toward the end of City Honors and open level 120 for your main unit. After that, choose one branch and stick with it until you get what you came for.",
   "tag": "RESEARCH / DEVELOPMENT",
   "back": "Back to home",
   "ready": "Read the guide",
   "toc": "Progression route",
   "parallel": "Three parallel tracks",
   "finish": "When to move on",
-  "summary": "Industry + Advanced Industry → complete City Honors → level 200 cap → first target unit card → balanced development.",
+  "summary": "Finish both industry branches, fill in City Honors, then open level 200 for one faction and work toward your first unit card.",
   "stages": [
     {
-      "title": "Economy, the City Honors route and level 120",
-      "text": "Your main priority is to fully maximize Industry and Advanced Industry. In parallel, work toward the final City Honors research and unlock the level 120 cap for your chosen combat unit.",
+      "title": "Start with industry, City Honors and level 120",
+      "text": "Put Industry and Advanced Industry first. For now, take just the military research your main unit needs for level 120. In City Honors, work your way to the last research.",
       "tracks": [
         [
           "Economy",
-          "Max both industrial branches. Do not abandon them for broad military research."
+          "Finish both industry branches. Check the early upgrades as well as the ones at the end."
         ],
         [
           "City Honors",
-          "Reach the final research by upgrading intermediate nodes only as far as the prerequisites require. Fully completing the whole branch comes next."
+          "On your first pass, take just enough levels to open the next research on the way to Liberator."
         ],
         [
           "Core unit",
-          "Research the level 120 cap for the unit you need. This unlocks the cap; it does not automatically level the unit to 120."
+          "Unlock level 120 for the unit you fight with most. You’ll still need to level the unit yourself."
         ]
       ],
-      "gate": "Both industrial branches are complete, the route to the final City Honors research is cleared, and the target unit’s level 120 cap is unlocked."
+      "gate": "Both industry branches are complete, you can reach Liberator, and you can level your main unit to 120."
     },
     {
-      "title": "Fully maximize City Honors",
-      "text": "Return to the remaining nodes and maximize all City Honors research. The first stage followed minimum prerequisites; now complete the entire branch.",
-      "gate": "Every City Honors research node is maxed."
+      "title": "Finish City Honors",
+      "text": "Working on Honors? Stay with it. That little Advanced Combat upgrade for 60–120 points can wait. You’ll need those points for the next Honors level.",
+      "gate": "Scroll through the whole branch. Every upgrade should say Max."
     },
     {
-      "title": "Unlock the level 200 cap for your first faction",
-      "text": "In the SyndiCate plan, finish City Honors, then unlock the level 200 cap for your core unit’s faction.",
-      "gate": "The level 200 cap is open for your core unit’s faction."
+      "title": "Open level 200 for one faction",
+      "text": "Check which faction your main unit belongs to. Once Honors is complete, unlock level 200 for that faction.",
+      "gate": "Check the research description to see that level 200 is open for the faction you chose."
     },
     {
-      "title": "One unit type, up to the first target card",
-      "text": "Develop advanced research for one needed unit type until you obtain the first card for your target unit. Do not pursue several equally deep paths at once.",
-      "gate": "The first target card in your chosen research path is obtained."
+      "title": "Get the first card for your unit",
+      "text": "Pick your unit type in advanced research. Follow that branch until you get the first card for the unit you want.",
+      "gate": "Once you have that card, you can choose your next upgrade."
     },
     {
-      "title": "Gradually balance the research you need",
-      "text": "After that milestone, steadily improve the research relevant to your army and its tasks. Balanced means among useful paths, not equal spending on every branch.",
-      "gate": "Maintain a useful balance for your current army."
+      "title": "Decide which unit needs help next",
+      "text": "After the first card, think about what your army struggles with in battle. Pick one upgrade that would help and finish it.",
+      "gate": "When the upgrade is done, look at your lineup again before choosing another."
     }
   ],
-  "reminder": "City Honors has two distinct phases: first follow minimum prerequisites toward the final research, then maximize the entire branch. Level 200 cap research comes only after that.",
-  "attribution": "Progression policy provided by SyndiCate leadership. Individual node names and costs are not guessed; choose them for your target unit in game."
+  "reminder": "Reached Liberator? That’s the first pass. Before starting on level 200, go back through Honors and finish the levels you skipped.",
+  "attribution": "This is the research order SyndiCate’s leadership recommends."
 }

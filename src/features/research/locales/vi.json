@@ -1,54 +1,54 @@
 {
-  "title": "Nghiên cứu: lộ trình phát triển SyndiCate",
-  "intro": "Ưu tiên kinh tế và City Honors, sau đó tập trung một đơn vị chủ lực. Đi theo thứ tự, không phân tán nghiên cứu cho mọi loại quân.",
+  "title": "Nên nghiên cứu gì trước?",
+  "intro": "Ở SyndiCate, chúng tôi bắt đầu từ công nghiệp. Trong lúc đó, bạn có thể mở đường đến cuối nhánh City Honors và mở cấp 120 cho đơn vị chủ lực. Sau bước đầu này, hãy chọn từng nhánh và theo đến khi đạt mục tiêu.",
   "tag": "NGHIÊN CỨU / PHÁT TRIỂN",
   "back": "Về trang chủ",
   "ready": "Đọc hướng dẫn",
   "toc": "Lộ trình phát triển",
   "parallel": "Ba hướng song song",
   "finish": "Khi nào chuyển bước",
-  "summary": "Công nghiệp + Công nghiệp nâng cao → tối đa City Honors → giới hạn cấp 200 → thẻ đơn vị mục tiêu đầu tiên → phát triển cân bằng.",
+  "summary": "Hoàn thành hai nhánh công nghiệp, nâng hết City Honors, rồi mở cấp 200 cho một phe và lấy thẻ đầu tiên cho đơn vị bạn muốn.",
   "stages": [
     {
-      "title": "Kinh tế, đường City Honors và cấp 120",
-      "text": "Ưu tiên chính là nâng tối đa toàn bộ Công nghiệp và Công nghiệp nâng cao. Song song, tiến tới nghiên cứu cuối City Honors và mở giới hạn cấp 120 cho đơn vị chiến đấu đã chọn.",
+      "title": "Bắt đầu với công nghiệp, City Honors và cấp 120",
+      "text": "Ưu tiên Công nghiệp và Công nghiệp nâng cao. Ở nhánh quân sự, chỉ lấy những nghiên cứu cần để mở cấp 120 cho chủ lực. Trong City Honors, mở đường đến nghiên cứu cuối.",
       "tracks": [
         [
           "Kinh tế",
-          "Hoàn thành tối đa cả hai nhánh công nghiệp. Không bỏ dở để mở rộng mọi nhánh quân sự."
+          "Nâng hết cả hai nhánh công nghiệp. Nhớ xem lại cả những nghiên cứu ở đầu nhánh."
         ],
         [
           "City Honors",
-          "Nâng các nút trung gian chỉ đến mức tối thiểu để đi tới nghiên cứu cuối. Tối đa toàn bộ nhánh là bước sau."
+          "Ở lượt đầu, chỉ nâng đủ cấp để mở nghiên cứu kế tiếp trên đường đến Liberator."
         ],
         [
           "Đơn vị chủ lực",
-          "Nghiên cứu mở giới hạn cấp 120 cho đơn vị cần dùng. Mở giới hạn không tự nâng đơn vị lên cấp 120."
+          "Mở cấp 120 cho đơn vị bạn dùng nhiều nhất. Sau đó bạn vẫn phải tự nâng cấp đơn vị."
         ]
       ],
-      "gate": "Hai nhánh công nghiệp hoàn tất, đã đi tới nghiên cứu cuối City Honors và mở giới hạn cấp 120 cho đơn vị mục tiêu."
+      "gate": "Kiểm tra xem bạn đã nâng hết hai nhánh công nghiệp, mở đường đến Liberator và mở cấp 120 cho chủ lực chưa."
     },
     {
-      "title": "Nâng tối đa toàn bộ City Honors",
-      "text": "Quay lại các nút còn lại và nâng tối đa toàn bộ City Honors. Bước đầu chỉ mở đường theo yêu cầu tối thiểu, còn bước này hoàn thiện cả nhánh.",
-      "gate": "Mọi nghiên cứu City Honors đều đạt tối đa."
+      "title": "Nâng hết City Honors",
+      "text": "Đang nâng City Honors thì dồn điểm vào đây. Thấy một nghiên cứu nhỏ trong Advanced Combat chỉ tốn 60–120 điểm? Cứ để sau. Bạn sẽ cần số điểm đó cho cấp City Honors tiếp theo.",
+      "gate": "Xem lại cả nhánh. Mọi nghiên cứu đều phải đạt cấp tối đa."
     },
     {
-      "title": "Mở giới hạn cấp 200 cho phe đầu tiên",
-      "text": "Theo lộ trình SyndiCate, hãy hoàn tất City Honors rồi mở giới hạn cấp 200 cho phe của đơn vị chủ lực.",
-      "gate": "Giới hạn cấp 200 đã mở cho phe của đơn vị chủ lực."
+      "title": "Mở cấp 200 cho một phe",
+      "text": "Xem đơn vị chủ lực thuộc phe nào. Sau khi hoàn thành City Honors, mở giới hạn cấp 200 cho phe đó.",
+      "gate": "Kiểm tra phần mô tả nghiên cứu để chắc rằng phe bạn chọn đã mở cấp 200."
     },
     {
-      "title": "Một loại quân đến thẻ mục tiêu đầu tiên",
-      "text": "Nâng nghiên cứu nâng cao của một loại đơn vị cần dùng tới thẻ đầu tiên của đơn vị mục tiêu. Không đào sâu nhiều hướng cùng lúc.",
-      "gate": "Đã nhận thẻ mục tiêu đầu tiên trong hướng đã chọn."
+      "title": "Lấy thẻ đầu tiên cho đơn vị bạn muốn",
+      "text": "Trong phần nghiên cứu nâng cao, chọn đúng loại quân. Theo nhánh đó cho đến khi lấy được thẻ đầu tiên của đơn vị bạn cần.",
+      "gate": "Có thẻ trong tay rồi thì hãy chọn mục tiêu tiếp theo."
     },
     {
-      "title": "Phát triển dần và cân bằng các hướng cần thiết",
-      "text": "Sau mốc này, nâng dần nghiên cứu phù hợp với đội hình và nhiệm vụ. Cân bằng trong những hướng hữu ích, không chia đều vào tất cả nhánh.",
-      "gate": "Duy trì cân bằng hữu ích cho đội hình hiện tại."
+      "title": "Xem đơn vị nào cần nâng tiếp",
+      "text": "Sau thẻ đầu tiên, hãy nhớ lại đội hình của bạn thường gặp khó ở đâu trong trận. Chọn một nghiên cứu có thể giúp ích và làm cho xong.",
+      "gate": "Mỗi lần nâng xong, xem lại đội hình trước khi chọn nghiên cứu tiếp theo."
     }
   ],
-  "reminder": "City Honors có hai giai đoạn: đầu tiên đi theo yêu cầu tối thiểu tới nghiên cứu cuối, sau đó nâng tối đa cả nhánh. Nghiên cứu cấp 200 chỉ làm sau đó.",
-  "attribution": "Lộ trình do lãnh đạo SyndiCate cung cấp. Không đoán tên nút hay chi phí; chọn theo đơn vị mục tiêu trong game."
+  "reminder": "Đã tới Liberator? Bạn mới xong lượt đầu. Trước khi nghiên cứu cấp 200, hãy quay lại City Honors và nâng nốt các cấp còn thiếu.",
+  "attribution": "Đây là thứ tự nghiên cứu mà ban chỉ huy SyndiCate khuyên dùng."
 }

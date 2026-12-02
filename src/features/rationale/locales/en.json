@@ -2,16 +2,16 @@
   "label": "Why this helps",
   "home": "Start with your current constraint: missing copies means the unit guide; missing materials means parts; unclear priorities means research. Solve a specific problem, then use the calendar to earn extra rewards from actions you already need.",
   "research": [
-    "Economic bonuses support many later upgrades: resource income and development speed determine how often you can improve the army. SyndiCate prioritizes that foundation, while City Honors and level 120 preserve event progress and a usable combat unit. With one queue, alternate paths; parallel goals do not require buying queues.",
-    "City Honors improves event scoring and reward access. After reaching the key path, completing the branch strengthens other useful actions. Rewards from later cycles can then support development before supplies go into deep military research.",
-    "A level 200 cap does not level the unit for you; actual upgrades still cost resources. This plan builds economic and event support first, then invests in one core unit. Unlocking caps for many units creates several expensive demands at once.",
-    "One completed target path reaches a specific card. Splitting the same supplies across several types can leave every path unfinished. The first target card is a clear milestone at which to reassess priorities.",
-    "After the core unit reaches its target milestone, further single-branch spending may leave other weaknesses unattended. Compare the next research benefit with your army and economy’s current constraints. Balance means addressing useful needs, not equal levels everywhere."
+    "Industry helps supply future upgrades. Honors and the level cap let you work on event rewards and your fighting unit along the way. With one research queue, take turns between the three.",
+    "Honors helps you score points in events. Finishing the remaining levels sooner lets you put those bonuses to use sooner.",
+    "You still need resources to level the unit itself. Opening several factions at once leaves less to spend on the unit you use most.",
+    "Split your points between two unit types and you could run out before you reach either card.",
+    "Another unit may now need an upgrade more than your main one. Your branches can sit at different levels and still serve your lineup well."
   ],
   "researchTracks": [
-    "Economic progress supports the account, not just one troop type. Earlier useful bonuses benefit more of the actions that follow.",
-    "Minimum prerequisites keep supplies moving toward the final useful effect. Maxing every intermediate node first delays that result; full completion comes afterward.",
-    "A usable unit is still needed for combat and tasks during economic development. One level-cap target provides that minimum without spreading resources across several types."
+    "The sooner you get the industry bonuses, the more of your future upgrades can benefit.",
+    "Filling in every level along the way delays Liberator. Come back for the missing levels in the next stage.",
+    "That gives your main unit room to grow while you work on industry. The other units’ caps can wait."
   ],
   "units": {
     "tiers": "Star tiers define assembly requirements; experience levels serve a different purpose. A unit with high experience may still be the wrong star tier for the required material.",

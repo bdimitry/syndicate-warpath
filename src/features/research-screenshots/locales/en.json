@@ -1,31 +1,31 @@
 {
-  "deferTitle": "Flexible Defense and Precision Strike can wait",
-  "defer": "Flexible Defense and Precision Strike are not required to access level 200 cap research. Unlock the cap for your core unit’s faction first so spending on those two side nodes does not delay it. Return to them once the first faction cap is open or later, depending on what your roster needs.",
+  "deferTitle": "These two upgrades can wait",
+  "defer": "You can unlock level 200 without Flexible Defense or Precision Strike. Spend your points on your main unit’s faction first. Come back to these upgrades when your lineup needs them.",
   "industry": [
     "Industry",
     "Early Industry tree with several nodes marked Max.",
-    "Check for Max across the whole tree. This screenshot shows its early section."
+    "This is only the start of the branch. Scroll down and check that every upgrade says Max."
   ],
   "advanced": [
     "Advanced Industry",
     "Later Advanced Industry nodes showing ranks 4/5 and 3/4.",
-    "The materials logistics node is still at 3/4. Nodes like this remain on your list if you aim to complete the entire tree."
+    "Material logistics is at 3/4 in the screenshot. There’s still one level to go."
   ],
   "city": [
     "City Honors: the route to Liberator",
     "Late City Honors tree with the Liberator card and 6/10 nodes on the left.",
-    "Use Liberator as the endpoint. After reaching it, go back to nodes below their maximum, such as the 6/10 nodes shown here."
+    "See the 6/10 to the left of Liberator? That’s fine on the first pass. Pick up the other four levels when you come back to finish Honors."
   ],
   "military": [
     "Military tree: faction cards on the route to 120",
     "The Soviet Guards, Tank Troops and Mechanized Division faction cards.",
-    "Find the column of faction emblems and open the card for your faction. Check the cap in its description before starting research."
+    "Find your faction emblem and open its card. Check the level in the description before starting the research."
   ],
   "level200": [
     "Military tree: side nodes and faction cards",
     "Flexible Defense and Precision Strike beside three faction cards.",
-    "Flexible Defense. The 2/10 shown is this account’s progress.",
-    "Precision Strike. The 7/10 shown is this account’s progress.",
-    "The faction cards are on the right. For your first level 200 cap, choose your core unit’s faction card."
+    "Flexible Defense is at 2/10 on this player’s account.",
+    "Precision Strike is at 7/10 here. You don’t need to match that level.",
+    "On the right, pick the card with your main unit’s faction emblem."
   ]
 }

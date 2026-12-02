@@ -1,31 +1,31 @@
 {
-  "deferTitle": "Có thể để Phòng thủ linh hoạt và Tấn công chính xác làm sau",
-  "defer": "Phòng thủ linh hoạt và Tấn công chính xác không phải điều kiện để mở nghiên cứu giới hạn cấp 200. Hãy mở giới hạn cho phe của đơn vị chủ lực trước để hai nút phụ không làm chậm mục tiêu này. Có thể quay lại ngay sau khi mở giới hạn cho phe đầu tiên hoặc muộn hơn tùy đội hình.",
+  "deferTitle": "Hai nghiên cứu này có thể để sau",
+  "defer": "Bạn có thể mở cấp 200 mà chưa cần hai nghiên cứu bên dưới. Hãy dành điểm cho phe của chủ lực trước. Khi đội hình cần, bạn có thể quay lại nâng hai mục này.",
   "industry": [
     "Công nghiệp",
     "Phần đầu nhánh Công nghiệp với nhiều nút đã đạt tối đa.",
-    "Kiểm tra dấu tối đa trên toàn nhánh. Ảnh chỉ hiển thị phần đầu."
+    "Ảnh chỉ chụp đầu nhánh. Kéo xuống và xem từng nghiên cứu đã đạt cấp tối đa chưa."
   ],
   "advanced": [
     "Công nghiệp nâng cao",
     "Phần sau của nhánh với các nút ở mức 4/5 và 3/4.",
-    "Nút hậu cần vật liệu vẫn ở 3/4. Những nút như vậy vẫn cần hoàn tất nếu mục tiêu là xong cả nhánh."
+    "Nghiên cứu hậu cần vật liệu trong ảnh đang ở 3/4. Bạn còn một cấp nữa mới xong."
   ],
   "city": [
     "City Honors: đường đến Liberator",
     "Phần cuối City Honors với thẻ Liberator và các nút 6/10 ở bên trái.",
-    "Dùng Liberator làm mốc cuối. Sau khi tới đó, quay lại các nút chưa đạt tối đa như những nút 6/10 trong ảnh."
+    "Bên trái Liberator có mục 6/10. Ở lượt đầu cứ để vậy. Khi quay lại hoàn thành City Honors, hãy nâng nốt bốn cấp."
   ],
   "military": [
     "Quân sự: thẻ phe trên đường đến cấp 120",
     "Ba thẻ phe trong nhánh quân sự.",
-    "Tìm cột biểu tượng phe rồi mở thẻ của phe bạn. Đọc giới hạn trong mô tả trước khi nghiên cứu."
+    "Tìm biểu tượng phe của chủ lực và mở thẻ. Kiểm tra cấp ghi trong mô tả trước khi bắt đầu nghiên cứu."
   ],
   "level200": [
     "Quân sự: nút phụ và thẻ phe",
     "Phòng thủ linh hoạt và Tấn công chính xác bên cạnh ba thẻ phe.",
-    "Phòng thủ linh hoạt. Mức 2/10 là tiến độ của tài khoản trong ảnh.",
-    "Tấn công chính xác. Mức 7/10 là tiến độ của tài khoản trong ảnh.",
-    "Thẻ phe ở bên phải. Để mở giới hạn cấp 200 đầu tiên, chọn thẻ phe của đơn vị chủ lực."
+    "Mức 2/10 ở đây là tiến độ của người chơi trong ảnh.",
+    "Ở mục này người chơi đã nâng đến 7/10. Bạn không cần nâng theo.",
+    "Ở bên phải, chọn thẻ mang biểu tượng phe của đơn vị chủ lực."
   ]
 }
