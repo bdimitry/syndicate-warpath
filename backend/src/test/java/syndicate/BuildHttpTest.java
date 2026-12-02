@@ -69,6 +69,29 @@ class BuildHttpTest {
         return request.exchange().returnResult(JsonNode.class);
     }
     EntityExchangeResult<JsonNode> post(ObjectNode b){return send(HttpMethod.POST,"/api/builds",b,null);}
+    @Test void buildDescriptionLimitsAndDuplicates() {
+        String text="🎯".repeat(400);
+        build.put("description",text+"!");
+        assertEquals(422,post(build).getStatus().value());
+        assertEquals(422,send(HttpMethod.POST,"/api/admin/builds",build,"admin").getStatus().value());
+        build.put("description",text);
+        assertEquals(201,post(build).getStatus().value());
+        build.put("description","Another description");
+        assertEquals(409,post(build).getStatus().value());
+        assertEquals(text,db.queryForObject("select data->>'description' from builds",String.class));
+    }
+
+    @Test void archiveAndRestoreOneGuideVariant() {
+        String path="/api/admin/guide-variants/outdated";
+        var variant=json.createObjectNode().put("anchor","pair-light-f2p-rapier-haymaker").put("variant","skills:[[1],[2]]");
+        assertEquals(403,send(HttpMethod.PUT,path,variant,"player").getStatus().value());
+        assertEquals(204,send(HttpMethod.PUT,path,variant,"admin").getStatus().value());
+        assertEquals(204,send(HttpMethod.PUT,path,variant,"admin").getStatus().value());
+        assertEquals(1,db.queryForObject("select count(*) from archived_guide_variants",Integer.class));
+        assertEquals(204,send(HttpMethod.DELETE,path,variant,"admin").getStatus().value());
+        assertEquals(0,db.queryForObject("select count(*) from archived_guide_variants",Integer.class));
+    }
+
     @Test void concurrentDuplicates() throws Exception {
         verifyConcurrentDuplicate("31540");
     }

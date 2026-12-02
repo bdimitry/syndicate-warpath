@@ -101,6 +101,20 @@ function restRoot(){
   const url=import.meta.env.VITE_SUPABASE_URL;
   return import.meta.env.VITE_PUBLIC_REST_URL || (url?url+'/rest/v1':local()?'http://127.0.0.1:4787':'');
 }
+export async function readArchivedVariants(signal){
+  const key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY,index=new Map();
+  for(let offset=0;;offset+=200){
+    const url=restRoot()+'/archived_guide_variants?select=anchor,variant&order=anchor,variant&limit=200&offset='+offset;
+    const r=await fetch(url,{headers:key?{apikey:key}:{},signal});
+    if(!r.ok)throw Error(String(r.status));
+    const rows=await r.json();
+    for(const {anchor,variant} of rows){
+      if(!index.has(anchor))index.set(anchor,new Set());
+      index.get(anchor).add(variant);
+    }
+    if(rows.length<200)return index;
+  }
+}
 export async function readBuilds({id,recommended,sourceBuilds=false,signal}) {
   const root=restRoot(),key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
   if(!root)throw Error('REST');

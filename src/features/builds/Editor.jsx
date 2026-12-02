@@ -26,6 +26,7 @@ export default function Editor({c,t,lang,token,official=false}) {
   const [unitId,setUnit]=useState('light-tank');
   const [roles,setRoles]=useState({commander:blankRole(),adjutant:blankRole()});
   const [tasks,setTasks]=useState({primary:'field',additional:[]});
+  const [buildDescription,setBuildDescription]=useState('');
   const [nickname,setNick]=useState('');
   const [result,setResult]=useState(null),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const unit=c.rules.units[unitId];
@@ -46,7 +47,7 @@ export default function Editor({c,t,lang,token,official=false}) {
   async function submit(e){
     e.preventDefault();setBusy(true);setError('');setResult(null);
     try {
-      const r=await writeApi(official?'/api/admin/builds':'/api/builds','POST',{unit:unitId,...roles,tasks,nickname},token&&official?token:null);
+      const r=await writeApi(official?'/api/admin/builds':'/api/builds','POST',{unit:unitId,...roles,tasks,nickname,...(buildDescription.trim()?{description:buildDescription}:{})},token&&official?token:null);
       setResult(r);
     } catch(e){setError(t.failed+' · '+e.message);}
     finally {setBusy(false);}
@@ -80,6 +81,10 @@ export default function Editor({c,t,lang,token,official=false}) {
     })}</div>}
     <section className="studio-tasks"><TaskFields tasks={tasks} setTasks={setTasks} t={t} rules={c.rules}/></section>
     <section className="studio-publish"><label>{t.nickname}<input value={nickname} onChange={e=>setNick(e.target.value)}/></label>
+    <label className="build-description-field">{t.buildDescription}
+      <textarea rows={3} dir="auto" value={buildDescription} onChange={e=>setBuildDescription(Array.from(e.target.value).slice(0,400).join(''))}/>
+      <small><bdi>{Array.from(buildDescription).length} / 400</bdi></small>
+    </label>
     <p>{t.repeatNote}</p><button disabled={!unit||busy||Object.entries(roles).some(([name,r])=>!r.officer||!r.item||r.skills.filter(Boolean).length!==slots(name))}>{busy?t.loading:t.publish}</button>
     {error&&<p role="alert">{error}</p>}{result&&<div role="status"><strong>{result.code?t.duplicate:t.saved}</strong>{' '}
       <a className="build-action" href={pageUrl(lang,'builds')+'?id='+encodeURIComponent(result.id)}>{t.open}</a></div>}

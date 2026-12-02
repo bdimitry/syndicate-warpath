@@ -1,3 +1,4 @@
+import {archivedCards} from './ArchivedCards';
 import buildRules from '../../../public/catalog/build-rules.json';
 import OfficerBuildLinks from '../../OfficerBuildLinks';
 import React,{useEffect,useState} from 'react';
@@ -56,6 +57,7 @@ function Card({row,c,t,lang,token,refresh}){
       <div className="build-tags">{[b.tasks.primary,...b.tasks.additional].map(task=><span key={task}>{t[task]}</span>)}</div>
       <h2 className="build-pair-title"><a href={pageUrl(lang,b.status==='official'?'recommendations':'builds')+'?id='+id}><bdi>{officerName('commander')}</bdi> + <bdi>{officerName('adjutant')}</bdi></a></h2>
       {b.nickname&&<p><bdi>{b.nickname}</bdi></p>}
+      {b.description&&<p className="published-description" dir="auto">{b.description}</p>}
       <div className="build-role-grid">{roles.map((role,i)=>{
         const r=b[role],gear=c.rules.items[r.item]?.name??r.item;
         return <section className={'build-role-panel build-role-'+i} key={role}>
@@ -102,6 +104,8 @@ function Builds({lang,guides: routeGuides,recommended=false}){
       .catch(()=>{if(!controller.signal.aborted)setState('failed');});
     return ()=>controller.abort();
   },[id,recommended,revision,lang]);
+  const directory=useDirectionBuilds();
+  const archived=!recommended&&!id?archivedCards(directory?.variants,{unit,officer,tier,task,approved},lang):[];
   const filtered=rows.filter(({data:b})=>(!unit||b.unit===unit)&&(!officer||[b.commander.officer,b.adjutant.officer].includes(officer))&&
     (!tier||b.tier===tier)&&(!task||[b.tasks.primary,...b.tasks.additional].includes(task))&&(!approved||b.status==='community_approved'));
   useEffect(()=>{
@@ -129,7 +133,8 @@ function Builds({lang,guides: routeGuides,recommended=false}){
         <Select label={t.tier} value={tier} onChange={setTier} options={['F2P','P2W'].map(k=>[k,k])}/>
         <Select label={t.taskFilter} value={task} onChange={setTask} options={c.rules.tasks.map(k=>[k,t[k]])}/>
         {!recommended&&<label><input type="checkbox" checked={approved} onChange={e=>setApproved(e.target.checked)}/>{t.approved}</label>}</div></section>}
-      {state?<p role="status">{t[state]}</p>:filtered.length?<div className={id?"single-result":"build-results"}>{filtered.map(row=><Card key={row.id} {...{row,c,t,lang,token}} refresh={()=>refresh(n=>n+1)}/>)}</div>:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
+      {directory?.variantFailed&&<button onClick={directory.refresh}>{t.failed} · {t.retry}</button>}
+      {state?<p role="status">{t[state]}</p>:filtered.length||archived.length?<div className={id?"single-result":"build-results"}>{filtered.map(row=><Card key={row.id} {...{row,c,t,lang,token}} refresh={()=>refresh(n=>n+1)}/>)}{archived}</div>:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
 
   </main>;
 }

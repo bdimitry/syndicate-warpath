@@ -117,7 +117,7 @@ export default function App({initialLanguage, page}) {
         </select>
       </div>
     </header>
-    {['tanks','infantry','artillery','aircraft','naval'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/></GuideAdminProvider>:Guide ? <Guide lang={lang} guides={guides}/> : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
+    {['tanks','infantry','artillery','aircraft','naval','builds'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/></GuideAdminProvider>:Guide ? <Guide lang={lang} guides={guides}/> : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
     <footer>
       <a className="footer-brand" href={home}>SyndiCate<span>Strength · Strategy · Unity</span></a>
       <p>{t.footer}</p>

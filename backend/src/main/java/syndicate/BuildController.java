@@ -24,6 +24,18 @@ class BuildController {
         catalog.validateAnalog(a,b);
         store.analog(a,b,request.getMethod().equals("PUT"));
     }
+    record GuideVariant(String anchor,String variant) {}
+    @RequestMapping(value="/admin/guide-variants/outdated",method={RequestMethod.PUT,RequestMethod.DELETE})
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void archiveVariant(@RequestHeader(value="Authorization",required=false) String token,@RequestBody GuideVariant v,
+                        jakarta.servlet.http.HttpServletRequest request) {
+        admin.check(token);
+        Catalog.require(v.anchor()!=null && v.anchor().matches("pair-[a-z0-9-]{1,200}"),"INVALID_VARIANT","anchor");
+        Catalog.require(v.variant()!=null && v.variant().length()<=1000 && (v.variant().equals("original") ||
+            v.variant().equals("pair") || v.variant().startsWith("skills:[")),"INVALID_VARIANT","variant");
+        store.archiveVariant(v.anchor(),v.variant(),request.getMethod().equals("PUT"));
+    }
+
     @GetMapping("/ready")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     void ready() {}

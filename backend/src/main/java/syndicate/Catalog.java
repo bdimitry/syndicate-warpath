@@ -11,7 +11,7 @@ import tools.jackson.databind.ObjectMapper;
 class Catalog {
     record Tasks(String primary, List<String> additional) {}
     record Role(String officer, List<String> skills, String item) {}
-    record Publication(String unit, Role commander, Role adjutant, Tasks tasks, String nickname) {}
+    record Publication(String unit, Role commander, Role adjutant, Tasks tasks, String nickname, String description) {}
     static class Invalid extends RuntimeException {
         final String field;
         Invalid(String code, String field) { super(code); this.field = field; }
@@ -79,6 +79,11 @@ class Catalog {
         result.put("tasks", tasks(p.tasks())); result.put("status", status);
         result.put("tier", commander.path("specialBar").asBoolean() || adjutant.path("specialBar").asBoolean() ? "P2W" : "F2P");
         if (p.nickname()!=null && !p.nickname().isBlank()) result.put("nickname",p.nickname().strip());
+        if (p.description()!=null) {
+            var text=p.description();
+            require(text.codePointCount(0,text.length())<=400 && text.indexOf(0)<0,"INVALID_DESCRIPTION","description");
+            if (!text.isBlank()) result.put("description",text.strip());
+        }
         var now = java.time.Instant.now().toString();
         result.put("createdAt",now); result.put("updatedAt",now);
         return result;

@@ -24,6 +24,7 @@ try{
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
       for (const route of ['builds','recommendations']){
         await page.goto(new URL(lang+'/'+route+'/',base).href);
+        if(width<700)await page.locator('.filters-toggle').click();
         await page.locator('.build-filters select').first().waitFor();
         assert.equal(await page.locator('.build-filters select:visible').count(),3);
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
@@ -33,6 +34,7 @@ try{
   await page.route('**/api/**',route=>route.abort());
   await page.goto(new URL('ru/builds/',base).href);
   
+  await page.locator('.studio-link').click();
   const form=page.locator('.build-form');
   await form.getByLabel('Тип подразделения').selectOption(fixture.unit);
   for(const [key,label] of [['commander','Командующий'],['adjutant','Адъютант']]){

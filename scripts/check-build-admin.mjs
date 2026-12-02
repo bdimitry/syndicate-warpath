@@ -44,7 +44,7 @@ try{
   const page=await browser.newPage({viewport:{width:390,height:900}});
   await page.goto(site+'/ru/builds/');
   async function submitBuild(nickname,official=false){
-    if(official)await page.getByRole('button',{name:'Создать сборку',exact:true}).click();
+    await page.getByRole('link',{name:'Создать сборку',exact:true}).click();
     const form=page.locator('.build-form');
     await form.getByRole('combobox',{name:'Тип подразделения',exact:true}).selectOption(fixture.unit);
     for(const [key,label] of [['commander','Командующий'],['adjutant','Адъютант']]){

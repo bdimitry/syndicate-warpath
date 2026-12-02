@@ -90,7 +90,7 @@
 #root:has(> .recommendations-index) > footer {margin-block-start:auto}
 .build-page.recommendations-index {
   box-sizing:border-box;
-  width:min(100%,1440px);
+  width:min(100%,1560px);
   max-width:none;
   margin-inline:auto;
   padding:clamp(28px,5vw,76px) clamp(16px,4vw,64px);
@@ -130,3 +130,7 @@
 .analog-pairs{list-style:none;padding:0}
 .analog-pairs li{border-bottom:1px solid currentColor}
 .analog-pairs img{vertical-align:middle}
+.build-description-field {display:grid;gap:.4rem;min-width:0}
+.build-description-field textarea {box-sizing:border-box;width:100%;resize:vertical;padding:.65rem;font:inherit}
+.build-description-field small {justify-self:end}
+.published-description {white-space:pre-wrap;overflow-wrap:anywhere}

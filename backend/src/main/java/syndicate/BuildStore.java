@@ -22,7 +22,7 @@ class BuildStore {
     BuildStore(JdbcTemplate db, ObjectMapper json, @Value("${syndicate.initialize-schema:true}") boolean initializeSchema) throws IOException {
         this.db=db; this.json=json;
         if (initializeSchema) {
-            for (var script : List.of("db/builds.sql","db/skill-analogs.sql"))
+            for (var script : List.of("db/builds.sql","db/skill-analogs.sql","db/guide-variants.sql"))
                 db.execute(new ClassPathResource(script).getContentAsString(StandardCharsets.UTF_8));
         }
     }
@@ -70,6 +70,11 @@ class BuildStore {
                 throw new ResponseStatusException(HttpStatus.CONFLICT,"INVALID_TRANSITION");
             throw new ResponseStatusException(HttpStatus.NOT_FOUND);
         }
+    }
+
+    void archiveVariant(String anchor,String variant,boolean archive) {
+        db.update(archive?"insert into public.archived_guide_variants(anchor,variant) values (?,?) on conflict do nothing"
+                         :"delete from public.archived_guide_variants where anchor=? and variant=?",anchor,variant);
     }
 
     public void tasks(UUID id, Catalog.Tasks tasks) {
