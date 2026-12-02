@@ -1,16 +1,25 @@
-import React,{useState} from 'react';
+import React,{useEffect,useState} from 'react';
 import {copy,description,metadata,plain,useCatalog} from './data';
 import {Select} from './Editor';
 import './builds.css';
 
 export const catalogCopy=metadata('catalog','introCat');
 const base=import.meta.env.BASE_URL;
-export default function OfficerCatalog({lang}){
-  const c=useCatalog(lang),t=copy[lang];
+const germanCopy = {
+  catalog:'Offizierskatalog', introCat:'Wähle einen Offizier, um seine Spezialisierungen und Fähigkeiten auf jeder Stufe anzusehen.',
+  search:'Offizier suchen', tier:'Kategorie', unit:'Truppentyp', ground:'Bodentruppen', air:'Luftwaffe', naval:'Marine',
+  biography:'Biografie', level:'Stufe', enhanced:'Verbesserte Fähigkeiten', active:'Aktive Fähigkeit',
+  passive:'Passive Fähigkeit', ultimate:'Ultimative Fähigkeit', loading:'Wird geladen …', failed:'Der Katalog konnte nicht geladen werden.'
+};
+export default function OfficerCatalog({lang:pageLang}){
+  const [german,setGerman]=useState(false);
+  useEffect(()=>setGerman(new URLSearchParams(window.location.search).get('catalog')==='de'),[]);
+  const lang=german?'de':pageLang;
+  const c=useCatalog(lang),t=german?germanCopy:copy[lang];
   const [category,cat]=useState(''),[tier,setTier]=useState(''),[query,search]=useState('');
   const [id,choose]=useState(''),[level,setLevel]=useState(1);
   const o=c?.officerById?.[id];
-  return <main className="section build-page" id="guide"><h1>{t.catalog}</h1><p>{t.introCat}</p>
+  return <main lang={lang} dir={german?"ltr":undefined} className="section build-page" id="guide"><h1>{t.catalog}</h1><p>{t.introCat}</p><a href={german?"?":"?catalog=de"} lang={german?pageLang:"de"}>{german?copy[pageLang].catalog:"Deutsch"}</a>
     {!c||c.error?<p role="status">{c?t.failed:t.loading}</p>:<>
       <div className="build-filters"><label>{t.search}<input type="search" value={query} onChange={e=>search(e.target.value)}/></label>
         <Select label={t.tier} value={tier} onChange={setTier} options={['F2P','P2W'].map(n=>[n,n])}/>
