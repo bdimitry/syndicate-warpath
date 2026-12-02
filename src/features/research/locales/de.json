@@ -1,0 +1,54 @@
+{
+  "title": "Was Sie zuerst recherchieren sollten",
+  "intro": "Bei SyndiCate beginnen wir mit der Industrie. Arbeiten Sie währenddessen auf das Ende von City Honours hin und öffnen Sie Level 120 für Ihre Haupteinheit. Wählen Sie danach einen Zweig aus und bleiben Sie dabei, bis Sie das bekommen, wofür Sie gekommen sind.",
+  "tag": "FORSCHUNG / ENTWICKLUNG",
+  "back": "Zurück nach Hause",
+  "ready": "Lesen Sie den Leitfaden",
+  "toc": "Fortschrittsroute",
+  "parallel": "Drei parallele Gleise",
+  "finish": "Wann soll es weitergehen?",
+  "summary": "Schließe beide Industriezweige ab, fülle „City Honours“ aus, eröffne dann Level 200 für eine Fraktion und arbeite an deiner ersten Einheitenkarte.",
+  "stages": [
+    {
+      "title": "Beginnen Sie mit Industrie, Stadtehren und Level 120",
+      "text": "Stellen Sie Industrie und fortgeschrittene Industrie an die erste Stelle. Nehmen Sie sich vorerst nur die Militärforschung, die Ihre Haupteinheit für Stufe 120 benötigt. Arbeiten Sie sich in City Honours bis zur letzten Forschung vor.",
+      "tracks": [
+        [
+          "Wirtschaft",
+          "Schließe beide Industriezweige ab. Überprüfen Sie sowohl die frühen als auch die letzten Upgrades."
+        ],
+        [
+          "Stadtehre",
+          "Schaffen Sie bei Ihrem ersten Durchgang gerade genug Level, um die nächste Forschung auf dem Weg zu Liberator zu eröffnen."
+        ],
+        [
+          "Kerneinheit",
+          "Schalte Level 120 für die Einheit frei, mit der du am meisten kämpfst. Sie müssen das Gerät trotzdem selbst nivellieren."
+        ]
+      ],
+      "gate": "Beide Industriezweige sind abgeschlossen, Sie können Liberator erreichen und Ihre Haupteinheit auf Stufe 120 bringen."
+    },
+    {
+      "title": "Schließe die City Honours ab",
+      "text": "Arbeiten Sie an Ehrungen? Bleib dabei. Das kleine Advanced Combat-Upgrade für 60–120 Punkte kann warten. Sie benötigen diese Punkte für die nächste Honors-Stufe.",
+      "gate": "Scrollen Sie durch den gesamten Zweig. Bei jedem Upgrade sollte „Max“ stehen."
+    },
+    {
+      "title": "Öffne Level 200 für eine Fraktion",
+      "text": "Überprüfen Sie, welcher Fraktion Ihre Haupteinheit angehört. Sobald „Honors“ abgeschlossen ist, schalten Sie Level 200 für diese Fraktion frei.",
+      "gate": "Sehen Sie in der Forschungsbeschreibung nach, ob Level 200 für die von Ihnen gewählte Fraktion verfügbar ist."
+    },
+    {
+      "title": "Holen Sie sich die erste Karte für Ihre Einheit",
+      "text": "Wählen Sie Ihren Einheitentyp in der erweiterten Forschung. Folgen Sie diesem Zweig, bis Sie die erste Karte für die gewünschte Einheit erhalten.",
+      "gate": "Sobald Sie diese Karte haben, können Sie Ihr nächstes Upgrade auswählen."
+    },
+    {
+      "title": "Entscheiden Sie, welche Einheit als nächstes Hilfe benötigt",
+      "text": "Denken Sie nach der ersten Karte darüber nach, womit Ihre Armee im Kampf zu kämpfen hat. Wählen Sie ein Upgrade aus, das Ihnen helfen würde, und schließen Sie es ab.",
+      "gate": "Wenn das Upgrade abgeschlossen ist, schauen Sie sich Ihre Aufstellung noch einmal an, bevor Sie eine andere auswählen."
+    }
+  ],
+  "reminder": "Liberator erreicht? Das ist der erste Durchgang. Bevor Sie mit Level 200 beginnen, gehen Sie die Ehrungen noch einmal durch und beenden Sie die Level, die Sie übersprungen haben.",
+  "attribution": "Dies ist der Forschungsauftrag, den die Führung von SyndiCate empfiehlt."
+}

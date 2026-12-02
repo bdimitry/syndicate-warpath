@@ -1,0 +1,53 @@
+{
+  "freezeTitle": "Was Sie vorübergehend pausieren sollten",
+  "freezeIntro": "Bewahren Sie während eines Ansturms Bretter, Ziegel, Beton, Stahlträger und Asphalt für das nächste Ziel auf. Eine Pause verschiebt optionale Upgrades, ohne eine funktionierende Basis zu stoppen.",
+  "speedTitle": "So kommen Sie schneller voran",
+  "speedIntro": "Beseitigen Sie den Engpass: Produktion des benötigten Materials, Forschung und nützliche Upgrades. Prüfen Sie zunächst, welche Aktion und welcher Timer tatsächlich im Spiel verfügbar sind.",
+  "exceptionLabel": "Wann sollte man eine Ausnahme machen?",
+  "freeze": [
+    {
+      "title": "Ein oder zwei Gebäude für Ihre Haupttruppen",
+      "text": "Wählen Sie Kasernen für Bodentruppen, Werften für Schiffe oder Hangars für Flugzeuge. Konzentrieren Sie sich auf ein oder zwei Gebäude für die Einheiten, die Sie am häufigsten nutzen.",
+      "why": "Wenn Sie sie alle aufrüsten, werden Materialien für Truppen ausgegeben, die Sie selten verwenden.",
+      "exception": "Werten Sie ein anderes Gebäude auf, wenn es das von Ihnen gewählte Upgrade freischaltet oder einen bestimmten Bedarf an Ihrer Basis erfüllt."
+    },
+    {
+      "title": "Ressourcenproduzenten: Ziel ist etwa 15–20, dann pausieren",
+      "text": "Im Rahmen des SyndiCate-Eilplans können Finanz-/Fonds-, Öl- und Stahlproduktionsgebäude auf den Ebenen 15–20 pausieren. Ergänzen Sie gewöhnliche Ressourcen durch Kartensammeln, funktionierende Lastwagen und Event-Belohnungen.",
+      "why": "Optionale Produzenten konkurrieren mit dem CC und der Fertigung um Materialien. Die Stufen 15–20 sind ein Planungsziel, kein berechnetes Optimum. Eine monatelange Amortisation erfordert Kosten, Produktionssteigerungen und die Häufigkeit der Erhebung, um sie zu unterstützen; Gewöhnliche Ressourcen ersetzen auch keine fertigen Baumaterialien.",
+      "exception": "Wiederaufnahme bei Bedarf, wenn dies für den Build-Index nützlich ist oder wenn das Upgrade einen tatsächlichen Ressourcenmangel behebt. Konto für Ihre Kartenaktivität."
+    },
+    {
+      "title": "Speicher und Radar: Upgrades aus gutem Grund",
+      "text": "Wenn Ihre Version über aufrüstbare Lager- oder Radargebäude/-funktionen verfügt, verschieben Sie optionale Stufen. Überprüfen Sie die tatsächlichen CC- und Wall-Bedingungen sowie die freigeschalteten Funktionen.",
+      "why": "Ein Upgrade ohne kurzfristigen Zweck verbraucht Materialien von Ihrer Route. Ein Name oder eine Anleitung für eine andere Version begründet kein verbindliches Gebäude.",
+      "exception": "Upgrade für eine angezeigte Anforderung oder eine nützliche Freischaltung ist jetzt erforderlich; Blockieren Sie keine kritische Funktion, nur um den Pegel niedrig zu halten."
+    }
+  ],
+  "speed": [
+    {
+      "title": "Priorisieren Sie die Industrie frühzeitig",
+      "text": "Befolgen Sie den Forschungsplan für Industrie und fortgeschrittene Industrie. Lesen Sie aktuelle Materialproduktions- und Ressourcenboni. Zählen Sie die Baugeschwindigkeit nur, wenn dies ausdrücklich angegeben und anwendbar ist.",
+      "why": "Frühzeitige Wirtschaftsboni kommen späteren Zyklen und der Materialvorbereitung zugute. Die genauen Einsparungen hängen von freigeschalteten Recherchen und Warteschlangen ab; Hunderte von Stunden auf den Stufen 28–32 erfordern eine Berechnung, keine Annahme.",
+      "exception": "Die Materialproduktion und die Gebäudeverbesserung selbst sind unterschiedliche Aktionen. Passen Sie jeden Technologieeffekt an Ihren tatsächlichen Engpass an."
+    },
+    {
+      "title": "Engineering: Einen Schritt voraus produzieren",
+      "text": "Werten Sie das Zentrum auf und stellen Sie die Materialien für Ihr nächstes Gebäude im Voraus in die Warteschlange.",
+      "why": "Durch die Vorproduktion entfällt das Warten, das andernfalls erst beginnen würde, wenn ein Mangel festgestellt wird. Das Füllen von Slots mit unnötigem Material kann stattdessen die benötigte Bestellung verzögern.",
+      "exception": "Ändern Sie die Warteschlange, wenn sich Bedarf oder Bestand ändern. Überprüfen Sie Materialnamen und Verfügbarkeit auf der Ebene Ihres Engineering Centers."
+    },
+    {
+      "title": "Allianz, Territorium und Hilfe: Überprüfen Sie die Wirkung",
+      "text": "Überprüfen Sie vor dem Angriff die aktive Allianzforschung, Fertigkeiten, Gebietsboni und deren Bedingungen. Wenn der entsprechende Timer über eine Hilfeschaltfläche verfügt, fordern Sie Hilfe an und nutzen Sie die verfügbaren Antworten der Verbündeten, bevor Sie die Geschwindigkeit erhöhen.",
+      "why": "Anwendbare kostenlose Boni helfen dabei, den verbleibenden Bedarf an Beschleunigungen zu reduzieren. Die Nähe zum Allianz-Hauptquartier allein stellt keinen Bonus dar, und Hilfe für einen Timer bedeutet nicht Hilfe für jede Aktion.",
+      "exception": "Wenn kein relevanter Bonus, Timer oder Hilfe vorhanden ist, fahren Sie fort, ohne auf einen nicht verfügbaren Mechaniker zu warten. Erfordern Sie keinen ausschließlich territorialen Bau ohne eine tatsächliche Bedingung."
+    },
+    {
+      "title": "Ordnen Sie nützliche Upgrades den Ereignissen zu",
+      "text": "Überprüfen Sie vor dem Ausgeben die Battle Honours/Wettrüsten und die aktuelle Gerichtsbarkeitsstufe. Ordnen Sie die Steigerung der Gebäudeleistung den Leistungsaufgaben und die Produktionsschübe den Aufgaben für diesen Beschleunigungstyp zu. Wählen Sie einen erreichbaren Belohnungsschwellenwert.",
+      "why": "Eine nützliche Aktion kann mehrere Matching-Ereignisse vorantreiben. Die Fertigstellung eines Gebäudes und das Ausgeben von Beschleunigungen sind unterschiedliche Bedingungen. Gold oder Beschleunigungen werden nur zurückerstattet, wenn sie in der von Ihnen erreichten Belohnung enthalten sind, und nicht automatisch bei jeder Ausgabe.",
+      "exception": "Wenn das Warten eine wichtige Freischaltung oder Produktion blockiert, wägen Sie die Verzögerung ab. Der Standortkalender ist eine Orientierungshilfe; Überprüfen Sie aktuelle Aufgaben und Reset-Zeiten im Spiel."
+    }
+  ]
+}

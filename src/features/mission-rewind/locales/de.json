@@ -1,0 +1,29 @@
+{
+  "title": "Mission Rewind in der Gerichtsbarkeit",
+  "intro": "Mit Mission Rewind können Sie eine unvollendete Etappe aus der verfügbaren Liste fortsetzen. Es kann jeweils nur eine Gerichtsbarkeitsstufe aktiv sein. Wählen Sie es entsprechend der Aktion aus, die Sie jetzt planen.",
+  "steps": [
+    [
+      "1. Überprüfen Sie die aktuelle Stufe",
+      "Gerichtsbarkeitsbildschirm mit Rückspultaste, Belohnungsleiste und Aufgaben.",
+      "Öffnen Sie „Mission Rewind“ auf der linken Seite, um die noch nicht abgeschlossenen Abschnitte anzuzeigen, die zum Fortsetzen verfügbar sind.",
+      "Vergleichen Sie Ihre Punkte mit Ihrer Zielkiste. Der Screenshot zeigt 119.000 Punkte, die ersten beiden markierten Truhen und einen dritten Schwellenwert von 600.000. Wenn die ersten beiden Ihr Ziel waren, ziehen Sie eine andere Phase in Betracht.",
+      "Lesen Sie die aktuellen Bühnenregeln. Das Beispiel akzeptiert die aufgeführten Beschleunigungen, Grafikkarten und Chips. Überprüfen Sie diesen Schritt vor dem Wechsel, wenn Sie sie verwenden möchten."
+    ],
+    [
+      "2. Vergleichen Sie Karten und wählen Sie eine Stufe aus",
+      "Rücklaufmenü mit der aktuellen Stufe, einer verfügbaren Raven-Stufe und einer Benachrichtigungseinstellung.",
+      "Die normale Karte mit der Markierung „In Bearbeitung“ ist Ihr aktueller Abschnitt. Überprüfen Sie den Timer und die Belohnung, die Sie erreichen möchten.",
+      "Überprüfen Sie auf der Rückspulkarte die Aufgaben, den Abgabetermin und die bereits gesammelten Punkte. Beim Raven-Beispiel sind 7.600 von 10.000 in Richtung der ersten Truhe, also sind noch 2.400 übrig. Wenn Sie berechtigte Aufgaben ausführen möchten, drücken Sie „Auswählen“ und vergewissern Sie sich, dass die vorgesehene Phase geöffnet wird.",
+      "Das Papierkorbsymbol gehört zur aufgelisteten Karte. Wenn Sie es entfernen möchten, lesen Sie die Spielaufforderung, bevor Sie bestätigen. Möglicherweise benötigen Sie die Bühne noch.",
+      "Das Kontrollkästchen steuert nicht abgeschlossene Gerichtsbarkeitsbenachrichtigungen. Lassen Sie es für Erinnerungen aktiviert oder deaktivieren Sie es, wenn Sie die Liste manuell überprüfen."
+    ],
+    [
+      "3. Überprüfen Sie das wöchentliche Ereignis",
+      "Battle Honors-Übersicht mit den täglichen Themen.",
+      "Öffnen Sie das Tagesthema, um zu überprüfen, mit welchen Aktionen im aktiven Event Punkte gesammelt werden.",
+      "Die Übersicht zeigt das Thema und den täglichen Boost. Um Belohnungen aus beiden Events zu erhalten, muss sich dieselbe Aktion sowohl für das Tagesthema als auch für die ausgewählte Gerichtsbarkeit qualifizieren."
+    ]
+  ],
+  "check": "Bevor Sie viel Geld ausgeben, überprüfen Sie die aktive Karte und den aktiven Timer. Wenn eine kostengünstige Aktion in Frage kommt, probieren Sie sie aus und prüfen Sie, ob Ihre Punktzahl steigt. Sobald Sie die Zieltruhe erreicht haben, überprüfen Sie den nächsten Schwellenwert, bevor Sie mehr ausgeben.",
+  "source": "Quelle: Screenshots des SyndiCate-Spiels. Die Punkte und Zeiten sind Beispiele. Überprüfen Sie die Hilfe im Spiel auf die Rückspulfrist und die Wechselregeln."
+}

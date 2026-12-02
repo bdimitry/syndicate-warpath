@@ -1,0 +1,63 @@
+{
+  "label": "Warum das hilft",
+  "home": "Beginnen Sie mit Ihrer aktuellen Einschränkung: Fehlende Kopien bedeuten den Einheitenführer; fehlende Materialien bedeuten Teile; Unklare Prioritäten bedeuten Forschung. Lösen Sie ein bestimmtes Problem und nutzen Sie dann den Kalender, um zusätzliche Belohnungen für Aktionen zu erhalten, die Sie bereits benötigen.",
+  "research": [
+    "Die Industrie hilft bei der Bereitstellung zukünftiger Upgrades. Durch Ehrungen und die Levelobergrenze können Sie nebenbei an Eventbelohnungen und Ihrer Kampfeinheit arbeiten. Wechseln Sie bei einer Forschungswarteschlange zwischen den dreien ab.",
+    "Mit Ehrungen können Sie bei Veranstaltungen Punkte sammeln. Wenn Sie die verbleibenden Level früher abschließen, können Sie diese Boni früher nutzen.",
+    "Sie benötigen weiterhin Ressourcen, um die Einheit selbst auszurichten. Wenn Sie mehrere Fraktionen gleichzeitig eröffnen, müssen Sie weniger für die Einheit ausgeben, die Sie am häufigsten verwenden.",
+    "Teilen Sie Ihre Punkte auf zwei Einheitentypen auf und es kann sein, dass Ihnen die Punkte ausgehen, bevor Sie eine der Karten erreichen.",
+    "Eine andere Einheit benötigt jetzt möglicherweise mehr Upgrades als Ihre Haupteinheit. Ihre Filialen können auf unterschiedlichen Ebenen sitzen und dennoch Ihrer Aufstellung gute Dienste leisten."
+  ],
+  "researchTracks": [
+    "Je früher Sie die Branchenboni erhalten, desto mehr können Sie von Ihren zukünftigen Upgrades profitieren.",
+    "Das Ausfüllen aller Level auf dem Weg verzögert Liberator. Kommen Sie in der nächsten Phase zurück, um die fehlenden Level zu holen.",
+    "Das gibt Ihrer Haupteinheit Raum zum Wachsen, während Sie in der Industrie arbeiten. Die Obergrenzen der anderen Einheiten können warten."
+  ],
+  "units": {
+    "tiers": "Sternebenen definieren Montageanforderungen; Erfahrungsstufen dienen einem anderen Zweck. Eine Einheit mit hoher Erfahrung ist möglicherweise immer noch die falsche Sternenstufe für das erforderliche Material.",
+    "rules": [
+      "Unterschiedliche Modelle können bei Bedarf identische Kopien nicht ersetzen. Verstreute Materialien bleiben in Zwischeneinheiten gesperrt, anstatt die Kerneinheit voranzutreiben.",
+      "Als normales Material kann eine andere in Frage kommende Einheit desselben Lagers dienen, während eine benötigte identische Kopie erneut beschafft werden müsste. Durch die Beibehaltung wird vermieden, dass ein neuer Mangel entsteht.",
+      "Die Planung verbindet die heutige Versammlung mit der nächsten. Andernfalls können Sie eine Zwischeneinheit ohne die zum Fortfahren erforderlichen Kopien erstellen."
+    ],
+    "assembly": "Die Haupteinheit plus zwei identische Kopien erklären die 7.0-Regel: Eine aufwendige Zwischenbaugruppe sollte das Ziel 7.1 unterstützen. Hierbei handelt es sich um einen Ausgabenplan der Allianz, nicht um ein Verbot der vorübergehenden Nutzung einer vorhandenen Version 7.0.",
+    "coupons": [
+      "Die Wahl einer Fraktion ist hilfreich, wenn die Zielarmee bereits feststeht. Die Auswahlkosten unterstützen dann einen Plan und nicht wiederholte Wechsel.",
+      "Eine Fraktion konzentriert eingehende Karten in die von Ihnen gewählte Richtung. Es garantiert kein bestimmtes Modell, vermeidet jedoch die Aufteilung begrenzter Coupons zwischen konkurrierenden Plänen.",
+      "Wählen Sie dieselbe Fraktion für die Meilensteinbelohnung, um den Plan zu unterstützen. Die einzelne Einheit bleibt zufällig und zählt daher nicht als garantiert fehlendes Exemplar."
+    ],
+    "warning": "SyndiCate empfiehlt, überschüssige 7,0–7,2 Einheiten von der Fraktion zu demontieren, deren Prototypenteile Sie benötigen. Sparen Sie Gutscheine für die Kisten Ihrer Hauptfraktion. Schauen Sie sich zunächst die Rücksendevorschau an. Durch das Zerlegen wird die Einheit verbraucht. Behalten Sie daher Kampfeinheiten und Kopien, die für den Zusammenbau benötigt werden.",
+    "checks": "Die Überprüfung vor der Bestätigung kostet weniger als die Korrektur einer verbrauchten Karte. Fragen Sie die Allianz, wann dieselbe Kopie ein Kampfziel oder Material für eine andere Versammlung sein könnte."
+  },
+  "events": {
+    "days": [
+      "Das Sammeln liefert ohnehin nützliche Ressourcen; Eine passende Stufe fügt Belohnungen ohne Gutscheine oder Anstürme hinzu. Treffen Sie sich auch an anderen Tagen weiter.",
+      "Kraftzuwächse und Rush-Einsatz werden unterschiedlich bewertet. Ordnen Sie nützliche Basisfortschritte der Phase zu. Behalten Sie begrenzte Schlüssel bei, bis die Bewertungsliste sie ausdrücklich enthält.",
+      "Beginnen Sie frühzeitig mit der Recherche und stimmen Sie den Abschluss mit einer Power-Scoring-Phase ab. Die Schlange bewegt sich weiter; Bewerten Sie das Rush-Scoring separat.",
+      "Gutscheine können einfach für den Wertungstag gespeichert werden. Durch das Zeichnen können Sie dann auch Event-Belohnungen erhalten, aber wechseln Sie niemals die Fraktion oder stellen Sie unerwünschte Einheiten nur für Punkte zusammen.",
+      "Mit zwei Entwicklungsoptionen können Sie diejenige fertigstellen, die nützlicher ist. Ein unnötig teures Gebäude kostet möglicherweise mehr als seine Event-Belohnung.",
+      "Die Punkte hängen hier von den berechtigten Eilausgaben ab. Beschleunigen Sie nützliche Produktion oder Forschung, anstatt Vorräte zu verbrauchen, nur weil Samstag ist.",
+      "Der gemischte Tag ist ein weiteres Fenster für nützliche Aufgaben und Belohnungen und kein Grund, den Vorrat vor Ende der Woche zu leeren."
+    ],
+    "steps": [
+      "Für ein Ereignis kann eine Aktion gewertet werden, für das andere nicht. Wenn Sie beides ankreuzen, vermeiden Sie, dass Sie nur einen Teil der erwarteten Belohnungen verdienen.",
+      "Belohnungen haben Schwellenwerte. Vorräte, die Ihre nächste gewählte Belohnung nicht erreichen können, können sinnvoller für eine andere Stufe aufbewahrt werden.",
+      "Durch Matching-Scoring erhält man mehr Belohnungen für die gleiche nützliche Aktion. Es spart Vorräte, anstatt zusätzliche unnötige Ausgaben zu erfordern.",
+      "Etappenpunkte werden nicht übertragen. Nach Erreichen Ihres Ziels kann der Rest in einem späteren Matching-Fenster eine weitere Belohnung erreichen."
+    ],
+    "honors": "Battle Honors fügt Offiziersstatuen hinzu, so dass die gleichen geplanten Ausgaben zu einem nützlicheren Belohnungspaket führen können. Deshalb lohnt sich nicht jede Ausgabe: Vergleichen Sie erreichbare Meilensteine, tatsächliche Belohnungen und die Entwicklung, die Sie verzögern würden.",
+    "plan": "Der Besitz von Vorräten allein macht die Ausgaben nicht lohnenswert. Bei allen vier Prüfungen wird die Kontoentwicklung an Belohnungen ausgerichtet, anstatt dass sie um dieselbe Ressource konkurrieren.",
+    "sources": "Events change and old schedules can look convincing. Sources show where advice comes from; your current event’s scoring list and timer take priority."
+  },
+  "parts": {
+    "materials": "Blaupausen und Materialien schränken die Herstellung separat ein. Hochwertige Truhen und universelle Materialien können einen künftigen Mangel beheben; Wenn Sie sie ohne ein Ziel ausgeben, erhalten Sie möglicherweise viele der falschen Typen.",
+    "campaign": "Nicht benötigtes Kupfer kann das nächste Schiff versorgen, während ein schwaches fertiges Teil Ihre Kerneinheit nicht mehr verbessert. Durch die automatische Demontage werden regelmäßig Materialien ohne manuelle Arbeit freigesetzt. Eine Ausnahme bilden frühe Konten, die noch Kupfer für leere Slots benötigen.",
+    "blueprints": "Eine ungenutzte Blaupause bietet im Lager keinen Kampfvorteil. Die Konvertierung richtet ihren Wert auf ein aktuelles Ziel um, verbraucht jedoch das Original: Zukünftige Einheiten, universelle Slots oder moderne Konvertierungen benötigen ihn möglicherweise noch.",
+    "perfect": "Ein funktionsfähiges Loadout funktioniert jetzt; Wiederholte Basteleien verbrauchen nur begrenzte Blaupausen, ohne ein besseres Ergebnis zu garantieren. Wenn man nützliche Plätze zuerst füllt, ist man weniger auf Glück angewiesen. Berücksichtigen Sie die Gold++-Demontageverluste im Vergleich.",
+    "choice": "Ein Wert ist wertvoll, wenn er die Aufgabe dieser Einheit löst. Eine höhere Gesamtleistung bedeutet keine bessere Leistung gegenüber dem Ziel. Vergleichen Sie tatsächliche Statistiken und Rollen unter denselben Offizieren und Buffs.",
+    "mechanic": "Mechanic verbessert nur seine unterstützten Statistiken. Wenn Durchdringung, Beweglichkeit oder ein anderer besonderer Wert die Einschränkung darstellt, wird das Problem nicht automatisch durch weitere Schraubenschlüssel behoben. Identifizieren Sie die Schwachstelle, bevor Sie sich für Mechanic oder ein Ersatzteil entscheiden.",
+    "dismantle": "Durch die Demontage werden Materialien recycelt, der Gegenstand wird jedoch zerstört und sein Bauplan wird nicht zurückgegeben. Auch Gold++ verliert die Hälfte seiner Materialien. Der Umzug eines nützlichen Teils in eine andere Einheit ist daher möglicherweise besser als das spätere Zerlegen und Neuanfertigen.",
+    "sources": "Steady sources and alliance events offer opportunities without random purchases. Store currency also serves other needs, so match the actual reward to your shortage. Helping allies in Paratroopers supports the shared result too.",
+    "routine": "Diese Gewohnheiten verknüpfen das tägliche Einkommen mit einer geplanten Auslastung: Beute wird zu Material, überschüssige Blaupausen finanzieren gezielte Einkäufe und irreversible Aktionen werden überprüft. Es fließen weniger Materialien in unerwünschte Artikel oder in die Korrektur von Fehlern."
+  }
+}

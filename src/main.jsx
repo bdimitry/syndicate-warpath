@@ -15,8 +15,10 @@ function preferredLanguage() {
 
 const url = new URL(location.href);
 const route = readRoute(url);
-const lang = route.lang ?? preferredLanguage();
-if (url.searchParams.has('page') || url.searchParams.has('lang')) {
+const legacyGermanCatalog = route.page === "officers" && url.searchParams.get("catalog") === "de";
+const lang = (legacyGermanCatalog ? "de" : route.lang) ?? preferredLanguage();
+if (legacyGermanCatalog || url.searchParams.has('page') || url.searchParams.has('lang')) {
+  if (legacyGermanCatalog) url.searchParams.delete('catalog');
   url.pathname = pageUrl(lang,route.page);
   url.searchParams.delete('page');
   url.searchParams.delete('lang');

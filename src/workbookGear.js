@@ -70,7 +70,28 @@ export const workbookGearCopy={
       "shield": "Bouclier"
     },
     "choice": "Chaque ligne principale propose deux éléments parmi lesquels choisir. Il n'y en a pas un par officier."
-  }, "en": {
+  }, de:{
+    "heading": "Gangfortschritt",
+    "purple": "Lila Ausrüstung · Wählen Sie eine Option",
+    "target": "Zielausrüstung · Wählen Sie eine Option",
+    "alternatives": "Alternativen",
+    "note": "Verwenden Sie geeignete lila Ausrüstung, solange die Zieloption nicht verfügbar ist. Separat auf der rechten Seite der Arbeitsmappe platzierte Elemente sind zusätzliche Ersetzungen. Sie müssen nicht jeden angezeigten Artikel abholen. Das ist der Plan von SyndiCate; Überprüfen Sie die einzelnen Boni im Spiel.",
+    "credit": "Ausrüstung: SyndiCate-Arbeitsmappe",
+    "skillsPending": "Die ausgebildeten Fähigkeiten wurden noch nicht spezifiziert.",
+    "roles": "Führungs- und Helferrollen wurden noch nicht zugewiesen.",
+    "skillsNote": "Die Fähigkeiten folgen den Porträts und Symbolpositionen. Wählen Sie eine Komplettvariante; Mischfähigkeiten über Reihen hinweg wurden vom Autor nicht spezifiziert. Die Rollen des Leiters und Helfers sind nicht spezifiziert.",
+    "items": {
+      "knife": "Messer",
+      "knuckles": "Knöchel",
+      "tablet": "Tablette",
+      "shotgun": "Schrotflinte",
+      "map": "Karte",
+      "launcher": "Raketenwerfer",
+      "headset": "Headset",
+      "shield": "Schild"
+    },
+    "choice": "In jeder Hauptreihe stehen zwei Artikel zur Auswahl. Ihnen wird nicht einer pro Offizier zugeteilt."
+  },"en": {
     "heading": "Gear progression",
     "purple": "Purple gear · choose an option",
     "target": "Target gear · choose an option",

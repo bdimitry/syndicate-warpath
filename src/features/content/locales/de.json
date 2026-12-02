@@ -1,0 +1,53 @@
+{
+  "nav": [
+    "Wissensdatenbank",
+    "Unser Ansatz",
+    "Über die Allianz"
+  ],
+  "label": "FELDHANDBUCH • WARPATH",
+  "title": [
+    "Stärke im Wissen.",
+    "Sieg in Einheit."
+  ],
+  "intro": "Das Wissen eines Spielers ist der Vorteil der Allianz. Warpath-Anleitungen für SyndiCate-Mitglieder und alle, die zielgerichtet spielen möchten.",
+  "cta": "Entdecken Sie das Handbuch",
+  "secondary": "Die SyndiCate-Denkweise",
+  "strip": [
+    "Eine Allianz",
+    "Acht Sprachen",
+    "Ein gemeinsames Ziel"
+  ],
+  "eyebrow": "IHR NÄCHSTER SCHRITT",
+  "heading": "Bereiten Sie sich auf die nächste Schlacht vor",
+  "desc": "Von Ihren ersten Entscheidungen bis hin zu koordinierten Einsätzen. Wählen Sie jetzt, was Ihnen wichtig ist.",
+  "soon": "Kommen wir zum Handbuch",
+  "cards": [
+    [
+      "01",
+      "Basisentwicklung",
+      "Bauen Sie das Fundament einer starken Armee.",
+      "Prioritätensetzung, Recherche und durchdachtes Ressourcenmanagement."
+    ],
+    [
+      "02",
+      "Armee und Offiziere",
+      "Bauen Sie eine Streitmacht für Ihr Ziel auf.",
+      "Einheitentypen, Offiziersrollen und die Prinzipien effektiver Kombinationen."
+    ],
+    [
+      "03",
+      "Kampf & Taktik",
+      "Verwandeln Sie die Vorbereitung in Ergebnisse.",
+      "Positionierung, Zielauswahl und koordiniertes Vorgehen auf dem Schlachtfeld."
+    ]
+  ],
+  "principle": "STÄRKE · STRATEGIE · EINHEIT",
+  "manifest": "Ein starker Spieler gewinnt eine Schlacht. Ein starkes Bündnis verändert den Ausgang des Krieges.",
+  "body": "Wir bauen ein gemeinsames Zuhause für die Erfahrung von SyndiCate: klare Erklärungen, praktische Entscheidungen und Wissen, das es wert ist, geteilt zu werden. In sieben Sprachen. Mit einem Ziel: gemeinsam stärker werden.",
+  "about": "Entwickelt für SyndiCate. Offen für alle.",
+  "footer": "Inoffizielles Fanprojekt. Nicht mit den Entwicklern von Warpath verbunden.",
+  "close": "Schließen",
+  "notice": "Dieser Abschnitt ist in Vorbereitung. Sie können die Themen auf der Homepage erkunden; Leitfäden werden hinzugefügt, nachdem das Material überprüft wurde.",
+  "dialog": "Abschnitt in Entwicklung",
+  "skip": "Zum Inhalt springen"
+}

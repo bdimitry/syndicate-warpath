@@ -1,0 +1,32 @@
+{
+  "assembly": [
+    "Versammlung: Fraktionsreiter und Sterne auf einer Einheitenkarte",
+    "Versammlungsbildschirm mit ausgewählter Fraktion „Martyrs‘ Watch“.",
+    "Verwenden Sie die Registerkarte „Fraktion“ über der Liste, um Einheiten aus dem richtigen Lager zu finden. Überprüfen Sie den Modellnamen auf der Karte, wenn Sie nach einem identischen Exemplar suchen.",
+    "Am unteren Rand der Karte erscheinen Sterne. Beispielsweise hat das U-Boot der Kit-Klasse zwei goldene Sterne ohne Streifen: Stufe 7.0."
+  ],
+  "faction": [
+    "Kisten: eine verschlossene Fraktionskiste",
+    "Die verschlossene Kiste der Vanguard Division ist in der Kistenliste ausgewählt.",
+    "Das Vorhängeschloss zeigt an, dass die Fraktionskiste derzeit nicht verfügbar ist. Überprüfen Sie, ob die ausgewählte Fraktion mit Ihrem Kaderplan übereinstimmt, bevor Sie ihn öffnen.",
+    "Der Timer und der Preis für die vorzeitige Freischaltung befinden sich unterhalb des Fortschrittsbalkens. Wenn es keinen Grund zur Eile gibt, warten Sie auf den Timer; Überprüfen Sie den Preis in Ihrem Spiel."
+  ],
+  "progress": [
+    "Kisten: Gutscheinfortschritt und Belohnungsübersicht",
+    "Kiste für Boden- und Seestreitkräfte mit einem Fortschrittsbalken bei 43 von 100.",
+    "Der Balken zeigt den aktuellen Fortschritt auf dem Kistenbildschirm an. Hier lautet es als In-Game-Beispiel 43 von 100.",
+    "Nutzen Sie die Prämienübersicht, um zu prüfen, was in der ausgewählten Kiste enthalten ist, bevor Sie Gutscheine ausgeben."
+  ],
+  "disassembly": [
+    "Wo bekommt man Prototypen?",
+    "Demontageanlage mit einem ausgewählten Schiff und der Rücklaufvorschau.",
+    "Öffnen Sie die erweiterte Einheitenzerlegung im Demontagewerk.",
+    "Überprüfen Sie vor der Bestätigung die Fraktion der Teile in der Rückgabevorschau."
+  ],
+  "prototypes": [
+    "So erkennen Sie den Prototyp-Forschungsbildschirm",
+    "Prototyp-Forschungsbildschirm mit Fraktions- und Universal-Blaupausen.",
+    "Die Blaupausen und das universelle Prototyp-Forschungsetikett unterscheiden diesen Bildschirm von den Fraktionskisten.",
+    "Vermeiden Sie Prototypenforschung als Hauptquelle für Prototypen. Sparen Sie Gutscheine für die Kisten Ihrer Hauptfraktion."
+  ]
+}

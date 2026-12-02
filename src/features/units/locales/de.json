@@ -1,0 +1,69 @@
+{
+  "title": "Verbessere Einheiten mit einem Plan",
+  "intro": "Wählen Sie Ihre Kernarmee, behalten Sie die benötigten Kopien und planen Sie jede Beförderung.",
+  "back": "Zurück nach Hause",
+  "tag": "AUSBILDUNG / ARMEE",
+  "toc": "In diesem Ratgeber",
+  "headings": [
+    "Ebenen der Leseeinheit",
+    "Versammlungsregeln",
+    "Gutscheine & Fraktion",
+    "Bevor Sie ein Upgrade durchführen"
+  ],
+  "definition": "Die erste Ziffer ist die Sternstufe. Die Ziffer nach dem Punkt ist das darin enthaltene Upgrade. Erfahrungsniveau ist getrennt.",
+  "columns": [
+    "Stufe",
+    "Beispiel",
+    "Symbole auf der Einheitenkarte"
+  ],
+  "stars": [
+    "Fünf silberne Sterne, kein Streifen",
+    "Fünf silberne Sterne und ein Streifen",
+    "Ein goldener Stern, kein Streifen",
+    "Ein goldener Stern und ein Streifen",
+    "Zwei goldene Sterne, kein Streifen",
+    "Zwei goldene Sterne und ein Streifen",
+    "Zwei goldene Sterne und zwei Streifen"
+  ],
+  "rules": [
+    [
+      "Verteilen Sie Ihre Materialien nicht dünn",
+      "Montieren Sie nicht für alle Fälle viele verschiedene 5.0-, 6.0- und 7.0-Einheiten. Wählen Sie Ihre Kernkampfeinheiten und verwenden Sie Materialien, um sie voranzutreiben."
+    ],
+    [
+      "Behalten Sie identische Kopien",
+      "Die Schritte 5.0 → 5.1, 6.0 → 6.1 und 7.0 → 7.1 erfordern identische Einheiten. Verbrauchen Sie kein benötigtes Exemplar, wenn eine andere berechtigte Einheit aus demselben Lager verwendet werden kann."
+    ],
+    [
+      "Planen Sie Zwischenmontagen",
+      "Verwenden Sie für 5.1 → 6.0 und 6.1 → 7.0 geeignete Materialien aus demselben Lager. Überprüfen Sie zunächst die Montageanforderungen im Spiel."
+    ]
+  ],
+  "callout": "Erstellen Sie 7.0 nur mit dem Plan, daraus 7.1 zu machen.",
+  "example": "Für eine 7.1 sind drei identische 7.0-Einheiten erforderlich: die Haupteinheit und zwei Kopien. Drei verschiedene 7.0-Geräte funktionieren nicht.",
+  "same": "Das gleiche Gerätemodell",
+  "coupons": [
+    [
+      "600 Gold",
+      "In der Waffenkammer können Sie für 600 Gold eine Fraktion zur Verlosung auswählen. Entscheiden Sie sich für Ihre Hauptfraktion, bevor Sie Gutscheine ausgeben."
+    ],
+    [
+      "Eine Fraktion",
+      "Investieren Sie Goldcoupons in eine ausgewählte Hauptfraktion. Wechseln Sie nicht gegen einzelne Zufallskarten."
+    ],
+    [
+      "Alle 100 Gutscheine",
+      "Wählen Sie Ihre Hauptfraktion für die Belohnung: eine zufällige 5-Sterne-Einheitskarte. Sie wählen die Fraktion, nicht die bestimmte Einheit."
+    ]
+  ],
+  "warning": "Nutzen Sie Advanced Unit Disassembly als Ihre Hauptquelle für Prototypenteile",
+  "checks": [
+    "Ich weiß, welche Kerneinheit ich entwickle.",
+    "Ich weiß, wie ich identische Kopien bekomme.",
+    "Ich konsumiere eine benötigte Kopie nicht als gewöhnliches Material.",
+    "Diese Versammlung bringt meine Kernarmee auf die nächste Stufe."
+  ],
+  "end": "Unsicher bei einer Montage? Fragen Sie zuerst im Allianz-Chat nach.",
+  "source": "Basierend auf Allianz-Trainingsbriefen vom 27. Oktober 2026. Überprüfen Sie die aktuellen Preise und Belohnungen im Spiel.",
+  "ready": "Lesen Sie den Leitfaden"
+}

@@ -1,5 +1,5 @@
 const badges = {
- ru:'БОМБАРДИРОВЩИК', fr:"BOMBARDIER", en:'BOMBER', vi:'MÁY BAY NÉM BOM', ar:'قاذفة', pl:'BOMBOWIEC', pt:'BOMBARDEIRO',
+ ru:'БОМБАРДИРОВЩИК', fr:"BOMBARDIER", de:"BOMBER",en:'BOMBER', vi:'MÁY BAY NÉM BOM', ar:'قاذفة', pl:'BOMBOWIEC', pt:'BOMBARDEIRO',
 };
 
 export const bomberGroups = [
@@ -29,7 +29,17 @@ export const bomberCopy = {
    "Ol' Stache et Dawn Striker infligent des dégâts lors des bombardements, maintenant la pression sur la cible sélectionnée. SyndiCate recommande cette paire pour Vanguard et Martyrs. Le bouclier de Dawn Striker est conditionnel ; tenir compte du risque d’interception.",
   ],
   types:["Bombardier Liberté","Bombardier de précision"],
- }, en:{
+ }, de:{
+  intro:"Fünf Jägerpaare und zwei Bomberpaare: SyndiCate-Builds, Fraktionskompatibilität und Fertigkeitsbedingungen.",
+  headings:["Bomber · Freiheit","Präzisionsbomber · Vanguard und Martyrs"],
+  intros:["Ol’ Stache + Einsamer Adler für den Liberty Bomber.","Ol’ Stache + Dämmerungsstürmerin für Vanguard- und Martyrs-Präzisionsbomber."],
+  whys:["Die Wahl der Fraktion ist für die Boni des Freiheitsbombers von Einsamer Adler verantwortlich.","SyndiCate empfiehlt dieses Paar für Präzisionsbomber dieser beiden Fraktionen; Überprüfen Sie die Flugzeugklasse, bevor Sie sie zuweisen."],
+  reasons:[
+   "Ol’ Stache verstärkt den Bomber; Einsamer Adler fügt Bombeneffizienzboni speziell für Liberty hinzu. Bewerten Sie das Paar neu, wenn Sie die Fraktion wechseln, da sich die verfügbaren Effekte ändern. Erwachten-Boni erfordern Erwachen.",
+   "Ol’ Stache und Dämmerungsstürmerin verursachen bei Bombenangriffen Schaden und halten den Druck auf das ausgewählte Ziel aufrecht. SyndiCate empfiehlt dieses Paar für Vanguard und Martyrs. Der Schild von Dämmerungsstürmerin ist bedingt; Berücksichtigen Sie das Abhörrisiko.",
+  ],
+  types:["Freiheitsbomber","Präzisionsbomber"],
+ },en:{
   intro:'Five fighter pairs and two bomber pairs: SyndiCate builds, faction compatibility and skill conditions.',
   headings:['Bomber · Liberty','Precision bombers · Vanguard and Martyrs'],
   intros:["Ol’ Stache + Lone Eagle for the Liberty Bomber.","Ol’ Stache + Dawn Striker for Vanguard and Martyrs precision bombers."],

@@ -1,0 +1,206 @@
+{
+  "title": "Teile: Verwandeln Sie Bronze in eine stärkere Ausrüstung",
+  "intro": "Bauen Sie einen stetigen Materialvorrat auf, wandeln Sie überschüssige Baupläne um und rüsten Sie Ihre Haupteinheit für ihre eigentliche Aufgabe aus.",
+  "tag": "AUSRÜSTUNG / ENTWICKLUNG",
+  "back": "Zurück nach Hause",
+  "toc": "In diesem Ratgeber",
+  "ready": "Lesen Sie den Leitfaden",
+  "sourceLabel": "Lesen Sie mehr",
+  "summary": [
+    "Aktivieren Sie die automatische Demontage der Kampagnenbronze.",
+    "Wandeln Sie überschüssiges Silber und unerwünschte Blaupausen um, nachdem Sie diese überprüft haben.",
+    "Bauen Sie eine nützliche Ausrüstung auf, bevor Sie sich auf die Suche nach dem perfekten Handwerk machen."
+  ],
+  "sections": [
+    {
+      "id": "materials",
+      "title": "Baupläne, Materialien und fertige Teile",
+      "paragraphs": [
+        "Eine Blaupause definiert, was Sie herstellen können. Materialien zahlen für das Basteln. Ein fertiges Teil rüstet eine Einheit aus und liefert Werte. Der Besitz von Blaupausen bedeutet nicht, dass Sie über genügend Materialien für eine vollständige Ausrüstung verfügen.",
+        "Die Materialien für Teile unterscheiden sich von den Zahnrädern zur Einheitenmodifikation und den Baumaterialien. Artikelbeschreibungen lesen. Materialien niedrigerer Qualität können zu höherwertigen Materialien synthetisiert werden; Überprüfen Sie vor der Bestätigung das aktuelle Verhältnis und die zusätzlichen Kosten."
+      ],
+      "bullets": [
+        "Öffne Auswahltruhen für einen bestimmten Mangel.",
+        "Bewahren Sie universelle Materialien für den Typ auf, der Ihnen fehlt.",
+        "Stellen Sie nicht Ihren gesamten Vorrat ohne einen Herstellungsplan zusammen."
+      ]
+    },
+    {
+      "id": "campaign",
+      "title": "Das Kontrollkästchen für die automatische Demontage in Bronze der Kampagne",
+      "paragraphs": [
+        "Aktivieren Sie auf dem Hauptbildschirm der Kampagne unten links „Автоматически разбирать детали уровня Медь“. „Медь“ ist Kupfer, die hier besprochene Bronzestufe. Dadurch werden geeignete eingehende Teile zu Materialien recycelt, anstatt fertige Artikel zu lagern. die Tropfenqualität wird dadurch nicht verbessert.",
+        "Sobald Sie stärkere Ausrüstung verwenden, ist dies eine nützliche tägliche Gewohnheit. Wenn das Kontrollkästchen deaktiviert ist, gehen Materialien nicht verloren: Sie bleiben in Teilen gebunden, bis Sie sie manuell demontieren."
+      ],
+      "bullets": [
+        "Öffnen Sie den Hauptbildschirm der Kampagne.",
+        "Aktivieren Sie unten links die automatische Demontage von Kupferteilen.",
+        "Fordern Sie verfügbare Belohnungen an, überprüfen Sie dann Ihre Materialien und prüfen Sie, ob die Einstellung weiterhin besteht.",
+        "Untersuchen Sie ältere Bronze separat; Gehen Sie nicht davon aus, dass durch das Kontrollkästchen der gesamte Bestand gelöscht wird."
+      ],
+      "callout": "Füllen Sie ganz am Anfang zunächst leere Ausrüstungsplätze. Bewahren Sie noch benötigte Bronze auf, bevor Sie das automatische Recycling aktivieren."
+    },
+    {
+      "id": "blueprints",
+      "title": "Konvertieren Sie überschüssige Blaupausen",
+      "paragraphs": [
+        "Wenn Silberteile Ihrer Kernarmee nicht mehr dienen, wandeln Sie überschüssige Silberbaupläne um. Machen Sie dasselbe mit Einheitentypen außerhalb Ihres Entwicklungsplans. Horten Sie keine Gegenstände, für die Sie keine Verwendung haben.",
+        "Pfad: Basis → Teilewerkstatt → Umbau / Blueprint-Umbau. Der Eintrag kann sich je nach Version über dem Gebäude oder innerhalb seines Menüs befinden. Durch die Konvertierung werden Blaupausen in Forschungspunkte umgewandelt, die Sie im Konvertierungsladen ausgeben. Es handelt sich nicht um einen direkten Eins-zu-Eins-Austausch von Blaupausen."
+      ],
+      "bullets": [
+        "Öffnen Sie die Blaupausenkonvertierung in der Teilewerkstatt.",
+        "Filtern Sie nach Lager und Einheitentyp. Dieser Screenshot verfügt über keinen separaten Qualitätsfilter. Überprüfen Sie die Silberqualität auf den Blaupausenkarten.",
+        "Wählen Sie unerwünschte Gegenstände aus und prüfen Sie seltene Blaupausen und die Punktvorschau einzeln.",
+        "Bestätigen Sie die Konvertierung und öffnen Sie den Shop.",
+        "Kaufen Sie benötigte Baupläne oder Materialien. Eine Zufallstruhe unterscheidet sich von einem Selektor."
+      ],
+      "example": {
+        "title": "Beispiel: eine auf Artillerie fokussierte Armee",
+        "text": "Wandeln Sie überschüssiges Silber und Blaupausen für Einheiten um, die Sie nicht verwenden möchten, und richten Sie die Punkte dann auf Artillerie aus. Bewahren Sie Baupläne auf, die für eine zukünftige Zweitarmee oder einen modernen Umbau benötigt werden. Überprüfen Sie Gold + und ++ einzeln."
+      },
+      "callout": "Wählen Sie niemals blind jeden Gold-Bauplan aus. Prüfen Sie zunächst aktuelle und zukünftige Kompatibilität, universelle Steckplätze und moderne Konvertierungsoptionen.",
+      "sources": [
+        "conversion",
+        "workshop"
+      ]
+    },
+    {
+      "id": "perfect",
+      "title": "„Perfektes“ Handwerk verstehen",
+      "paragraphs": [
+        "„Perfekt“ ist ein Gemeinschaftsbegriff für ein gelungenes Handwerksergebnis. Unterscheiden Sie die Qualitätsstufe (Gold, Gold +, Gold ++) vom Statistikwert innerhalb des möglichen Bereichs. Passende Farben garantieren keine passenden Statistiken.",
+        "Bei klassischen Teilen kann ein verbessertes Herstellungsergebnis ein Gold +-Teil aus einem Gold-Bauplan oder ein Gold ++-Teil aus einem Gold + -Bauplan bedeuten. Hierbei handelt es sich um mögliche erfolgreiche Ergebnisse, nicht um ein garantiertes Rezept zum Aufrüsten eines ausgerüsteten Gegenstands. Ein maximaler Wert innerhalb einer Stufe unterscheidet sich vom Wechsel in die nächste Stufe.",
+        "Durch Basteln kann ein besseres Ergebnis erzielt werden. Ein entsprechender Bauplan für gewöhnliches Gold kann daher für einen weiteren Versuch noch nützlich sein. Ein Upgrade ist nicht garantiert: Nutzen Sie die aktuellen Spielinformationen für Quoten und Bedingungen, nicht die Behauptung, dass eine feste Anzahl von Fehlschlägen den Erfolg garantiert.",
+        "Rüsten Sie zunächst ein funktionsfähiges Loadout aus. Wählen Sie dann ein wichtiges Teil aus und vergleichen Sie die Kosten eines erneuten Versuchs mit der Demontagevorschau. Einen verbesserten Bauplan zu erhalten und ein besseres Herstellungsergebnis zu erzielen, sind getrennte Ergebnisse und keine garantierte Kette."
+      ],
+      "example": {
+        "title": "Ein Beispiel ohne erfundene Chancen",
+        "text": "Wenn Sie bereits über eine nützliche goldene Waffe verfügen, vergleichen Sie einen weiteren Versuch mit der Herstellung eines fehlenden Schutzes oder eines Motors. Durch wiederholtes Basteln sollte Ihre Haupteinheit nicht ohne funktionierende Ausrüstung zurückbleiben."
+      },
+      "callout": "Qualitäts-Pluszeichen sind keine mechanischen Stufen. Gold++ benötigt noch die richtigen Statistiken und Einheitenkompatibilität.",
+      "sources": [
+        "perfect"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "Wählen Sie Teile für die Rolle der Einheit aus",
+      "paragraphs": [
+        "Beginnen Sie mit der Rolle, dann Statistiken, Kompatibilität, Lager und Kosten. Gesamtleistung und rote Punkte sind Hinweise, keine vollständige Entscheidung. Vergleichen Sie die gleiche Einheit mit den gleichen Offizieren und Buffs.",
+        "Lesen Sie jede Statistikzeile. Pauschalboni und Prozentsätze unterscheiden sich. Zielschaden, Nachladen, Genauigkeit, Durchschlagskraft, Reichweite, Mobilität und Widerstand sind nur dann von Bedeutung, wenn sie tatsächlich vorhanden sind und auf die jeweilige Einheit angewendet werden."
+      ],
+      "rows": [
+        [
+          "Artillerie / Schadensverursacher",
+          "Priorisieren Sie nützliche Offensivstatistiken und bewahren Sie gleichzeitig genügend Überlebens- und Mobilitätswerte, um weiter schießen zu können."
+        ],
+        [
+          "Panzer / Frontlinie",
+          "Zum Überleben gegen die Angriffe braucht es tatsächlich: HP, Rüstung und entsprechende Widerstände."
+        ],
+        [
+          "Mobile Einheit",
+          "Balancieren Sie Schaden, Geschwindigkeit und Überleben für den Auftrag."
+        ],
+        [
+          "Luftwaffe und Marine",
+          "Verwenden Sie kompatible klassenspezifische Teile. Ein Bodenladegerät ist keine universelle Vorlage."
+        ]
+      ],
+      "callout": "Überprüfen Sie die Camp-Boni und Slot-Beschränkungen auf der Karte. Wählen Sie nicht nur nach Farbe.",
+      "sources": [
+        "workshop"
+      ]
+    },
+    {
+      "id": "mechanic",
+      "title": "Mechanik: Feuerkraft und HP",
+      "paragraphs": [
+        "Teilemechaniker erhöhen die Feuerkraft- und HP-Boni ausgerüsteter Teile. Es vervielfacht nicht auch Durchschlagskraft, Panzerungstiefe, Reichweite, Genauigkeit, Bewegungsgeschwindigkeit oder Nachladezeit.",
+        "Feuerkraft ist nicht der endgültige Schaden, der in einem Gefechtsbericht angezeigt wird: Ziele, Widerstand und andere Multiplikatoren sind immer noch wichtig. „Schaden und HP“ ist eine Abkürzung; Feuerkraft und HP sind präziser.",
+        "Priorisieren Sie Schraubenschlüssel für Ihre Hauptkampfeinheit. Der Fortschritt gilt für diese Einheit, nicht automatisch für die gesamte Armee. Moderne Einheiten verfügen über getrennte Angriffs- und Verteidigungssysteme; Ihre direkten Gewinne und Teilboni entsprechen nicht der Qualitätsstufe des ausgerüsteten Gegenstands."
+      ],
+      "example": {
+        "title": "Lesen Sie den Effekt richtig",
+        "text": "Für einen Teil mit Feuerkraft und Durchschlagskraft erhöht der Mechaniker den anwendbaren Feuerkraftbonus, nicht die Durchschlagskraft, um den gleichen Prozentsatz. Bei einem Teil mit HP und Geschwindigkeit verbessert es die HP, nicht die Geschwindigkeit."
+      },
+      "sources": [
+        "mechanic",
+        "modern"
+      ]
+    },
+    {
+      "id": "dismantle",
+      "title": "Demontage und Wiederverwendung von Materialien",
+      "paragraphs": [
+        "Durch die Demontage wird ein fertiges Teil zerstört und die in der Vorschau angezeigten Ressourcen zurückgegeben. Es gibt Materialien von veralteten Artikeln, überschüssigen Kopien und erfolglosen Versuchen frei. Die Konvertierung von Bauplänen, die Demontage von Teilen und die Wiederherstellung von Einheiten sind unterschiedliche Vorgänge.",
+        "Öffnen Sie die Teilewerkstatt oder das Demontagewerk, wählen Sie die Teiledemontage, filtern Sie und wählen Sie einen unerwünschten Artikel aus. Prüfen Sie, ob eine andere Einheit es benötigt und lesen Sie die gesamte Rückgabeliste. Bei Bedarf zuerst ausrüsten und dann bestätigen.",
+        "Im vom Spieler bereitgestellten In-Game-Screenshot heißt es: Gold abbauen ++ gibt 50 % der ausgegebenen Materialien zurück; Andere Teile geben alle Materialien zurück. Blaupausen werden nicht zurückgegeben. Für die Neuherstellung ist daher ein neuer Bauplan erforderlich, selbst wenn alle Materialien zurückgegeben werden. Prüfen Sie die Vorschau separat auf eventuelle weitere Kosten."
+      ],
+      "bullets": [
+        "Nicht benötigte Bronze ist normaler Rohstoff.",
+        "Ersetzen Sie ein funktionierendes Teil, bevor Sie entscheiden, was mit dem alten geschehen soll.",
+        "Schließen Sie seltenes Gold + / ++ und nützliche Duplikate von der Massenauswahl aus.",
+        "Vergleichen Sie ein neues Handwerk mit der tatsächlichen Rendite, nicht mit den ursprünglichen Herstellungskosten."
+      ],
+      "sources": [
+        "recycling",
+        "workshop"
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Wo man Baupläne und Materialien bekommt",
+      "paragraphs": [
+        "Prüfen Sie, ob es sich bei einer Belohnung um ein fertiges Teil, einen Bauplan, Bauplanfragmente oder Materialien handelt. Sie sind nicht austauschbar. Lagerbestände, Limits und Freischaltungen hängen vom Fortschritt und dem aktiven Event ab."
+      ],
+      "rows": [
+        [
+          "Allianzladen",
+          "Suchen Sie nach nützlichen Blaupausen-Truhen. Für einige Aktien ist eine Allianzforschung erforderlich."
+        ],
+        [
+          "Arena-​Laden",
+          "Vergleichen Sie die verfügbaren Blaupausen und Truhen mit anderen wichtigen Verwendungsmöglichkeiten der Arenawährung."
+        ],
+        [
+          "Umwandlungsladen",
+          "Verwandeln Sie überschüssige Blaupausen in Forschungspunkte für gezielte Einkäufe. Qualitätsstufen können unterschiedliche Umtauschbedingungen haben."
+        ],
+        [
+          "Kampagne",
+          "Erledige Missionen, sammle Belohnungen und recycele unerwünschte Bronze für eine stabile Materialbasis."
+        ],
+        [
+          "Fallschirmjäger-​Invasion",
+          "Eine SyndiCate-Priorität für Teile: Zu den Belohnungen gehören Blaupausen und Materialien. Nehmen Sie am vereinbarten Start teil, helfen Sie Verbündeten bei der Verteidigung und beanspruchen Sie verfügbare persönliche und Allianzbelohnungen. Hierbei handelt es sich um eine Allianzempfehlung, nicht um eine pauschale Gewinnrechnung."
+        ],
+        [
+          "Andere Veranstaltungen und Geschäfte",
+          "Saisonale Austausch- und Blaupausenveranstaltungen; Gerichtsstand und wöchentliche Belohnungen für Materialien. Schauen Sie sich die aktuellen Kampagnen-, VIP- und Schwarzmarktangebote an."
+        ]
+      ],
+      "callout": "Lassen Sie sich Fallschirmjäger nicht entgehen, während Sie auf den perfekten Abwurf warten. Überprüfen Sie die Belohnungen für Ihren Schwierigkeitsgrad und tragen Sie zur gemeinsamen Verteidigung bei.",
+      "sources": [
+        "invasion",
+        "workshop",
+        "conversion"
+      ]
+    },
+    {
+      "id": "routine",
+      "title": "SyndiCate-Checkliste",
+      "bullets": [
+        "Fordern Sie Kampagnenbelohnungen an und behalten Sie die Konfiguration der automatischen Bronze-Demontage bei.",
+        "Wählen Sie Ihre Haupteinheit und Ihr Zielteil, bevor Sie Auswahltruhen öffnen.",
+        "Konvertieren Sie überschüssiges Silber und unerwünschte Einheitentypen nach der Überprüfung.",
+        "Rolle und eine funktionale Ausstattung sind wichtiger als Farbe und Gesamtleistung.",
+        "Lesen Sie die Demontagerückgabe, insbesondere für Gold++.",
+        "Lagern Sie Vorräte mit einem bestimmten Zweck, besuchen Sie Fallschirmjäger und überprüfen Sie Geschäfte.",
+        "Wenn eine Veranstaltung zum Basteln oder Abbauen zählt, stimmen Sie sie mit dem Kalender ab; Stelle keine nutzlosen Gegenstände nur für Punkte her."
+      ],
+      "callout": "Überprüfen Sie vor der modernen Konvertierung die Kompatibilität des resultierenden Teils. Planen Sie vor einem unumkehrbaren Austausch."
+    }
+  ],
+  "evidence": "Gebäudestandorte, automatisches Zerlegen der Kampagne, Umbau, Abbau und Geschäfte nutzen vom Spieler bereitgestellte Screenshots. Mechaniker wurde mit Lilith-Beiträgen verglichen; Perfect Crafting nutzt Community-Quellen. Der AK-190-Screenshot zeigt ein perfektes Crafting-Ergebnis. Bei den Preisen und Lagerbeständen handelt es sich um Kontobeispiele, nicht um dauerhafte Ladenkonditionen."
+}

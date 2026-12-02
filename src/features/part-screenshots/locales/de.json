@@ -1,0 +1,91 @@
+{
+  "zoom": "Screenshot vergrößern",
+  "close": "Schließen",
+  "original": "Original öffnen",
+  "note": "Vom Spieler bereitgestellte Screenshots. Die Benutzeroberfläche des Spiels ist auf Russisch; Preise, Lagerbestände und Rabatte veranschaulichen dieses Konto, keine dauerhaften Ladenkonditionen.",
+  "items": {
+    "perfect-ak190": {
+      "title": "Perfektes Bastelergebnis: AK-190",
+      "alt": "Verbessertes Teilefenster mit dem Perfect-Stempel und AK-190-Statistiken.",
+      "points": [
+        "Der Perfect-Stempel und das Gold++-Label zeigen das Bastelergebnis.",
+        "Überprüfen Sie den Steckplatz, den Einheitentyp und die Statistiken, um festzustellen, ob das Teil zu Ihrer Kerneinheit passt.",
+        "Die Grundnote zeigt einen Bonus für Martyrs’ Watch. Überprüfen Sie bei der Beurteilung der Rolle die Fraktion Ihrer Einheit."
+      ]
+    },
+    "conversion-filter": {
+      "title": "Schritt 2. Filtern Sie unerwünschte Blaupausen",
+      "alt": "Blueprint-Konvertierungsfilter mit allen ausgewählten Lagern und angezeigten Einheitentypen.",
+      "points": [
+        "Eintrag filtern. Dieses Fenster steuert, welche Blaupausen angezeigt werden; Beim Filtern wird nichts konvertiert.",
+        "Lager- und Universalkategorien. Sehen Sie sich die universellen Blaupausen separat an: „universal“ bedeutet nicht „unerwünscht“.",
+        "Einheitentyp. Jeder Typ wird derzeit überprüft. Um beispielsweise Haubitzen-Baupläne beizubehalten, zeigen Sie nur unerwünschte Typen an und deaktivieren Sie „Гаубицы“ (Haubitzen). Überprüfen Sie die Silberqualität der Karten. Dieser Bildschirm verfügt über keinen separaten Qualitätsfilter.",
+        "Drücken Sie „ОК“, kehren Sie zu den Karten zurück und überprüfen Sie die tatsächliche Auswahl, bevor Sie die Konvertierung bestätigen. Ein Anzeigefilter schützt nicht vor einer falschen Massenauswahl."
+      ]
+    },
+    "conversion-store": {
+      "title": "Schritt 3. Punkte im Conversion Store einlösen",
+      "alt": "Konvertierungsladen mit separaten 650- und 2000-Waagen, Blaupausen- und Materialkisten sowie Waffenschlüsseln.",
+      "points": [
+        "Öffnen Sie nach der Konvertierung links „Магазин конVERсии“. Hier wählen Sie Belohnungen aus, nicht die Blaupausen, die Sie opfern möchten.",
+        "Die beiden Währungen sind getrennt. Dieses Konto hat 650 blaue und 2000 braune Punkte. Addieren Sie sie nicht zusammen; Ordnen Sie das Preissymbol dem Saldosymbol zu.",
+        "Die Materialtruhe kostet 800 blaue Punkte; Die angrenzende Blaupausentruhe kostet 1800. Ein Guthaben von 650 reicht nicht aus. Lesen Sie die Beschreibung: Eine Truhe garantiert nicht die Auswahl eines bestimmten Teils.",
+        "Die Blaupausentruhe für mittlere Panzer kostet 6.000 braune Punkte, 2.000 reichen also nicht aus. Wählen Sie den benötigten Gerätetyp und vergleichen Sie Kosten und Lagerbestand. Der hier gezeigte Schraubenschlüssel ist für Mechaniker, kein Getriebeschlüssel aus dem Veranstaltungskalender."
+      ]
+    },
+    "dismantling": {
+      "title": "Demontage: Retouren und Verluste",
+      "alt": "Demontagewerk, Registerkarte „Teile zerlegen“ und die Rückgaberegel für In-Game-Material und Blaupausen.",
+      "points": [
+        "Öffnen Sie das Demontagewerk → „Разборка детали“ (Teilezerlegung). Dies unterscheidet sich von der Demontage des Geräts, dem Zurücksetzen und der Registerkarte „Улучшенный разбор“.",
+        "Die Spielregel: Gold ++ gibt 50 % der ausgegebenen Materialien zurück; Andere Teile geben alle Materialien zurück. Blaupausen werden nicht zurückgegeben.",
+        "Drei Teile sind hier sichtbar. Die Auflistung bedeutet nicht, dass jedes Teil unerwünscht ist. Überprüfen Sie immer Quick Select, insbesondere auf seltene Teile und nützliche Duplikate.",
+        "„Разобрать“ bestätigt die Zerstörung. Beispiel: Von 100 für Gold ausgegebenen Materialien ++ kommen 50 zurück; Für die Neuherstellung werden die fehlenden Materialien und ein neuer Bauplan benötigt. Diese Berechnung veranschaulicht die Regel und nicht die in diesem Screenshot gezeigte Renditevorschau."
+      ]
+    },
+    "alliance-store": {
+      "title": "Alliance Store: Kaufen Sie für Ihre Armee",
+      "alt": "Allianz-Beitragsladen mit Blaupausen-Truhen für verschiedene Einheiten.",
+      "points": [
+        "Diese Angebote werden mit Beitragsmünzen abgegolten. Der Beispielsaldo beträgt 173; Vergleichen Sie es mit dem Truhenpreis.",
+        "Die Haubitze-Blaupausen-Truhe kostet hier 2360, während viele andere Einheitentypen 4720 kosten. Dies sind die Preise dieses Angebots. Kaufen Sie keinen irrelevanten Gerätetyp, nur weil er verfügbar ist.",
+        "Materialkisten und Blaupausenkisten lösen verschiedene Engpässe. „Распродано“ bedeutet ausverkauft; Überprüfen Sie den Aktualisierungstimer."
+      ]
+    },
+    "arena-store": {
+      "title": "Arena Store: Baupläne, Materialien und Mechanik",
+      "alt": "Arena Store mit Truhen, Waffenschlüsseln, Preisen und ausverkauften Etiketten.",
+      "points": [
+        "Mehrere Truhen haben ähnliche Namen. Öffnen Sie vor dem Kauf jede Beschreibung: Bauplan oder Materialien, welche Qualität, zufällig oder wählbar?",
+        "Armorer’s Wrenches entwickeln Mechanik, anstatt Teile direkt herzustellen. Bei den Zahnrädern unten handelt es sich um Einheitenkomponenten und nicht um Teil-Herstellungsmaterialien.",
+        "Rabatte, Lagerbestände und der Timer gehören zu dieser Filialrotation. Priorisieren Sie Ihre Kernarmee, anstatt alles zum Ausverkauf zu kaufen."
+      ]
+    },
+    "base-workshop": {
+      "title": "Finden Sie die Werkstatt und das Demontagewerk",
+      "alt": "Basis mit der Teilewerkstatt in der Nähe der Mitte und der Demontageanlage oben links.",
+      "points": [
+        "Das Gebäude mit der Aufschrift „Мастерская запчастей“ ist die Teilewerkstatt. Hier finden Sie Informationen zum Basteln und zum Einstieg in die Blaupausenkonvertierung.",
+        "Der „Разборочный комплекс“ ist ein separates Gebäude: die Demontageanlage mit der oben gezeigten Registerkarte zur Teilezerlegung. Diese Gebäude und Betriebe unterscheiden sich."
+      ]
+    },
+    "campaign-auto-disassembly": {
+      "title": "Kampagne: Automatische Demontage von Kupferteilen aktivieren",
+      "alt": "Kampagnenbildschirm mit aktiviertem Kontrollkästchen für die automatische Demontage von Kupferteilen unten links.",
+      "points": [
+        "Das Kontrollkästchen befindet sich direkt unten links auf dem Hauptbildschirm der Kampagne: „Автоматически разбирать детали уровня Медь“. Es ist hier aktiviert. „Медь“ bedeutet Kupfer, die in diesem Leitfaden besprochene Bronzestufe.",
+        "Der Bereich für angesammelte Belohnungen befindet sich rechts von der Mitte und zeigt derzeit alle beanspruchten Belohnungen an. Das Kontrollkästchen recycelt die entsprechende Beute; Es verwandelt Gegenstände nicht in Gold, verbessert die Beutequalität nicht und kauft keine Energie."
+      ]
+    },
+    "conversion-selection": {
+      "title": "Schritt 1. Öffnen Sie die Konvertierung und überprüfen Sie die Karten",
+      "alt": "Hauptbildschirm zur Blaupausenkonvertierung mit zwei Blaupausenkarten, Filter und Bestätigungsschaltfläche.",
+      "points": [
+        "Öffnen Sie „Überschreiben“. Die linke Beschreibung erklärt, dass Blaupausen zu Forschungs- oder fortgeschrittenen Forschungspunkten für den Conversion Store werden.",
+        "Die Karten zeigen ein NS-37-Flugzeuggeschütz und einen Bauplan für einen 48-Schuss-Raketenwerfer. Sie veranschaulichen die Benutzeroberfläche und sind keine Empfehlung, diese bestimmten Gegenstände zu zerstören. Vergleichen Sie alles mit Ihrem Einheitenplan.",
+        "Öffnen Sie „Фильтр“, um nach Lager und Einheitentyp zu filtern. Der nächste Screenshot erklärt diese Einstellungen.",
+        "Verwenden Sie „Überschreiben“ erst, nachdem Sie Ihre tatsächliche Auswahl überprüft haben. Überprüfen Sie vor der Bestätigung die ausgegebenen Blaupausen und die gewonnene Währung. Besuchen Sie den Laden nach der Umstellung."
+      ]
+    }
+  }
+}

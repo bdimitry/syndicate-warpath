@@ -1,0 +1,59 @@
+{
+  "title": "Bauprioritäten",
+  "intro": "SyndiCate priorisiert die Mauer, den Feuerturm, die Luftverteidigung, das Forschungszentrum und das Ingenieurzentrum. Integrieren Sie eine oder zwei Kasernen, Werften oder Hangars für Ihre Haupttruppen. Werten Sie andere Gebäude auf, wenn Sie sie brauchen.",
+  "tag": "BASIS / KONSTRUKTION",
+  "back": "Home",
+  "toc": "Entwicklungsplan",
+  "ready": "Anleitung öffnen",
+  "headings": [
+    "Was muss zuerst aktualisiert werden?",
+    "Mauer, Feuerturm und Luftverteidigung",
+    "Forschungszentrum",
+    "Ingenieursbüro",
+    "Ein oder zwei Gebäude für Ihre Haupttruppen",
+    "Wann sollten die anderen Gebäude aufgewertet werden?",
+    "Überprüfen Sie die Anforderungen"
+  ],
+  "principle": "Wählen Sie Ihr nächstes Upgrade aus dieser Gruppe aus. Wenn eine höhere Kommandozentrale oder ein anderes Gebäude erforderlich ist, erfüllen Sie diese Anforderung und treffen Sie Ihre Wahl.",
+  "principleWhy": "Dadurch bleiben Materialien für Verteidigung, Forschung, Produktion und die von Ihnen eingesetzten Truppen verfügbar.",
+  "stages": [
+    {
+      "title": "Mauer, Feuerturm und Luftverteidigung",
+      "text": "Halten Sie alle drei auf dem neuesten Stand. Auch wenn für die nächste Ebene der Kommandozentrale nur die Mauer erforderlich ist, sollten Sie den Turm und die Luftverteidigung in Ihren Plänen behalten.",
+      "why": "Die Mauer ist nur ein Teil Ihrer Verteidigung. Allein die Einhaltung der Command Center-Anforderungen kann die anderen beiden hinter sich lassen.",
+      "check": "Überprüfen Sie die Stufen aller drei Verteidigungen."
+    },
+    {
+      "title": "Forschungszentrum",
+      "text": "Behalten Sie das Zentrum bei Ihren ersten Upgrades. Prüfen Sie, welches Niveau Ihre nächste geplante Forschung benötigt.",
+      "why": "Eine frühzeitige Vorbereitung des Zentrums hilft Ihnen, in der von Ihnen gewählten Branche weiterzuarbeiten.",
+      "check": "Öffnen Sie die gewünschte Recherche und überprüfen Sie deren Anforderungen."
+    },
+    {
+      "title": "Ingenieursbüro",
+      "text": "Werten Sie das Zentrum auf und stellen Sie die Materialien für Ihr nächstes Gebäude im Voraus in die Warteschlange.",
+      "why": "Selbst wenn Sie über genügend reguläre Ressourcen verfügen, müssen Sie möglicherweise auf fehlendes Baumaterial warten.",
+      "check": "Vergleichen Sie die Upgrade-Kosten mit Ihrem Lagerbestand und Ihrer Produktionswarteschlange."
+    },
+    {
+      "title": "Ein oder zwei Gebäude für Ihre Haupttruppen",
+      "text": "Wählen Sie Kasernen für Bodentruppen, Werften für Schiffe oder Hangars für Flugzeuge. Konzentrieren Sie sich auf ein oder zwei Gebäude für die Einheiten, die Sie am häufigsten nutzen.",
+      "why": "Wenn Sie sie alle aufrüsten, werden Materialien für Truppen ausgegeben, die Sie selten verwenden.",
+      "check": "Prüfen Sie, welche Einheit das Gebäude nutzt."
+    }
+  ],
+  "checkLabel": "Kontrollpunkt aktualisieren",
+  "cycleTitle": "Wann sollten die anderen Gebäude aufgewertet werden?",
+  "cycle": [
+    "Wählen Sie Ihr nächstes Upgrade aus den vorrangigen Gebäuden aus.",
+    "Überprüfen Sie die Kosten und Anforderungen. Stellen Sie fehlende Materialien in die Warteschlange.",
+    "Werten Sie ein anderes Gebäude auf, wenn es das von Ihnen gewählte Upgrade freischaltet oder einen bestimmten Bedarf an Ihrer Basis erfüllt.",
+    "Kehren Sie dann zu Ihren Prioritätsgebäuden zurück."
+  ],
+  "cycleWhy": "Auf diese Weise können Sie eine Anforderung erfüllen, ohne Material für Ihre gesamte Basis auszugeben.",
+  "verification": "Dies sind SyndiCate-Prioritäten, keine Abhängigkeitstabelle für jede Version und Ebene. Liliths Base-Redesign-Beiträge betreffen Update 3.0 und bieten historischen Kontext. Überprüfen Sie genaue Abhängigkeiten, Build-Index, Namen und Kosten im aktuellen Client.",
+  "verificationWhy": "Mechanik und Namen haben sich geändert, sodass ein alter Leitfaden keinen obligatorischen Turm, keine Kaserne oder keinen Flugplatz auf Ihrer Ebene festlegt. Der Upgrade-Bildschirm zeigt die Bedingung an, die Sie jetzt erfüllen müssen.",
+  "sourceLabel": "Verifizierungsmaterial",
+  "researchLink": "Forschungsauftrag →",
+  "eventsLink": "Ressourcenkalender →"
+}

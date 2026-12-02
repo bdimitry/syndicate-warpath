@@ -1,0 +1,93 @@
+{
+  "title": "Ressourcenkalender und Gerichtsstand",
+  "intro": "Sparen Sie mit einem Ziel. Investieren Sie am richtigen Tag und in der richtigen Phase, um mehr Belohnungen für die gleiche Aktion zu erhalten.",
+  "tag": "WIRTSCHAFT / VERANSTALTUNGEN",
+  "back": "Zurück nach Hause",
+  "toc": "In diesem Ratgeber",
+  "ready": "Lesen Sie den Leitfaden",
+  "headings": [
+    "Wochenkalender",
+    "So funktioniert die Gerichtsbarkeit",
+    "Warum Battle Honours",
+    "Bevor Sie Geld ausgeben",
+    "Quellen"
+  ],
+  "note": "Eine Planungsreferenz für den normalen Wochenzyklus, kein serverspezifischer Zeitplan. Tage folgen dem Zurücksetzen des Spiels. Überprüfen Sie das aktive Ereignis, bevor Sie Geld ausgeben. Neue Städte und Updates können unterschiedliche Aufgaben haben.",
+  "columns": [
+    "Tag",
+    "Planen Sie Ihre Ausgaben",
+    "Überprüfen Sie den Gerichtsstand"
+  ],
+  "days": [
+    [
+      "Montag",
+      "Sammeln Sie Geld, Stahl und Öl auf der Karte. Halten Sie die Lastwagen beschäftigt.",
+      "Punkte sammeln. Gehen Sie nicht davon aus, dass das Öffnen von Ressourcengegenständen als Sammeln gilt."
+    ],
+    [
+      "Dienstag",
+      "Der Bau von Energie und Materialproduktion beschleunigt sich. Getriebeschlüssel nur für eine passende Aufgabe.",
+      "Aufbau von Strom, Produktionsanläufen oder Schlüsselnutzung. Überprüfen Sie die erste Stufe, öffnen Sie Schlüssel jedoch niemals nur anhand des Kalenders."
+    ],
+    [
+      "Mittwoch",
+      "Vervollständigen Sie Technologien und nutzen Sie Forschungsschübe.",
+      "Technologieleistung und Spitzenminuten sind separate Wertungsbedingungen."
+    ],
+    [
+      "Donnerstag",
+      "Universal- und Fraktionsgutscheine; wählbare universelle Einheitenfragmente.",
+      "Überprüfen Sie den genauen Coupon oder die Montageaufgabe. Investieren Sie weiterhin in Ihre Hauptfraktion."
+    ],
+    [
+      "Freitag",
+      "Gebäude- und Technologieleistung: Schließe nützliche Upgrades ab.",
+      "Passen Sie die Stufe an die von Ihnen geplante Leistungssteigerung an."
+    ],
+    [
+      "Samstag",
+      "Materialproduktion und Forschung eilen.",
+      "Der richtige Rush-Typ. Materielle Produktion baut keine Macht auf."
+    ],
+    [
+      "Sonntag",
+      "Gemischter Tag: nützliche Upgrades, Sammeln und Rabenbeute wie aufgeführt.",
+      "Passen Sie Ihre Aktion an die Bühne an. Nicht jede wöchentliche Aufgabe zählt in jeder Phase."
+    ]
+  ],
+  "definition": "Die Gerichtsbarkeit ist eine eigene Veranstaltung mit vierstündigen Etappen. Jeder hat seine eigenen Bewertungsaktionen und drei Belohnungsschwellen. Aufgaben, Punkte und Belohnungen werden im nächsten Schritt zurückgesetzt; Punkte werden nicht übertragen.",
+  "clock": "Bühnengrenzen",
+  "utc": "UTC",
+  "local": "Ihre Ortszeit",
+  "timeNote": "Konvertiert anhand der Zeitzone Ihres Browsers für heute. Die Ortszeiten können sich mit der Sommerzeit ändern. Der In-Game-Timer hat Vorrang.",
+  "steps": [
+    [
+      "Überprüfen Sie beide Ereignisse",
+      "Lesen Sie das Thema „Battle Honours“ oder „Tägliches Wettrüsten“ und die aktive Jurisdiction-Wertungsliste. Ähnliche Namen garantieren keine passenden Aufgaben."
+    ],
+    [
+      "Wählen Sie eine erschwingliche Prämie",
+      "Berechnen Sie, wie viele Punkte Sie mit Ihrem Vorrat verdienen können. Zielen Sie auf einen bestimmten Schwellenwert."
+    ],
+    [
+      "Richten Sie die Wertung aus",
+      "Beenden Sie beispielsweise eine Technologie am Mittwoch in einer Phase, in der Forschungskraft gewertet wird. Wenn auch Rush-Minuten zählen, erhalten berechtigte Rushes ebenfalls Punkte."
+    ],
+    [
+      "Halten Sie an und behalten Sie den Rest",
+      "Bewerten Sie nach der Zielbelohnung die Kosten für die weitere Umsetzung. Teilen Sie die Vorräte auf spätere Matching-Phasen auf, anstatt in einer Phase zu viel auszugeben."
+    ]
+  ],
+  "why": "Bei begrenzten Vorräten lassen sich geplante Großausgaben normalerweise besser für Battle Honours aufsparen: Im Gegensatz zum normalen täglichen Wettrüsten werden bei relevanten Belohnungsmeilensteinen Offiziersstatuen hinzugefügt. Diese helfen bei der Entwicklung von Offizieren ohne separaten Kauf.",
+  "overlap": "Eine nützliche Ausgabe → Kontofortschritt + Battle Honors-Punkte + passende Gerichtsbarkeitspunkte.",
+  "whyMore": "Dies funktioniert, wenn die Aktion in beiden aktiven Events gepunktet wird und Ihr Vorrat die gewünschten Belohnungen erreicht. Betrachten Sie Battle Honours und das gewöhnliche wöchentliche Rennen nicht als zwei gleichzeitige Belohnungsebenen. Überprüfen Sie die Anzahl der Statuen, Punkte und den Zugang zu Belohnungen im Spiel. Die Forschungs- und Veranstaltungsregeln von City Honors können sich darauf auswirken.",
+  "exception": "Verzögern Sie den Fortschritt kritischer Stützpunkte, die Forschung zu City Honors oder Allianzoperationen nicht nur wegen des Kalenders. Treffen Sie sich weiterhin täglich. Priorisieren Sie die Einsparung kontrollierbarer Vorräte: Gutscheine, Schlüssel und Lieferungen.",
+  "checks": [
+    "Ich habe ein sinnvolles Entwicklungsziel, nicht nur ein Punkteziel.",
+    "Das aktive wöchentliche Ereignis bewertet meine Aktion.",
+    "Die aktuelle Gerichtsbarkeit bewertet die gleiche Ressource oder das gleiche Ergebnis.",
+    "Ich kann meine gewählte Belohnung erreichen und den Rest behalten."
+  ],
+  "caution": "Es gibt keine allgemeingültige Regel, immer 80 Gutscheine auszugeben oder immer die dritte Kiste zu nehmen. Nutzen Sie Ihre aktuellen Schwellenwerte und Kontoboni.",
+  "sources": "Checked 29 October 2026. Community sources; some schedules are old and conflict. This guide does not promise an exact hourly task rotation or a guaranteed reward total."
+}

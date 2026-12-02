@@ -1,0 +1,14 @@
+{
+  "title": "Guide-Quiz",
+  "intro": "Verwenden Sie den Screenshot des Spiels, um das markierte Detail zu identifizieren. Sie können Fragen überspringen.",
+  "general": "Allgemeines Quiz",
+  "start": "Start",
+  "prompt": "Welche Erklärung beschreibt das markierte Detail?",
+  "submit": "Quiz einreichen",
+  "correct": "Richtig",
+  "incorrect": "Falsch",
+  "skipped": "Übersprungen",
+  "solution": "Richtige Antwort",
+  "restart": "Neues Quiz",
+  "topic": "Thema"
+}

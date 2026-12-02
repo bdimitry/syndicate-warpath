@@ -1,0 +1,31 @@
+{
+  "deferTitle": "Diese beiden Upgrades können warten",
+  "defer": "Sie können Level 200 ohne Flexible Verteidigung oder Präzisionsschlag freischalten. Geben Sie Ihre Punkte zuerst für die Fraktion Ihrer Haupteinheit aus. Kommen Sie auf diese Upgrades zurück, wenn Ihre Aufstellung sie benötigt.",
+  "industry": [
+    "Industrie",
+    "Früher Industriebaum mit mehreren Knoten mit der Bezeichnung Max.",
+    "Dies ist nur der Anfang der Verzweigung. Scrollen Sie nach unten und überprüfen Sie, ob bei jedem Upgrade „Max“ angezeigt wird."
+  ],
+  "advanced": [
+    "Fortgeschrittene Industrie",
+    "Spätere Advanced Industry-Knoten zeigen die Ränge 4/5 und 3/4.",
+    "Die Materiallogistik liegt im Screenshot bei 3/4. Es ist noch ein Level vor uns."
+  ],
+  "city": [
+    "City Honours: der Weg zum Liberator",
+    "Late City Honors-Baum mit der Liberator-Karte und 6/10 Knoten auf der linken Seite.",
+    "Sehen Sie die 6/10 links von Liberator? Das ist beim ersten Durchgang in Ordnung. Erreiche die anderen vier Level, wenn du zurückkommst, um „Honours“ abzuschließen."
+  ],
+  "military": [
+    "Militärbaum: Fraktionskarten auf dem Weg zu 120",
+    "Die Fraktionskarten „Sowjetische Garde“, „Panzertruppen“ und „Mechanisierte Division“.",
+    "Finden Sie das Emblem Ihrer Fraktion und öffnen Sie die Karte. Überprüfen Sie den Level in der Beschreibung, bevor Sie mit der Recherche beginnen."
+  ],
+  "level200": [
+    "Militärbaum: Nebenknoten und Fraktionskarten",
+    "Flexible Verteidigung und Präzisionsschlag neben drei Fraktionskarten.",
+    "Die flexible Verteidigung liegt auf dem Konto dieses Spielers bei 2/10.",
+    "Präzisionsschlag liegt hier bei 7/10. Sie müssen dieses Niveau nicht erreichen.",
+    "Wählen Sie rechts die Karte mit dem Fraktionsemblem Ihrer Haupteinheit aus."
+  ]
+}
