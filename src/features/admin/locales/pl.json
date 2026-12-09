@@ -1,4 +1,8 @@
 {
+  "visits": "Odwiedziny",
+  "period": "Odsłony z ostatnich 30 dni według UTC. Odświeżenie strony liczy się jako kolejna odsłona.",
+  "refresh": "Odśwież",
+  "total": "Łączna liczba odsłon",
   "title": "Logowanie administratora",
   "email": "Adres e-mail",
   "password": "Hasło",

@@ -1,4 +1,8 @@
 {
+  "visits": "Visitas ao site",
+  "period": "Visualizações nos últimos 30 dias em UTC. Recarregar uma página conta como outra visualização.",
+  "refresh": "Atualizar",
+  "total": "Total de visualizações",
   "title": "Acesso administrativo",
   "email": "E-mail",
   "password": "Senha",

@@ -1,4 +1,8 @@
 {
+  "visits": "Lượt truy cập",
+  "period": "Lượt xem trang trong 30 ngày qua theo UTC. Mỗi lần tải lại trang được tính thêm một lượt xem.",
+  "refresh": "Làm mới",
+  "total": "Tổng lượt xem",
   "title": "Đăng nhập quản trị",
   "email": "Email",
   "password": "Mật khẩu",

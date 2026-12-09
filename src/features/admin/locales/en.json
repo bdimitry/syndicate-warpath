@@ -1,4 +1,8 @@
 {
+  "visits": "Site traffic",
+  "period": "Page views over the last 30 days in UTC. Reloading a page counts as another view.",
+  "refresh": "Refresh",
+  "total": "Total views",
   "title": "Administrator sign-in",
   "email": "Email",
   "password": "Password",

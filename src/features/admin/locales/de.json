@@ -1,4 +1,8 @@
 {
+  "visits": "Seitenaufrufe",
+  "period": "Seitenaufrufe der letzten 30 Tage nach UTC. Erneutes Laden zählt als weiterer Aufruf.",
+  "refresh": "Aktualisieren",
+  "total": "Aufrufe insgesamt",
   "title": "Anmeldung als Administrator",
   "email": "E-Mail",
   "password": "Passwort",
