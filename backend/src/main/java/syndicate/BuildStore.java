@@ -72,6 +72,25 @@ class BuildStore {
         }
     }
 
+    @Transactional
+    public void delete(UUID id) {
+        lockCompositionRules();
+        db.update("""
+            insert into public.archived_guide_variants(anchor,variant)
+            select split_part(source,'#',2),'deleted:original' from builds
+            cross join lateral jsonb_array_elements_text(data->'sourcePages') as sources(source)
+            where id=? on conflict do nothing
+            """,id);
+        if(db.update("delete from builds where id=?",id)==0) throw new ResponseStatusException(HttpStatus.NOT_FOUND);
+    }
+
+    boolean deletedSource(String source) {
+        return Boolean.TRUE.equals(db.queryForObject("""
+            select exists(select 1 from public.archived_guide_variants
+            where anchor=split_part(?,'#',2) and variant='deleted:original')
+            """,Boolean.class,source));
+    }
+
     void archiveVariant(String anchor,String variant,boolean archive) {
         db.update(archive?"insert into public.archived_guide_variants(anchor,variant) values (?,?) on conflict do nothing"
                          :"delete from public.archived_guide_variants where anchor=? and variant=?",anchor,variant);

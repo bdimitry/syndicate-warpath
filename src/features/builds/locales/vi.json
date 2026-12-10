@@ -1,4 +1,6 @@
 {
+  "deleteBuild": "Xóa đội hình",
+  "confirmDelete": "Xóa phương án đội hình đã chọn?",
   "editAuthor": "Đổi tên tác giả",
   "builds": "Đội hình cộng đồng",
   "recommendations": "Đội hình được đề xuất",

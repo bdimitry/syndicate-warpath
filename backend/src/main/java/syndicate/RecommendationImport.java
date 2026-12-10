@@ -26,8 +26,10 @@ class RecommendationImport implements ApplicationRunner {
         int added=0;
         try(var stream=new ClassPathResource("db/recommendations.json").getInputStream()){
             for(var entry:json.readValue(stream,Entry[].class)){
+                var sources=entry.sources().stream().filter(source->!store.deletedSource(source)).toList();
+                if(sources.isEmpty()) continue;
                 var doc=catalog.document(entry.build(),"official");
-                doc.put("sourcePages",entry.sources());
+                doc.put("sourcePages",sources);
                 if(store.publish(doc).created()) added++;
             }
         }

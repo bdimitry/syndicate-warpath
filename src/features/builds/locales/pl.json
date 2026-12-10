@@ -1,4 +1,6 @@
 {
+  "deleteBuild": "Usuń zestaw",
+  "confirmDelete": "Usunąć wybrany wariant zestawu?",
   "editAuthor": "Zmień nazwę autora",
   "builds": "Zestawy społeczności",
   "recommendations": "Polecane zestawy oficerów",

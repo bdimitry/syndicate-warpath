@@ -35,6 +35,11 @@ BEGIN
             EXECUTE format('GRANT SELECT ON TABLE builds TO %I', reader);
         END IF;
     END LOOP;
+    IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname='syndicate_api') THEN
+        GRANT DELETE ON builds TO syndicate_api;
+        DROP POLICY IF EXISTS builds_admin_delete ON builds;
+        CREATE POLICY builds_admin_delete ON builds FOR DELETE TO syndicate_api USING (true);
+    END IF;
 END
 $$;
 NOTIFY pgrst, 'reload schema';

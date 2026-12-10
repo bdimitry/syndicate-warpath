@@ -52,12 +52,14 @@ export function VariantAction({anchor,variant,lang}){
   if(admin.variantFailed||admin.failed)return <button onClick={admin.refresh}>{t.failed} · {t.retry}</button>;
   if(!admin.variants||!admin.index)return null;
   const retired=admin.variants.get(anchor)?.has(variant);
-  async function change(){
+  async function change(remove=false){
+    if(remove&&!window.confirm(t.confirmDelete))return;
     setBusy(true);setError(false);
-    try{await writeApi('/api/admin/guide-variants/outdated',retired?'DELETE':'PUT',{anchor,variant},admin.token);admin.refresh()}
+    try{await writeApi('/api/admin/guide-variants/'+(remove?'deleted':'outdated'),remove||!retired?'PUT':'DELETE',{anchor,variant},admin.token);admin.refresh()}
     catch{setError(true)}finally{setBusy(false)}
   }
   return <section className="guide-admin-actions"><strong>{t[retired?'official_outdated':'official']}</strong>
-    <button type="button" disabled={busy} onClick={change}>{t[retired?'restore':'retire']}</button>
+    <button type="button" disabled={busy} onClick={()=>change()}>{t[retired?'restore':'retire']}</button>
+    <button type="button" disabled={busy} onClick={()=>change(true)}>{t.deleteBuild}</button>
     {error&&<p role="alert">{t.failed}</p>}</section>;
 }

@@ -11,7 +11,7 @@ import {workbookGear,workbookGearCopy} from './workbookGear';
 import {cardCopy,cardContext,unitExamples,referenceLoadouts,noSkillsCopy} from './officerCards';
 import './officerCards.css';
 
-export default function OfficerPair({ pair, officers, lang, label, reason, groupId, featured = false, archiveVariant }) {
+export default function OfficerPair({ pair, officers, lang, label, reason, groupId, featured = false, extraVariants=[], archiveVariant }) {
   const t=cardCopy[lang], context=cardContext(groupId), key=`${groupId}:${pair.join('+')}`, original=referenceLoadouts[key];
   const stagedGear=workbookGear[key], gearCopy=workbookGearCopy[lang];
   const directory=useDirectionBuilds();
@@ -25,9 +25,14 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
     id:option===original?'original':option?'skills:'+JSON.stringify(option.officers.map(o=>[o.skills.map(s=>s.name),o.gear?.name??''])):'pair',
   }));
   const retired=v=>v.option===original&&published.length?archived:directory?.variants?.get(anchor)?.has(v.id);
-  const options=variants.filter(v=>archiveVariant?v.id===archiveVariant:directory?.token||!retired(v));
+  const flags=directory?.variants?.get(anchor);
+  const options=variants.filter(v=>!flags?.has('deleted:'+v.id)&&(archiveVariant?v.id===archiveVariant:directory?.token||!retired(v))).concat(extraVariants);
   const [choice,setSelected]=useState(''),current=options.find(v=>v.id===choice)??options[0],loadout=current?.option;
   if(!current)return null;
+  const selector=options.length>1&&<label className="build-variant-select">{t.requirements}
+    <select value={current.id} onChange={e=>setSelected(e.target.value)}>{options.map((v,i)=><option key={v.id} value={v.id}>{v.id==='original'?workbookCopy[lang].original:buildCopy[lang].skillVariant+' '+(i+1)}{v.nickname?' · '+v.nickname:''}</option>)}</select>
+  </label>;
+  if(current.card)return <div id={anchor} data-pair={pair.join('+')}>{selector}{current.card}</div>;
   const names=pair.map(id=>officers[id][lang] ?? officers[id].en);
   const portraitSize=id=>officers[id].portrait||(id==='scavenger'?{width:136,height:192}:{width:216,height:180});
   return <div id={archiveVariant?undefined:anchor} className={`tank-pair officer-build-card${featured ? ' tank-pair-featured' : ''}`} data-pair={pair.join('+')}>
@@ -45,10 +50,9 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
       <h3 className="build-pair-title"><bdi>{names[0]}</bdi><span aria-hidden="true"> + </span><bdi>{names[1]}</bdi></h3>
       {!archiveVariant&&loadout===original&&published.length>0?<GuideBuildActions lang={lang} anchor={anchor}/>:<VariantAction anchor={anchor} variant={current.id} lang={lang}/>}
       {loadout===original&&published.map(row=>row.data.description&&<p key={row.id} dir="auto" className="published-description">{row.data.description}</p>)}
+      {selector}
       <details className="build-fold"><summary>{t.requirements}</summary>
-      {options.length>1?<label className="build-variant-select">{t.requirements}
-        <select value={current.id} onChange={e=>setSelected(e.target.value)}>{options.map(v=><option key={v.id} value={v.id}>{v.id==='original'?workbookCopy[lang].original:buildCopy[lang].skillVariant+' '+(variants.indexOf(v)+(original?0:1))}</option>)}</select>
-      </label>:<p className="build-requirements-title">{t.requirements}</p>}
+
       <div className="build-role-grid">{pair.map((id,index)=><div className={`build-role-panel build-role-${index}`} key={id}>
         <p className="build-role-label"><span aria-hidden="true"/>{loadout&&loadout.rolesAssigned!==false?(index===0?t.leader:t.aide):`${t.officer} ${String(index+1).padStart(2,'0')}`}</p>
         <strong className="build-role-name"><bdi>{names[index]}</bdi></strong>

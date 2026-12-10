@@ -1,4 +1,6 @@
 {
+  "deleteBuild": "Build löschen",
+  "confirmDelete": "Ausgewählte Build-Variante löschen?",
   "editAuthor": "Autorennamen ändern",
   "builds": "Community-Builds",
   "recommendations": "Empfohlene Offiziers-Builds",
