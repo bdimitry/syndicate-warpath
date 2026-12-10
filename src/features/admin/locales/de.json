@@ -1,4 +1,7 @@
 {
+  "views": "Aufrufe",
+  "unique": "Eindeutige Besucher",
+  "counting": "Jeder Browser mit aktiviertem Speicher zählt einmal pro UTC-Tag. Ein Strich kennzeichnet Tage vor Beginn der Erfassung.",
   "visits": "Seitenaufrufe",
   "period": "Seitenaufrufe der letzten 30 Tage nach UTC. Erneutes Laden zählt als weiterer Aufruf.",
   "refresh": "Aktualisieren",

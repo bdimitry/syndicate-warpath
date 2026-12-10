@@ -22,7 +22,7 @@ class BuildStore {
     BuildStore(JdbcTemplate db, ObjectMapper json, @Value("${syndicate.initialize-schema:true}") boolean initializeSchema) throws IOException {
         this.db=db; this.json=json;
         if (initializeSchema) {
-            for (var script : List.of("db/builds.sql","db/skill-analogs.sql","db/guide-variants.sql","db/visits.sql"))
+            for (var script : List.of("db/builds.sql","db/skill-analogs.sql","db/guide-variants.sql","db/visits.sql","db/daily-visitors.sql"))
                 db.execute(new ClassPathResource(script).getContentAsString(StandardCharsets.UTF_8));
         }
     }

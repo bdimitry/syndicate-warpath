@@ -1,4 +1,7 @@
 {
+  "views": "Visualizações",
+  "unique": "Visitantes únicos",
+  "counting": "Cada navegador com armazenamento disponível conta uma vez por dia UTC. Um traço indica dias anteriores ao início da contagem.",
   "visits": "Visitas ao site",
   "period": "Visualizações nos últimos 30 dias em UTC. Recarregar uma página conta como outra visualização.",
   "refresh": "Atualizar",

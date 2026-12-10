@@ -26,11 +26,10 @@ export function AccountAction({lang}) {
     } catch {setFailed(true);}
   }
   return <>{signedIn && <button onClick={logout}>{adminCopy[lang].logout}</button>}
-    {signedIn && <a href={pageUrl(lang,'admin')}>{adminCopy[lang].visits}</a>}
     {failed && <span role="alert">{adminCopy[lang].error}</span>}</>;
 }
 
-export default function Admin({lang}) {
+export default function Admin({lang,traffic=false}) {
   const t = adminCopy[lang];
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -62,11 +61,12 @@ export default function Admin({lang}) {
         await auth.signOut({scope:'local'});
         throw Error('FORBIDDEN');
       }
-      location.replace(pageUrl(lang));
+      location.replace(pageUrl(lang,'traffic'));
     } catch {setFailed(true);}
     finally {setBusy(false);}
   }
-  if (token) return <Visits lang={lang} t={t} token={token}/>;
+  if (token && traffic) return <Visits lang={lang} t={t} token={token}/>;
+  if (token) return <main id="guide" className="section admin-login"><a href={pageUrl(lang,'traffic')}>{t.visits}</a></main>;
   return <main id="guide" className="section admin-login"><h1>{t.title}</h1>
     <form onSubmit={login}><label>{t.email}<input required name="email" autoComplete="username" type="email"/></label>
       <label>{t.password}<input required name="password" autoComplete="current-password" type="password"/></label>

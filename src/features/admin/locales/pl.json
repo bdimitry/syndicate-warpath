@@ -1,4 +1,7 @@
 {
+  "views": "Odsłony",
+  "unique": "Unikalni odwiedzający",
+  "counting": "Każda przeglądarka z dostępną pamięcią jest liczona raz na dobę UTC. Kreska oznacza okres przed rozpoczęciem pomiaru.",
   "visits": "Odwiedziny",
   "period": "Odsłony z ostatnich 30 dni według UTC. Odświeżenie strony liczy się jako kolejna odsłona.",
   "refresh": "Odśwież",

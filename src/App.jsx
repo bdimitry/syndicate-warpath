@@ -40,6 +40,7 @@ import {OfficialBuilder,officialBuilderCopy,Builder, builderCopy, Community, Rec
 import Admin, {AccountAction, adminCopy} from './features/admin/Admin';
 
 const pages = {
+  traffic: [TrafficPage, Object.fromEntries(Object.entries(adminCopy).map(([lang,t]) => [lang,{title:t.visits}]))],
   officers: [OfficerCatalog, catalogCopy],
   'skill-analogs':[AnalogBuilder,analogCopy],
   'official-builder':[OfficialBuilder,officialBuilderCopy],
@@ -56,6 +57,10 @@ const pages = {
   tanks: [TankGuide, tanks], infantry: [InfantryGuide, infantry], artillery: [ArtilleryGuide, artillery],
   aircraft: [AircraftGuide, aircraft], naval: [NavalGuide, naval],
 };
+
+function TrafficPage({lang}) {
+  return <Admin lang={lang} traffic/>;
+}
 
 export function pageMetadata(lang, page) {
   const guide = pages[page]?.[1][lang];
@@ -124,6 +129,7 @@ export default function App({initialLanguage, page}) {
       <a className="footer-sponsors" href={pageUrl(lang, 'sponsors')} aria-current={page === 'sponsors' ? 'page' : undefined}>{sponsors[lang].title}</a>
       <span>© {new Date().getFullYear()} SyndiCate</span>
       <AccountAction lang={lang}/>
+      {!page && <a className="footer-sponsors" href={pageUrl(lang,'traffic')}>{adminCopy[lang].visits}</a>}
     </footer>
   </>;
 }

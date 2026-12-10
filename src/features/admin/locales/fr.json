@@ -1,4 +1,7 @@
 {
+  "views": "Pages vues",
+  "unique": "Visiteurs uniques",
+  "counting": "Chaque navigateur autorisant le stockage compte une fois par jour UTC. Un tiret indique que le suivi n’avait pas encore commencé.",
   "visits": "Fréquentation",
   "period": "Pages vues sur les 30 derniers jours en UTC. Recharger une page compte comme une vue supplémentaire.",
   "refresh": "Actualiser",
