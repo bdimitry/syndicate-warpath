@@ -9,7 +9,7 @@ export default function BuildActions({id,b,t,token,refresh,rules}){
   const [nickname,setNickname]=useState('');
   async function action(path,method,body){
     setBusy(true);setError('');
-    try{await writeApi('/api/admin/builds/'+id+'/'+path,method,body,token);setEditing(false);refresh();}
+    try{await writeApi('/api/admin/builds/'+id+(path?'/'+path:''),method,body,token);setEditing(false);refresh();}
     catch(e){setError(t.failed+' · '+e.message);}
     finally{setBusy(false);}
   }
@@ -19,6 +19,7 @@ export default function BuildActions({id,b,t,token,refresh,rules}){
       <button disabled={busy} onClick={()=>{setTasks(b.tasks);setEditing(editing==='tasks'?false:'tasks');}}>{t.editTasks}</button>
       <button disabled={busy} onClick={()=>{setDescription(b.description??'');setEditing(editing==='description'?false:'description');}}>{t.buildDescription}</button>
       <button disabled={busy} onClick={()=>{setNickname(b.nickname??'');setEditing(editing==='nickname'?false:'nickname');}}>{t.editAuthor}</button>
+      <button disabled={busy} onClick={()=>{if(window.confirm(t.confirmDelete))action('','DELETE');}}>{t.deleteBuild}</button>
       {editing==='nickname'&&<form onSubmit={e=>{e.preventDefault();action('nickname','PATCH',{nickname});}}>
         <label>{t.nickname}<input dir="auto" value={nickname} onChange={e=>setNickname(e.target.value)}/></label>
         <button disabled={busy}>{t.save}</button>

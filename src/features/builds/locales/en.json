@@ -1,4 +1,6 @@
 {
+  "deleteBuild": "Delete build",
+  "confirmDelete": "Delete the selected build variant?",
   "editAuthor": "Edit author name",
   "builds": "Community builds",
   "recommendations": "Recommended officer builds",

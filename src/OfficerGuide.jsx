@@ -19,7 +19,7 @@ export default function OfficerGuide({lang,data,groups,officers,prefix,links}) {
           {[group.id,...(group.aliases||[])].map(id=><span id={`builds-${id}`} aria-hidden="true" key={id}/>)}
           <div className={`tank-section-heading tank-section-${group.category||'garrison'}`}><span>{group.badge?.[lang]||(group.category?group.category.toUpperCase():t.garrison)}</span><h2>{headings[i+1]}</h2></div>
           <p>{t.groupIntros[i]}</p><Why lang={lang}>{t.groupWhys[i]}</Why>
-          <div className="tank-pair-grid">{group.pairs.map((pair,index)=><OfficerPair key={pair.join('-')} pair={pair} groupId={group.id} officers={officers} lang={lang} label={`${group.badge?.[lang]||(group.category?group.category.toUpperCase():t.garrison)} / ${t.variant} ${String(index+1).padStart(2,'0')}`} reason={t.reasons[i][index]}/>)}{publications.buckets.get(group.id)}</div>
+          <div className="tank-pair-grid">{group.pairs.map((pair,index)=><OfficerPair key={pair.join('-')} extraVariants={publications.pairVariants.get(group.id+':'+pair.join('+'))} pair={pair} groupId={group.id} officers={officers} lang={lang} label={`${group.badge?.[lang]||(group.category?group.category.toUpperCase():t.garrison)} / ${t.variant} ${String(index+1).padStart(2,'0')}`} reason={t.reasons[i][index]}/>)}{publications.buckets.get(group.id)}</div>
         </section>)}
         {publications.remaining}{publications.retry}
         <section id={`${prefix}-${end}`}><h2>{headings[end]}</h2><ul className="lesson-checks">{t.checks.map(text=><li key={text}>{text}</li>)}</ul><Why lang={lang}>{t.chooseWhy}</Why></section>

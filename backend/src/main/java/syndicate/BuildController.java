@@ -30,10 +30,20 @@ class BuildController {
     void archiveVariant(@RequestHeader(value="Authorization",required=false) String token,@RequestBody GuideVariant v,
                         jakarta.servlet.http.HttpServletRequest request) {
         admin.check(token);
+        validateVariant(v);
+        store.archiveVariant(v.anchor(),v.variant(),request.getMethod().equals("PUT"));
+    }
+    @PutMapping("/admin/guide-variants/deleted")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void deleteVariant(@RequestHeader(value="Authorization",required=false) String token,@RequestBody GuideVariant v) {
+        admin.check(token);
+        validateVariant(v);
+        store.archiveVariant(v.anchor(),"deleted:"+v.variant(),true);
+    }
+    private void validateVariant(GuideVariant v) {
         Catalog.require(v.anchor()!=null && v.anchor().matches("pair-[a-z0-9-]{1,200}"),"INVALID_VARIANT","anchor");
         Catalog.require(v.variant()!=null && v.variant().length()<=1000 && (v.variant().equals("original") ||
             v.variant().equals("pair") || v.variant().startsWith("skills:[")),"INVALID_VARIANT","variant");
-        store.archiveVariant(v.anchor(),v.variant(),request.getMethod().equals("PUT"));
     }
 
     @GetMapping("/ready")
@@ -66,6 +76,13 @@ class BuildController {
         admin.check(token);boolean mark=request.getMethod().equals("PUT");
         store.transition(id,mark?"official":"official_outdated",mark?"official_outdated":"official");
     }
+    @DeleteMapping("/admin/builds/{id}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void delete(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token) {
+        admin.check(token);
+        store.delete(id);
+    }
+
     record Nickname(String nickname) {}
     @PatchMapping("/admin/builds/{id}/nickname")
     @ResponseStatus(HttpStatus.NO_CONTENT)

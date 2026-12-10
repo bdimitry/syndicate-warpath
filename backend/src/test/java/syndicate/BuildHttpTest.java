@@ -213,6 +213,15 @@ class BuildHttpTest {
             assertEquals(1,db.queryForObject("select count(*) from builds",Integer.class));
         }
     }
+    @Test void onlyAdminCanDeleteSelectedBuild() {
+        var id=post(build).getResponseBody().get("id").asString();
+        var path="/api/admin/builds/"+id;
+        assertEquals(401,send(HttpMethod.DELETE,path,null,null).getStatus().value());
+        assertEquals(403,send(HttpMethod.DELETE,path,null,"player").getStatus().value());
+        assertEquals(204,send(HttpMethod.DELETE,path,null,"admin").getStatus().value());
+        assertEquals(0,db.queryForObject("select count(*) from builds where id=?::uuid",Integer.class,id));
+    }
+
     @Test void onlyAdminsCanRenameOrClearBuildAuthor() {
         var id=post(build).getResponseBody().get("id").asString();
         var url="/api/admin/builds/"+id+"/nickname";

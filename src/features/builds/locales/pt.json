@@ -1,4 +1,6 @@
 {
+  "deleteBuild": "Excluir composição",
+  "confirmDelete": "Excluir a variante selecionada?",
   "editAuthor": "Alterar nome do autor",
   "builds": "Formações da comunidade",
   "recommendations": "Formações recomendadas",

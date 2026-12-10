@@ -1,4 +1,4 @@
-import GuideBuilds from './GuideBuilds';
+import GuideBuilds,{directions} from './GuideBuilds';
 import {archivedCards} from './ArchivedCards';
 import buildRules from '../../../public/catalog/build-rules.json';
 import BuildActions from './BuildActions';
@@ -93,6 +93,14 @@ function Builds({lang,guides: routeGuides,recommended=false}){
   const archived=!recommended&&!id?archivedCards(directory?.variants,{unit,officer,tier,task,approved},lang):[];
   const filtered=rows.filter(({data:b})=>(!unit||b.unit===unit)&&(!officer||[b.commander.officer,b.adjutant.officer].includes(officer))&&
     (!tier||b.tier===tier)&&(!task||[b.tasks.primary,...b.tasks.additional].includes(task))&&(!approved||b.status==='community_approved'));
+  const pairVariants=new Map();
+  const visibleRows=filtered.filter(row=>{
+    if(!recommended||id||unit||officer||tier||task||!c||c.error||row.data.status!=='official')return true;
+    const groups=directions.find(([route])=>route===unitDirection(row.data.unit))?.[2];
+    if(!groups)return true;
+    const card=<Card key={row.id} {...{row,c,t,lang,token}} refresh={()=>refresh(n=>n+1)}/>;
+    return !addPairVariant(pairVariants,groups,groupForBuild(row.data,groups),row,card);
+  });
   useEffect(()=>{
     const header=document.querySelector('.header');
     const main=document.querySelector('.build-library');
@@ -119,9 +127,9 @@ function Builds({lang,guides: routeGuides,recommended=false}){
         <Select label={t.taskFilter} value={task} onChange={setTask} options={c.rules.tasks.map(k=>[k,t[k]])}/>
         {!recommended&&<label><input type="checkbox" checked={approved} onChange={e=>setApproved(e.target.checked)}/>{t.approved}</label>}</div></section>}
       {directory?.variantFailed&&<button onClick={directory.refresh}>{t.failed} · {t.retry}</button>}
-      {state?<p role="status">{t[state]}</p>:filtered.length||archived.length?<div className={id?"single-result":"build-results"}>{filtered.map(row=><Card key={row.id} {...{row,c,t,lang,token}} refresh={()=>refresh(n=>n+1)}/>)}{archived}</div>:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
+      {state?<p role="status">{t[state]}</p>:visibleRows.length||archived.length?<div className={id?"single-result":"build-results"}>{visibleRows.map(row=><Card key={row.id} {...{row,c,t,lang,token}} refresh={()=>refresh(n=>n+1)}/>)}{archived}</div>:pairVariants.size?null:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
 
-    {recommended&&id===''&&<GuideBuilds lang={lang} t={t}/>}
+    {recommended&&id===''&&<GuideBuilds lang={lang} t={t} pairVariants={pairVariants}/>}
   </main>;
 }
 export const Community=({lang})=><Builds lang={lang}/>;
@@ -162,20 +170,32 @@ function groupForBuild(b,groups) {
   return candidates.find(group=>group.pairs.some(pair=>pair.includes(b.commander.officer)&&pair.includes(b.adjutant.officer)))?.id;
 }
 
+function addPairVariant(index,groups,groupId,row,card){
+  const b=row.data;
+  const pair=groups.find(g=>g.id===groupId)?.pairs.find(p=>p.includes(b.commander.officer)&&p.includes(b.adjutant.officer));
+  if(!pair)return false;
+  const key=groupId+':'+pair.join('+');
+  if(!index.has(key))index.set(key,[]);
+  index.get(key).push({id:row.id,card,nickname:b.nickname});
+  return true;
+}
+
 export function useGuidePublications(lang,page,groups){
   const t=copy[lang],c=useCatalog(lang),state=useDirectionBuilds();
-  const buckets=new Map();
+  const buckets=new Map(), pairVariants=new Map();
   if(c&&!c.error)for(const row of state.rows){
     const b=row.data;
     if(unitDirection(b.unit)!==page||b.sourcePages?.some(source=>source.startsWith(page+'#'))||
       !(b.status==='official'||(b.status==='official_outdated'&&state.token)))continue;
     const group=groupForBuild(b,groups);
+    const card=<Card key={row.id} {...{row,c,t,lang}} token={state.token} refresh={state.refresh}/>;
+    if(addPairVariant(pairVariants,groups,group,row,card))continue;
     if(!buckets.has(group))buckets.set(group,[]);
-    buckets.get(group).push(<Card key={row.id} {...{row,c,t,lang}} token={state.token} refresh={state.refresh}/>);
+    buckets.get(group).push(card);
   }
   useEffect(()=>{
     if(c&&!c.error&&state.index&&location.hash.startsWith('#build-'))document.getElementById(location.hash.slice(1))?.scrollIntoView();
   },[c,state.index]);
-  return {buckets,remaining:buckets.has(undefined)&&<section><h2>{t.recommendations}</h2><div className="tank-pair-grid">{buckets.get(undefined)}</div></section>,
+  return {buckets,pairVariants,remaining:buckets.has(undefined)&&<section><h2>{t.recommendations}</h2><div className="tank-pair-grid">{buckets.get(undefined)}</div></section>,
     retry:state.failed&&<button onClick={state.refresh}>{t.failed} · {t.retry}</button>};
 }

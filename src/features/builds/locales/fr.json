@@ -1,4 +1,6 @@
 {
+  "deleteBuild": "Supprimer la composition",
+  "confirmDelete": "Supprimer la variante sélectionnée ?",
   "editAuthor": "Modifier le nom de l’auteur",
   "builds": "Compositions de la communauté",
   "recommendations": "Compositions recommandées",

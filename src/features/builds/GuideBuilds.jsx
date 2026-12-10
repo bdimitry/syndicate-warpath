@@ -7,12 +7,12 @@ import {artillery,artilleryGroups} from '../../artillery';
 import {aircraft,aircraftGroups,naval,navalGroups} from '../../airNaval';
 import {pageUrl} from '../../siteRoutes';
 
-const directions=[
+export const directions=[
   ['tanks',tanks,tankGroups],['infantry',infantry,infantryGroups],
   ['artillery',artillery,artilleryGroups],['aircraft',aircraft,aircraftGroups],['naval',naval,navalGroups]
 ];
 
-export default function GuideBuilds({lang,t}){
+export default function GuideBuilds({lang,t,pairVariants}){
   return <section id="guide-builds" className="guide-builds"><h2>{t.guideBuilds}</h2>
     {directions.map(([route,guide,groups])=>{
       const text=guide[lang];
@@ -21,7 +21,7 @@ export default function GuideBuilds({lang,t}){
           {group.pairs.map((pair,j)=>{
             const anchor='pair-'+group.id+'-'+pair.join('-');
             const link=<a href={pageUrl(lang,route)+'#'+anchor}>{t.original}</a>;
-            return <div key={anchor}><OfficerPair pair={pair} officers={officers} lang={lang} groupId={group.id}
+            return <div key={anchor}><OfficerPair extraVariants={pairVariants.get(group.id+':'+pair.join('+'))} pair={pair} officers={officers} lang={lang} groupId={group.id}
               label={group.badge?.[lang]||group.category?.toUpperCase()||text.garrison} reason={text.reasons[i][j]}/>{link}</div>;
           })}
         </section>)}
