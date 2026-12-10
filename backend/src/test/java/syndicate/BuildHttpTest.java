@@ -69,10 +69,51 @@ class BuildHttpTest {
         return request.exchange().returnResult(JsonNode.class);
     }
     EntityExchangeResult<JsonNode> post(ObjectNode b){return send(HttpMethod.POST,"/api/builds",b,null);}
+    @Test void buildDescriptionLimitsAndDuplicates() {
+        String text="🎯".repeat(400);
+        build.put("description",text+"!");
+        assertEquals(422,post(build).getStatus().value());
+        assertEquals(422,send(HttpMethod.POST,"/api/admin/builds",build,"admin").getStatus().value());
+        build.put("description",text);
+        assertEquals(201,post(build).getStatus().value());
+        build.put("description","Another description");
+        assertEquals(409,post(build).getStatus().value());
+        assertEquals(text,db.queryForObject("select data->>'description' from builds",String.class));
+    }
+
+    @Test void archiveAndRestoreOneGuideVariant() {
+        String path="/api/admin/guide-variants/outdated";
+        var variant=json.createObjectNode().put("anchor","pair-light-f2p-rapier-haymaker").put("variant","skills:[[1],[2]]");
+        assertEquals(403,send(HttpMethod.PUT,path,variant,"player").getStatus().value());
+        assertEquals(204,send(HttpMethod.PUT,path,variant,"admin").getStatus().value());
+        assertEquals(204,send(HttpMethod.PUT,path,variant,"admin").getStatus().value());
+        assertEquals(1,db.queryForObject("select count(*) from archived_guide_variants",Integer.class));
+        assertEquals(204,send(HttpMethod.DELETE,path,variant,"admin").getStatus().value());
+        assertEquals(0,db.queryForObject("select count(*) from archived_guide_variants",Integer.class));
+    }
+
     @Test void concurrentDuplicates() throws Exception {
+        verifyConcurrentDuplicate("31540");
+    }
+
+    @Test void concurrentAnalogDuplicates() throws Exception {
+        var path="/api/admin/skill-analogs/31540/10120";
+        assertEquals(204,send(HttpMethod.PUT,path,null,"admin").getStatus().value());
+        try {
+            verifyConcurrentDuplicate("10120");
+        } finally {
+            assertEquals(204,send(HttpMethod.DELETE,path,null,"admin").getStatus().value());
+        }
+        var alternative=build.deepCopy();
+        alternative.withObject("commander").putArray("skills").add("21530").add("10120");
+        var codes=List.of(post(build).getStatus().value(),post(alternative).getStatus().value());
+        assertTrue(codes.containsAll(List.of(201,409)));
+    }
+
+    private void verifyConcurrentDuplicate(String replacement) throws Exception {
         var a=build.deepCopy().put("nickname","one");
         var b=build.deepCopy().put("nickname","two");
-        b.withObject("commander").putArray("skills").add("31540").add("21530");
+        b.withObject("commander").putArray("skills").add(replacement).add("21530");
         b.withObject("adjutant").putArray("skills").add("13540").add("33120");
         b.withObject("tasks").put("primary","siege");
         var barrier=new CyclicBarrier(2);
@@ -88,6 +129,18 @@ class BuildHttpTest {
             assertEquals("DUPLICATE_BUILD",duplicate.getResponseBody().get("code").asString());
             assertEquals(1,db.queryForObject("select count(*) from builds",Integer.class));
         }
+    }
+    @Test void adminManagesSkillAnalogs() {
+        var path="/api/admin/skill-analogs/";
+        var pair=path+"31540/21530";
+        assertEquals(403,send(HttpMethod.PUT,pair,null,"player").getStatus().value());
+        assertEquals(422,send(HttpMethod.PUT,path+"31540/31540",null,"admin").getStatus().value());
+        assertEquals(422,send(HttpMethod.PUT,path+"unknown/31540",null,"admin").getStatus().value());
+        assertEquals(204,send(HttpMethod.PUT,pair,null,"admin").getStatus().value());
+        assertEquals(204,send(HttpMethod.PUT,path+"21530/31540",null,"admin").getStatus().value());
+        assertEquals(1,db.queryForObject("select count(*) from skill_analogs",Integer.class));
+        assertEquals(204,send(HttpMethod.DELETE,pair,null,"admin").getStatus().value());
+        assertEquals(0,db.queryForObject("select count(*) from skill_analogs",Integer.class));
     }
     @Test void adjutantDonatesSkill() {
         build.put("unit","howitzer");
@@ -160,6 +213,18 @@ class BuildHttpTest {
             assertEquals(1,db.queryForObject("select count(*) from builds",Integer.class));
         }
     }
+    @Test void onlyAdminsCanRenameOrClearBuildAuthor() {
+        var id=post(build).getResponseBody().get("id").asString();
+        var url="/api/admin/builds/"+id+"/nickname";
+        var body=json.createObjectNode().put("nickname","  Автор  ");
+        for(String token:new String[]{null,"expired","player"})
+            assertEquals("player".equals(token)?403:401,send(HttpMethod.PATCH,url,body,token).getStatus().value());
+        assertEquals(204,send(HttpMethod.PATCH,url,body,"admin").getStatus().value());
+        assertEquals("Автор",db.queryForObject("select data->>'nickname' from builds where id=?::uuid",String.class,id));
+        assertEquals(204,send(HttpMethod.PATCH,url,body.put("nickname","  "),"admin").getStatus().value());
+        assertNull(db.queryForObject("select data->>'nickname' from builds where id=?::uuid",String.class,id));
+    }
+
     @Test void adminTransitionsAndAuthorization() {
         build.put("nickname","author");
         var created=post(build);

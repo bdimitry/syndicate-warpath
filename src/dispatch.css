@@ -107,3 +107,6 @@ footer {background:#171917;color:#d5d1c6} footer .footer-brand {color:#fff}
 @media(max-width:900px){.guide-layout aside{max-height:none}}
 .quiz-controls label,.quiz-controls select {min-width:0;max-width:100%}
 @media(max-width:650px){.quiz-controls label{display:grid;width:100%;gap:6px}.quiz-controls select{width:100%}}
+.header .header-admin {display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:6px 12px;border:1px solid #72766e;border-radius:20px;background:#282c29;color:white;font-size:14px;text-decoration:none}
+.header .header-admin:hover,.header .header-admin:focus-visible {border-color:#e3bf85}
+[dir=rtl] .header .header-admin {order:-1}

@@ -10,7 +10,7 @@ export default function OfficerCatalog({lang}){
   const [category,cat]=useState(''),[tier,setTier]=useState(''),[query,search]=useState('');
   const [id,choose]=useState(''),[level,setLevel]=useState(1);
   const o=c?.officerById?.[id];
-  return <main className="section build-page" id="guide"><h1>{t.catalog}</h1><p>{t.introCat}</p>
+  return <main lang={lang} className="section build-page" id="guide"><h1>{t.catalog}</h1><p>{t.introCat}</p>
     {!c||c.error?<p role="status">{c?t.failed:t.loading}</p>:<>
       <div className="build-filters"><label>{t.search}<input type="search" value={query} onChange={e=>search(e.target.value)}/></label>
         <Select label={t.tier} value={tier} onChange={setTier} options={['F2P','P2W'].map(n=>[n,n])}/>

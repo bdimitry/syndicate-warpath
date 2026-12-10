@@ -1,4 +1,13 @@
 {
+  "navAdmin": "Admin",
+  "menu": "Menu d’administration",
+  "views": "Pages vues",
+  "unique": "Visiteurs uniques",
+  "counting": "Chaque navigateur autorisant le stockage compte une fois par jour UTC. Un tiret indique que le suivi n’avait pas encore commencé.",
+  "visits": "Fréquentation",
+  "period": "Pages vues sur les 30 derniers jours en UTC. Recharger une page compte comme une vue supplémentaire.",
+  "refresh": "Actualiser",
+  "total": "Total des vues",
   "title": "Connexion administrateur",
   "email": "Adresse e-mail",
   "password": "Mot de passe",

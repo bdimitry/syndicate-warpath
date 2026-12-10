@@ -2,6 +2,7 @@ import React, {useEffect, useState} from 'react';
 import {pageUrl} from '../../siteRoutes';
 import {adminId, configured, authClient, hasStoredSession} from './session';
 import './admin.css';
+import Visits from './Visits';
 
 import {loadLocales} from '../../loadLocales';
 export const adminCopy = loadLocales(import.meta.glob('./locales/*.json', {eager:true, import:'default'}));
@@ -14,7 +15,7 @@ export function AccountAction({lang}) {
     let active = true;
     let subscription;
     authClient().then(auth => {
-      if (active) subscription = auth.onAuthStateChange((_, session) => setSignedIn(Boolean(session))).data.subscription;
+      if (active) subscription = auth.onAuthStateChange((_, session) => setSignedIn(Boolean(session && session.user.id === adminId))).data.subscription;
     }).catch(() => setFailed(true));
     return () => {active = false; subscription?.unsubscribe();};
   }, []);
@@ -28,10 +29,22 @@ export function AccountAction({lang}) {
     {failed && <span role="alert">{adminCopy[lang].error}</span>}</>;
 }
 
-export default function Admin({lang}) {
+export default function Admin({lang,traffic=false,guides}) {
   const t = adminCopy[lang];
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
+  const [token,setToken] = useState('');
+  useEffect(() => {
+    if (!configured) return;
+    let active = true;
+    let subscription;
+    authClient().then(auth => {
+      if (active) subscription = auth.onAuthStateChange((_,session) => {
+        setToken(session?.user.id === adminId ? session.access_token : '');
+      }).data.subscription;
+    }).catch(() => {if (active) setFailed(true);});
+    return () => {active = false; subscription?.unsubscribe();};
+  }, []);
   async function login(event) {
     event.preventDefault();
     if (busy || !configured) return;
@@ -48,10 +61,16 @@ export default function Admin({lang}) {
         await auth.signOut({scope:'local'});
         throw Error('FORBIDDEN');
       }
-      location.replace(pageUrl(lang));
+      location.replace(pageUrl(lang,traffic ? 'traffic' : 'admin'));
     } catch {setFailed(true);}
     finally {setBusy(false);}
   }
+  if (token && traffic) return <Visits lang={lang} t={t} token={token}/>;
+  if (token) return <main id="guide" className="section admin-login admin-menu"><h1>{t.menu}</h1>
+    <nav aria-label={t.menu}>{['official-builder','traffic','skill-analogs'].map(page =>
+      <a key={page} href={pageUrl(lang,page)}>{guides[page].title}</a>
+    )}</nav>
+  </main>;
   return <main id="guide" className="section admin-login"><h1>{t.title}</h1>
     <form onSubmit={login}><label>{t.email}<input required name="email" autoComplete="username" type="email"/></label>
       <label>{t.password}<input required name="password" autoComplete="current-password" type="password"/></label>

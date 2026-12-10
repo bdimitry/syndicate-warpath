@@ -95,3 +95,9 @@
 .guide-layout article .workbook-gear p { margin:14px 0 0; color:#b9b0a2; font-size:13px; line-height:1.7; }
 .workbook-gear small { display:block; margin-top:12px; color:#c7ac76; }
 @media(max-width:600px) { .workbook-gear { padding:14px; } .workbook-gear-stages { grid-template-columns:minmax(0,1fr); } .workbook-gear li { flex-basis:160px; } }
+.guide-admin-actions{margin-block:1rem;padding:1rem;border:1px solid #86734e;border-radius:.5rem}.guide-admin-actions .build-tools{margin-block:.5rem;display:flex;flex-wrap:wrap;gap:.6rem}.guide-admin-actions button{cursor:pointer;padding:.5rem .75rem}.guide-admin-actions form{width:100%}
+.build-item-list > .build-skill {display:grid;gap:0}
+.build-skill .skill-info-trigger {display:flex;align-items:center;gap:.6rem;width:100%;min-width:0;padding:0;background:transparent;border:0;color:inherit;font:inherit;text-align:start;cursor:help;overflow-wrap:anywhere}
+.skill-info-trigger:focus-visible {outline:2px solid #e4bd77;outline-offset:2px}
+.build-skill > .build-skill-tooltip {position:static;box-sizing:border-box;width:100%;margin-top:.3rem}
+.build-skill > .build-skill-tooltip:after {display:none}

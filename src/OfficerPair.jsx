@@ -1,3 +1,5 @@
+import {GuideBuildActions,VariantAction,useDirectionBuilds} from './features/builds/GuideBuildActions';
+import {copy as buildCopy} from './features/builds/data';
 import React,{useState} from 'react';
 import {workbookLoadouts,workbookCopy} from './workbookLoadouts';
 import SkillItem from './SkillItem';
@@ -9,13 +11,26 @@ import {workbookGear,workbookGearCopy} from './workbookGear';
 import {cardCopy,cardContext,unitExamples,referenceLoadouts,noSkillsCopy} from './officerCards';
 import './officerCards.css';
 
-export default function OfficerPair({ pair, officers, lang, label, reason, groupId, featured = false }) {
+export default function OfficerPair({ pair, officers, lang, label, reason, groupId, featured = false, archiveVariant }) {
   const t=cardCopy[lang], context=cardContext(groupId), key=`${groupId}:${pair.join('+')}`, original=referenceLoadouts[key];
   const stagedGear=workbookGear[key], gearCopy=workbookGearCopy[lang];
-  const options=[...(original?[original]:[]),...(workbookLoadouts[key]||[])], [selected,setSelected]=useState(0), loadout=options[selected];
+  const directory=useDirectionBuilds();
+  const anchor='pair-'+groupId+'-'+pair.join('-');
+  const published=directory?.index?.get(anchor)??[];
+  const archived=published.length>0&&published.every(row=>row.data.status==='official_outdated');
+  const choices=[...(original?[original]:[]),...(workbookLoadouts[key]||[])];
+  if(!choices.length)choices.push(null);
+  const variants=choices.map(option=>({
+    option,
+    id:option===original?'original':option?'skills:'+JSON.stringify(option.officers.map(o=>[o.skills.map(s=>s.name),o.gear?.name??''])):'pair',
+  }));
+  const retired=v=>v.option===original&&published.length?archived:directory?.variants?.get(anchor)?.has(v.id);
+  const options=variants.filter(v=>archiveVariant?v.id===archiveVariant:directory?.token||!retired(v));
+  const [choice,setSelected]=useState(''),current=options.find(v=>v.id===choice)??options[0],loadout=current?.option;
+  if(!current)return null;
   const names=pair.map(id=>officers[id][lang] ?? officers[id].en);
   const portraitSize=id=>officers[id].portrait||(id==='scavenger'?{width:136,height:192}:{width:216,height:180});
-  return <div id={`pair-${groupId}-${pair.join('-')}`} className={`tank-pair officer-build-card${featured ? ' tank-pair-featured' : ''}`} data-pair={pair.join('+')}>
+  return <div id={archiveVariant?undefined:anchor} className={`tank-pair officer-build-card${featured ? ' tank-pair-featured' : ''}`} data-pair={pair.join('+')}>
     <div className="build-visual">
       <div className="build-classification"><span>{label}</span><span>SYNDICATE</span></div>
       <div className="tank-pair-portraits build-portrait-stage">
@@ -28,8 +43,12 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
       <div className="build-tags"><span>{t.types[context.type]}</span>{context.mode&&<span>{t.modes[context.mode]}</span>}</div>
       {loadout?.title&&<p className="build-loadout-title" lang="en" dir="ltr">{loadout.title}</p>}
       <h3 className="build-pair-title"><bdi>{names[0]}</bdi><span aria-hidden="true"> + </span><bdi>{names[1]}</bdi></h3>
-      <p className="build-requirements-title">{t.requirements}</p>
-      {options.length>1&&<label className="build-variant-select">{workbookCopy[lang].variant}<select value={selected} onChange={event=>setSelected(Number(event.target.value))}>{options.map((option,i)=><option key={i} value={i}>{option===original?workbookCopy[lang].original:`${workbookCopy[lang].variant} ${i+(original?0:1)}`}</option>)}</select></label>}
+      {!archiveVariant&&loadout===original&&published.length>0?<GuideBuildActions lang={lang} anchor={anchor}/>:<VariantAction anchor={anchor} variant={current.id} lang={lang}/>}
+      {loadout===original&&published.map(row=>row.data.description&&<p key={row.id} dir="auto" className="published-description">{row.data.description}</p>)}
+      <details className="build-fold"><summary>{t.requirements}</summary>
+      {options.length>1?<label className="build-variant-select">{t.requirements}
+        <select value={current.id} onChange={e=>setSelected(e.target.value)}>{options.map(v=><option key={v.id} value={v.id}>{v.id==='original'?workbookCopy[lang].original:buildCopy[lang].skillVariant+' '+(variants.indexOf(v)+(original?0:1))}</option>)}</select>
+      </label>:<p className="build-requirements-title">{t.requirements}</p>}
       <div className="build-role-grid">{pair.map((id,index)=><div className={`build-role-panel build-role-${index}`} key={id}>
         <p className="build-role-label"><span aria-hidden="true"/>{loadout&&loadout.rolesAssigned!==false?(index===0?t.leader:t.aide):`${t.officer} ${String(index+1).padStart(2,'0')}`}</p>
         <strong className="build-role-name"><bdi>{names[index]}</bdi></strong>
@@ -38,7 +57,7 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
       {stagedGear&&<WorkbookGear gear={stagedGear} lang={lang}/>}
       <p className="build-role-note">{loadout?(stagedGear&&!stagedGear.naval&&loadout.source==='syndicate-workbooks'?gearCopy.skillsNote:loadout.copy?loadout.copy[lang].note:t.referenceNote):t.rolesNote}</p>
       {loadout&&<span className="build-reference-label">{loadout.copy?loadout.copy[lang].credit:t.reference}</span>}
-      <Why lang={lang}>{reason}</Why>
+      <Why lang={lang}>{reason}</Why></details>
     </div>
   </div>;
 }

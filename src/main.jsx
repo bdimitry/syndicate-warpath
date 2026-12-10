@@ -1,7 +1,7 @@
 import React from 'react';
 import {createRoot} from 'react-dom/client';
 import App from './App';
-import {startApi} from './publication';
+import {apiOrigin, startApi} from './publication';
 import {isLanguage, pageUrl, readRoute} from './siteRoutes';
 
 function preferredLanguage() {
@@ -23,5 +23,21 @@ if (url.searchParams.has('page') || url.searchParams.has('lang')) {
   location.replace(url);
 } else {
   startApi();
+  if (apiOrigin && !['admin','traffic'].includes(route.page)) {
+    const record = () => {
+      const body = new URLSearchParams();
+      try {
+        const key = 'syndicate-daily-visitor';
+        const today = new Date().toISOString().slice(0,10);
+        const saved = JSON.parse(localStorage.getItem(key));
+        const id = saved?.day === today ? saved.id : crypto.randomUUID();
+        localStorage.setItem(key,JSON.stringify({day:today,id}));
+        body.set('visitor',id);
+      } catch { /* Count the view when browser storage is unavailable. */ }
+      return fetch(apiOrigin + '/api/visits', {method:'POST', body, keepalive:true, credentials:'omit', referrerPolicy:'no-referrer'}).catch(() => {});
+    };
+    if (navigator.locks) navigator.locks.request('syndicate-daily-visitor',record);
+    else void record();
+  }
   createRoot(document.getElementById('root')).render(<App initialLanguage={lang} page={route.page}/>);
 }

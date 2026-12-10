@@ -22,13 +22,37 @@ class BuildStore {
     BuildStore(JdbcTemplate db, ObjectMapper json, @Value("${syndicate.initialize-schema:true}") boolean initializeSchema) throws IOException {
         this.db=db; this.json=json;
         if (initializeSchema) {
-            db.execute(new ClassPathResource("db/builds.sql").getContentAsString(StandardCharsets.UTF_8));
+            for (var script : List.of("db/builds.sql","db/skill-analogs.sql","db/guide-variants.sql","db/visits.sql","db/daily-visitors.sql"))
+                db.execute(new ClassPathResource(script).getContentAsString(StandardCharsets.UTF_8));
         }
+    }
+
+    // Serialize the duplicate check with publications and admin edits across API instances.
+    private void lockCompositionRules() {
+        db.execute("select pg_advisory_xact_lock(572301948)");
+    }
+
+    @Transactional
+    public void analog(String a,String b,boolean add) {
+        lockCompositionRules();
+        var pair=List.of(a,b).stream().sorted().toList();
+        db.update(add ? "insert into skill_analogs(first_id,second_id) values (?,?) on conflict do nothing"
+                      : "delete from skill_analogs where first_id=? and second_id=?",pair.getFirst(),pair.getLast());
     }
 
     @Transactional
     public Result publish(Map<String,Object> document) {
         var data=json.writeValueAsString(document);
+        lockCompositionRules();
+        var matches=db.queryForList("""
+            select id from builds cross join (select ?::jsonb as candidate) input
+            where data->'unit'=candidate->'unit'
+              and public.equivalent_role(data->'commander',candidate->'commander')
+              and public.equivalent_role(data->'adjutant',candidate->'adjutant')
+            order by (build_composition(data)=build_composition(candidate)) desc, data->>'createdAt',id
+            limit 1
+            """,UUID.class,data);
+        if (!matches.isEmpty()) return new Result(matches.getFirst(),false);
         var ids=db.queryForList("insert into builds(data) values (?::jsonb) on conflict (build_composition(data)) do nothing returning id",UUID.class,data);
         if (!ids.isEmpty()) return new Result(ids.getFirst(),true);
         var existing=db.queryForObject("select id from builds where build_composition(data)=build_composition(?::jsonb)",UUID.class,data);
@@ -46,6 +70,19 @@ class BuildStore {
                 throw new ResponseStatusException(HttpStatus.CONFLICT,"INVALID_TRANSITION");
             throw new ResponseStatusException(HttpStatus.NOT_FOUND);
         }
+    }
+
+    void archiveVariant(String anchor,String variant,boolean archive) {
+        db.update(archive?"insert into public.archived_guide_variants(anchor,variant) values (?,?) on conflict do nothing"
+                         :"delete from public.archived_guide_variants where anchor=? and variant=?",anchor,variant);
+    }
+
+    void optionalText(UUID id,String field,String text) {
+        int count=db.update("""
+            UPDATE builds SET data=(data - ?::text) || jsonb_strip_nulls(jsonb_build_object(
+                ?::text,nullif(?::text,''),'updatedAt',?::text)) WHERE id=?
+            """,field,field,text,Instant.now().toString(),id);
+        if(count==0) throw new ResponseStatusException(HttpStatus.NOT_FOUND);
     }
 
     public void tasks(UUID id, Catalog.Tasks tasks) {
