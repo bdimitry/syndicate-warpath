@@ -1,0 +1,19 @@
+{
+  "navAdmin": "Admin",
+  "menu": "Administrationsmenü",
+  "views": "Aufrufe",
+  "unique": "Eindeutige Besucher",
+  "counting": "Jeder Browser mit aktiviertem Speicher zählt einmal pro UTC-Tag. Ein Strich kennzeichnet Tage vor Beginn der Erfassung.",
+  "visits": "Seitenaufrufe",
+  "period": "Seitenaufrufe der letzten 30 Tage nach UTC. Erneutes Laden zählt als weiterer Aufruf.",
+  "refresh": "Aktualisieren",
+  "total": "Aufrufe insgesamt",
+  "title": "Anmeldung als Administrator",
+  "email": "E-Mail",
+  "password": "Passwort",
+  "submit": "Melden Sie sich an",
+  "logout": "Abmelden",
+  "unavailable": "Konfigurieren Sie Supabase, um die Anmeldung zu ermöglichen.",
+  "error": "Die Anfrage ist fehlgeschlagen. Überprüfen Sie Ihre Daten und Verbindung.",
+  "pending": "Bitte warten…"
+}

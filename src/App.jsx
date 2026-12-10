@@ -1,3 +1,4 @@
+import {GuideAdminProvider} from './features/builds/GuideBuildActions';
 import React, {useEffect,useState} from 'react';
 
 import {content,languages} from './content';
@@ -32,11 +33,15 @@ import './dispatch.css';
 import {pageUrl} from './siteRoutes';
 import Quiz, {quizCopy} from './features/quiz/Quiz';
 import OfficerCatalog, {catalogCopy} from './features/builds/OfficerCatalog';
-import {Builder, builderCopy, Community, Recommendations, communityCopy, recommendedCopy} from './features/builds/BuildPages';
+import AnalogBuilder,{analogCopy} from './features/builds/AnalogBuilder';
+import {OfficialBuilder,officialBuilderCopy,Builder, builderCopy, Community, Recommendations, communityCopy, recommendedCopy} from './features/builds/BuildPages';
 import Admin, {AccountAction, adminCopy} from './features/admin/Admin';
 
 const pages = {
+  traffic: [TrafficPage, Object.fromEntries(Object.entries(adminCopy).map(([lang,t]) => [lang,{title:t.visits}]))],
   officers: [OfficerCatalog, catalogCopy],
+  'skill-analogs':[AnalogBuilder,analogCopy],
+  'official-builder':[OfficialBuilder,officialBuilderCopy],
   builder: [Builder, builderCopy],
   builds: [Community, communityCopy],
   recommendations: [Recommendations, recommendedCopy],
@@ -49,6 +54,10 @@ const pages = {
   tanks: [TankGuide, tanks], infantry: [InfantryGuide, infantry], artillery: [ArtilleryGuide, artillery],
   aircraft: [AircraftGuide, aircraft], naval: [NavalGuide, naval],
 };
+
+function TrafficPage({lang}) {
+  return <Admin lang={lang} traffic/>;
+}
 
 export function pageMetadata(lang, page) {
   const guide = pages[page]?.[1][lang];
@@ -109,8 +118,9 @@ export default function App({initialLanguage, page}) {
           {Object.entries(languages).map(([code,name]) => <option key={code} value={code} lang={code}>{name}</option>)}
         </select>
       </div>
+      <a className="header-admin" href={pageUrl(lang,'admin')} aria-label={adminCopy[lang].menu} aria-current={page==='admin'?'page':undefined}>{adminCopy[lang].navAdmin}</a>
     </header>
-    {Guide ? <Guide lang={lang} guides={guides}/> : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
+    {['tanks','infantry','artillery','aircraft','naval','builds','recommendations'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/></GuideAdminProvider>:Guide ? <Guide lang={lang} guides={guides}/> : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
     <footer>
       <a className="footer-brand" href={home}>SyndiCate<span>Strength · Strategy · Unity</span></a>
       <p>{t.footer}</p>

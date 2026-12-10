@@ -16,6 +16,26 @@ class BuildController {
     BuildController(Catalog catalog,BuildStore store,AdminAccess admin,@Value("${syndicate.site-url}") URI site) {
         this.catalog=catalog;this.store=store;this.admin=admin;this.site=site;
     }
+    @RequestMapping(value="/admin/skill-analogs/{a}/{b}",method={RequestMethod.PUT,RequestMethod.DELETE})
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void analog(@PathVariable String a,@PathVariable String b,@RequestHeader(value="Authorization",required=false) String token,
+               jakarta.servlet.http.HttpServletRequest request) {
+        admin.check(token);
+        catalog.validateAnalog(a,b);
+        store.analog(a,b,request.getMethod().equals("PUT"));
+    }
+    record GuideVariant(String anchor,String variant) {}
+    @RequestMapping(value="/admin/guide-variants/outdated",method={RequestMethod.PUT,RequestMethod.DELETE})
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void archiveVariant(@RequestHeader(value="Authorization",required=false) String token,@RequestBody GuideVariant v,
+                        jakarta.servlet.http.HttpServletRequest request) {
+        admin.check(token);
+        Catalog.require(v.anchor()!=null && v.anchor().matches("pair-[a-z0-9-]{1,200}"),"INVALID_VARIANT","anchor");
+        Catalog.require(v.variant()!=null && v.variant().length()<=1000 && (v.variant().equals("original") ||
+            v.variant().equals("pair") || v.variant().startsWith("skills:[")),"INVALID_VARIANT","variant");
+        store.archiveVariant(v.anchor(),v.variant(),request.getMethod().equals("PUT"));
+    }
+
     @GetMapping("/ready")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     void ready() {}
@@ -46,6 +66,26 @@ class BuildController {
         admin.check(token);boolean mark=request.getMethod().equals("PUT");
         store.transition(id,mark?"official":"official_outdated",mark?"official_outdated":"official");
     }
+    record Nickname(String nickname) {}
+    @PatchMapping("/admin/builds/{id}/nickname")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void nickname(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,@RequestBody Nickname body) {
+        admin.check(token);
+        var text=body.nickname();
+        Catalog.require(text!=null && text.indexOf(0)<0,"INVALID_NICKNAME","nickname");
+        store.optionalText(id,"nickname",text.strip());
+    }
+
+    record Description(String description) {}
+    @PatchMapping("/admin/builds/{id}/description")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void description(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,@RequestBody Description body) {
+        admin.check(token);
+        var text=body.description();
+        Catalog.require(text!=null && text.codePointCount(0,text.length())<=400 && text.indexOf(0)<0,"INVALID_DESCRIPTION","description");
+        store.optionalText(id,"description",text.strip());
+    }
+
     @PatchMapping("/admin/builds/{id}/tasks")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     void tasks(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,@RequestBody Catalog.Tasks tasks) {

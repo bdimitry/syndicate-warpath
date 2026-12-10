@@ -1,4 +1,13 @@
 {
+  "navAdmin": "Admin",
+  "menu": "Admin menu",
+  "views": "Page views",
+  "unique": "Unique visitors",
+  "counting": "Each browser with storage enabled counts once per UTC day. A dash means tracking had not started.",
+  "visits": "Site traffic",
+  "period": "Page views over the last 30 days in UTC. Reloading a page counts as another view.",
+  "refresh": "Refresh",
+  "total": "Total views",
   "title": "Administrator sign-in",
   "email": "Email",
   "password": "Password",

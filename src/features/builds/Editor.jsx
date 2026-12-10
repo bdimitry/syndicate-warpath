@@ -1,9 +1,16 @@
-import React,{useState} from 'react';
+import React,{useMemo,useState} from 'react';
 import {writeApi,compatibleOfficer,compatibleSkill,description} from './data';
 import {pageUrl} from '../../siteRoutes';
 import {loadoutName} from '../../loadoutNames';
 
 import ImagePicker,{officerOption} from './ImagePicker';
+
+import GearIcon from '../../GearIcon';
+
+function gearArt(option){
+  if(option.category==='ground')return <GearIcon name={option.gameName}/>;
+  return <img loading="lazy" src={import.meta.env.BASE_URL+'guides/officers/gear/workbook/'+option.id+'.png'} alt=""/>;
+}
 
 const blankRole=()=>({officer:'',item:'',skills:[]});
 export function Select({label,value,onChange,options,required=false}) {
@@ -15,13 +22,16 @@ export function TaskFields({tasks,setTasks,t,rules}) {
     <fieldset><legend>{t.additional}</legend>{rules.tasks.filter(k=>k!==tasks.primary).map(k=><label key={k}>
       <input type="checkbox" checked={tasks.additional.includes(k)} onChange={e=>setTasks({...tasks,additional:e.target.checked?[...tasks.additional,k]:tasks.additional.filter(v=>v!==k)})}/>{t[k]}</label>)}</fieldset></>;
 }
-export default function Editor({c,t,lang,token}) {
+export default function Editor({c,t,lang,token,official=false}) {
   const [unitId,setUnit]=useState('light-tank');
   const [roles,setRoles]=useState({commander:blankRole(),adjutant:blankRole()});
   const [tasks,setTasks]=useState({primary:'field',additional:[]});
-  const [nickname,setNick]=useState(''),[official,setOfficial]=useState(false);
+  const [buildDescription,setBuildDescription]=useState('');
+  const [nickname,setNick]=useState('');
   const [result,setResult]=useState(null),[busy,setBusy]=useState(false),[error,setError]=useState('');
   const unit=c.rules.units[unitId];
+  const pickerSkills=useMemo(()=>skillOptions(c,t,lang,unit),[unit,c,t,lang]);
+
   function donated(pair){
     const officer=c.officerById[pair.adjutant.officer];
     return [officer?.skills,officer?.enhancedSkills].some(slots=>slots&&Object.values(slots).flat().some(id=>pair.commander.skills.includes(id)));
@@ -37,7 +47,7 @@ export default function Editor({c,t,lang,token}) {
   async function submit(e){
     e.preventDefault();setBusy(true);setError('');setResult(null);
     try {
-      const r=await writeApi(token&&official?'/api/admin/builds':'/api/builds','POST',{unit:unitId,...roles,tasks,nickname},token&&official?token:null);
+      const r=await writeApi(official?'/api/admin/builds':'/api/builds','POST',{unit:unitId,...roles,tasks,nickname,...(buildDescription.trim()?{description:buildDescription}:{})},token&&official?token:null);
       setResult(r);
     } catch(e){setError(t.failed+' · '+e.message);}
     finally {setBusy(false);}
@@ -50,20 +60,20 @@ export default function Editor({c,t,lang,token}) {
       return <fieldset key={name}><legend>{t[name]}</legend>
         <ImagePicker t={t} label={t.officer} value={role.officer} onChange={officer=>update(name,{officer})}
           options={c.officers.filter(o=>compatibleOfficer(o,unit)&&o.id!==other.officer).map(o=>officerOption(o,c))}/>
-        <Select label={t.item} required value={role.item} onChange={item=>update(name,{item})}
-          options={Object.entries(c.rules.items).filter(([id,g])=>g.category===unit.category&&id!==other.item).map(([id,g])=>[id,loadoutName(g.name,lang)])}/>
+        <ImagePicker label={t.item} t={t} renderIcon={gearArt} value={role.item} onChange={item=>update(name,{item})}
+          options={Object.entries(c.rules.items).filter(([id,g])=>g.category===unit.category&&id!==other.item).map(([id,g])=>({id,category:g.category,gameName:g.name,name:loadoutName(g.name,lang)}))}/>
         {name==='adjutant'&&locked&&<p role="status">{t.donated}</p>}
         {Array.from({length:slots(name)},(_,i)=>{
           const sibling=role.skills[1-i];
-          const options=c.skills.filter(s=>compatibleSkill(s,unit,c) && !other.skills.includes(s.id) &&
+          const options=pickerSkills.filter(s=>!other.skills.includes(s.id) &&
             s.additionalGroup!==c.skillById[sibling]?.additionalGroup && !(name==='adjutant'&&s.additionalGroup==='action'));
           const selected=c.skillById[role.skills[i]];
           return <React.Fragment key={i}><ImagePicker t={t} label={t.skills+' '+(i+1)} value={role.skills[i]} onChange={id=>{
             const skills=[...role.skills];skills[i]=id;update(name,{skills});
-          }} options={options.map(s=>({id:s.id,name:c.descriptions[s.id].name,image:s.icon,group:t[s.additionalGroup],detail:description(s,c.descriptions[s.id],1,lang)}))}/>
+          }} options={options}/>
             {selected&&<details><summary>{c.descriptions[selected.id].name} · {t[selected.additionalGroup]}</summary>
-              <p>{description(selected,c.descriptions[selected.id],1,lang)}</p>
-              {Object.entries(selected.levelValues).map(([k,v])=><p key={k}>{c.descriptions[selected.id].levelLabels[k]} · {v.values.map(n=>new Intl.NumberFormat(lang,{style:v.unit==='fraction'?'percent':'decimal',maximumFractionDigits:3}).format(n)).join(' / ')}</p>)}
+              <p>{t.level} 5 · {description(selected,c.descriptions[selected.id],5,lang)}</p>
+              {Object.entries(selected.levelValues).map(([k,v])=><p key={k}>{c.descriptions[selected.id].levelLabels[k]} · {new Intl.NumberFormat(lang,{style:v.unit==='fraction'?'percent':'decimal',maximumFractionDigits:3}).format(v.values[4]??v.values.at(-1))}</p>)}
               {c.analogs.has(selected.id)&&<p>{t.analogs} · {[...c.analogs.get(selected.id)].map(id=>c.descriptions[id].name).join(', ')}</p>}
             </details>}</React.Fragment>;
         })}
@@ -71,10 +81,33 @@ export default function Editor({c,t,lang,token}) {
     })}</div>}
     <section className="studio-tasks"><TaskFields tasks={tasks} setTasks={setTasks} t={t} rules={c.rules}/></section>
     <section className="studio-publish"><label>{t.nickname}<input value={nickname} onChange={e=>setNick(e.target.value)}/></label>
-    {token&&<label><input type="checkbox" checked={official} onChange={e=>setOfficial(e.target.checked)}/>{t.publishOfficial}</label>}
+    <label className="build-description-field">{t.buildDescription}
+      <textarea rows={3} dir="auto" value={buildDescription} onChange={e=>setBuildDescription(Array.from(e.target.value).slice(0,400).join(''))}/>
+      <small><bdi>{Array.from(buildDescription).length} / 400</bdi></small>
+    </label>
     <p>{t.repeatNote}</p><button disabled={!unit||busy||Object.entries(roles).some(([name,r])=>!r.officer||!r.item||r.skills.filter(Boolean).length!==slots(name))}>{busy?t.loading:t.publish}</button>
     {error&&<p role="alert">{error}</p>}{result&&<div role="status"><strong>{result.code?t.duplicate:t.saved}</strong>{' '}
       <a className="build-action" href={pageUrl(lang,'builds')+'?id='+encodeURIComponent(result.id)}>{t.open}</a></div>}
     </section>
   </form>;
+}
+
+export function skillOptions(c,t,lang,unit){
+    const skillOwners=new Map(),enhancedVariants=new Set();
+    for(const o of c.officers){
+      for(const [slot,ids] of Object.entries(o.skills)){
+        for(const id of ids)skillOwners.set(id,o.id);
+        for(const id of o.enhancedSkills?.[slot]??[]){
+          if(!ids.includes(id)&&ids.some(base=>c.skillById[base]?.icon===c.skillById[id]?.icon))enhancedVariants.add(id);
+        }
+      }
+    }
+    const skills=c.skills.filter(s=>s.additionalEligible&&(!unit||compatibleSkill(s,unit,c))&&!enhancedVariants.has(s.id));
+    const counts=new Map();
+    for(const s of skills){const n=c.descriptions[s.id].name;counts.set(n,(counts.get(n)??0)+1);}
+    return skills.map(s=>{
+      let name=c.descriptions[s.id].name;
+      if(counts.get(name)>1&&skillOwners.has(s.id))name+=' · '+c.names[skillOwners.get(s.id)].name;
+      return {...s,name,image:s.icon,group:t[s.additionalGroup],detail:t.level+' 5 · '+description(s,c.descriptions[s.id],5,lang)};
+    });
 }
