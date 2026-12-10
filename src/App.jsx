@@ -129,7 +129,6 @@ export default function App({initialLanguage, page}) {
       <a className="footer-sponsors" href={pageUrl(lang, 'sponsors')} aria-current={page === 'sponsors' ? 'page' : undefined}>{sponsors[lang].title}</a>
       <span>© {new Date().getFullYear()} SyndiCate</span>
       <AccountAction lang={lang} home={!page}/>
-      {!page && <a className="footer-sponsors" href={pageUrl(lang,'traffic')}>{adminCopy[lang].visits}</a>}
     </footer>
   </>;
 }
