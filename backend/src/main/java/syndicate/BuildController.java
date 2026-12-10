@@ -66,6 +66,16 @@ class BuildController {
         admin.check(token);boolean mark=request.getMethod().equals("PUT");
         store.transition(id,mark?"official":"official_outdated",mark?"official_outdated":"official");
     }
+    record Description(String description) {}
+    @PatchMapping("/admin/builds/{id}/description")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    void description(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,@RequestBody Description body) {
+        admin.check(token);
+        var text=body.description();
+        Catalog.require(text!=null && text.codePointCount(0,text.length())<=400 && text.indexOf(0)<0,"INVALID_DESCRIPTION","description");
+        store.description(id,text.strip());
+    }
+
     @PatchMapping("/admin/builds/{id}/tasks")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     void tasks(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,@RequestBody Catalog.Tasks tasks) {

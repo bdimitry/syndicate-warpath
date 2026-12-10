@@ -44,6 +44,8 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
       {loadout?.title&&<p className="build-loadout-title" lang="en" dir="ltr">{loadout.title}</p>}
       <h3 className="build-pair-title"><bdi>{names[0]}</bdi><span aria-hidden="true"> + </span><bdi>{names[1]}</bdi></h3>
       {!archiveVariant&&loadout===original&&published.length>0?<GuideBuildActions lang={lang} anchor={anchor}/>:<VariantAction anchor={anchor} variant={current.id} lang={lang}/>}
+      {loadout===original&&published.map(row=>row.data.description&&<p key={row.id} dir="auto" className="published-description">{row.data.description}</p>)}
+      <details className="build-fold"><summary>{t.requirements}</summary>
       {options.length>1?<label className="build-variant-select">{t.requirements}
         <select value={current.id} onChange={e=>setSelected(e.target.value)}>{options.map(v=><option key={v.id} value={v.id}>{v.id==='original'?workbookCopy[lang].original:buildCopy[lang].skillVariant+' '+(variants.indexOf(v)+(original?0:1))}</option>)}</select>
       </label>:<p className="build-requirements-title">{t.requirements}</p>}
@@ -55,7 +57,7 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
       {stagedGear&&<WorkbookGear gear={stagedGear} lang={lang}/>}
       <p className="build-role-note">{loadout?(stagedGear&&!stagedGear.naval&&loadout.source==='syndicate-workbooks'?gearCopy.skillsNote:loadout.copy?loadout.copy[lang].note:t.referenceNote):t.rolesNote}</p>
       {loadout&&<span className="build-reference-label">{loadout.copy?loadout.copy[lang].credit:t.reference}</span>}
-      <Why lang={lang}>{reason}</Why>
+      <Why lang={lang}>{reason}</Why></details>
     </div>
   </div>;
 }

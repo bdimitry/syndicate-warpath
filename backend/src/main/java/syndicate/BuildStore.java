@@ -77,6 +77,14 @@ class BuildStore {
                          :"delete from public.archived_guide_variants where anchor=? and variant=?",anchor,variant);
     }
 
+    void description(UUID id,String text) {
+        int count=db.update("""
+            UPDATE builds SET data=(data - 'description') || jsonb_strip_nulls(jsonb_build_object(
+                'description',nullif(?::text,''),'updatedAt',?::text)) WHERE id=?
+            """,text,Instant.now().toString(),id);
+        if(count==0) throw new ResponseStatusException(HttpStatus.NOT_FOUND);
+    }
+
     public void tasks(UUID id, Catalog.Tasks tasks) {
         var count=db.update("update builds set data=data || jsonb_build_object('tasks',?::jsonb,'updatedAt',?::text) where id=?",
             json.writeValueAsString(tasks),Instant.now().toString(),id);
