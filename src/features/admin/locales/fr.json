@@ -1,4 +1,5 @@
 {
+  "menu": "Menu d’administration",
   "views": "Pages vues",
   "unique": "Visiteurs uniques",
   "counting": "Chaque navigateur autorisant le stockage compte une fois par jour UTC. Un tiret indique que le suivi n’avait pas encore commencé.",

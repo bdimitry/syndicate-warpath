@@ -1,4 +1,5 @@
 {
+  "menu": "Menu de administração",
   "views": "Visualizações",
   "unique": "Visitantes únicos",
   "counting": "Cada navegador com armazenamento disponível conta uma vez por dia UTC. Um traço indica dias anteriores ao início da contagem.",

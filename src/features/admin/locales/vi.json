@@ -1,4 +1,5 @@
 {
+  "menu": "Menu quản trị",
   "views": "Lượt xem",
   "unique": "Khách truy cập duy nhất",
   "counting": "Mỗi trình duyệt cho phép lưu trữ được tính một lần mỗi ngày UTC. Dấu gạch ngang chỉ ngày chưa thu thập dữ liệu.",

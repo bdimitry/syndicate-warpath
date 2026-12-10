@@ -1,4 +1,5 @@
 {
+  "menu": "Menu administratora",
   "views": "Odsłony",
   "unique": "Unikalni odwiedzający",
   "counting": "Każda przeglądarka z dostępną pamięcią jest liczona raz na dobę UTC. Kreska oznacza okres przed rozpoczęciem pomiaru.",

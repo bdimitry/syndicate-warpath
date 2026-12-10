@@ -5,6 +5,9 @@
 .admin-login input {min-width: 0; border: 1px solid #827863; background: #20201e; color: #fff;}
 .admin-login button {justify-self: start; background: #ecd39e; color: #221e15; border: 0;}
 .admin-login button:disabled {opacity: .65;}
+.admin-menu nav {display: grid; gap: .75rem; margin-block-start: 2rem;}
+.admin-menu nav a {display: block; padding: 1rem 1.25rem; border: 1px solid #a39781; border-inline-start: 4px solid #897044; border-radius: .35rem; background: #faf8f3; color: #292419; font-weight: 600;}
+.admin-menu nav a:hover,.admin-menu nav a:focus-visible {background: #efe1c8;}
 .visits figure {margin: 2rem 0;}
 .visits figcaption {font-size: 1.3rem;}
 .visits {max-width: 58rem;}

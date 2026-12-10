@@ -7,7 +7,7 @@ import Visits from './Visits';
 import {loadLocales} from '../../loadLocales';
 export const adminCopy = loadLocales(import.meta.glob('./locales/*.json', {eager:true, import:'default'}));
 
-export function AccountAction({lang}) {
+export function AccountAction({lang,home=false}) {
   const [signedIn, setSignedIn] = useState(false);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -15,7 +15,7 @@ export function AccountAction({lang}) {
     let active = true;
     let subscription;
     authClient().then(auth => {
-      if (active) subscription = auth.onAuthStateChange((_, session) => setSignedIn(Boolean(session))).data.subscription;
+      if (active) subscription = auth.onAuthStateChange((_, session) => setSignedIn(Boolean(session && session.user.id === adminId))).data.subscription;
     }).catch(() => setFailed(true));
     return () => {active = false; subscription?.unsubscribe();};
   }, []);
@@ -25,11 +25,12 @@ export function AccountAction({lang}) {
       setFailed(Boolean(error));
     } catch {setFailed(true);}
   }
-  return <>{signedIn && <button onClick={logout}>{adminCopy[lang].logout}</button>}
+  return <>{(home || signedIn) && <a className="footer-sponsors" href={pageUrl(lang,'admin')}>{signedIn ? adminCopy[lang].menu : adminCopy[lang].title}</a>}
+    {signedIn && <button onClick={logout}>{adminCopy[lang].logout}</button>}
     {failed && <span role="alert">{adminCopy[lang].error}</span>}</>;
 }
 
-export default function Admin({lang,traffic=false}) {
+export default function Admin({lang,traffic=false,guides}) {
   const t = adminCopy[lang];
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -61,12 +62,16 @@ export default function Admin({lang,traffic=false}) {
         await auth.signOut({scope:'local'});
         throw Error('FORBIDDEN');
       }
-      location.replace(pageUrl(lang,'traffic'));
+      location.replace(pageUrl(lang,traffic ? 'traffic' : 'admin'));
     } catch {setFailed(true);}
     finally {setBusy(false);}
   }
   if (token && traffic) return <Visits lang={lang} t={t} token={token}/>;
-  if (token) return <main id="guide" className="section admin-login"><a href={pageUrl(lang,'traffic')}>{t.visits}</a></main>;
+  if (token) return <main id="guide" className="section admin-login admin-menu"><h1>{t.menu}</h1>
+    <nav aria-label={t.menu}>{['official-builder','traffic','skill-analogs'].map(page =>
+      <a key={page} href={pageUrl(lang,page)}>{guides[page].title}</a>
+    )}</nav>
+  </main>;
   return <main id="guide" className="section admin-login"><h1>{t.title}</h1>
     <form onSubmit={login}><label>{t.email}<input required name="email" autoComplete="username" type="email"/></label>
       <label>{t.password}<input required name="password" autoComplete="current-password" type="password"/></label>

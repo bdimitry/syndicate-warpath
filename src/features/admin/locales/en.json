@@ -1,4 +1,5 @@
 {
+  "menu": "Admin menu",
   "views": "Page views",
   "unique": "Unique visitors",
   "counting": "Each browser with storage enabled counts once per UTC day. A dash means tracking had not started.",

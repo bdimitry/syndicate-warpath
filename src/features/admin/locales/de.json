@@ -1,4 +1,5 @@
 {
+  "menu": "Administrationsmenü",
   "views": "Aufrufe",
   "unique": "Eindeutige Besucher",
   "counting": "Jeder Browser mit aktiviertem Speicher zählt einmal pro UTC-Tag. Ein Strich kennzeichnet Tage vor Beginn der Erfassung.",
