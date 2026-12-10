@@ -7,7 +7,7 @@ import Visits from './Visits';
 import {loadLocales} from '../../loadLocales';
 export const adminCopy = loadLocales(import.meta.glob('./locales/*.json', {eager:true, import:'default'}));
 
-export function AccountAction({lang,home=false}) {
+export function AccountAction({lang}) {
   const [signedIn, setSignedIn] = useState(false);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -25,8 +25,7 @@ export function AccountAction({lang,home=false}) {
       setFailed(Boolean(error));
     } catch {setFailed(true);}
   }
-  return <>{(home || signedIn) && <a className="footer-sponsors" href={pageUrl(lang,'admin')}>{signedIn ? adminCopy[lang].menu : adminCopy[lang].title}</a>}
-    {signedIn && <button onClick={logout}>{adminCopy[lang].logout}</button>}
+  return <>{signedIn && <button onClick={logout}>{adminCopy[lang].logout}</button>}
     {failed && <span role="alert">{adminCopy[lang].error}</span>}</>;
 }
 

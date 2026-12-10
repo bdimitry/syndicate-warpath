@@ -121,6 +121,7 @@ export default function App({initialLanguage, page}) {
           {Object.entries(languages).map(([code,name]) => <option key={code} value={code} lang={code}>{name}</option>)}
         </select>
       </div>
+      <a className="header-admin" href={pageUrl(lang,'admin')} aria-label={adminCopy[lang].menu} aria-current={page==='admin'?'page':undefined}>{adminCopy[lang].navAdmin}</a>
     </header>
     {['tanks','infantry','artillery','aircraft','naval','builds'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/></GuideAdminProvider>:Guide ? <Guide lang={lang} guides={guides}/> : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
     <footer>
@@ -128,7 +129,7 @@ export default function App({initialLanguage, page}) {
       <p>{t.footer}</p>
       <a className="footer-sponsors" href={pageUrl(lang, 'sponsors')} aria-current={page === 'sponsors' ? 'page' : undefined}>{sponsors[lang].title}</a>
       <span>© {new Date().getFullYear()} SyndiCate</span>
-      <AccountAction lang={lang} home={!page}/>
+      <AccountAction lang={lang}/>
     </footer>
   </>;
 }
