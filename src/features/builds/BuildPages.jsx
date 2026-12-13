@@ -1,3 +1,4 @@
+import {pairGroups} from './pairGroups';
 import GuideBuilds,{directions} from './GuideBuilds';
 import {archivedCards} from './ArchivedCards';
 import buildRules from '../../../public/catalog/build-rules.json';
@@ -25,7 +26,7 @@ const unitArt = {
   submarine:'submarine', 'anti-submarine-frigate':'antisub', 'anti-aircraft-destroyer':'antiair',
   'armored-destroyer':'armored'
 };
-function Card({row,c,t,lang,token,refresh}){
+function Card({row,c,t,lang,token,refresh,expanded=false}){
   const {id,data:b}=row;
   const roles=['commander','adjutant'];
   const officerName=role=>c.names[b[role].officer]?.name??b[role].officer;
@@ -47,7 +48,7 @@ function Card({row,c,t,lang,token,refresh}){
       <h2 className="build-pair-title"><a href={pageUrl(lang,b.status==='official'?'recommendations':'builds')+'?id='+id}><bdi>{officerName('commander')}</bdi> + <bdi>{officerName('adjutant')}</bdi></a></h2>
       {b.nickname&&<p><bdi>{b.nickname}</bdi></p>}
       {b.description&&<p className="published-description" dir="auto">{b.description}</p>}
-      <details className="build-fold"><summary>{t.item} · {t.skills}</summary><div className="build-role-grid">{roles.map((role,i)=>{
+      <details className="build-fold" open={expanded}><summary>{t.item} · {t.skills}</summary><div className="build-role-grid">{roles.map((role,i)=>{
         const r=b[role],gear=c.rules.items[r.item]?.name??r.item;
         return <section className={'build-role-panel build-role-'+i} key={role}>
           <p className="build-role-label">{t[role]}</p><strong className="build-role-name">{officerName(role)}</strong>
@@ -64,6 +65,34 @@ function Card({row,c,t,lang,token,refresh}){
     {token&&<BuildActions {...{id,b,t,token,refresh}} rules={c.rules}/>}
     </div>
   </article>;
+}
+
+function PublishedPair({rows,...props}){
+  const [selected,select]=useState('');
+  useEffect(()=>{
+    const follow=()=>{
+      if(location.hash.startsWith('#build-'))select(location.hash.slice(7));
+    };
+    follow();
+    window.addEventListener('hashchange',follow);
+    return ()=>window.removeEventListener('hashchange',follow);
+  },[]);
+  const row=rows.find(v=>v.id===selected)??rows[0];
+  useEffect(()=>{
+    if(location.hash==='#build-'+row.id)document.getElementById('build-'+row.id)?.scrollIntoView();
+  },[row.id]);
+  return <div className="build-variant-card">
+    {rows.length>1&&<label className="build-variant-select">{props.t.skillVariant}
+      <select value={row.id} onChange={e=>select(e.target.value)}>
+        {rows.map(({id,data},i)=><option key={id} value={id}>{i+1} · {data.tier}{data.nickname?' · '+data.nickname:''}</option>)}
+      </select>
+    </label>}
+    <Card key={row.id} row={row} expanded={rows.length>1} {...props}/>
+  </div>;
+}
+
+function publishedPairs(rows,props){
+  return Array.from(pairGroups(rows),([key,variants])=><PublishedPair key={key} rows={variants} {...props}/>);
 }
 
 function Builds({lang,guides: routeGuides,recommended=false}){
@@ -133,7 +162,7 @@ function Builds({lang,guides: routeGuides,recommended=false}){
         <Select label={t.taskFilter} value={task} onChange={setTask} options={c.rules.tasks.map(k=>[k,t[k]])}/>
         {!recommended&&<label><input type="checkbox" checked={approved} onChange={e=>setApproved(e.target.checked)}/>{t.approved}</label>}</div></section>}
       {directory?.variantFailed&&<button onClick={directory.refresh}>{t.failed} · {t.retry}</button>}
-      {state?<p role="status">{t[state]}</p>:visibleRows.length||archived.length?<div className={id?"single-result":"build-results"}>{visibleRows.map(row=><Card key={row.id} {...{row,c,t,lang,token}} refresh={updateRows}/>)}{archived}</div>:pairVariants.size?null:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
+      {state?<p role="status">{t[state]}</p>:visibleRows.length||archived.length?<div className={id?"single-result":"build-results"}>{publishedPairs(visibleRows,{c,t,lang,token,refresh:updateRows})}{archived}</div>:pairVariants.size?null:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
 
     {(c?.error||state==='failed')&&<button type="button" onClick={()=>refresh(v=>v+1)}>{t.retry}</button>}
     {showGuides&&<GuideBuilds lang={lang} t={t} pairVariants={pairVariants}/>}
@@ -198,8 +227,9 @@ export function useGuidePublications(lang,page,groups){
     const card=<Card key={row.id} {...{row,c,t,lang}} token={state.token} refresh={state.refresh}/>;
     if(addPairVariant(pairVariants,groups,group,row,card))continue;
     if(!buckets.has(group))buckets.set(group,[]);
-    buckets.get(group).push(card);
+    buckets.get(group).push(row);
   }
+  for(const [group,rows] of buckets)buckets.set(group,publishedPairs(rows,{c,t,lang,token:state.token,refresh:state.refresh}));
   useEffect(()=>{
     if(c&&!c.error&&state.index&&location.hash.startsWith('#build-'))document.getElementById(location.hash.slice(1))?.scrollIntoView();
   },[c,state.index]);

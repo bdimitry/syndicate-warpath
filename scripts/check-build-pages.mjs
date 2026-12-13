@@ -163,7 +163,7 @@ async function checkTooltipFailure(page) {
 }
 
 try {
-  browser=await chromium.launch();
+  browser=await chromium.launch({executablePath:process.env.CHROMIUM_EXECUTABLE});
   const page=await browser.newPage({serviceWorkers:'block'});
   const mock=await interceptBuildApi(page,base,isolated);
   page.on('pageerror',e=>errors.push(e.message));

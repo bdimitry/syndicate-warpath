@@ -8,6 +8,25 @@ import {sponsors} from './Sponsors';
 import {pageUrl} from './siteRoutes';
 import {AccountAction, adminCopy} from './features/admin/Admin';
 
+const themeLabels={
+  ru:['Тема','Штаб','Тактика','Хроники'], en:['Theme','Command','Tactical','Chronicles'],
+  de:['Design','Zentrale','Taktik','Chronik'], fr:['Thème','Quartier général','Tactique','Chroniques'],
+  ar:['المظهر','القيادة','التكتيك','السجلات'], vi:['Giao diện','Chỉ huy','Chiến thuật','Biên niên'],
+  pl:['Motyw','Sztab','Taktyka','Kroniki'], pt:['Tema','Comando','Tática','Crônicas']
+};
+function ThemePicker({lang}){
+  const [label,...names]=themeLabels[lang];
+  const [theme,setTheme]=useState(()=>typeof document==='undefined'?'command':document.documentElement.dataset.theme||'command');
+  useEffect(()=>{
+    document.documentElement.dataset.theme=theme;
+    document.querySelector('meta[name="theme-color"]').content=getComputedStyle(document.documentElement).getPropertyValue('--paper').trim();
+    try{localStorage.setItem('syndicate-theme',theme)}catch{}
+  },[theme]);
+  return <select className="theme-picker" aria-label={label} title={label} value={theme} onChange={event=>setTheme(event.target.value)}>
+    {['command','tactical','chronicles'].map((key,i)=><option key={key} value={key}>{names[i]}</option>)}
+  </select>;
+}
+
 export function pageMetadata(lang, page, summaries) {
   const guide = summaries[lang][page];
   if(page==='404')return {title:content[lang].notFound+' | SyndiCate Warpath',description:content[lang].notFound};
@@ -63,11 +82,11 @@ export default function App({initialLanguage, page, Guide, summaries}) {
         {['manual','approach','alliance'].map((id,index) => <a key={id} href={`${home}#${id}`}>{t.nav[index]}</a>)}
       </nav>
       <SiteNavigation lang={lang} page={page} homeLabels={t.nav} guides={guides}/>
-      <div className="language"><span aria-hidden="true">文 / A</span>
+      <div className="preferences"><ThemePicker lang={lang}/><div className="language">
         <select aria-label={t.language} value={lang} onChange={event => changeLanguage(event.target.value)}>
           {Object.entries(languages).map(([code,name]) => <option key={code} value={code} lang={code}>{name}</option>)}
         </select>
-      </div>
+      </div></div>
       <a className="header-admin" href={pageUrl(lang,'admin')} aria-label={adminCopy[lang].menu} aria-current={page==='admin'?'page':undefined}>{adminCopy[lang].navAdmin}</a>
     </header>
     {['officers','builds','builder','admin','quiz','traffic','skill-analogs','official-builder'].includes(page) &&

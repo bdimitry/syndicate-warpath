@@ -12,3 +12,5 @@ import './dispatch.css';
 import './features/quiz/quiz.css';
 import './features/builds/builds.css';
 import './features/admin/admin.css';
+
+import './themes.css';

@@ -22,7 +22,8 @@ export function archivedCards(index,{unit,officer,tier,task,approved},lang){
     group.pairs.forEach((pair,j)=>{
       if(officer&&!pair.includes(officer)||tier&&tier!==(pair.some(id=>paid.has(id))?'P2W':'F2P'))return;
       const anchor='pair-'+group.id+'-'+pair.join('-');
-      for(const variant of index.get(anchor)??[])if(!variant.startsWith("deleted:")&&!index.get(anchor).has("deleted:"+variant))cards.push(<OfficerPair key={anchor+variant} archiveVariant={variant}
+      const archived=[...(index.get(anchor)??[])].filter(id=>!id.startsWith('deleted:')&&!index.get(anchor).has('deleted:'+id));
+      if(archived.length)cards.push(<OfficerPair key={anchor} archiveVariant={archived}
         lang={lang} groupId={group.id} pair={pair} officers={officers} label={copy[lang].official_outdated}
         reason={guide[lang].reasons[i][j]}/>);
     });

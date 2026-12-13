@@ -26,7 +26,7 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
   }));
   const retired=v=>v.option===original&&published.length?archived:directory?.variants?.get(anchor)?.has(v.id);
   const flags=directory?.variants?.get(anchor);
-  const options=variants.filter(v=>!flags?.has('deleted:'+v.id)&&(archiveVariant?v.id===archiveVariant:directory?.token||!retired(v))).concat(extraVariants);
+  const options=variants.filter(v=>!flags?.has('deleted:'+v.id)&&(archiveVariant?archiveVariant.includes(v.id):directory?.token||!retired(v))).concat(extraVariants);
   // Direct publication links point to the nested card, including before its data arrives.
   const [choice,setSelected]=useState(()=>typeof location!=='undefined'&&location.hash.startsWith('#build-')?location.hash.slice(7):'');
   const current=options.find(v=>v.id===choice)??options[0],loadout=current?.option;
@@ -40,7 +40,7 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
     if(current?.card&&location.hash==='#build-'+current.id)document.getElementById('build-'+current.id)?.scrollIntoView();
   },[current?.id]);
   if(!current)return null;
-  const selector=options.length>1&&<label className="build-variant-select">{t.requirements}
+  const selector=options.length>1&&<label className="build-variant-select">{buildCopy[lang].skillVariant}
     <select value={current.id} onChange={e=>setSelected(e.target.value)}>{options.map((v,i)=><option key={v.id} value={v.id}>{v.id==='original'?workbookCopy[lang].original:buildCopy[lang].skillVariant+' '+(i+1)}{v.nickname?' · '+v.nickname:''}</option>)}</select>
   </label>;
   if(current.card)return <div id={anchor} className="build-variant-card" data-pair={pair.join('+')}>{selector}{current.card}</div>;
