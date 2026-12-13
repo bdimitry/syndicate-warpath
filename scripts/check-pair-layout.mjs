@@ -27,6 +27,32 @@ await withBrowser(async(browser,base)=>{
   }
   await page.locator('#build-A select').selectOption('B')
   await page.locator('#build-B').waitFor()
+  const themes=['chronicles','command','tactical']
+  await page.route('**/builds?*',r=>r.fulfill({json:[{id:'extra',data:{...fixture,status:'official',tier:'F2P',nickname:'Extra'}}]}),{times:1})
+  await page.goto(new URL(lang+'/tanks/',base).href)
+  await ready(page,'tanks')
+  const pair=page.locator('#pair-light-f2p-haymaker-lady-shadow')
+  const picker=pair.locator('.build-variant-select select')
+  await picker.locator('option[value=extra]').waitFor({state:'attached',timeout:8000})
+  const original=await picker.inputValue()
+  for(const width of [1440,360]){
+    await page.setViewportSize({width,height:1000})
+    for(const theme of themes){
+      await page.locator('.theme-picker').selectOption(theme)
+      for(const value of [original,'extra']){
+        await picker.selectOption(value)
+        assert.equal(await pair.locator('.role-loadout:visible').count(),2)
+        assert.equal(await pair.locator('.build-unit-rank:visible').count(),1)
+        assert.equal(await pair.locator('.why-box').count(),1)
+        assert(await pair.evaluate(el=>el.scrollWidth<=el.clientWidth+2))
+        if(lang==='ru'&&theme==='chronicles'){
+          await pair.scrollIntoViewIfNeeded()
+          await pair.locator('img').evaluateAll(list=>Promise.all(list.map(i=>i.decode())))
+          await pair.screenshot({path:output+'/unified-'+width+(value==='extra'?'-extra':'')+'.png'})
+        }
+      }
+    }
+  }
   console.log(lang,'OK')
  }
 })

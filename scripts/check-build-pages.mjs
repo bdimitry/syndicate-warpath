@@ -150,7 +150,7 @@ async function checkTooltipFailure(page) {
   await page.route('**/catalog/skills.json',route=>route.fulfill({status:503,json:{}}));
   await page.goto(new URL('ru/tanks/',base).href);
   const card=page.locator('[data-pair="haymaker+lady-shadow"]').first();
-  await card.locator('.build-fold > summary').click();
+  await card.locator('.role-loadout').first().waitFor();
   const trigger=card.locator('.skill-info-trigger').first();
   await trigger.focus();
   await card.getByRole('tooltip').getByText(t.failed,{exact:true}).waitFor();

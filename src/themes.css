@@ -170,3 +170,36 @@ body{background:var(--paper);color:var(--carbon);accent-color:var(--signal)}
 #guide.build-library .catalog-controls{position:static}
 #guide .published-build .build-body{height:100%}
 #guide .published-build .pair-heading{min-height:74px}
+
+/* Shared unit banner for guide and published loadouts. */
+#guide .pair-card .pair-heading{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,36%) minmax(0,1fr);
+  gap:12px;margin:-18px -18px 16px;padding:14px 18px 22px;
+  background:radial-gradient(ellipse at 50% 100%,var(--glow),transparent 78%);
+  border-bottom:1px solid #ffffff26;align-items:center
+}
+#guide .pair-heading .build-unit{min-height:161px;isolation:isolate}
+#guide .pair-heading .build-unit>img{height:126px;width:112%;bottom:0;opacity:.8}
+#guide .pair-heading .build-unit-combined>img{width:88%;inset-inline-start:-12%}
+#guide .pair-heading .build-unit-combined>img+img{inset-inline-start:auto;inset-inline-end:-12%}
+#guide .pair-heading .build-unit-label{margin:0 0 90px}
+#guide .pair-heading .build-unit-label span{margin-top:5px}
+#guide .pair-heading .build-unit-label strong{color:#fff;font-size:clamp(17px,3cqw,23px)}
+#guide .pair-heading .build-unit-rank{--rank-width:86px}
+#guide .pair-heading .build-variant-select,#guide .pair-heading .pair-author{width:100%;max-width:100%;overflow-wrap:anywhere}
+#guide .pair-heading .pair-author{text-align:end}
+#guide .pair-card .build-body .build-role-label{display:block}
+#guide .pair-card .build-body .build-field-label{color:#d6dbe1;font-size:13px}
+#guide .pair-card .build-body :is(.build-role-note,.build-pending,.build-no-skills,.build-loadout-title,.published-description,.variant-author){color:#d6dbe1;font-size:14px;line-height:1.55}
+#guide .pair-card .build-body .why-box{margin-top:14px}
+#guide .pair-card .build-body .build-role-name{color:#fff}
+#guide .pair-card .variant-author{display:block;margin-bottom:8px}
+#guide .pair-card .pair-heading .build-unit-label a{color:#fff}
+@container (max-width:640px){
+  #guide .pair-card .pair-heading{grid-template-columns:minmax(0,1fr);margin:-12px -12px 12px;padding:12px;gap:10px}
+  #guide .pair-heading .build-unit{width:min(100%,290px);justify-self:center;margin-bottom:12px}
+  #guide .pair-heading .pair-author,#guide .pair-heading .pair-meta{text-align:center}
+}
+
+#guide .pair-card.published-build{margin:0;padding:0}
+#guide .pair-card .build-body .build-loadout-title{margin:0 0 8px}

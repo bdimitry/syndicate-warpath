@@ -77,7 +77,7 @@ try{
   process.env.VITE_PUBLIC_REST_URL=http(reader,3000);
   await waitForHttp('PostgREST',process.env.VITE_PUBLIC_REST_URL+'/builds',200);
   server=await createServer({envFile:false,server:{host:'127.0.0.1',port:4795,strictPort:true,hmr:false,watch:null},logLevel:'error'});
-  await server.listen();browser=await chromium.launch();
+  await server.listen();browser=await chromium.launch({executablePath:process.env.CHROMIUM_EXECUTABLE});
   const page=await browser.newPage({viewport:{width:390,height:900}});
   const local=new Set([site,authUrl,process.env.VITE_API_URL,process.env.VITE_PUBLIC_REST_URL]);
   const errors=[];
@@ -154,12 +154,13 @@ try{
   assert.equal(await pair.count(),0);
   console.log('Verified skill pair creation, persistence, duplicate filtering and deletion.');
   await page.goto(site+'/ru/builds/?id='+playerId);
+  await page.locator('.pair-management summary').click();
   await page.getByRole('button',{name:'Одобрить',exact:true}).click();await page.getByRole('button',{name:'Снять одобрение'}).waitFor();
   await page.getByRole('button',{name:'Изменить задачи'}).click();
   const tasks=page.locator('.published-build form');
   await tasks.getByLabel('Основная задача').selectOption('siege');await tasks.getByLabel('Гарнизон').check();
   await tasks.getByRole('button',{name:'Сохранить'}).click();
-  for(const tag of ['Осада','Гарнизон'])await page.locator('.build-tags').getByText(tag,{exact:true}).waitFor();
+  for(const tag of ['Осада','Гарнизон'])await page.locator('.pair-meta').filter({hasText:tag}).waitFor();
   await page.goto(site+'/ru/builds/');
   await page.locator('.published-build').waitFor();assert.equal(await page.locator('.published-build').count(),1);
   await page.locator('.filters-toggle').click();
@@ -174,11 +175,14 @@ try{
   const officialId=await submitBuild('Автор',true);
   const officialCard=page.locator('#build-'+officialId);
   await page.goto(site+'/ru/builds/?id='+officialId);await page.waitForURL('**/tanks/#build-'+officialId);
+  await officialCard.locator('.pair-management summary').click();
   await officialCard.getByRole('button',{name:'Отметить устаревшей'}).click();
   await officialCard.getByRole('button',{name:'Вернуть в рекомендации'}).waitFor();
   await page.goto(site+'/ru/builds/?id='+officialId);
+  await officialCard.locator('.pair-management summary').click();
   await officialCard.getByText('Устаревшая рекомендуемая сборка',{exact:false}).first().waitFor();
   await officialCard.getByRole('button',{name:'Вернуть в рекомендации'}).click();await page.waitForURL('**/tanks/#build-'+officialId);
+  await officialCard.locator('.pair-management summary').click();
   await officialCard.getByRole('button',{name:'Отметить устаревшей'}).waitFor();
   console.log('Verified official build, archive, restoration and direct link.');
   const group=page.locator('#pair-light-f2p-haymaker-lady-shadow');
@@ -197,6 +201,7 @@ try{
   await page.locator('.visits tbody tr').first().waitFor({state:'attached'});
   assert.equal(await page.locator('.visits tbody tr').count(),30);
   await page.goto(site+'/ru/builds/?id='+officialId);await page.waitForURL('**/tanks/#build-'+officialId);
+  await officialCard.locator('.pair-management summary').click();
   await officialCard.getByRole('button',{name:'Отметить устаревшей'}).waitFor();
   await page.locator('footer button').click();await page.locator('footer button').waitFor({state:'detached'});
   await officialCard.getByRole('button',{name:'Отметить устаревшей'}).waitFor({state:'detached'});
@@ -209,6 +214,7 @@ try{
   await page.getByRole('button',{name:'Войти',exact:true}).click();
   await page.locator('.admin-menu').waitFor();
   await page.goto(site+'/ru/tanks/#build-'+officialId);
+  await officialCard.locator('.pair-management summary').click();
   const remove=officialCard.getByRole('button',{name:'Удалить сборку'});
   page.once('dialog',dialog=>dialog.dismiss());
   await remove.click();

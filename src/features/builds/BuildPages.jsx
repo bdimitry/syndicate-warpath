@@ -7,17 +7,17 @@ import {cardContext} from '../../officerCards';
 import OfficerBuildLinks from '../../OfficerBuildLinks';
 import React,{useEffect,useState} from 'react';
 import SkillItem from '../../SkillItem';
-import GearIcon from '../../GearIcon';
+import PairCard from './PairCard';
 import {useDirectionBuilds} from './GuideBuildActions';
 import ImagePicker,{officerOption} from './ImagePicker';
 import Editor,{Select} from './Editor';
 import {copy,metadata,readBuilds,useAdmin,useCatalog} from './data';
 import {pageUrl} from '../../siteRoutes';
-import {loadoutName} from '../../loadoutNames';
+
 import './builds.css';
 
 export const communityCopy=metadata('builds','introBuild'),recommendedCopy=metadata('recommendations','introRec');
-const base=import.meta.env.BASE_URL;
+
 const unitArt = {
   'light-tank':'light', 'super-heavy-tank':'superheavy', 'main-battle-tank':'mbt',
   'military-helicopter':'helicopter', infantry:'infantry', 'rocket-artillery':'rocket',
@@ -26,44 +26,30 @@ const unitArt = {
   submarine:'submarine', 'anti-submarine-frigate':'antisub', 'anti-aircraft-destroyer':'antiair',
   'armored-destroyer':'armored'
 };
-function Card({row,c,t,lang,token,refresh,selector,compactAdmin}){
+function Card({row,c,t,lang,token,refresh,selector,guideUnit,reason}){
   const {id,data:b}=row;
-  const roles=['commander','adjutant'];
-  const officerName=role=>c.names[b[role].officer]?.name??b[role].officer;
-  const portrait=role=>{
-    const path=c.officerById[b[role].officer]?.portrait;
-    return <div className="build-portrait">{path&&<img src={base+path} alt={officerName(role)} loading="lazy"/>}</div>;
-  };
-  return <article id={'build-'+id} className="published-build tank-pair officer-build-card">
-    <div className="build-body">
-      <header className="pair-heading">
-        {unitArt[b.unit]&&<img src={base+'guides/officers/units/'+unitArt[b.unit]+'.png'} alt="" loading="lazy"/>}
-        <div>
-          <div className="pair-meta">{[t[b.status],b.tier,t[b.tasks.primary],...b.tasks.additional.map(task=>t[task])].join(' · ')}</div>
-          <h2 className="build-pair-title"><a href={pageUrl(lang,b.status==='official'?'recommendations':'builds')+'?id='+id}>{t.units[b.unit]}</a></h2>
-        </div>
-        {selector|| (b.nickname&&<bdi className="pair-author">{b.nickname}</bdi>)}
-      </header>
-      {b.description&&<p className="published-description" dir="auto">{b.description}</p>}
-      <div className="build-role-grid">{roles.map((role,i)=>{
-        const r=b[role],gear=c.rules.items[r.item]?.name??r.item;
-        return <section className={'build-role-panel build-role-'+i} key={role}>
-          {portrait(role)}
-          <div className="role-loadout"><p className="build-role-label">{t[role]}</p><strong className="build-role-name">{officerName(role)}</strong>
-          <p className="build-field-label">{t.item}</p><div className="build-gear-item"><GearIcon name={gear}/>{loadoutName(gear,lang)}</div>
-          <p className="build-field-label">{t.skills}</p>
-          {role==='adjutant'&&!r.skills.length&&<p>{t.donated}</p>}
-          <ul className="build-item-list">{r.skills.map(id=><SkillItem key={id} id={id} catalog={c} lang={lang}/>)}</ul>
-          </div>
-        </section>;
-      })}</div>
+  const roles=['commander','adjutant'].map(role=>{
+    const r=b[role];
+    return {
+      name:c.names[r.officer]?.name??r.officer, label:t[role],
+      portrait:c.officerById[r.officer]?.portrait, gear:c.rules.items[r.item]?.name??r.item,
+      skills:r.skills.length?<ul className="build-item-list">{r.skills.map(skill=>
+        <SkillItem key={skill} id={skill} catalog={c} lang={lang}/>)}</ul>:<p>{t.donated}</p>
+    };
+  });
+  const href=pageUrl(lang,b.status==='official'?'recommendations':'builds')+'?id='+id;
+  return <PairCard lang={lang} id={'build-'+id} roles={roles} selector={selector} reason={reason}
+    unit={{type:unitArt[b.unit],name:t.units[b.unit],...guideUnit,href}}
+    meta={[t[b.status],b.tier,t[b.tasks.primary],...b.tasks.additional.map(task=>t[task])].join(' · ')}
+    author={b.nickname}
+    description={<>{selector&&b.nickname&&<bdi className="variant-author">{b.nickname}</bdi>}
+      {b.description&&<p className="published-description" dir="auto">{b.description}</p>}</>}
+    actions={token&&<BuildActions key={id} {...{id,b,t,token,refresh}} rules={c.rules}/>}>
     {(b.sourcePages??[]).map((source,index)=>{
       const [route,anchor]=source.split('#');
       return <a key={source} href={pageUrl(lang,route)+'#'+anchor}>{t.original}{b.sourcePages.length>1?' '+(index+1):''}</a>;
     })}
-    {token&&<details className="pair-management" open={!compactAdmin}><summary>{t.manageBuild}</summary><BuildActions key={id} {...{id,b,t,token,refresh}} rules={c.rules}/></details>}
-    </div>
-  </article>;
+  </PairCard>;
 }
 
 function PublishedPair({rows,...props}){
@@ -159,7 +145,7 @@ function Builds({lang,guides: routeGuides,recommended=false}){
         <Select label={t.taskFilter} value={task} onChange={setTask} options={c.rules.tasks.map(k=>[k,t[k]])}/>
         {!recommended&&<label><input type="checkbox" checked={approved} onChange={e=>setApproved(e.target.checked)}/>{t.approved}</label>}</div></section>}
       {directory?.variantFailed&&<button onClick={directory.refresh}>{t.failed} · {t.retry}</button>}
-      {state?<p role="status">{t[state]}</p>:visibleRows.length||archived.length?<div className={id?"single-result":"build-results"}>{publishedPairs(visibleRows,{c,t,lang,token,refresh:updateRows,compactAdmin:!id})}{archived}</div>:pairVariants.size?null:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
+      {state?<p role="status">{t[state]}</p>:visibleRows.length||archived.length?<div className={id?"single-result":"build-results"}>{publishedPairs(visibleRows,{c,t,lang,token,refresh:updateRows})}{archived}</div>:pairVariants.size?null:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
 
     {(c?.error||state==='failed')&&<button type="button" onClick={()=>refresh(v=>v+1)}>{t.retry}</button>}
     {showGuides&&<GuideBuilds lang={lang} t={t} pairVariants={pairVariants}/>}
