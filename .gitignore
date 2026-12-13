@@ -1,6 +1,9 @@
 node_modules/
 dist/
 *.local
+.env
+.env.*
+!.env.example
 .codex-edit/
 .codex-remote-attachments/
 .work/

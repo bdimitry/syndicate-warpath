@@ -7,7 +7,7 @@
   "catalog": "Danh mục sĩ quan",
   "builder": "Tạo đội hình",
   "introBuild": "Chọn cặp sĩ quan cho đơn vị và so sánh đội hình.",
-  "introRec": "Đội hình chính thức của SyndiCate.",
+  "introRec": "Đội hình chính thức của SyndiCate và đội hình đã được duyệt của người chơi.",
   "introCat": "Chọn sĩ quan để xem hiệu ứng kỹ năng theo cấp.",
   "commander": "Chỉ huy",
   "adjutant": "Trợ lý",
@@ -99,5 +99,8 @@
   "secondSkill": "Kỹ năng thứ hai",
   "linkSkills": "Liên kết kỹ năng",
   "removePair": "Xóa cặp",
-  "noPairs": "Chưa có kỹ năng liên kết"
+  "noPairs": "Chưa có kỹ năng liên kết",
+  "sortLabel": "Sắp xếp",
+  "sortDefault": "Thứ tự trong danh mục",
+  "sortName": "Theo tên"
 }

@@ -8,24 +8,24 @@
   ],
   "advanced": [
     "Indústria Avançada",
-    "Trecho avançado da árvore com nós nos níveis 4/5 e 3/4.",
-    "O nó de logística de materiais ainda está em 3/4. Nós assim continuam no plano se a meta for concluir toda a árvore."
+    "Trecho final de Indústria Avançada com pesquisas nos níveis 4/5 e 3/4.",
+    "Na captura, a logística de materiais está em 3/4. Ainda falta um nível."
   ],
   "city": [
-    "Honras da Cidade: caminho até Liberator",
-    "Trecho final com a carta Liberator e nós em 6/10 à esquerda.",
-    "Use Liberator como marco final. Depois de alcançá-lo, volte aos nós abaixo do máximo, como os de 6/10 da captura."
+    "Honras da Cidade · Caminho até Liberator",
+    "Trecho final com a carta Liberator e pesquisas em 6/10 à esquerda.",
+    "O nível 6/10 à esquerda de Liberator é normal na primeira passagem. Complete os quatro níveis que faltam ao voltar às Honras."
   ],
   "military": [
-    "Árvore militar: cartas de facção no caminho ao nível 120",
-    "Três cartas de facção na árvore militar.",
-    "Localize a coluna de emblemas e abra a carta da sua facção. Confira o limite na descrição antes de iniciar a pesquisa."
+    "Pesquisas militares · Cartas de facção e nível 120",
+    "Cartas da Guarda Soviética, das Tropas de Tanques e da Divisão Mecanizada.",
+    "Localize o emblema da sua facção e abra a carta. Confira o nível na descrição antes de iniciar a pesquisa."
   ],
   "level200": [
-    "Árvore militar: nós laterais e cartas de facção",
+    "Pesquisas militares · Pesquisas secundárias e cartas de facção",
     "Defesa Flexível e Ataque de Precisão ao lado de três cartas de facção.",
-    "Defesa Flexível. O nível 2/10 é o progresso da conta na captura.",
-    "Ataque de Precisão. O nível 7/10 é o progresso da conta na captura.",
-    "As cartas de facção ficam à direita. Para abrir o primeiro limite 200, escolha a carta da facção da unidade principal."
+    "Nesta conta, Defesa Flexível está em 2/10.",
+    "Ataque de Precisão está em 7/10. Você não precisa atingir esse mesmo nível.",
+    "À direita, escolha a carta com o emblema da facção da sua unidade principal."
   ]
 }

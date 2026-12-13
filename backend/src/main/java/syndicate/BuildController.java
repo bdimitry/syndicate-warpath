@@ -42,7 +42,7 @@ class BuildController {
     }
     private void validateVariant(GuideVariant v) {
         Catalog.require(v.anchor()!=null && v.anchor().matches("pair-[a-z0-9-]{1,200}"),"INVALID_VARIANT","anchor");
-        Catalog.require(v.variant()!=null && v.variant().length()<=1000 && (v.variant().equals("original") ||
+        Catalog.require(Catalog.validText(v.variant()) && v.variant().length()<=1000 && (v.variant().equals("original") ||
             v.variant().equals("pair") || v.variant().startsWith("skills:[")),"INVALID_VARIANT","variant");
     }
 
@@ -88,9 +88,7 @@ class BuildController {
     @ResponseStatus(HttpStatus.NO_CONTENT)
     void nickname(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,@RequestBody Nickname body) {
         admin.check(token);
-        var text=body.nickname();
-        Catalog.require(text!=null && text.indexOf(0)<0,"INVALID_NICKNAME","nickname");
-        store.optionalText(id,"nickname",text.strip());
+        store.optionalText(id,"nickname",Catalog.nickname(body.nickname()));
     }
 
     record Description(String description) {}
@@ -98,9 +96,7 @@ class BuildController {
     @ResponseStatus(HttpStatus.NO_CONTENT)
     void description(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,@RequestBody Description body) {
         admin.check(token);
-        var text=body.description();
-        Catalog.require(text!=null && text.codePointCount(0,text.length())<=400 && text.indexOf(0)<0,"INVALID_DESCRIPTION","description");
-        store.optionalText(id,"description",text.strip());
+        store.optionalText(id,"description",Catalog.description(body.description()));
     }
 
     @PatchMapping("/admin/builds/{id}/tasks")

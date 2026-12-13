@@ -19,7 +19,7 @@
       "points": [
         "Filtrer l'entrée. Cette fenêtre contrôle quels plans sont affichés ; le filtrage ne convertit rien.",
         "Camp et catégories universelles. Examinez séparément les plans universels : universel ne signifie pas indésirable.",
-        "Type d'unité. Chaque type est actuellement vérifié. Par exemple, pour conserver les plans des obusiers, affichez uniquement les types indésirables et décochez « Гаубицы » (obusiers). Vérifiez la qualité de l'argent sur les cartes ; cet écran n'a pas de filtre de qualité séparé.",
+        "Type d'unité. Tous les types sont cochés. Par exemple, pour conserver les plans des obusiers, affichez uniquement les types indésirables et décochez « Гаубицы » (obusiers). Vérifiez la qualité de l'argent sur les cartes ; cet écran n'a pas de filtre de qualité séparé.",
         "Appuyez sur «ОК», revenez aux cartes et inspectez la sélection réelle avant de confirmer la conversion. Un filtre d’affichage ne protège pas contre une sélection groupée incorrecte."
       ]
     },

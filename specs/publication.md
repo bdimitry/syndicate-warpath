@@ -5,7 +5,7 @@
 | Статус | Сборки сообщества | Рекомендуемые сборки офицеров |
 |---|---|---|
 | community | Да | — |
-| community_approved | Да, «Одобрено SyndiCate» | Да |
+| community_approved | Да, «Одобрено SyndiCate» | — |
 | official | — | Да |
 | official_outdated | Да, «устаревшая рекомендуемая сборка» | — |
 

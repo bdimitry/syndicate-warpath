@@ -10,13 +10,9 @@ import GearIcon from '../../GearIcon';
 import {useDirectionBuilds} from './GuideBuildActions';
 import ImagePicker,{officerOption} from './ImagePicker';
 import Editor,{Select} from './Editor';
-import {copy,metadata,readBuilds,useAdmin,useCatalog,writeApi} from './data';
+import {copy,metadata,readBuilds,useAdmin,useCatalog} from './data';
 import {pageUrl} from '../../siteRoutes';
 import {loadoutName} from '../../loadoutNames';
-import {tanks} from '../../tanks';
-import {infantry} from '../../infantry';
-import {artillery} from '../../artillery';
-import {aircraft,naval} from '../../airNaval';
 import './builds.css';
 
 export const communityCopy=metadata('builds','introBuild'),recommendedCopy=metadata('recommendations','introRec');
@@ -71,34 +67,43 @@ function Card({row,c,t,lang,token,refresh}){
 }
 
 function Builds({lang,guides: routeGuides,recommended=false}){
-  const t=copy[lang],c=useCatalog(lang),token=useAdmin();
-  const [filtersOpen,setFiltersOpen]=useState(false),[unit,setUnit]=useState(''),[officer,setOfficer]=useState(''),[tier,setTier]=useState(''),[task,setTask]=useState(''),[approved,setApproved]=useState(false);
-  const [rows,setRows]=useState([]),[state,setState]=useState('loading'),[revision,refresh]=useState(0);
   const [id,setId]=useState(null);
+  const [revision,refresh]=useState(0);
+  const t=copy[lang],c=useCatalog(lang,revision),token=useAdmin();
+  const directory=useDirectionBuilds();
+  const guideRevision=recommended?directory?.revision:0;
+  const updateRows=()=>recommended&&directory?directory.refresh():refresh(n=>n+1);
+  const [filtersOpen,setFiltersOpen]=useState(false),[unit,setUnit]=useState(''),[officer,setOfficer]=useState(''),[tier,setTier]=useState(''),[task,setTask]=useState(''),[approved,setApproved]=useState(false);
+  const [rows,setRows]=useState([]),[state,setState]=useState('loading');
   useEffect(()=>{const target=new URLSearchParams(location.search).get('id')||'';setId(target);},[]);
   useEffect(()=>{
     if(id===null)return;
     const controller=new AbortController();setState('loading');
     readBuilds({id,recommended,signal:controller.signal}).then(list=>{
-      const status=list[0]?.data.status;
-      if(id && ((!recommended&&status==='official')||(recommended&&['community','official_outdated'].includes(status)))){
-        location.replace(pageUrl(lang,recommended?'builds':'recommendations')+'?id='+encodeURIComponent(id));return;
+      const record=list[0]?.data,status=record?.status;
+      if(id&&status==='official'){
+        const source=record.sourcePages?.[0];
+        const route=source?.split('#')[0]||unitDirection(record.unit);
+        location.replace(pageUrl(lang,route)+'#'+(source?.split('#')[1]||'build-'+id));return;
+      }
+      if(id&&recommended&&['community','official_outdated'].includes(status)){
+        location.replace(pageUrl(lang,'builds')+'?id='+encodeURIComponent(id));return;
       }
       setRows(list);setState('');
     })
       .catch(()=>{if(!controller.signal.aborted)setState('failed');});
     return ()=>controller.abort();
-  },[id,recommended,revision,lang]);
-  const directory=useDirectionBuilds();
+  },[id,recommended,revision,guideRevision,lang]);
   const archived=!recommended&&!id?archivedCards(directory?.variants,{unit,officer,tier,task,approved},lang):[];
   const filtered=rows.filter(({data:b})=>(!unit||b.unit===unit)&&(!officer||[b.commander.officer,b.adjutant.officer].includes(officer))&&
     (!tier||b.tier===tier)&&(!task||[b.tasks.primary,...b.tasks.additional].includes(task))&&(!approved||b.status==='community_approved'));
   const pairVariants=new Map();
+  const showGuides=recommended&&id===''&&!unit&&!officer&&!tier&&!task;
   const visibleRows=filtered.filter(row=>{
-    if(!recommended||id||unit||officer||tier||task||!c||c.error||row.data.status!=='official')return true;
+    if(!showGuides||!c||c.error||row.data.status!=='official')return true;
     const groups=directions.find(([route])=>route===unitDirection(row.data.unit))?.[2];
     if(!groups)return true;
-    const card=<Card key={row.id} {...{row,c,t,lang,token}} refresh={()=>refresh(n=>n+1)}/>;
+    const card=<Card key={row.id} {...{row,c,t,lang,token}} refresh={updateRows}/>;
     return !addPairVariant(pairVariants,groups,groupForBuild(row.data,groups),row,card);
   });
   useEffect(()=>{
@@ -111,15 +116,16 @@ function Builds({lang,guides: routeGuides,recommended=false}){
     observer.observe(header);
     return ()=>observer.disconnect();
   },[]);
-  const guides={tanks,infantry,artillery,aircraft,naval};
-  return <main className="section build-page build-library" id="guide"><header className="library-heading"><div><h1>{recommended?t.recommendations:t.builds}</h1><p>{recommended?t.introRec:t.introBuild}</p></div><a className="studio-link" href={pageUrl(lang,'builder')}>{t.newBuild}</a></header>
-
-    {recommended && <OfficerBuildLinks lang={lang} guides={routeGuides}/>}
-    {recommended && token && <a className="studio-link" href={pageUrl(lang,'official-builder')}>{t.officialBuilder}</a>}
+  return <main className={recommended?'build-page build-library recommendations-index':'section build-page build-library'} id="guide">
+    {recommended?<><header className="recommendations-heading"><h1>{t.recommendations}</h1>
+      {token&&<a className="studio-link" href={pageUrl(lang,'official-builder')}>{t.officialBuilder}</a>}</header>
+      <OfficerBuildLinks lang={lang} guides={routeGuides}/><p>{t.introRec}</p></>:
+      <header className="library-heading"><div><h1>{t.builds}</h1><p>{t.introBuild}</p></div><a className="studio-link" href={pageUrl(lang,'builder')}>{t.newBuild}</a></header>}
     <nav className="build-tools"><a href={pageUrl(lang,recommended?'builds':'recommendations')}>{recommended?t.builds:t.recommendations}</a>
       <a href={pageUrl(lang,'officers')}>{t.catalog}</a>
+      {recommended&&<a href={pageUrl(lang,'builder')}>{t.newBuild}</a>}
+      {showGuides&&<a href="#guide-builds">{t.guideBuilds}</a>}
       {id&&<a href={pageUrl(lang,'builds')}>{t.all}</a>}</nav>
-    {recommended&&<nav className="build-tools">{!id&&<a href="#guide-builds">{t.guideBuilds}</a>}{Object.entries(guides).map(([k,g])=><a key={k} href={pageUrl(lang,k)}>{g[lang].title}</a>)}</nav>}
     {c&&!c.error?<>
       {!id&&<section className="catalog-controls"><h2>{t.filterBuilds}</h2><button type="button" className="filters-toggle" aria-expanded={filtersOpen} aria-controls="catalog-filters" onClick={()=>setFiltersOpen(!filtersOpen)}>{t.filterBuilds} {filtersOpen?"−":"+"}</button><div id="catalog-filters" className="build-filters" data-open={filtersOpen}><Select label={t.unit} value={unit} onChange={setUnit} options={Object.keys(c.rules.units).map(k=>[k,t.units[k]])}/>
         <ImagePicker clearable label={t.officer} t={t} value={officer} onChange={setOfficer} options={c.officers.map(o=>officerOption(o,c))}/>
@@ -127,9 +133,10 @@ function Builds({lang,guides: routeGuides,recommended=false}){
         <Select label={t.taskFilter} value={task} onChange={setTask} options={c.rules.tasks.map(k=>[k,t[k]])}/>
         {!recommended&&<label><input type="checkbox" checked={approved} onChange={e=>setApproved(e.target.checked)}/>{t.approved}</label>}</div></section>}
       {directory?.variantFailed&&<button onClick={directory.refresh}>{t.failed} · {t.retry}</button>}
-      {state?<p role="status">{t[state]}</p>:visibleRows.length||archived.length?<div className={id?"single-result":"build-results"}>{visibleRows.map(row=><Card key={row.id} {...{row,c,t,lang,token}} refresh={()=>refresh(n=>n+1)}/>)}{archived}</div>:pairVariants.size?null:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
+      {state?<p role="status">{t[state]}</p>:visibleRows.length||archived.length?<div className={id?"single-result":"build-results"}>{visibleRows.map(row=><Card key={row.id} {...{row,c,t,lang,token}} refresh={updateRows}/>)}{archived}</div>:pairVariants.size?null:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
 
-    {recommended&&id===''&&<GuideBuilds lang={lang} t={t} pairVariants={pairVariants}/>}
+    {(c?.error||state==='failed')&&<button type="button" onClick={()=>refresh(v=>v+1)}>{t.retry}</button>}
+    {showGuides&&<GuideBuilds lang={lang} t={t} pairVariants={pairVariants}/>}
   </main>;
 }
 export const Community=({lang})=><Builds lang={lang}/>;
@@ -182,7 +189,7 @@ function addPairVariant(index,groups,groupId,row,card){
 
 export function useGuidePublications(lang,page,groups){
   const t=copy[lang],c=useCatalog(lang),state=useDirectionBuilds();
-  const buckets=new Map(), pairVariants=new Map();
+  const buckets=new Map(),pairVariants=new Map();
   if(c&&!c.error)for(const row of state.rows){
     const b=row.data;
     if(unitDirection(b.unit)!==page||b.sourcePages?.some(source=>source.startsWith(page+'#'))||

@@ -1,56 +1,56 @@
 {
   "title": "Priorités de construction",
-  "intro": "Plan de SyndiCate : Centre de commandement → Centre d'ingénierie → Défenses requises → Caserne nécessaire. Chaque cycle cible le niveau suivant du centre de commandement sans niveler la base entière de manière égale.",
+  "intro": "SyndiCate donne la priorité au mur, à la tour de tir, à la défense antiaérienne, au Centre de recherche et à la Société d’ingénierie. Ajoutez une ou deux casernes, un ou deux chantiers navals ou hangars selon les unités que vous utilisez le plus. Améliorez le reste selon vos besoins.",
   "tag": "SOCLE / CONSTRUCTION",
   "back": "Accueil",
   "toc": "Plan de développement",
   "ready": "Ouvrir le guide",
   "headings": [
-    "Mettez à niveau uniquement ce qui sert le plan",
-    "01 · Centre de commandement",
-    "02 · Centre d'ingénierie",
-    "03 · Mur et défenses",
-    "04 · Caserne nécessaire",
-    "Répétez le cycle",
+    "Quels bâtiments améliorer en priorité ?",
+    "Mur, tour de tir et défense antiaérienne",
+    "Centre de recherche",
+    "Société d'ingénierie",
+    "Un ou deux bâtiments pour vos unités principales",
+    "Quand améliorer les autres bâtiments ?",
     "Vérifier les exigences"
   ],
-  "principle": "Ouvrez les exigences du niveau suivant du Command Center (CC). Améliorez les bâtiments qui répondent à ces conditions et maintenez la production de matériaux. Ne nivelez pas toute la base de la même manière, simplement pour des raisons de propreté.",
-  "principleWhy": "Chaque mise à niveau inutile prend des matériaux de votre prochain objectif. Un plan ciblé réduit les dépenses évitables, mais n’exclut pas les améliorations nécessaires pour maintenir la production, la recherche ou la progression de votre armée principale.",
+  "principle": "Choisissez votre prochaine amélioration parmi ces bâtiments. Si elle exige un niveau supérieur du Centre de commandement ou d’un autre bâtiment, remplissez cette condition, puis reprenez votre projet.",
+  "principleWhy": "Vous réservez ainsi vos matériaux à la défense, à la recherche, à la production et aux unités que vous utilisez.",
   "stages": [
     {
-      "title": "Le centre de commande donne la direction",
-      "text": "Mettez à niveau le CC dès que les conditions affichées sont remplies et que le matériel est prêt. S'il n'est pas disponible, résolvez l'exigence manquante spécifique plutôt que d'améliorer des bâtiments aléatoires.",
-      "why": "Le CC guide le développement de la base et ouvre de nouvelles opportunités. Ne retardez pas une mise à niveau CC prête simplement pour amener les bâtiments secondaires au même niveau.",
-      "check": "Avant de dépenser : vérifiez les exigences et le coût du prochain niveau CC réel."
+      "title": "Mur, tour de tir et défense antiaérienne",
+      "text": "Améliorez les trois, même si le prochain niveau du Centre de commandement exige seulement de renforcer le mur.",
+      "why": "Le mur ne constitue qu’une partie de vos défenses. En suivant uniquement les conditions du Centre de commandement, vous risquez de négliger la tour et la défense antiaérienne.",
+      "check": "Comparez les niveaux des trois défenses."
     },
     {
-      "title": "Développer l’ingénierie aux côtés du CC",
-      "text": "Faites progresser le Centre d'Ingénierie, votre producteur de matériaux de construction, avec le CC. Préparez le matériel du prochain cycle et utilisez les lignes de production disponibles. « Parallèlement » signifie planifier les deux axes de développement ensemble.",
-      "why": "Les matériaux manufacturés prennent du temps : un stock de ressources ordinaires ne peut pas remplacer un matériau fini manquant. Une production complexe peut devenir une contrainte aux niveaux intermédiaire et supérieur. Produisez ce qui manque à votre prochaine mise à niveau au lieu de quantités égales de tout.",
-      "check": "Avant de dépenser : comparez les stocks et les files de production avec les besoins de l’étape suivante."
+      "title": "Centre de recherche",
+      "text": "Prévoyez son amélioration dès que vous savez quel niveau exige votre prochaine recherche.",
+      "why": "Vous pourrez ainsi poursuivre la branche choisie sans devoir attendre la fin des travaux.",
+      "check": "Ouvrez la recherche visée et vérifiez ses conditions."
     },
     {
-      "title": "Murailles, tourelles et bâtiments défensifs",
-      "text": "Vérifiez l'écran de mise à niveau du mur et les exigences CC. Si le jeu nécessite une tourelle, une tour de guet ou un autre bâtiment défensif, élevez ce bâtiment au niveau affiché. Ne considérez pas un « Centre de défense » comme obligatoire à chaque étape sans exigence dans le jeu.",
-      "why": "Les dépendances requises doivent être complétées pour faire avancer la mise à niveau cible. Cependant, une chaîne fixe Mur → tourelle → Centre de défense pour chaque niveau n'est pas vérifiée ; les mises à niveau inutiles peuvent simplement consommer des matériaux.",
-      "check": "Avant de dépenser : suivez les dépendances affichées plutôt qu'une liste universelle de bâtiments."
+      "title": "Société d'ingénierie",
+      "text": "Améliorez ce bâtiment et lancez à l’avance la production des matériaux du prochain chantier.",
+      "why": "Même si vous avez assez de ressources ordinaires, un seul matériau manquant peut retarder les travaux.",
+      "check": "Comparez le coût de l’amélioration avec vos stocks et les commandes en cours."
     },
     {
-      "title": "Caserne pour l'emploi actuel",
-      "text": "Améliorez les casernes nécessaires à l'étape actuelle ou à votre armée principale. Concentrez-vous sur une ou deux casernes pertinentes, le cas échéant ; ne nivellent pas automatiquement les autres de la même manière. Améliorez l'aérodrome et le centre de recherche lorsque le jeu ou votre plan de développement l'exige.",
-      "why": "La mise à niveau de chaque caserne répartit les matériaux dans des directions que vous ne pouvez pas encore utiliser. Le « minimum » ne doit pas bloquer la recherche, les unités ou le réapprovisionnement nécessaires : une mise à niveau utile peut être justifiée par son rôle même lorsqu'elle n'est pas une condition préalable directe au CC.",
-      "check": "Avant de dépenser : identifiez la dépendance ou la fonction que la mise à niveau débloque."
+      "title": "Un ou deux bâtiments pour vos unités principales",
+      "text": "Choisissez les casernes pour les troupes terrestres, les chantiers navals pour les navires ou les hangars pour les avions. Concentrez vos efforts sur un ou deux bâtiments qui servent à vos unités principales.",
+      "why": "Améliorer tous les bâtiments consommerait des matériaux pour des unités que vous utilisez rarement.",
+      "check": "Vérifiez quelle unité utilise ce bâtiment."
     }
   ],
-  "checkLabel": "Point de contrôle de mise à niveau",
-  "cycleTitle": "Un cycle, un prochain objectif",
+  "checkLabel": "À vérifier avant les travaux",
+  "cycleTitle": "Quand améliorer les autres bâtiments ?",
   "cycle": [
-    "Inspectez le niveau CC suivant et notez les conditions manquantes.",
-    "Comparez les matériaux requis avec le stock et mettez en attente la pénurie.",
-    "Complétez les défenses, casernes ou autres bâtiments requis si le jeu le montre.",
-    "Mettez à niveau le CC, puis vérifiez à nouveau les exigences et la production."
+    "Choisissez un bâtiment prioritaire à améliorer.",
+    "Vérifiez le coût et les conditions. Lancez la production des matériaux manquants.",
+    "Améliorez un autre bâtiment si cela débloque votre projet ou répond à un besoin précis de la base.",
+    "Revenez ensuite au bâtiment prioritaire."
   ],
-  "cycleWhy": "Vérifier après chaque niveau évite de dépenser par rapport à une liste obsolète. Si un seuil d'indice de construction est requis au lieu d'un bâtiment spécifique, atteignez le seuil affiché avec des améliorations utiles plutôt que d'inventer un bâtiment obligatoire.",
+  "cycleWhy": "Vous remplissez ainsi les conditions requises sans disperser vos matériaux sur toute la base.",
   "verification": "Ce sont des priorités SyndiCate, pas une table de dépendances pour chaque version et niveau. Les articles de Lilith sur la refonte de la base concernent la mise à jour 3.0 et fournissent un contexte historique. Vérifiez les dépendances exactes, l'index de construction, les noms et les coûts dans le client actuel.",
   "verificationWhy": "Les mécanismes et les noms ont changé, donc un ancien guide n'établit pas de tourelle, de caserne ou d'aérodrome obligatoire à votre niveau. L'écran de mise à niveau affiche la condition que vous devez remplir maintenant.",
   "sourceLabel": "Matériel de vérification",

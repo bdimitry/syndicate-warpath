@@ -11,3 +11,8 @@
 .quiz-shot img {display: block; width: 100%; height: auto;}
 .quiz-shot span {position: absolute; transform: translate(-50%, -50%); border: 2px solid white; background: #721b13; color: white; border-radius: 50%; width: 1.45rem; height: 1.45rem; display: grid; place-items: center; line-height: 1;}
 .quiz-solution {border-inline-start: .25rem solid #a6bc70; padding-inline: .8rem;}
+
+.quiz fieldset legend {box-sizing:border-box;max-inline-size:100%;overflow-wrap:anywhere}
+.quiz fieldset label,.quiz-solution {min-inline-size:0;overflow-wrap:anywhere}
+.quiz-controls select {max-inline-size:100%}
+.quiz form,.quiz-controls {grid-template-columns:minmax(0,1fr)}

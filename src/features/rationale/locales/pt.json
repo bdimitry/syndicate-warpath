@@ -2,16 +2,16 @@
   "label": "Por que isso ajuda",
   "home": "Comece com sua restrição atual: cópias faltantes significam o guia da unidade; materiais faltantes significam peças; prioridades pouco claras significam investigação. Resolva um problema específico e use o calendário para ganhar recompensas extras por ações que você já precisa.",
   "research": [
-    "Os bônus econômicos apoiam muitas atualizações posteriores: a renda dos recursos e a velocidade de desenvolvimento determinam com que frequência você pode melhorar o exército. SyndiCate prioriza essa base, enquanto City Honors e o nível 120 preservam o progresso do evento e uma unidade de combate utilizável. Com uma fila, caminhos alternativos; metas paralelas não exigem filas de compra.",
-    "City Honors melhora a pontuação do evento e o acesso às recompensas. Depois de alcançar o caminho principal, completar o ramo fortalece outras ações úteis. As recompensas de ciclos posteriores podem então apoiar o desenvolvimento antes que os suprimentos sejam destinados à investigação militar profunda.",
-    "Um limite de nível 200 não nivela a unidade para você; as atualizações reais ainda custam recursos. Este plano constrói primeiro o apoio económico e de eventos e depois investe numa unidade principal. Desbloquear limites para muitas unidades cria diversas demandas dispendiosas ao mesmo tempo.",
-    "Um caminho de destino concluído chega a uma carta específica. Dividir os mesmos suprimentos em vários tipos pode deixar todos os caminhos inacabados. O primeiro cartão-alvo é um marco claro para reavaliar as prioridades.",
-    "Depois de a unidade principal atingir o seu marco-alvo, novas despesas de um único ramo podem deixar outras deficiências sem resposta. Compare o próximo benefício da pesquisa com as restrições atuais do seu exército e da economia. Equilíbrio significa abordar necessidades úteis e não níveis iguais em todos os lugares."
+    "A indústria ajuda a preparar as próximas melhorias. As outras duas frentes permitem buscar recompensas nos eventos e desenvolver a unidade principal. Se você só tem uma fila de pesquisa, alterne entre as três frentes.",
+    "As Honras ajudam a ganhar pontos nos eventos. Quanto antes concluir o ramo, mais cedo você poderá usar esses bônus.",
+    "Ainda é preciso gastar recursos para evoluir a unidade. Se liberar várias facções de uma só vez, vão sobrar menos recursos para a unidade que mais usa.",
+    "Se dividir os pontos entre dois tipos de unidade, você pode ficar sem pontos antes de conseguir qualquer uma das cartas.",
+    "Outra unidade pode precisar de reforços mais urgentes. Os ramos podem estar em níveis diferentes e ainda atender bem à sua formação."
   ],
   "researchTracks": [
-    "O progresso económico apoia a conta, não apenas um tipo de tropa. Os bônus úteis anteriores beneficiam mais as ações que se seguem.",
-    "Os pré-requisitos mínimos mantêm os suprimentos avançando em direção ao efeito útil final. Maximizar cada nó intermediário primeiro atrasa o resultado; a conclusão completa vem depois.",
-    "Uma unidade utilizável ainda é necessária para combate e tarefas durante o desenvolvimento económico. Uma meta de limite de nível fornece esse mínimo sem distribuir recursos por vários tipos."
+    "Quanto antes obtiver os bônus industriais, mais melhorias futuras poderão se beneficiar deles.",
+    "Levar cada pesquisa ao máximo logo de início atrasa a chegada a Liberator. Complete os níveis restantes na etapa seguinte.",
+    "Assim a unidade principal pode evoluir enquanto você desenvolve a indústria. Os limites das outras unidades podem esperar."
   ],
   "units": {
     "tiers": "As camadas Star definem os requisitos de montagem; os níveis de experiência servem a um propósito diferente. Uma unidade com muita experiência ainda pode ser o nível estrela errado para o material necessário.",
@@ -31,19 +31,19 @@
   },
   "events": {
     "days": [
-      "Reunir recursos úteis de qualquer maneira; um estágio correspondente adiciona recompensas sem cupons ou corridas. Continue se reunindo nos outros dias também.",
-      "Ganhos de potência e uso de pressa pontuam de forma diferente. Combine o progresso base útil com o estágio; mantenha chaves limitadas até que a lista de pontuação as inclua explicitamente.",
-      "Comece a pesquisa com antecedência e alinhe a conclusão com um estágio de pontuação de poder. A fila continua andando; avaliar a pontuação urgente separadamente.",
-      "Os cupons são fáceis de economizar para o dia de pontuação. O sorteio também pode ganhar recompensas de eventos, mas nunca mude de facção ou reúna unidades indesejadas apenas para ganhar pontos.",
-      "Duas opções de desenvolvimento permitem terminar o que for mais útil. Um edifício caro e desnecessário pode custar mais do que a recompensa do evento.",
-      "Os pontos aqui dependem de gastos urgentes elegíveis. Acelere a produção ou pesquisa útil em vez de consumir suprimentos simplesmente porque é sábado.",
-      "O dia misto é outra janela para tarefas e recompensas úteis, não uma razão para esvaziar o estoque antes do final da semana."
+      "A coleta já fornece recursos úteis. Uma etapa compatível pode render recompensas extras sem gastar cupons ou aceleradores. Continue coletando nos outros dias.",
+      "Ganhos de poder e aceleradores têm critérios diferentes. Combine as melhorias da base com a etapa e guarde as chaves até que o uso delas apareça na lista de pontuação.",
+      "Comece a pesquisa com antecedência e termine quando o ganho de poder der pontos. Assim a fila continua ativa. Confira à parte os pontos por aceleração.",
+      "Guarde os cupons para o dia em que os sorteios também renderem recompensas. Evite trocar de facção ou montar unidades desnecessárias só pelos pontos.",
+      "Escolha a melhoria mais útil. Um edifício desnecessário pode custar mais do que vale a recompensa do evento.",
+      "Somente os aceleradores aceitos dão pontos. Use-os em produções ou pesquisas úteis e guarde o restante para depois.",
+      "O dia misto dá outra oportunidade de progredir e ganhar recompensas. Não é preciso esgotar os estoques antes do fim da semana."
     ],
     "steps": [
-      "Um evento pode pontuar uma ação enquanto o outro não. Marcar ambos evita ganhar apenas parte das recompensas esperadas.",
-      "As recompensas têm limites. Suprimentos que não podem chegar à próxima recompensa escolhida podem ser mais úteis guardados para outro estágio.",
-      "A pontuação correspondente ganha mais recompensas pela mesma ação útil. Isso economiza suprimentos em vez de exigir gastos extras desnecessários.",
-      "Os pontos de estágio não são transferidos. Após sua meta, o restante poderá alcançar outra recompensa em uma janela de correspondência posterior."
+      "Uma ação pode valer pontos em apenas um evento. Conferir os dois ajuda a evitar perder parte das recompensas esperadas.",
+      "Se os recursos não bastarem para a próxima recompensa, pode ser melhor guardá-los para outra etapa.",
+      "Quando os objetivos coincidem, a mesma ação útil pode render mais recompensas sem gastar recursos adicionais.",
+      "Os pontos não passam para a etapa seguinte. Os recursos guardados podem bastar para obter outra recompensa mais tarde."
     ],
     "honors": "Battle Honors adiciona estátuas de oficiais, então os mesmos gastos planejados podem render um pacote de recompensas mais útil. Isso não faz com que todos os gastos valham a pena: compare os marcos alcançáveis, as recompensas reais e o desenvolvimento que você atrasaria.",
     "plan": "Ter suprimentos por si só não faz com que os gastos valham a pena. Todas as quatro verificações alinham o desenvolvimento da conta com recompensas, em vez de fazê-las competir pelo mesmo recurso.",

@@ -31,7 +31,7 @@ export function GuideAdminProvider({children}){
     }).catch(()=>{if(!controller.signal.aborted)setFailed(true)});
     return ()=>controller.abort();
   },[token,revision]);
-  return <GuideAdmin.Provider value={{variants,variantFailed,token,index,rows,failed,refresh:()=>setRevision(n=>n+1)}}>{children}</GuideAdmin.Provider>;
+  return <GuideAdmin.Provider value={{variants,variantFailed,token,index,rows,failed,revision,refresh:()=>setRevision(n=>n+1)}}>{children}</GuideAdmin.Provider>;
 }
 
 export function GuideBuildActions({anchor,lang}){

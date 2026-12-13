@@ -1,5 +1,6 @@
 html { scroll-padding-top:88px; }
-.header { position:sticky; inset-block-start:0; z-index:8; height:72px; min-height:0; flex-wrap:nowrap; background:#101011f5; backdrop-filter:blur(14px); gap:16px; }
+/* A filter on the sticky header would also pin its fixed back-to-top link there. */
+.header { position:sticky; inset-block-start:0; z-index:8; height:72px; min-height:0; flex-wrap:nowrap; background:#101011; gap:16px; }
 .header nav { order:initial; flex-basis:auto; }
 .site-nav-controls { display:flex; gap:8px; margin-inline-start:auto; }
 .site-nav-controls button,.site-nav-heading button,.site-nav-top { border:1px solid #b491555e; border-radius:8px; background:#242019; color:#f0d7a8; padding:9px 12px; min-height:42px; }

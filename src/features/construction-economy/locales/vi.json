@@ -6,10 +6,10 @@
   "exceptionLabel": "Khi nào nên ngoại lệ",
   "freeze": [
     {
-      "title": "Không nâng đều cả năm doanh trại",
-      "text": "Tập trung vật liệu vào một đến hai doanh trại cần dùng và điều kiện chỉ huy. Hoãn phần còn lại; phát triển cấp đơn vị, phụ tùng và nghiên cứu cho quân chủ lực.",
-      "why": "Tránh dùng vật liệu xây dựng cho đội hình chưa dùng. Cấp doanh trại ảnh hưởng sức chứa và tốc độ huấn luyện, phụ tùng không thay thế được. Không thể coi doanh trại gần như vô ích sau khi mở bậc quân.",
-      "exception": "Nâng doanh trại nếu đang hạn chế đội chủ lực, huấn luyện, bổ sung quân hoặc nâng cấp bắt buộc."
+      "title": "Công trình cho các đơn vị ít dùng",
+      "text": "Tạm hoãn nâng cấp những trại lính, xưởng đóng tàu và nhà để máy bay mà các đơn vị chủ lực chưa cần.",
+      "why": "Nâng tất cả cùng lúc sẽ tốn vật liệu cho cả những đơn vị bạn ít dùng.",
+      "exception": "Nâng công trình khác nếu đó là điều kiện bắt buộc hoặc căn cứ đang thực sự cần nó."
     },
     {
       "title": "Nhà sản xuất tài nguyên: mốc khoảng 15–20",
@@ -33,7 +33,7 @@
     },
     {
       "title": "Công binh: sản xuất trước một bước",
-      "text": "Giữ dây chuyền có sẵn bận với đơn cần thiết. Khi chuẩn bị cấp chỉ huy sau, sản xuất dầm/thanh thép, nhựa đường, bê tông và vật liệu đã mở theo giá mục tiêu tiếp theo, kể cả tường.",
+      "text": "Nâng nhà máy và cho sản xuất trước những vật liệu cần cho lần xây tiếp theo.",
       "why": "Sản xuất trước loại bỏ thời gian chờ chỉ bắt đầu khi phát hiện thiếu. Lấp ô bằng vật liệu không cần có thể làm chậm đơn cần thiết.",
       "exception": "Đổi hàng đợi khi yêu cầu hoặc kho thay đổi. Kiểm tra tên và khả năng sản xuất theo cấp công binh."
     },

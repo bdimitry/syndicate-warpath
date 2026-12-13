@@ -7,7 +7,9 @@ import {loadoutName} from './loadoutNames';
 
 const singleRowCopy = {
  ru: ['Снаряжение на выбор', 'Сравни бонусы предметов с задачей сборки и выбери доступный вариант. В таблице для этой пары одна строка снаряжения.'],
- fr:["Options de vitesse", "Comparez les bonus d’objets avec le rôle du build et choisissez une option disponible. Le cahier d'exercices donne à cette paire une rangée d'engrenages."], en: ['Gear options', 'Compare item bonuses against the build’s role and choose an available option. The workbook gives this pair one gear row.'],
+ fr:['Équipement au choix', 'Comparez les bonus des objets au rôle de ce duo et choisissez parmi les objets disponibles. Le tableau indique une seule ligne d’équipement pour ce duo.'],
+ de:['Ausrüstungsoptionen', 'Vergleichen Sie die Boni der verfügbaren Gegenstände mit der Aufgabe des Duos. Für dieses Paar enthält die Tabelle eine Zeile mit Ausrüstungsoptionen.'],
+ en: ['Gear options', 'Compare item bonuses against the build’s role and choose an available option. The workbook gives this pair one gear row.'],
  vi: ['Lựa chọn trang bị', 'So sánh chỉ số trang bị với vai trò đội hình và chọn món hiện có. Bảng có một hàng trang bị cho cặp này.'],
  ar: ['خيارات المعدات', 'قارن مزايا المعدات بدور التشكيلة واختر خياراً متاحاً. يخصص الجدول صف معدات واحداً لهذا الثنائي.'],
  pl: ['Opcje wyposażenia', 'Porównaj premie przedmiotów z rolą zestawu i wybierz dostępną opcję. Skoroszyt podaje jeden wiersz wyposażenia dla tej pary.'],
@@ -16,7 +18,9 @@ const singleRowCopy = {
 
 const airGearNote = {
  ru:'Каждый ряд повторяет вариант из таблицы. Сравни бонусы с задачей сборки и доступным снаряжением. Таблица не назначает предметы конкретным офицерам.',
- fr:"Chaque ligne affiche une option du classeur. Comparez les bonus avec le rôle du build et l’équipement dont vous disposez. Le classeur laisse ouvertes les affectations d’équipement individuelles.", en:'Each row shows an option from the workbook. Compare the bonuses with the build’s role and the gear you have. The workbook leaves individual gear assignments open.',
+ fr:'Chaque ligne présente une option du tableau. Comparez les bonus au rôle du duo et à votre équipement. Le tableau ne précise pas quel officier reçoit chaque objet.',
+ de:'Jede Zeile zeigt eine Variante aus der Tabelle. Vergleichen Sie die Boni mit der Aufgabe des Duos und Ihrer verfügbaren Ausrüstung. Die Tabelle legt nicht fest, welcher Offizier welchen Gegenstand erhält.',
+ en:'Each row shows an option from the workbook. Compare the bonuses with the build’s role and the gear you have. The workbook leaves individual gear assignments open.',
  vi:'Mỗi hàng là một phương án trong bảng. So sánh hiệu ứng với vai trò đội hình và trang bị đang có. Bảng chưa chỉ định món đồ cho từng sĩ quan.',
  ar:'يعرض كل صف خياراً من الجدول. قارن المزايا بدور التشكيلة والمعدات المتوفرة لديك. يترك الجدول توزيع المعدات على الضباط مفتوحاً.',
  pl:'Każdy wiersz przedstawia wariant ze skoroszytu. Porównaj premie z rolą zestawu i dostępnym wyposażeniem. Skoroszyt pozostawia przydział przedmiotów oficerom otwarty.',
@@ -25,7 +29,9 @@ const airGearNote = {
 
 const navalCopy = {
  ru:['Снаряжение по классу корабля','Используй эти предметы как ориентир при сборке данного класса корабля. Сверяй их бонусы со своей задачей в бою.','Если одного из предметов нет, временно используй любое фиолетовое снаряжение. Так можно продолжать пользоваться сборкой до получения нужного предмета.'],
- fr:["Équipement par classe de navire","Utilisez ces éléments comme plan d'équipement pour cette classe de navire. Comparez leurs bonus avec votre rôle dans la bataille.","Si un objet manque, utilisez temporairement n’importe quel équipement violet. Cela vous permet de continuer à utiliser la version tout en obtenant l'élément souhaité."], en:['Gear by ship class','Use these items as the gear plan for this ship class. Compare their bonuses with your role in battle.','If an item is missing, temporarily use any purple gear. This lets you keep using the build while obtaining the intended item.'],
+ fr:['Équipement par classe de navire','Utilisez ces objets comme repères pour équiper cette classe de navire. Comparez leurs bonus avec votre rôle au combat.','S’il vous manque un objet, remplacez-le provisoirement par un équipement violet de votre choix. Vous pourrez continuer à utiliser cette configuration en attendant de trouver l’objet prévu.'],
+ de:['Ausrüstung nach Schiffsklasse','Orientieren Sie sich bei dieser Schiffsklasse an den gezeigten Gegenständen. Vergleichen Sie deren Boni mit Ihrer Aufgabe im Kampf.','Falls ein Gegenstand fehlt, nehmen Sie vorübergehend einen beliebigen violetten Ausrüstungsgegenstand. So können Sie den Build nutzen, bis Sie den vorgesehenen Gegenstand erhalten.'],
+ en:['Gear by ship class','Use these items as the gear plan for this ship class. Compare their bonuses with your role in battle.','If an item is missing, temporarily use any purple gear. This lets you keep using the build while obtaining the intended item.'],
  vi:['Trang bị theo loại tàu','Dùng các món này làm định hướng trang bị cho loại tàu này. So sánh hiệu ứng với nhiệm vụ trong trận.','Nếu thiếu một món, tạm dùng bất kỳ trang bị tím nào. Bạn có thể tiếp tục dùng đội hình trong lúc tìm món cần thiết.'],
  ar:['المعدات حسب فئة السفينة','استخدم هذه العناصر كخطة معدات لهذه الفئة من السفن. قارن مزاياها بدورك في المعركة.','إذا كان أحد العناصر غير متوفر، استخدم مؤقتاً أي معدات بنفسجية. يتيح ذلك مواصلة استخدام التشكيلة حتى الحصول على العنصر المطلوب.'],
  pl:['Wyposażenie według klasy okrętu','Traktuj te przedmioty jako plan wyposażenia tej klasy okrętu. Porównaj ich premie ze swoją rolą w bitwie.','Jeśli brakuje przedmiotu, tymczasowo użyj dowolnego fioletowego wyposażenia. Pozwala to korzystać z zestawu podczas zdobywania docelowego przedmiotu.'],

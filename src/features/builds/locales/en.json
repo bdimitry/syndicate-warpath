@@ -7,7 +7,7 @@
   "catalog": "Officer catalog",
   "builder": "Build editor",
   "introBuild": "Choose a pair for your unit and compare player builds.",
-  "introRec": "Official SyndiCate builds.",
+  "introRec": "Official SyndiCate builds and approved community builds.",
   "introCat": "Select an officer to view specializations and skill effects by level.",
   "commander": "Commander",
   "adjutant": "Adjutant",
@@ -99,5 +99,8 @@
   "secondSkill": "Second skill",
   "linkSkills": "Link skills",
   "removePair": "Remove pair",
-  "noPairs": "No linked skills yet"
+  "noPairs": "No linked skills yet",
+  "sortLabel": "Sort by",
+  "sortDefault": "Catalog order",
+  "sortName": "Name"
 }

@@ -1,56 +1,56 @@
 {
   "title": "Priorytety budowlane",
-  "intro": "Plan SyndiCate: Centrum dowodzenia → Centrum inżynieryjne → wymagana obrona → potrzebne koszary. Każdy cykl ma na celu następny poziom Centrum dowodzenia bez równego wyrównania całej Bazy.",
+  "intro": "W SyndiCate najpierw rozwijamy mur, wieżę ogniową, obronę przeciwlotniczą, centrum badawcze i centrum inżynieryjne. Wybierz też jeden lub dwa budynki dla swoich głównych oddziałów. Mogą to być koszary, stocznie lub hangary. Resztę ulepszaj w miarę potrzeb.",
   "tag": "PODSTAWA / KONSTRUKCJA",
   "back": "Dom",
   "toc": "Plan rozwoju",
   "ready": "Otwórz przewodnik",
   "headings": [
-    "Uaktualniaj tylko to, co służy planowi",
-    "01 · Centrum dowodzenia",
-    "02 · Centrum Inżynieryjne",
-    "03 · Mur i obrona",
-    "04 · Potrzebne koszary",
-    "Powtórz cykl",
+    "Co ulepszyć w pierwszej kolejności",
+    "Mur, wieża ogniowa i obrona przeciwlotnicza",
+    "Centrum badawcze",
+    "Centrum inżynieryjne",
+    "Jeden lub dwa budynki dla głównych oddziałów",
+    "Kiedy ulepszać pozostałe budynki",
     "Sprawdź wymagania"
   ],
-  "principle": "Otwórz wymagania następnego poziomu Command Center (CC). Ulepszaj budynki, które spełniają te warunki i utrzymuj produkcję materiałów. Nie poziomuj całej podstawy tak samo, aby zachować porządek.",
-  "principleWhy": "Każde niepotrzebne ulepszenie zabiera materiały z kolejnego celu. Skoncentrowany plan zmniejsza wydatki, których można uniknąć, ale nie wyklucza ulepszeń potrzebnych do utrzymania produkcji, badań lub postępu głównej armii.",
+  "principle": "Wybierz jeden z tych budynków. Jeśli ulepszenie wymaga wyższego poziomu centrum dowodzenia lub innego budynku, spełnij ten warunek i wróć do swojego celu.",
+  "principleWhy": "W ten sposób zachowasz materiały na obronę, badania, produkcję i jednostki, których najczęściej używasz.",
   "stages": [
     {
-      "title": "Centrum dowodzenia wyznacza kierunek",
-      "text": "Ulepsz CC, gdy tylko zostaną spełnione wyświetlane warunki i materiały będą gotowe. Jeśli jest niedostępny, rozpatrz konkretne brakujące wymaganie, zamiast ulepszać losowe budynki.",
-      "why": "CC kieruje rozwojem Bazy i odblokowuje dalsze możliwości. Nie zwlekaj z gotową aktualizacją CC tylko po to, aby doprowadzić budynki drugorzędne do tego samego poziomu.",
-      "check": "Przed wydaniem: sprawdź wymagania i koszt kolejnego poziomu CC."
+      "title": "Mur, wieża ogniowa i obrona przeciwlotnicza",
+      "text": "Rozwijaj wszystkie trzy elementy obrony, nawet gdy do kolejnego poziomu centrum dowodzenia wystarczy ulepszyć mur.",
+      "why": "Mur to tylko część obrony. Jeśli kierujesz się wyłącznie wymaganiami centrum dowodzenia, wieża i obrona przeciwlotnicza mogą zostać w tyle.",
+      "check": "Sprawdź poziom każdego z trzech elementów obrony."
     },
     {
-      "title": "Rozwijaj inżynierię wraz z CC",
-      "text": "Utrzymuj Centrum Inżynieryjne, Twojego producenta materiałów budowlanych, w postępie w CC. Przygotuj materiały na kolejny cykl i wykorzystaj dostępne linie produkcyjne. „Wspólnie” oznacza wspólne planowanie obu ścieżek rozwoju.",
-      "why": "Wyprodukowane materiały wymagają czasu: zapasy zwykłych zasobów nie zastąpią brakującego gotowego materiału. Złożona produkcja może stać się ograniczeniem na średnim i wyższym poziomie. Wyprodukuj to, czego brakuje Twojemu następnemu ulepszeniu, zamiast wszystkiego w równych ilościach.",
-      "check": "Przed wydaniem: porównaj kolejki zapasów i produkcji z potrzebami kolejnego etapu."
+      "title": "Centrum badawcze",
+      "text": "Ulepszaj je w pierwszej kolejności. Sprawdź, jakiego poziomu wymaga następne zaplanowane badanie.",
+      "why": "Jeśli centrum będzie gotowe na czas, prace budowlane nie opóźnią badań w wybranej gałęzi.",
+      "check": "Otwórz wybrane badanie i sprawdź wymagania."
     },
     {
-      "title": "Mury, wieżyczki i budynki obronne",
-      "text": "Sprawdź ekran aktualizacji Ściany i wymagania CC. Jeśli gra wymaga wieżyczki, Wieży Strażniczej lub innego budynku obronnego, podnieś ten budynek do wyświetlanego poziomu. Nie traktuj „Centrum Obrony” jako obowiązkowego na każdym etapie bez wymagań w grze.",
-      "why": "Aby przyspieszyć aktualizację docelową, należy wypełnić wymagane zależności. Jednakże stały łańcuch Ściana → Wieża → Centrum Obrony dla każdego poziomu jest niezweryfikowany; niepotrzebne ulepszenia mogą po prostu zużywać materiały.",
-      "check": "Przed wydaniem: postępuj zgodnie z wyświetlaną zależnością, a nie uniwersalną listą budynków."
+      "title": "Centrum inżynieryjne",
+      "text": "Ulepsz centrum i z wyprzedzeniem zleć produkcję materiałów do kolejnej budowy.",
+      "why": "Nawet przy dużym zapasie zwykłych zasobów brak jednego materiału budowlanego może opóźnić prace.",
+      "check": "Porównaj koszt ulepszenia z zapasami i kolejką produkcji."
     },
     {
-      "title": "Koszary na obecną pracę",
-      "text": "Ulepsz koszary potrzebne na bieżącym etapie lub w swojej głównej armii. W stosownych przypadkach skoncentruj się na jednym lub dwóch odpowiednich koszarach; nie poziomuj automatycznie pozostałych w równym stopniu. Ulepsz lotnisko i Centrum Badawcze, jeśli wymaga tego gra lub Twój plan rozwoju.",
-      "why": "Ulepszanie wszystkich koszar powoduje rozproszenie materiałów w kierunkach, których możesz jeszcze nie używać. „Minimum” nie może blokować potrzebnych badań, jednostek ani uzupełnień: przydatne ulepszenie może być uzasadnione jego rolą, nawet jeśli nie jest to bezpośredni warunek wstępny CC.",
-      "check": "Przed wydaniem: zidentyfikuj zależność lub funkcję, którą odblokowuje aktualizacja."
+      "title": "Jeden lub dwa budynki dla głównych oddziałów",
+      "text": "Wybierz koszary dla wojsk lądowych, stocznie dla okrętów lub hangary dla samolotów. Skup się na jednym lub dwóch budynkach dla najczęściej używanych jednostek.",
+      "why": "Rozwijając wszystkie budynki, zużyjesz materiały również na oddziały, z których rzadko korzystasz.",
+      "check": "Sprawdź, która jednostka korzysta z budynku."
     }
   ],
-  "checkLabel": "Uaktualnij punkt kontrolny",
-  "cycleTitle": "Jeden cykl, kolejny cel",
+  "checkLabel": "Przed ulepszeniem",
+  "cycleTitle": "Kiedy ulepszać pozostałe budynki",
   "cycle": [
-    "Sprawdź następny poziom CC i zanotuj brakujące warunki.",
-    "Porównaj wymagane materiały z zapasami i ustaw braki w kolejce.",
-    "Ukończ wymaganą obronę, koszary lub inne budynki, jeśli gra tak pokazuje.",
-    "Uaktualnij CC, a następnie ponownie sprawdź wymagania i produkcję."
+    "Wybierz budynek z listy priorytetów.",
+    "Sprawdź koszt i wymagania. Zleć produkcję brakujących materiałów.",
+    "Ulepsz inny budynek, jeśli odblokuje to wybrane ulepszenie lub zaspokoi konkretną potrzebę bazy.",
+    "Potem wróć do budynku z listy priorytetów."
   ],
-  "cycleWhy": "Sprawdzanie po każdym poziomie zapobiega wydatkom na nieaktualnej liście. Jeśli zamiast konkretnego budynku wymagany jest próg Indeksu Budowy, osiągnij wyświetlany próg dzięki przydatnym ulepszeniom, zamiast wymyślać obowiązkowy budynek.",
+  "cycleWhy": "W ten sposób spełnisz wymagania bez wydawania materiałów na całą bazę.",
   "verification": "Są to priorytety SyndiCate, a nie tabela zależności dla każdej wersji i poziomu. Posty Lilith dotyczące przeprojektowania Bazy dotyczą aktualizacji 3.0 i przedstawiają kontekst historyczny. Sprawdź dokładne zależności, indeks kompilacji, nazwy i koszty w bieżącym kliencie.",
   "verificationWhy": "Mechanika i nazwy uległy zmianie, więc stary przewodnik nie ustanawia obowiązkowej wieży, koszar ani lotniska na twoim poziomie. Na ekranie aktualizacji pojawi się warunek, który musisz teraz spełnić.",
   "sourceLabel": "Materiał weryfikacyjny",

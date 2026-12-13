@@ -8,7 +8,8 @@
       "pl": "Bracia w przysiędze",
       "pt": "Irmãos Jurados",
       "vi": "Huynh Đệ Kết Nghĩa",
-      "ar": "الإخوة المتعاهدون"
+      "ar": "الإخوة المتعاهدون",
+      "de": "Verschworene Brüder"
     }
   },
   "Serrated Blades": {
@@ -20,7 +21,8 @@
       "pl": "Ząbkowane ostrza",
       "pt": "Lâminas Serrilhadas",
       "vi": "Kiếm Răng Cưa",
-      "ar": "شفرات مسننة"
+      "ar": "شفرات مسننة",
+      "de": "Gezackte Klingen"
     }
   },
   "Artillery Advisor": {
@@ -32,7 +34,8 @@
       "pl": "Doradztwo artyleryjskie",
       "pt": "Conselheira de Artilharia",
       "vi": "Cố Vấn Pháo Binh",
-      "ar": "مستشارة المدفعية"
+      "ar": "مستشارة المدفعية",
+      "de": "Artillerieberaterin"
     }
   },
   "Resolute Fighter": {
@@ -44,7 +47,8 @@
       "pl": "Śmiała wojowniczka",
       "pt": "Guerreiro Resoluto",
       "vi": "Chiến Binh Kiên Trung",
-      "ar": "المقاتل الحازم"
+      "ar": "المقاتل الحازم",
+      "de": "Tapferer Kämpfer"
     }
   },
   "Highlander’s Grit": {
@@ -56,7 +60,8 @@
       "pl": "Górskie zacięcie",
       "pt": "Resiliência do Montanhês",
       "vi": "Hậu Duệ Cao Nguyên",
-      "ar": "شجاعة رجل الجبال"
+      "ar": "شجاعة رجل الجبال",
+      "de": "Hochländer-​Entschlossenheit"
     }
   },
   "Adrenalin": {
@@ -68,7 +73,8 @@
       "pl": "Adrenalina",
       "pt": "Adrenalina",
       "vi": "Adrenalin",
-      "ar": "الأدرينالين"
+      "ar": "الأدرينالين",
+      "de": "Adrenalin"
     }
   },
   "Covert Connections": {
@@ -80,7 +86,8 @@
       "pl": "Tajne koneksje",
       "pt": "Conexões Secretas",
       "vi": "Kết Nối Bí Mật",
-      "ar": "الاتصالات السرية"
+      "ar": "الاتصالات السرية",
+      "de": "Geheime Verbindungen"
     }
   },
   "Dual Dominance": {
@@ -92,7 +99,8 @@
       "pl": "Podwójna dominacja",
       "pt": "Domínio Duplo",
       "vi": "Thống Trị Song Hành",
-      "ar": "الهيمنة المزدوجة"
+      "ar": "الهيمنة المزدوجة",
+      "de": "Doppelte Dominanz"
     }
   },
   "Know Thyself": {
@@ -104,7 +112,8 @@
       "pl": "Introspekcja",
       "pt": "Conhece a Ti Mesmo",
       "vi": "Biết Rõ Bản Thân",
-      "ar": "اعرف نفسك"
+      "ar": "اعرف نفسك",
+      "de": "Kenne dich selbst"
     }
   },
   "Invictus": {
@@ -116,7 +125,8 @@
       "pl": "Zwycięstwo",
       "pt": "Invicto",
       "vi": "Bất Khuất",
-      "ar": "مهيمن"
+      "ar": "مهيمن",
+      "de": "Invictus"
     }
   },
   "Kuran’s Eye": {
@@ -128,7 +138,8 @@
       "pl": "Oko Kurana",
       "pt": "Olho de Kuran",
       "vi": "Ưng Nhãn Kuran",
-      "ar": "عين كوران"
+      "ar": "عين كوران",
+      "de": "Kurans Auge"
     }
   },
   "Charisma": {
@@ -140,7 +151,8 @@
       "pl": "Charyzma",
       "pt": "Carisma",
       "vi": "Khí Chất Lãnh Đạo",
-      "ar": "الجاذبية"
+      "ar": "الجاذبية",
+      "de": "Charisma"
     }
   },
   "Automation Protocols": {
@@ -152,7 +164,8 @@
       "pl": "Protokoły automatyzacji",
       "pt": "Protocolos de Automação",
       "vi": "Giao Thức Tự Động",
-      "ar": "بروتوكولات التشغيل الآلي"
+      "ar": "بروتوكولات التشغيل الآلي",
+      "de": "Automatische Protokolle"
     }
   },
   "Tribal Tenacity": {
@@ -164,7 +177,8 @@
       "pl": "Plemienna wytrwałość",
       "pt": "Tenacidade Tribal",
       "vi": "Ý Chí Bộ Tộc",
-      "ar": "صلابة القبيلة"
+      "ar": "صلابة القبيلة",
+      "de": "Stammeszähigkeit"
     }
   },
   "Absolute Justice": {
@@ -176,7 +190,8 @@
       "pl": "Absolutna sprawiedliwość",
       "pt": "Justiça Absoluta",
       "vi": "Công Lý Tuyệt Đối",
-      "ar": "العدالة المطلقة"
+      "ar": "العدالة المطلقة",
+      "de": "Unbedingte Gerechtigkeit"
     }
   },
   "Crimebuster": {
@@ -188,7 +203,8 @@
       "pl": "Pogromczyni przestępczości",
       "pt": "Justiceiro",
       "vi": "Triệt Phá Tội Phạm",
-      "ar": "محطم الجريمة"
+      "ar": "محطم الجريمة",
+      "de": "Verbrechensjäger"
     }
   },
   "Full Suppression": {
@@ -200,7 +216,8 @@
       "pl": "Pełna neutralizacja",
       "pt": "Supressão Total",
       "vi": "Áp Chế Toàn Diện",
-      "ar": "قمع كامل"
+      "ar": "قمع كامل",
+      "de": "Vollständige Unterdrückung"
     }
   },
   "Explosive Expression": {
@@ -212,7 +229,8 @@
       "pl": "Wybuchowa ekspresja",
       "pt": "Expressão Explosiva",
       "vi": "Dễ Cháy Dễ Nổ",
-      "ar": "التعبير المتفجر"
+      "ar": "التعبير المتفجر",
+      "de": "Explosive Expression"
     }
   },
   "Mirage Cover": {
@@ -224,7 +242,8 @@
       "pl": "Płaszcz mirażu",
       "pt": "Disfarce de Miragem",
       "vi": "Ảo Ảnh Che Giấu",
-      "ar": "غطاء السراب"
+      "ar": "غطاء السراب",
+      "de": "Panzer Morgana"
     }
   },
   "Cold Hearted": {
@@ -236,7 +255,8 @@
       "pl": "Bezwzględność",
       "pt": "Coração de Gelo",
       "vi": "Xạ Thủ Tim Lạnh",
-      "ar": "القلب البارد"
+      "ar": "القلب البارد",
+      "de": "Kaltblütig"
     }
   },
   "Tactical Blueprint": {
@@ -248,7 +268,8 @@
       "pl": "Plan taktyczny",
       "pt": "Esquema Tático",
       "vi": "Thiết Kế Chiến Thuật",
-      "ar": "خطة تكتيكية"
+      "ar": "خطة تكتيكية",
+      "de": "Taktische Blaupause"
     }
   },
   "Meld Into Shadows": {
@@ -260,7 +281,8 @@
       "pl": "W objęciach cieni",
       "pt": "Oculto nas Sombras",
       "vi": "Hòa Mình Vào Bóng Tối",
-      "ar": "الانغماس في الظلال"
+      "ar": "الانغماس في الظلال",
+      "de": "In Schatten verschmelzen"
     }
   },
   "Combat Focus": {
@@ -272,7 +294,8 @@
       "pl": "Koncentracja bojowa",
       "pt": "Foco no Combate",
       "vi": "Tập Trung Chiến Đấu",
-      "ar": "تركيز القتال"
+      "ar": "تركيز القتال",
+      "de": "Kampffokus"
     }
   },
   "Adaptive Sight": {
@@ -284,7 +307,8 @@
       "pl": "Adaptacyjny celownik",
       "pt": "Mira Adaptativa",
       "vi": "Trang Bị Ngắm Thích Ứng",
-      "ar": "المنظار المتكيف"
+      "ar": "المنظار المتكيف",
+      "de": "Adaptives Visier"
     }
   },
   "Ruthless Takedown": {
@@ -296,7 +320,8 @@
       "pl": "Bezwzględne powalenie",
       "pt": "Derrubada Implacável",
       "vi": "Mưu Trí Cướp Đoạt",
-      "ar": "الإطاحة القاسية"
+      "ar": "الإطاحة القاسية",
+      "de": "Gnadenlose Ausschaltung"
     }
   },
   "Deadeye": {
@@ -308,7 +333,8 @@
       "pl": "Strzelec wyborowy",
       "pt": "Mira Fatal",
       "vi": "Thiện Xạ",
-      "ar": "رامٍ ماهر"
+      "ar": "رامٍ ماهر",
+      "de": "Deadeye"
     }
   },
   "Brave Companion": {
@@ -320,7 +346,8 @@
       "pl": "Odważny towarzysz",
       "pt": "Companheiro Corajoso",
       "vi": "Bạn Đồng Hành Dũng Cảm",
-      "ar": "المساعد الشجاع"
+      "ar": "المساعد الشجاع",
+      "de": "Tapferer Gefährte"
     }
   },
   "Heavy Barrage": {
@@ -332,7 +359,8 @@
       "pl": "Nieustający ostrzał",
       "pt": "Barragem Pesada",
       "vi": "Đại Pháo Oanh Tạc",
-      "ar": "الوابل الثقيل"
+      "ar": "الوابل الثقيل",
+      "de": "Schweres Sperrfeuer"
     }
   },
   "Shaped Charge": {
@@ -344,7 +372,8 @@
       "pl": "Ładunek kumulacyjny",
       "pt": "Carga Moldada",
       "vi": "Thuốc Nổ Định Hình",
-      "ar": "الشحنة المتشكلة"
+      "ar": "الشحنة المتشكلة",
+      "de": "Hohlladung"
     }
   },
   "Best of the Best": {
@@ -356,7 +385,8 @@
       "pl": "Najlepsi z najlepszych",
       "pt": "Melhor dos Melhores",
       "vi": "Vô Địch Thiên Hạ",
-      "ar": "الأفضل بين الجميع"
+      "ar": "الأفضل بين الجميع",
+      "de": "Der absolut Beste"
     }
   },
   "Armed to the Teeth": {
@@ -368,7 +398,8 @@
       "pl": "Uzbrojeni po zęby",
       "pt": "Armado até os Dentes",
       "vi": "Vũ Trang Tận Răng",
-      "ar": "مدججين بالسلاح"
+      "ar": "مدججين بالسلاح",
+      "de": "Bewaffnet bis zu den Zähnen"
     }
   },
   "Ruthless Outlaw": {
@@ -380,7 +411,8 @@
       "pl": "Bezwzględna banitka",
       "pt": "Proscrita Impiedosa",
       "vi": "Tội Phạm Liều Mạng",
-      "ar": "الإجرام الشرس"
+      "ar": "الإجرام الشرس",
+      "de": "Rabiater Gesetzloser"
     }
   },
   "Sweetheart of the Troops": {
@@ -392,7 +424,8 @@
       "pl": "Ulubienica żołnierzy",
       "pt": "Queridinha das Tropas",
       "vi": "Bóng Hồng Quân Ngũ",
-      "ar": "حبيبة الجنود"
+      "ar": "حبيبة الجنود",
+      "de": "Liebling der Truppen"
     }
   },
   "Custom Warhead": {
@@ -404,7 +437,8 @@
       "pl": "Niestandardowa głowica bojowa",
       "pt": "Ogiva Personalizada",
       "vi": "Đầu Đạn Cải Tiến",
-      "ar": "رأس حربي مخصص"
+      "ar": "رأس حربي مخصص",
+      "de": "Angepasster Sprengkopf"
     }
   },
   "Rapid Reload": {
@@ -416,7 +450,8 @@
       "pl": "Szybkie przeładowanie",
       "pt": "Recarga Rápida",
       "vi": "Nạp Đạn Cấp Tốc",
-      "ar": "تلقيم سريع"
+      "ar": "تلقيم سريع",
+      "de": "Schnelles Nachladen"
     }
   },
   "Field Observation": {
@@ -428,7 +463,8 @@
       "pl": "Obserwacja polowa",
       "pt": "Observação de Campo",
       "vi": "Quan Sát Chiến Trường",
-      "ar": "المراقبة الميدانية"
+      "ar": "المراقبة الميدانية",
+      "de": "Feldbeobachtung"
     }
   },
   "Declared Strike": {
@@ -440,7 +476,8 @@
       "pl": "Zapowiedziany atak",
       "pt": "Agressão Declarada",
       "vi": "Công Kích Báo Trước",
-      "ar": "الهجوم المعلن"
+      "ar": "الهجوم المعلن",
+      "de": "Angekündigter Schlag"
     }
   },
   "Heat Core": {
@@ -452,7 +489,8 @@
       "pl": "Jądro skwaru",
       "pt": "Centro de Calor",
       "vi": "Pháo Cát Sục Sôi",
-      "ar": "مصدر الحرارة"
+      "ar": "مصدر الحرارة",
+      "de": "Hitzekern"
     }
   },
   "Loyal Battalion": {
@@ -464,7 +502,8 @@
       "pl": "Lojalny batalion",
       "pt": "Batalhão Leal",
       "vi": "Vệ Đội Trung Thành",
-      "ar": "الكتيبة الموالية"
+      "ar": "الكتيبة الموالية",
+      "de": "Loyales Bataillon"
     }
   },
   "Animosity": {
@@ -476,7 +515,8 @@
       "pl": "Animozja",
       "pt": "Animosidade",
       "vi": "Hận Thù Chất Chứa",
-      "ar": "العداء"
+      "ar": "العداء",
+      "de": "Feindseligkeit"
     }
   },
   "Tactical Knife": {
@@ -488,7 +528,8 @@
       "pl": "Nóż taktyczny",
       "pt": "Faca Tática",
       "vi": "Dao Găm Chiến Thuật",
-      "ar": "سكين تكتيكي"
+      "ar": "سكين تكتيكي",
+      "de": "Taktisches Messer"
     }
   },
   "Tiger Knuckles": {
@@ -500,7 +541,8 @@
       "pl": "Tygrysi kastet",
       "pt": "Soco do Tigre",
       "vi": "Tay Đấm Hổ Sắt",
-      "ar": "سكين النمر"
+      "ar": "سكين النمر",
+      "de": "Tigerschlagring"
     }
   },
   "Sheriff Shotgun": {
@@ -512,7 +554,8 @@
       "pl": "Strzelba szeryfa",
       "pt": "Espingarda do Xerife",
       "vi": "Súng Shotgun Cảnh Sát Trưởng",
-      "ar": "بندقية المأمور"
+      "ar": "بندقية المأمور",
+      "de": "Sheriff-​Schrotflinte"
     }
   },
   "All-Seer Drone": {
@@ -524,7 +567,8 @@
       "pl": "Dron Wszechwidzący",
       "pt": "Drone que Tudo Vê",
       "vi": "Drone Mắt Pháo Binh",
-      "ar": "طائرة المراقبة لكل شيء المسيّرة"
+      "ar": "طائرة المراقبة لكل شيء المسيّرة",
+      "de": "Allseher-​Drohne"
     }
   },
   "Sand Table Kit": {
@@ -536,7 +580,8 @@
       "pl": "Pustynny zestaw",
       "pt": "Kit de Mesa Tática",
       "vi": "Sa Bàn Di Động",
-      "ar": "عدة الطاولة الرملية"
+      "ar": "عدة الطاولة الرملية",
+      "de": "Portables Gefechtsfeldmodell"
     }
   },
   "Bulwark Shield": {
@@ -548,7 +593,8 @@
       "pl": "Tarcza Bastion",
       "pt": "Escudo Baluarte",
       "vi": "Khiên Bất Khuất",
-      "ar": "درع الحصن"
+      "ar": "درع الحصن",
+      "de": "Bollwerk-​Schild"
     }
   },
   "Painter Rocket Launcher": {
@@ -560,7 +606,8 @@
       "pl": "Wyrzutnia rakietowa Malarz",
       "pt": "Lança-foguetes Pintor",
       "vi": "Súng Phóng Tên Lửa Chiến Ấn",
-      "ar": "قاذفة صواريخ الرسام"
+      "ar": "قاذفة صواريخ الرسام",
+      "de": "Anstreicher-​Raketenwerfer"
     }
   },
   "Omni Keycard": {
@@ -572,7 +619,8 @@
       "pl": "Uniwersalna karta",
       "pt": "Chave Omni",
       "vi": "Thẻ Khóa Quân Dụng",
-      "ar": "المفتاح المدمج"
+      "ar": "المفتاح المدمج",
+      "de": "Omni-​Zugangskarte"
     }
   },
   "Helios-I Exo Gloves": {
@@ -584,7 +632,8 @@
       "pl": "Egzorękawice Helios-I",
       "pt": "Luvas Exo Helios-I",
       "vi": "Găng Khung Xương Helios-I",
-      "ar": "قفازات Helios-I Exo"
+      "ar": "قفازات Helios-I Exo",
+      "de": "Helios-​I Exo-​Kampfhandschuhe"
     }
   },
   "Sky Eye Holographic Field Map": {
@@ -596,7 +645,8 @@
       "pl": "Holograficzna mapa terenowa Sky Eye",
       "pt": "Mapa de Campo Holográfico Olho dos Céus",
       "vi": "Bản Đồ Chiến Trường Hologram Thiên Nhãn",
-      "ar": "خريطة المجال الهولوغرافي لعين السماء"
+      "ar": "خريطة المجال الهولوغرافي لعين السماء",
+      "de": "Holografische Gefechtskarte „Himmelsauge“"
     }
   },
   "War Cry Tactical Air Throat Mic": {
@@ -608,7 +658,8 @@
       "pl": "Taktyczny mikrofon krtaniowy Zew bitwy",
       "pt": "Laringofone Tático Grito de Guerra",
       "vi": "Micro Áp Họng Chiến Thuật Tiếng Thét Xung Trận",
-      "ar": "ميكروفون صرخة الحرب التكتيكي الجوي"
+      "ar": "ميكروفون صرخة الحرب التكتيكي الجوي",
+      "de": "Kampfbefehl-​Kehlkopfmikrofon"
     }
   },
   "Underworld Protection": {
@@ -620,7 +671,8 @@
       "pl": "Ochrona półświatka",
       "pt": "Proteção do Submundo",
       "vi": "Bảo Vệ Thế Giới Ngầm",
-      "ar": "حماية العالم السفلي"
+      "ar": "حماية العالم السفلي",
+      "de": "Schutz der Unterwelt"
     }
   },
   "Formidable Defense": {
@@ -632,7 +684,8 @@
       "pl": "Nieprzełamana obrona",
       "pt": "Defesa Formidável",
       "vi": "Phòng Thủ Ghê Gớm",
-      "ar": "الدفاع المحكم"
+      "ar": "الدفاع المحكم",
+      "de": "Beeindruckende Verteidigung"
     }
   },
   "Resilient Charge": {
@@ -644,7 +697,8 @@
       "pl": "Nieustępliwy szturm",
       "pt": "Investida Resiliente",
       "vi": "Xung Kích Bền Bỉ",
-      "ar": "الهجوم المرن"
+      "ar": "الهجوم المرن",
+      "de": "Widerstandsfähiger Angriff"
     }
   },
   "Relentless Salvos": {
@@ -656,7 +710,8 @@
       "ar": "قصف متواصل",
       "vi": "Loạt Pháo Không Ngớt",
       "pt": "Salvas implacáveis",
-      "pl": "Nieustępliwe salwy"
+      "pl": "Nieustępliwe salwy",
+      "de": "Unerbittliche Salven"
     }
   },
   "Intel Master": {
@@ -668,7 +723,8 @@
       "ar": "خبيرة الاستخبارات",
       "vi": "Bậc Thầy Tình Báo",
       "pt": "Mestre em Inteligência",
-      "pl": "Mistrz wywiadu"
+      "pl": "Mistrz wywiadu",
+      "de": "Informations-​Meister"
     }
   },
   "Fortified": {
@@ -680,7 +736,8 @@
       "ar": "محصَّن",
       "vi": "Gia Cường",
       "pt": "Fortificada",
-      "pl": "Umocnienie"
+      "pl": "Umocnienie",
+      "de": "Befestigt"
     }
   },
   "Steel Bloom": {
@@ -692,7 +749,8 @@
       "ar": "زهرة الصلب",
       "vi": "Hoa Hồng Sắt Thép",
       "pt": "Florescer de Aço",
-      "pl": "Stalowy kwiat"
+      "pl": "Stalowy kwiat",
+      "de": "Stählerne Blüte"
     }
   },
   "Armor Havoc": {
@@ -704,7 +762,8 @@
       "ar": "خراب الدروع",
       "vi": "Hủy Hoại Thiết Giáp",
       "pt": "Caos na Blindagem",
-      "pl": "Zniszczenie pancerza"
+      "pl": "Zniszczenie pancerza",
+      "de": "Panzerungs-​Chaos"
     }
   },
   "Paint Shells": {
@@ -716,7 +775,8 @@
       "ar": "قذائف الطلاء",
       "vi": "Đầu Đạn Tô Vẽ",
       "pt": "Projéteis de Tinta",
-      "pl": "Pociski barwiące"
+      "pl": "Pociski barwiące",
+      "de": "Granaten malen"
     }
   },
   "Viper's Cunning": {
@@ -728,7 +788,8 @@
       "ar": "مكر الأفعى",
       "vi": "Độc Xà Gian Xảo",
       "pt": "Astúcia da Víbora",
-      "pl": "Spryt żmii"
+      "pl": "Spryt żmii",
+      "de": "Vipers List"
     }
   },
   "Bring 'Em Home": {
@@ -740,7 +801,8 @@
       "ar": "أعدهم إلى الوطن",
       "vi": "Đưa Họ Về Nhà",
       "pt": "Traga-os para Casa",
-      "pl": "Pewny powrót do domu"
+      "pl": "Pewny powrót do domu",
+      "de": "Bringt sie nach Hause"
     }
   },
   "Cool Volition": {
@@ -752,7 +814,8 @@
       "ar": "إرادة كبيرة",
       "vi": "Ý Chí Băng Giá",
       "pt": "Volição Tranquila",
-      "pl": "Niezłomna wola"
+      "pl": "Niezłomna wola",
+      "de": "Kühle Willenskraft"
     }
   },
   "Electronic Interference": {
@@ -764,7 +827,8 @@
       "ar": "التدخل الإلكتروني",
       "vi": "Gây Nhiễu Điện Tử",
       "pt": "Interferência Eletrônica",
-      "pl": "Zakłócenia elektroniczne"
+      "pl": "Zakłócenia elektroniczne",
+      "de": "Elektronische Störung"
     }
   },
   "Mystery Course": {
@@ -776,7 +840,8 @@
       "ar": "دورة الغموض",
       "vi": "Tuyến Đường Bí Ẩn",
       "pt": "Curso Misterioso",
-      "pl": "Tajemniczy kurs"
+      "pl": "Tajemniczy kurs",
+      "de": "Geheimnisvoller Kurs"
     }
   },
   "Steel Resilience": {
@@ -788,7 +853,8 @@
       "ar": "المقاومة الفولاذية",
       "vi": "Kiên Vững Thành Đồng",
       "pt": "Resiliência de Aço",
-      "pl": "Stalowa odporność"
+      "pl": "Stalowa odporność",
+      "de": "Stählerne Widerstandsfähigkeit"
     }
   },
   "Standardized Gear": {
@@ -800,7 +866,8 @@
       "ar": "المعدات الموحدة",
       "vi": "Trang Bị Chuẩn Hóa",
       "pt": "Equipamento Padronizado",
-      "pl": "Sprzęt standaryzowany"
+      "pl": "Sprzęt standaryzowany",
+      "de": "Standardisierte Ausrüstung"
     }
   },
   "Night-Sweeper Helm": {
@@ -812,7 +879,8 @@
       "ar": "خوذة كاسحة الليل",
       "vi": "Mũ Quét Nhìn Đêm",
       "pt": "Capacete de Varredura Noturna",
-      "pl": "Kask nocnego łowcy"
+      "pl": "Kask nocnego łowcy",
+      "de": "Nachtfliegerhelm"
     }
   },
   "Flare Gun": {
@@ -824,7 +892,8 @@
       "ar": "مسدس الإشارة",
       "vi": "Súng Bắn Pháo Sáng",
       "pt": "Sinalizador",
-      "pl": "Pistolet sygnałowy"
+      "pl": "Pistolet sygnałowy",
+      "de": "Leuchtpistole"
     }
   },
   "Legacy's Bulwark": {
@@ -836,7 +905,8 @@
       "ar": "حصن الإرث",
       "vi": "Vệ Lũy Di Sản",
       "pt": "Baluarte do Legado",
-      "pl": "Bastion dziedzictwa"
+      "pl": "Bastion dziedzictwa",
+      "de": "Bollwerk des Vermächtnisses"
     }
   },
   "No Retreat": {
@@ -848,7 +918,8 @@
       "ar": "لا تتراجعوا",
       "vi": "Quyết Không Rút Lui",
       "pt": "Sem Saída",
-      "pl": "Bez odwrotu"
+      "pl": "Bez odwrotu",
+      "de": "Kein Rückzug"
     }
   },
   "Venomous Bite": {
@@ -860,7 +931,8 @@
       "ar": "العضة السامة",
       "vi": "Nhát Cắn Độc Xà",
       "pt": "Mordida Venenosa",
-      "pl": "Ukąszenie"
+      "pl": "Ukąszenie",
+      "de": "Giftiger Biss"
     }
   },
   "Adaptive Weaponry": {
@@ -872,7 +944,8 @@
       "ar": "الأسلحة التكيفية",
       "vi": "Vũ Khí Thích Ứng",
       "pt": "Armamento Adaptável",
-      "pl": "Uzbrojenie adaptacyjne"
+      "pl": "Uzbrojenie adaptacyjne",
+      "de": "Angepasste Waffen"
     }
   },
   "Light Armaments": {
@@ -884,7 +957,8 @@
       "ar": "التسلح الخفيف",
       "vi": "Khí Tài Hạng Nhẹ",
       "pt": "Armamento Leve",
-      "pl": "Lekkie uzbrojenie"
+      "pl": "Lekkie uzbrojenie",
+      "de": "Leichte Bewaffnung"
     }
   },
   "Silver-Star Handgun": {
@@ -896,7 +970,8 @@
       "ar": "مسدس النجمة الفضية",
       "vi": "Súng Lục Sao Bạc",
       "pt": "Pistola Estrela Prateada",
-      "pl": "Pistolet Srebrna Gwiazda"
+      "pl": "Pistolet Srebrna Gwiazda",
+      "de": "Silbersternpistole"
     }
   },
   "Military Map": {
@@ -908,7 +983,8 @@
       "ar": "خريطة عسكرية",
       "vi": "Bản Đồ Quân Sự",
       "pt": "Mapa Militar",
-      "pl": "Mapa wojskowa"
+      "pl": "Mapa wojskowa",
+      "de": "Militärkarte"
     }
   },
   "Moon Shadow Air Force NVG": {
@@ -920,7 +996,8 @@
       "ar": "نظارات ظل القمر للقوات الجوية",
       "vi": "Kính Nhìn Đêm Không Quân Nguyệt Ảnh",
       "pt": "NVG da Força Aérea Sombra Lunar",
-      "pl": "Lotnicze gogle noktowizyjne Moon Shadow"
+      "pl": "Lotnicze gogle noktowizyjne Moon Shadow",
+      "de": "Luftwaffen-​Nachtsichtgerät „Mondschatten“"
     }
   },
   "Hunter's Instinct": {
@@ -932,7 +1009,8 @@
       "ar": "غريزة الصياد",
       "vi": "Bản Năng Săn Mồi",
       "pt": "Instinto do Caçador",
-      "pl": "Instynkt łowcy"
+      "pl": "Instynkt łowcy",
+      "de": "Instinkt des Jägers"
     }
   },
   "Fiery Punch": {
@@ -944,7 +1022,8 @@
       "ar": "لكمة نارية",
       "vi": "Nắm Đấm Rực Lửa",
       "pt": "Soco Ardente",
-      "pl": "Ognista pięść"
+      "pl": "Ognista pięść",
+      "de": "Feuriger Schlag"
     }
   },
   "Peregrine Air Tactical Kneeboard": {
@@ -956,7 +1035,8 @@
       "ar": "اللوح التكتيكي للطيران",
       "vi": "Bảng Đeo Đùi Chiến Thuật Không Quân Chim Cắt",
       "pt": "Prancheta Tática Aérea Peregrine",
-      "pl": "Panel taktyczny Sokół"
+      "pl": "Panel taktyczny Sokół",
+      "de": "Luftkampf-​Kniebrett „Wanderfalke“"
     }
   },
   "Directed Threat": {
@@ -968,7 +1048,8 @@
       "ar": "التهديد الموجه",
       "vi": "Hiểm Họa Trực Tiếp",
       "pt": "Ameaça Direta",
-      "pl": "Ukierunkowane zagrożenie"
+      "pl": "Ukierunkowane zagrożenie",
+      "de": "Gezielte Bedrohung"
     }
   },
   "System Override": {
@@ -980,7 +1061,8 @@
       "ar": "تجاوز النظام",
       "vi": "Chiếm Quyền Hệ Thống",
       "pt": "Sobreposição do Sistema",
-      "pl": "Nadpisanie systemu"
+      "pl": "Nadpisanie systemu",
+      "de": "Systemüberschreibung"
     }
   },
   "Fortified Mast": {
@@ -992,7 +1074,8 @@
       "ar": "الصاري المحصّن",
       "vi": "Cột Buồm Kiên Cố",
       "pt": "Mastro Fortificado",
-      "pl": "Wzmocniony maszt"
+      "pl": "Wzmocniony maszt",
+      "de": "Verstärkter Mast"
     }
   },
   "Endurance Surge": {
@@ -1004,7 +1087,8 @@
       "ar": "انفجار الصلابة",
       "vi": "Tinh Thần Kiên Định",
       "pt": "Onda de Resistência",
-      "pl": "Napływ wytrzymałości"
+      "pl": "Napływ wytrzymałości",
+      "de": "Ausdauer-​Schub"
     }
   },
   "Bastion Fleet": {
@@ -1016,7 +1100,8 @@
       "ar": "أسطول الحصن",
       "vi": "Hạm Đội Thành Lũy",
       "pt": "Frota Bastião",
-      "pl": "Flota bastionowa"
+      "pl": "Flota bastionowa",
+      "de": "Bastionsflotte"
     }
   },
   "Sea Ghost": {
@@ -1028,7 +1113,8 @@
       "ar": "شبح البحر",
       "vi": "Bóng Ma Dưới Biển",
       "pt": "Fantasma do Mar",
-      "pl": "Morski duch"
+      "pl": "Morski duch",
+      "de": "Meeresgeist"
     }
   },
   "Blood of Del Rio": {
@@ -1040,7 +1126,8 @@
       "ar": "دماء ديل ريو",
       "vi": "Dòng Máu Del Rio",
       "pt": "Sangue de Del Rio",
-      "pl": "Krew Del Rio"
+      "pl": "Krew Del Rio",
+      "de": "Del Rios Blut"
     }
   },
   "Wavebreaker": {
@@ -1052,7 +1139,8 @@
       "ar": "مخترق الأمواج",
       "vi": "Huyền Thoại Lão Binh",
       "pt": "Quebra-ondas",
-      "pl": "Poskramiacz fal"
+      "pl": "Poskramiacz fal",
+      "de": "Wellenbrecher"
     }
   },
   "Battle-Hardened": {
@@ -1064,7 +1152,8 @@
       "ar": "متمرس المعارك",
       "vi": "Tàu Bất Khả Chìm",
       "pt": "Endurecido pela Batalha",
-      "pl": "Zaprawiona w boju"
+      "pl": "Zaprawiona w boju",
+      "de": "Kampferprobt"
     }
   },
   "Like Fish to Water": {
@@ -1076,7 +1165,8 @@
       "ar": "مثل سمكة في الماء",
       "vi": "Như Cá Gặp Nước",
       "pt": "Como um Peixe",
-      "pl": "Jak ryba w wodzie"
+      "pl": "Jak ryba w wodzie",
+      "de": "Wie ein Fisch im Wasser"
     }
   },
   "Final Defense": {
@@ -1088,7 +1178,8 @@
       "ar": "الدفاع الأخير",
       "vi": "Phòng Tuyến Cuối Cùng",
       "pt": "Defesa Final",
-      "pl": "Ostateczna obrona"
+      "pl": "Ostateczna obrona",
+      "de": "Endverteidigung"
     }
   },
   "Abyssal Echo": {
@@ -1100,7 +1191,8 @@
       "ar": "صدى الأعماق",
       "vi": "Dư Âm Rãnh Biển",
       "pt": "Eco Abissal",
-      "pl": "Echo otchłani"
+      "pl": "Echo otchłani",
+      "de": "Echo der Tiefe"
     }
   },
   "Bold Stratagem": {
@@ -1112,7 +1204,8 @@
       "ar": "الحيلة الجريئة",
       "vi": "Mưu Kế Táo Bạo",
       "pt": "Plano Ousado",
-      "pl": "Przebiegły podstęp"
+      "pl": "Przebiegły podstęp",
+      "de": "Kühne Strategie"
     }
   },
   "Mariner's Resolve": {
@@ -1124,7 +1217,8 @@
       "ar": "عزم البحارة",
       "vi": "Quyết Tâm Thủy Thủ",
       "pt": "Determinação do Fuzileiro",
-      "pl": "Determinacja marynarza"
+      "pl": "Determinacja marynarza",
+      "de": "Entschlossenheit des Seefahrers"
     }
   },
   "Waterproof Handheld": {
@@ -1136,7 +1230,8 @@
       "ar": "جهاز محمول مقاوم للماء",
       "vi": "Bộ Đàm Cầm Tay Chống Nước",
       "pt": "Dispositivo Portátil à Prova d'Água",
-      "pl": "Wodoodporny zestaw łącznościowy"
+      "pl": "Wodoodporny zestaw łącznościowy",
+      "de": "Wasserdichtes Handgerät"
     }
   },
   "Devil Ray Drone": {
@@ -1148,7 +1243,8 @@
       "ar": "مسيّرة الشيطان",
       "vi": "Drone Cá Đuối Ma",
       "pt": "Drone Arraia Diabólica",
-      "pl": "Dron Diabelski promień"
+      "pl": "Dron Diabelski promień",
+      "de": "Teufelsrochen-​Drohne"
     }
   },
   "Frogman Handheld Sonar Detector": {
@@ -1160,7 +1256,8 @@
       "ar": "جهاز سونار \\\"فروغمان\\\" المحمول",
       "vi": "Máy Dò Sonar Cầm Tay Người Nhái",
       "pt": "Detector de Sonares Portátil Frogman",
-      "pl": "Ręczny wykrywacz sonarowy Płetwonurek"
+      "pl": "Ręczny wykrywacz sonarowy Płetwonurek",
+      "de": "Hand-​Sonardetektor für Froschmänner"
     }
   },
   "Sawtooth Harpoon": {
@@ -1172,7 +1269,8 @@
       "ar": "الحربة المسننة",
       "vi": "Súng Phóng Lao Cá Mập Răng Cưa",
       "pt": "Arpão Serrilhado",
-      "pl": "Harpun Piła"
+      "pl": "Harpun Piła",
+      "de": "Sägezahn-​Harpune"
     }
   },
   "Seafox Goggles": {
@@ -1184,7 +1282,8 @@
       "ar": "نظارات ثعلب البحر",
       "vi": "Ống Nhòm Cáo Biển",
       "pt": "Óculos Marítimos",
-      "pl": "Gogle Seafox"
+      "pl": "Gogle Seafox",
+      "de": "Seefuchs-​Brille"
     }
   },
   "Tactical Watch": {
@@ -1196,7 +1295,8 @@
       "ar": "الساعة التكتيكية",
       "vi": "Đồng Hồ Chiến Thuật",
       "pt": "Relógio Tático",
-      "pl": "Zegarek taktyczny"
+      "pl": "Zegarek taktyczny",
+      "de": "Taktische Uhr"
     }
   }
 }

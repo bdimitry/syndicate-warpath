@@ -1139,5 +1139,23 @@
     ],
     "career": "Ship Captain",
     "country": "UK"
+  },
+  "chief-justice": {
+    "name": "Chief Justice",
+    "fullName": "",
+    "biography": "",
+    "labels": [
+      "Artillery"
+    ]
+  },
+  "rusty": {
+    "name": "Rusty",
+    "fullName": "Russell Turner",
+    "biography": "",
+    "labels": [
+      "Tank",
+      "Field",
+      "Skills"
+    ]
   }
 }

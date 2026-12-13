@@ -1,54 +1,55 @@
 {
-  "title": "Recherche : le parcours conseillé par SyndiCate",
-  "intro": "L'économie et les honneurs de la ville d'abord, puis concentrez-vous sur une unité principale. Suivez les étapes dans l'ordre au lieu de diffuser la recherche sur chaque type de troupe.",
+  "title": "Quelles recherches lancer en premier ?",
+  "intro": "Chez SyndiCate, nous commençons par l’industrie. En parallèle, progressez dans les Honneurs de la ville et débloquez le niveau 120 pour votre unité principale. Ensuite, concentrez-vous sur une branche à la fois.",
   "tag": "RECHERCHE / DÉVELOPPEMENT",
   "back": "Retour à la maison",
   "ready": "Lire le guide",
-  "toc": "Parcours de progression",
-  "parallel": "Trois pistes parallèles",
-  "finish": "Quand passer à autre chose",
-  "summary": "Industrie + Industrie avancée → Honneurs de la ville terminés → Cap niveau 200 → Première carte d'unité cible → développement équilibré.",
+  "stageLink": "Voir le détail de l’étape",
+  "toc": "Ordre des recherches",
+  "parallel": "Trois axes en parallèle",
+  "finish": "Quand passer à la suite ?",
+  "summary": "Terminez les deux branches industrielles, complétez les Honneurs de la ville, puis débloquez le niveau 200 pour une faction et visez votre première carte d’unité.",
   "stages": [
     {
-      "title": "Économie, parcours City Honors et niveau 120",
-      "text": "Votre principale priorité est de maximiser pleinement l’industrie et l’industrie avancée. En parallèle, travaillez à la recherche finale des City Honors et débloquez le plafond de niveau 120 pour l’unité de combat de votre choix.",
+      "title": "Industrie, Honneurs de la ville et niveau 120",
+      "text": "Donnez la priorité aux branches Industrie et Industrie avancée. Limitez les recherches militaires à celles qui débloquent le niveau 120 pour votre unité principale. Dans les Honneurs de la ville, avancez vers la dernière recherche.",
       "tracks": [
         [
           "Économie",
-          "Max les deux branches industrielles. Ne les abandonnez pas pour de vastes recherches militaires."
+          "Terminez les deux branches industrielles. Vérifiez aussi les toutes premières recherches de chaque branche."
         ],
         [
           "Honneurs de la ville",
-          "Atteignez la recherche finale en mettant à niveau les nœuds intermédiaires uniquement dans la mesure où les prérequis l'exigent. L’achèvement complet de l’ensemble de la branche vient ensuite."
+          "Au premier passage, prenez juste les niveaux nécessaires pour atteindre la recherche suivante sur le chemin de Liberator."
         ],
         [
-          "Unité centrale",
-          "Recherchez le plafond de niveau 120 pour l’unité dont vous avez besoin. Cela déverrouille le capuchon ; il ne nivelle pas automatiquement l'unité à 120."
+          "Unité principale",
+          "Débloquez le niveau 120 pour l’unité que vous utilisez le plus au combat. Il vous restera à faire monter l’unité en niveau."
         ]
       ],
-      "gate": "Les deux branches industrielles sont terminées, la route vers la recherche finale des honneurs de la ville est dégagée et le plafond de niveau 120 de l’unité cible est débloqué."
+      "gate": "Les deux branches industrielles sont terminées, Liberator est accessible et vous pouvez faire progresser votre unité principale jusqu’au niveau 120."
     },
     {
-      "title": "Maximiser pleinement les honneurs de la ville",
-      "text": "Revenez aux nœuds restants et maximisez toutes les recherches sur les honneurs de la ville. La première étape suivait des prérequis minimum ; complétez maintenant toute la branche.",
-      "gate": "Chaque nœud de recherche City Honors est au maximum."
+      "title": "Terminez les Honneurs de la ville",
+      "text": "Reprenez les niveaux laissés de côté. Si vous voyez une recherche de combat avancé à 60–120 points, par exemple, réservez ces points pour le prochain niveau des Honneurs.",
+      "gate": "Parcourez toute la branche et vérifiez que chaque recherche a atteint le niveau maximum."
     },
     {
-      "title": "Débloquez le plafond de niveau 200 pour votre première faction",
-      "text": "Dans le plan SyndiCate, terminez City Honors, puis débloquez le plafond de niveau 200 pour la faction de votre unité principale.",
-      "gate": "Le plafond de niveau 200 est ouvert pour la faction de votre unité principale."
+      "title": "Débloquez le niveau 200 pour une faction",
+      "text": "Repérez la faction de votre unité principale. Une fois les Honneurs terminés, débloquez le niveau 200 pour cette faction.",
+      "gate": "Vérifiez dans la description de la recherche que le niveau 200 est accessible à la faction choisie."
     },
     {
-      "title": "Un type d'unité, jusqu'à la première carte cible",
-      "text": "Développez des recherches avancées pour un type d’unité nécessaire jusqu’à ce que vous obteniez la première carte pour votre unité cible. Ne suivez pas plusieurs chemins tout aussi profonds à la fois.",
-      "gate": "La première carte cible du chemin de recherche choisi est obtenue."
+      "title": "Obtenez la première carte de votre unité",
+      "text": "Dans les recherches avancées, choisissez le type de troupe qui vous intéresse. Suivez cette branche jusqu’à la première carte de l’unité visée.",
+      "gate": "Une fois cette carte obtenue, choisissez votre prochain objectif."
     },
     {
-      "title": "Équilibrez progressivement les recherches dont vous avez besoin",
-      "text": "Après cette étape, améliorez progressivement les recherches pertinentes pour votre armée et ses tâches. Équilibré signifie parmi les chemins utiles, pas des dépenses égales dans chaque branche.",
-      "gate": "Maintenez un équilibre utile pour votre armée actuelle."
+      "title": "Quelle unité renforcer ensuite ?",
+      "text": "Après la première carte, repérez une difficulté que votre armée rencontre au combat. Choisissez une recherche qui y répond et menez-la à terme.",
+      "gate": "Une fois la recherche terminée, examinez de nouveau votre formation avant de choisir la suivante."
     }
   ],
-  "reminder": "City Honors comporte deux phases distinctes : d'abord suivre les prérequis minimum vers la recherche finale, puis maximiser l'ensemble de la branche. La recherche sur le plafond de niveau 200 n’intervient qu’après cela.",
-  "attribution": "Politique de progression fournie par la direction du SyndiCate. Les noms et coûts des nœuds individuels ne sont pas devinés ; choisissez-les pour votre unité cible dans le jeu."
+  "reminder": "L’accès à Liberator marque la fin du premier passage. Avant de viser le niveau 200, revenez sur les niveaux manquants des Honneurs de la ville.",
+  "attribution": "La direction de SyndiCate recommande cet ordre de recherche."
 }

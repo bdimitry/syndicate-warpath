@@ -2,16 +2,16 @@
   "label": "Pourquoi cela aide",
   "home": "Commencez par votre contrainte actuelle : les copies manquantes signifient le guide des unités ; les matériaux manquants désignent les pièces ; des priorités floues signifient recherche. Résolvez un problème spécifique, puis utilisez le calendrier pour gagner des récompenses supplémentaires grâce aux actions dont vous avez déjà besoin.",
   "research": [
-    "Les bonus économiques soutiennent de nombreuses améliorations ultérieures : les revenus en ressources et la vitesse de développement déterminent la fréquence à laquelle vous pouvez améliorer l'armée. SyndiCate donne la priorité à cette fondation, tandis que les City Honors et le niveau 120 préservent la progression de l'événement et une unité de combat utilisable. Avec une file d'attente, des chemins alternés ; les objectifs parallèles ne nécessitent pas d'achat de files d'attente.",
-    "City Honors améliore le score des événements et l’accès aux récompenses. Après avoir atteint le chemin clé, terminer la branche renforce d’autres actions utiles. Les récompenses des cycles ultérieurs peuvent alors soutenir le développement avant que les fournitures ne soient utilisées dans la recherche militaire approfondie.",
-    "Un plafond de niveau 200 ne nivelle pas l'unité à votre place ; les mises à niveau réelles coûtent toujours des ressources. Ce plan construit d’abord un soutien économique et événementiel, puis investit dans une unité principale. Débloquer les plafonds pour de nombreuses unités crée plusieurs demandes coûteuses à la fois.",
-    "Un chemin cible terminé atteint une carte spécifique. Répartir les mêmes fournitures entre plusieurs types peut laisser chaque chemin inachevé. La première carte cible est une étape claire à laquelle il faut réévaluer les priorités.",
-    "Une fois que l’unité centrale a atteint son objectif, de nouvelles dépenses dans une seule branche pourraient laisser d’autres faiblesses sans surveillance. Comparez les prochains avantages de la recherche avec les contraintes actuelles de votre armée et de votre économie. L’équilibre signifie répondre à des besoins utiles, et non à des niveaux égaux partout."
+    "L’industrie facilite la préparation des améliorations suivantes. Les deux autres axes vous permettent de viser les récompenses des événements et de faire progresser votre unité. Si vous n’avez qu’une file de recherche, alternez entre les trois axes.",
+    "Les Honneurs vous aident à marquer des points lors des événements. En terminant la branche plus tôt, vous profitez plus vite de ces bonus.",
+    "Vous aurez encore besoin de ressources pour faire progresser l’unité. En débloquant plusieurs factions en même temps, il vous en restera moins pour votre unité principale.",
+    "Si vous partagez vos points entre deux types d’unités, vous risquez d’en manquer avant d’avoir obtenu la moindre carte.",
+    "Une autre unité peut désormais avoir davantage besoin de renfort. Vos branches peuvent rester à des niveaux différents tout en répondant aux besoins de votre formation."
   ],
   "researchTracks": [
-    "Le progrès économique soutient ce compte, et pas seulement un type de troupes. Les bonus utiles antérieurs profitent davantage aux actions qui suivent.",
-    "Les conditions préalables minimales permettent aux fournitures d'avancer vers l'effet utile final. Maximiser chaque nœud intermédiaire en premier retarde ce résultat ; l'achèvement complet vient ensuite.",
-    "Une unité utilisable est toujours nécessaire pour le combat et les tâches liées au développement économique. Un objectif de niveau maximum fournit ce minimum sans répartir les ressources sur plusieurs types."
+    "Plus tôt vous obtenez les bonus industriels, plus vos améliorations futures pourront en bénéficier.",
+    "Porter immédiatement chaque recherche au maximum retarde l’accès à Liberator. Vous reviendrez sur les niveaux manquants à l’étape suivante.",
+    "Votre unité principale peut ainsi progresser pendant les recherches industrielles. Les autres unités peuvent attendre."
   ],
   "units": {
     "tiers": "Les niveaux Star définissent les exigences d’assemblage ; les niveaux d’expérience servent un objectif différent. Une unité avec une grande expérience peut toujours ne pas avoir le bon niveau d'étoile pour le matériel requis.",
@@ -31,19 +31,19 @@
   },
   "events": {
     "days": [
-      "La collecte fournit de toute façon des ressources utiles ; une étape de correspondance ajoute des récompenses sans coupons ni rushes. Continuez à vous rassembler les autres jours également.",
-      "Les gains de puissance et l’utilisation précipitée ont des scores différents. Faites correspondre la progression de base utile à l’étape ; conserver des clés limitées jusqu'à ce que la liste de notation les inclue explicitement.",
-      "Commencez la recherche à l’avance et alignez son achèvement sur une étape de notation de puissance. La file d'attente continue d'avancer ; évaluer séparément les scores de pointe.",
-      "Les coupons sont faciles à conserver pour leur journée de notation. Le dessin peut alors également rapporter des récompenses d'événement, mais ne changez jamais de faction ni n'assemblez des unités indésirables juste pour des points.",
-      "Deux options de développement vous permettent de terminer celle qui est la plus utile. Un bâtiment inutilement coûteux peut coûter plus cher que sa récompense d'événement.",
-      "Les points ici dépendent des dépenses urgentes éligibles. Accélérez la production ou la recherche utile au lieu de consommer des fournitures simplement parce que c'est samedi.",
-      "La journée mixte est une autre fenêtre pour des tâches et des récompenses utiles, pas une raison pour vider les stocks avant la fin du week-end."
+      "La collecte fournit des ressources utiles. Une étape compatible peut ajouter des récompenses sans dépenser de coupons ni d’accélérations. Continuez à collecter les autres jours.",
+      "Les gains de puissance et les accélérations sont comptabilisés séparément. Adaptez les travaux à l’étape et gardez vos clés jusqu’à ce qu’elles figurent dans le barème.",
+      "Commencez en avance pour terminer la recherche quand le gain de puissance rapporte des points. La file reste active. Vérifiez à part le barème des accélérations.",
+      "Gardez les coupons pour le jour où les tirages rapportent aussi des récompenses. Évitez de changer de faction ou d’assembler des unités inutiles juste pour les points.",
+      "Choisissez l’amélioration la plus utile. Un bâtiment superflu risque de coûter plus que la récompense obtenue.",
+      "Seules les accélérations admises rapportent des points. Utilisez-les pour des travaux utiles et gardez le reste pour plus tard.",
+      "Cette journée offre une autre occasion de progresser et de gagner des récompenses. Inutile de vider vos réserves avant la fin de la semaine."
     ],
     "steps": [
-      "Un événement peut marquer une action alors que l'autre ne le fait pas. Cocher les deux évite de gagner seulement une partie des récompenses attendues.",
-      "Les récompenses ont des seuils. Les fournitures qui ne peuvent pas atteindre la prochaine récompense choisie peuvent être plus utiles conservées pour une autre étape.",
-      "Le score correspondant rapporte plus de récompenses pour la même action utile. Cela permet d'économiser des fournitures plutôt que d'exiger des dépenses supplémentaires inutiles.",
-      "Les points d’étape ne sont pas reportés. Après votre objectif, le reste peut atteindre une autre récompense dans une fenêtre de correspondance ultérieure."
+      "Une action peut compter pour un seul événement. En vérifiant les deux, vous évitez de manquer une partie des récompenses visées.",
+      "Si vos réserves ne suffisent pas pour le seuil suivant, les conserver pour une autre étape peut être plus utile.",
+      "Une même action utile peut alors rapporter plus de récompenses sans dépenses supplémentaires.",
+      "Les points ne passent pas à l’étape suivante. Vos réserves, elles, peuvent suffire à atteindre un nouveau seuil plus tard."
     ],
     "honors": "Battle Honors ajoute des statues d'officiers, de sorte que les mêmes dépenses prévues peuvent rapporter un ensemble de récompenses plus utiles. Cela ne rend pas chaque dépense rentable : comparez les étapes réalisables, les récompenses réelles et le développement que vous retarderiez.",
     "plan": "Avoir des fournitures ne justifie pas en soi une dépense. Les quatre contrôles alignent le développement du compte sur les récompenses plutôt que de les mettre en concurrence pour la même ressource.",

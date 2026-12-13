@@ -24,7 +24,10 @@ import tools.jackson.databind.*;
 import tools.jackson.databind.node.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-@SpringBootTest(webEnvironment=SpringBootTest.WebEnvironment.RANDOM_PORT)
+@SpringBootTest(webEnvironment=SpringBootTest.WebEnvironment.RANDOM_PORT, properties={
+    "server.address=127.0.0.1", "syndicate.import-recommendations=false",
+    "syndicate.site-url=http://127.0.0.1:4795/"
+})
 class BuildHttpTest {
     static final Network network=Network.newNetwork();
     static final PostgreSQLContainer pg=new PostgreSQLContainer("postgres:16-alpine");
@@ -33,7 +36,7 @@ class BuildHttpTest {
     static void configure(DynamicPropertyRegistry props) throws Exception {
         pg.withNetwork(network).withNetworkAliases("postgres").start();
         var createReader=pg.execInContainer("psql","-v","ON_ERROR_STOP=1","-U",pg.getUsername(),"-d",pg.getDatabaseName(),"-c",
-            "create role anon; create role web_reader login password 'local-reader'; grant anon to web_reader;");
+            "create role anon; create role authenticated; create role web_reader login password 'local-reader'; grant anon to web_reader;");
         assertEquals(0,createReader.getExitCode(),createReader.getStderr());
         auth=HttpServer.create(new InetSocketAddress("127.0.0.1",0),0);
         auth.createContext("/auth/v1/user", exchange -> {
@@ -54,12 +57,14 @@ class BuildHttpTest {
     @AfterAll static void stop(){if(auth!=null)auth.stop(0);pg.stop();network.close();}
     @Autowired JdbcTemplate db;
     @Autowired ObjectMapper json;
+    @Autowired Catalog catalog;
+    @Autowired BuildStore store;
     @LocalServerPort int port;
     RestTestClient client;
     ObjectNode build;
     @BeforeEach void reset() throws Exception {
-        db.execute("truncate builds");
-        client=RestTestClient.bindToServer().baseUrl("http://localhost:"+port).build();
+        db.execute("truncate builds, archived_guide_variants");
+        client=RestTestClient.bindToServer().baseUrl("http://127.0.0.1:"+port).build();
         build=(ObjectNode)json.readTree(new ClassPathResource("light-tank.json").getInputStream());
     }
     EntityExchangeResult<JsonNode> send(HttpMethod method,String path,JsonNode body,String token){
@@ -69,6 +74,65 @@ class BuildHttpTest {
         return request.exchange().returnResult(JsonNode.class);
     }
     EntityExchangeResult<JsonNode> post(ObjectNode b){return send(HttpMethod.POST,"/api/builds",b,null);}
+    @Test void textValidationBeforePublicationOrAdminEdits() {
+        for (String field : List.of("nickname", "description")) {
+            var invalid=build.deepCopy().put(field, "a\0b");
+            for (var result : List.of(post(invalid), send(HttpMethod.POST,"/api/admin/builds",invalid,"admin"))) {
+                assertEquals(422, result.getStatus().value());
+                assertEquals(field, result.getResponseBody().get("field").asString());
+            }
+        }
+        assertEquals(0,db.queryForObject("select count(*) from builds",Integer.class));
+        var id=post(build.put("nickname","  🎯  ")).getResponseBody().get("id").asString();
+        for (String field : List.of("nickname", "description")) {
+            var patch=json.createObjectNode().put(field,"a\0b");
+            var result=send(HttpMethod.PATCH,"/api/admin/builds/"+id+"/"+field,patch,"admin");
+            assertEquals(422,result.getStatus().value());
+            assertEquals(field,result.getResponseBody().get("field").asString());
+        }
+        assertEquals("🎯",db.queryForObject("select data->>'nickname' from builds",String.class));
+        assertThrows(Catalog.Invalid.class, () -> Catalog.nickname(String.valueOf(Character.MIN_HIGH_SURROGATE)));
+        assertThrows(Catalog.Invalid.class, () -> Catalog.description(String.valueOf(Character.MAX_LOW_SURROGATE)));
+    }
+
+    @Test void dailyVisitsCountViewsAndOnlyDistinctIdentifiedVisitors() {
+        db.execute("truncate daily_visitor_ids, site_visits");
+        db.execute("insert into daily_visitor_ids values ((now() at time zone 'UTC')::date-1,gen_random_uuid())");
+        db.execute("insert into site_visits(day,views) values ((now() at time zone 'UTC')::date-1,5)");
+        String first=UUID.randomUUID().toString();
+        for (String visitor : List.of(first,first,UUID.randomUUID().toString(),"")) {
+            client.post().uri("/api/visits").contentType(MediaType.APPLICATION_FORM_URLENCODED)
+                .body(visitor.isEmpty()?"":"visitor="+visitor).exchange().expectStatus().isNoContent();
+        }
+        assertEquals(2,db.queryForObject("select count(*) from daily_visitor_ids",Integer.class));
+        String report="/api/admin/visits";
+        assertEquals(401,send(HttpMethod.GET,report,null,null).getStatus().value());
+        assertEquals(401,send(HttpMethod.GET,report,null,"expired").getStatus().value());
+        assertEquals(403,send(HttpMethod.GET,report,null,"player").getStatus().value());
+        var result=send(HttpMethod.GET,report,null,"admin");
+        assertEquals(200,result.getStatus().value());
+        assertEquals("no-store",result.getResponseHeaders().getCacheControl());
+        var days=result.getResponseBody();
+        assertEquals(30,days.size());
+        assertEquals(5,days.get(28).get("views").asInt());
+        assertTrue(days.get(28).get("visitors").isNull());
+        var today=days.get(29);
+        assertEquals(4,today.get("views").asInt());
+        assertEquals(2,today.get("visitors").asInt());
+        assertEquals(Set.of("date","views","visitors"),today.propertyNames());
+    }
+
+    @Test void readerRolesCanOnlyReadPublishedTables() {
+        for (String role : List.of("anon","authenticated")) {
+            for (String table : List.of("builds","archived_guide_variants","skill_analogs","daily_visitor_ids","site_visits")) {
+                boolean publicTable=!List.of("daily_visitor_ids","site_visits").contains(table);
+                assertEquals(publicTable,db.queryForObject("select has_table_privilege(?,?,'SELECT')",Boolean.class,role,table));
+                assertFalse(db.queryForObject("select has_table_privilege(?,?,'INSERT, UPDATE, DELETE, TRUNCATE')",Boolean.class,role,table));
+                assertTrue(db.queryForObject("select relrowsecurity from pg_class where oid=?::regclass",Boolean.class,table));
+            }
+        }
+    }
+
     @Test void buildDescriptionLimitsAndDuplicates() {
         String text="🎯".repeat(400);
         build.put("description",text+"!");
@@ -220,6 +284,32 @@ class BuildHttpTest {
         assertEquals(403,send(HttpMethod.DELETE,path,null,"player").getStatus().value());
         assertEquals(204,send(HttpMethod.DELETE,path,null,"admin").getStatus().value());
         assertEquals(0,db.queryForObject("select count(*) from builds where id=?::uuid",Integer.class,id));
+        assertEquals(404,send(HttpMethod.DELETE,path,null,"admin").getStatus().value());
+    }
+
+    @Test void deletingRecommendationKeepsOtherBuildsAndSurvivesReimport() throws Exception {
+        var importer=new RecommendationImport(catalog,store,json);
+        importer.run(null);
+        var original=db.queryForList("select id from builds order by id",UUID.class);
+        assertTrue(original.size()>1);
+        var id=db.queryForObject("select id from builds where jsonb_array_length(data->'sourcePages')>1 limit 1",UUID.class);
+        var sources=db.queryForList("select jsonb_array_elements_text(data->'sourcePages') from builds where id=?",String.class,id);
+        assertEquals(204,send(HttpMethod.DELETE,"/api/admin/builds/"+id,null,"admin").getStatus().value());
+        assertTrue(sources.stream().allMatch(store::deletedSource));
+        importer.run(null);
+        assertEquals(original.stream().filter(other->!other.equals(id)).toList(),
+            db.queryForList("select id from builds order by id",UUID.class));
+    }
+
+    @Test void onlyAdminCanSuppressOneGuideVariant() {
+        var path="/api/admin/guide-variants/deleted";
+        var body=json.createObjectNode().put("anchor","pair-example").put("variant","original");
+        assertEquals(401,send(HttpMethod.PUT,path,body,null).getStatus().value());
+        assertEquals(403,send(HttpMethod.PUT,path,body,"player").getStatus().value());
+        assertFalse(store.deletedSource("artillery#pair-example"));
+        assertEquals(204,send(HttpMethod.PUT,path,body,"admin").getStatus().value());
+        assertTrue(store.deletedSource("artillery#pair-example"));
+        assertFalse(store.deletedSource("artillery#pair-other"));
     }
 
     @Test void onlyAdminsCanRenameOrClearBuildAuthor() {

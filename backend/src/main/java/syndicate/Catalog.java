@@ -48,6 +48,23 @@ class Catalog {
         if (!valid) throw new Invalid(code, field);
     }
 
+    // PostgreSQL JSONB cannot represent NUL or isolated UTF-16 surrogate halves.
+    static boolean validText(String text) {
+        return text != null && text.codePoints().noneMatch(c ->
+            c == 0 || (c >= Character.MIN_SURROGATE && c <= Character.MAX_SURROGATE));
+    }
+
+    static String nickname(String text) {
+        require(validText(text), "INVALID_NICKNAME", "nickname");
+        return text.strip();
+    }
+
+    static String description(String text) {
+        require(validText(text) && text.codePointCount(0, text.length()) <= 400,
+            "INVALID_DESCRIPTION", "description");
+        return text.strip();
+    }
+
     Tasks tasks(Tasks value) {
         require(value != null && contains(rules.get("tasks"), value.primary()), "INVALID_TASK", "tasks.primary");
         var additional = value.additional() == null ? List.<String>of() : value.additional();
@@ -78,11 +95,13 @@ class Catalog {
         result.put("commander", p.commander()); result.put("adjutant", p.adjutant());
         result.put("tasks", tasks(p.tasks())); result.put("status", status);
         result.put("tier", commander.path("specialBar").asBoolean() || adjutant.path("specialBar").asBoolean() ? "P2W" : "F2P");
-        if (p.nickname()!=null && !p.nickname().isBlank()) result.put("nickname",p.nickname().strip());
+        if (p.nickname()!=null) {
+            var text=nickname(p.nickname());
+            if (!text.isEmpty()) result.put("nickname",text);
+        }
         if (p.description()!=null) {
-            var text=p.description();
-            require(text.codePointCount(0,text.length())<=400 && text.indexOf(0)<0,"INVALID_DESCRIPTION","description");
-            if (!text.isBlank()) result.put("description",text.strip());
+            var text=description(p.description());
+            if (!text.isEmpty()) result.put("description",text);
         }
         var now = java.time.Instant.now().toString();
         result.put("createdAt",now); result.put("updatedAt",now);

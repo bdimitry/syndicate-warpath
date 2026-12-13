@@ -1,1 +1,36 @@
-{"name":"syndicate-warpath","private":true,"version":"0.1.0","type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build && node scripts/prerender.mjs","preview":"vite preview --host 127.0.0.1"},"dependencies":{"@supabase/supabase-js":"^2.119.2","react":"^19.2.0","react-dom":"^19.2.0"},"devDependencies":{"playwright":"^1.58.2","vite":"^7.2.0"}}
+{
+  "name": "syndicate-warpath",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node scripts/prerender.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "check:locales": "node scripts/check-locales.mjs",
+    "check:game": "node scripts/check-game-data.mjs",
+    "check:assets": "node scripts/check-assets.mjs",
+    "check:seo": "node scripts/check-seo.mjs",
+    "check:players": "node scripts/check-player-flows.mjs",
+    "check:navigation": "node scripts/check-navigation.mjs",
+    "check:builds": "node scripts/check-build-pages.mjs --isolated",
+    "check:build-admin": "node scripts/check-build-admin.mjs",
+    "check:matrix": "node scripts/check-matrix.mjs",
+    "check:contrast": "node scripts/check-contrast.mjs",
+    "measure": "node scripts/measure.mjs",
+    "measure:lab": "node scripts/check-lab.mjs",
+    "check:captures": "node scripts/check-game-data.mjs --require-captures",
+    "check:static": "npm run check:locales && npm run check:game && npm run check:assets && npm run check:seo",
+    "check:browser": "npm run check:navigation && npm run check:players && npm run check:builds && npm run check:contrast && npm run check:matrix",
+    "test": "npm run build && npm run check:static && npm run check:browser"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2",
+    "vite": "^7.2.0"
+  }
+}

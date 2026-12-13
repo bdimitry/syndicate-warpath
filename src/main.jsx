@@ -1,3 +1,5 @@
+import './styles';
+import {loadGuide} from './pageLoaders';
 import React from 'react';
 import {createRoot} from 'react-dom/client';
 import App from './App';
@@ -15,13 +17,24 @@ function preferredLanguage() {
 
 const url = new URL(location.href);
 const route = readRoute(url);
-const lang = route.lang ?? preferredLanguage();
-if (url.searchParams.has('page') || url.searchParams.has('lang')) {
+const legacyGermanCatalog = route.page === "officers" && url.searchParams.get("catalog") === "de";
+const lang = (legacyGermanCatalog ? "de" : route.lang) ?? preferredLanguage();
+if (route.page !== '404' && (legacyGermanCatalog || url.searchParams.has('page') || url.searchParams.has('lang'))) {
+  if (legacyGermanCatalog) url.searchParams.delete('catalog');
   url.pathname = pageUrl(lang,route.page);
   url.searchParams.delete('page');
   url.searchParams.delete('lang');
   location.replace(url);
 } else {
+  const metadata = document.getElementById('guide-summaries');
+  const summaries = metadata ? JSON.parse(metadata.textContent) : (await import('./pageData')).summaries;
+  if (route.page==='404' && !document.querySelector('meta[name="robots"]')) {
+    const meta=document.createElement('meta');
+    meta.name='robots';
+    meta.content='noindex,follow';
+    document.head.append(meta);
+  }
+  const Guide = await loadGuide(route.page);
   startApi();
   if (apiOrigin && !['admin','traffic'].includes(route.page)) {
     const record = () => {
@@ -39,5 +52,5 @@ if (url.searchParams.has('page') || url.searchParams.has('lang')) {
     if (navigator.locks) navigator.locks.request('syndicate-daily-visitor',record);
     else void record();
   }
-  createRoot(document.getElementById('root')).render(<App initialLanguage={lang} page={route.page}/>);
+  createRoot(document.getElementById('root')).render(<App initialLanguage={lang} page={route.page} Guide={Guide} summaries={summaries}/>);
 }

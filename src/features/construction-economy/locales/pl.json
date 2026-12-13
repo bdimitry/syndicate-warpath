@@ -6,10 +6,10 @@
   "exceptionLabel": "Kiedy zrobić wyjątek",
   "freeze": [
     {
-      "title": "Nie zrównaj jednakowo wszystkich pięciu koszar",
-      "text": "Skoncentruj materiały na jednym lub dwóch odpowiednich koszarach i obowiązkowych wymaganiach CC. Odłóż inne; rozwijaj poziomy jednostek, części i badania dla swojej głównej armii.",
-      "why": "Pozwala to uniknąć wydawania materiałów budowlanych na niewykorzystane formacje. Poziomy koszar wpływają na pojemność i prędkość treningu, których części nie zastępują. Traktowanie Koszar jako prawie bezużytecznych po odblokowaniu poziomu nie jest uniwersalną zasadą.",
-      "exception": "Ulepsz potrzebne koszary, gdy ogranicza to twoją główną formację, szkolenie, uzupełnienie lub wymagane ulepszenie."
+      "title": "Budynki rzadko używanych oddziałów",
+      "text": "Odłóż na później ulepszanie koszar, stoczni i hangarów, z których nie korzystają twoje główne oddziały.",
+      "why": "Rozwijając wszystkie budynki, zużyjesz materiały również na oddziały, z których rzadko korzystasz.",
+      "exception": "Ulepsz inny budynek, jeśli odblokuje to wybrane ulepszenie lub zaspokoi konkretną potrzebę bazy."
     },
     {
       "title": "Producenci zasobów: celuj w okolicach 15–20, a następnie zatrzymaj się",
@@ -32,8 +32,8 @@
       "exception": "Produkcja materiałów i samo ulepszanie budynków to różne działania. Dopasuj każdy efekt technologii do rzeczywistego wąskiego gardła."
     },
     {
-      "title": "Inżynieria: produkuj o krok do przodu",
-      "text": "Utrzymuj dostępne linie zajęte potrzebnymi zamówieniami. Przygotowując kolejny CC, wyprodukuj odblokowane stalowe belki/profile, asfalt, beton i inne materiały zgodnie z rzeczywistymi kosztami następnego celu, łącznie z Murem.",
+      "title": "Produkcja na potrzeby kolejnej budowy",
+      "text": "Odlicz od kosztów kolejnej budowy materiały, które masz już w magazynie, i zleć produkcję brakujących.",
       "why": "Produkcja zaawansowana eliminuje oczekiwanie, które w innym przypadku rozpoczęłoby się dopiero po wykryciu niedoboru. Wypełnianie szczelin niepotrzebnymi materiałami może zamiast tego opóźnić potrzebne zamówienie.",
       "exception": "Zmień kolejkę, gdy zmienią się wymagania lub zapasy. Sprawdź nazwy materiałów i dostępność na poziomie Centrum Inżynierskiego."
     },

@@ -14,7 +14,7 @@
   "secondary": "Tinh thần SyndiCate",
   "strip": [
     "Một liên minh",
-    "Bảy ngôn ngữ",
+    "Tám ngôn ngữ",
     "Một mục tiêu chung"
   ],
   "eyebrow": "BƯỚC ĐI TIẾP THEO",
@@ -43,11 +43,17 @@
   ],
   "principle": "SỨC MẠNH · CHIẾN LƯỢC · ĐOÀN KẾT",
   "manifest": "Người chơi mạnh thắng một trận. Liên minh mạnh thay đổi kết cục cuộc chiến.",
-  "body": "Chúng tôi xây dựng nơi chia sẻ kinh nghiệm của SyndiCate: giải thích rõ ràng, quyết định thiết thực và kiến thức dễ chia sẻ. Bảy ngôn ngữ. Một mục tiêu: cùng nhau mạnh hơn.",
+  "body": "Chúng tôi xây dựng nơi chia sẻ kinh nghiệm của SyndiCate: giải thích rõ ràng, quyết định thiết thực và kiến thức dễ chia sẻ. Tám ngôn ngữ. Một mục tiêu: cùng nhau mạnh hơn.",
   "about": "Dành cho SyndiCate. Chào đón tất cả mọi người.",
   "footer": "Dự án cộng đồng không chính thức. Không liên kết với nhà phát triển Warpath.",
   "close": "Đóng",
   "notice": "Mục này đang được chuẩn bị. Các bài hướng dẫn sẽ được bổ sung sau khi nội dung được kiểm tra.",
   "dialog": "Đang phát triển",
-  "skip": "Đến nội dung"
+  "skip": "Đến nội dung",
+  "language": "Ngôn ngữ",
+  "notFound": "Không tìm thấy trang",
+  "backHome": "Về trang chủ",
+  "brandLine": "Sức mạnh · Chiến lược · Đoàn kết",
+  "allianceLabel": "Liên minh Warpath",
+  "requiresJs": "Hãy bật JavaScript trong trình duyệt để sử dụng các tính năng tương tác trên trang này."
 }

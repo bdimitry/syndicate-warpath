@@ -1,15 +1,22 @@
 import {useEffect,useState} from 'react';
 import {apiOrigin,publish} from '../../publication';
 import {loadLocales} from '../../loadLocales';
-import {adminId,authClient,configured} from '../admin/session';
+import {adminId,authClient,configured,hasStoredSession} from '../admin/session';
 
 export const copy=loadLocales(import.meta.glob('./locales/*.json',{eager:true,import:'default'}));
 export function metadata(key,intro) {
   return Object.fromEntries(Object.entries(copy).map(([lang,t])=>[lang,{title:t[key],intro:t[intro]}]));
 }
 const cache=new Map();
+// A stalled catalog read must not keep the shared promise pending forever.
+// Preserve cancellation on page changes. Publication retries are handled separately.
+function readSignal(signal) {
+  if (!AbortSignal.timeout || (signal && !AbortSignal.any)) return signal;
+  const timeout=AbortSignal.timeout(30000);
+  return signal ? AbortSignal.any([signal,timeout]) : timeout;
+}
 async function resource(path) {
-  if (!cache.has(path)) cache.set(path,fetch(import.meta.env.BASE_URL+'catalog/'+path+'.json').then(r=>{
+  if (!cache.has(path)) cache.set(path,fetch(import.meta.env.BASE_URL+'catalog/'+path+'.json',{signal:readSignal()}).then(r=>{
     if (!r.ok) throw Error(String(r.status));
     return r.json();
   }).catch(e=>{cache.delete(path);throw e;}));
@@ -21,7 +28,7 @@ export async function loadPairs(){
   const pairs=new Map();
   const key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
   for(let offset=0;;offset+=200){
-    const r=await fetch(root+'/skill_analogs?select=first_id,second_id&order=first_id,second_id&limit=200&offset='+offset,{headers:key?{apikey:key}:{}});
+    const r=await fetch(root+'/skill_analogs?select=first_id,second_id&order=first_id,second_id&limit=200&offset='+offset,{headers:key?{apikey:key}:{},signal:readSignal()});
     if(!r.ok)throw Error(String(r.status));
     const rows=await r.json();
     for(const {first_id:a,second_id:b} of rows){
@@ -42,6 +49,8 @@ export async function loadSkillCatalog(lang){
 export function useCatalog(lang,revision=0) {
   const [state,set]=useState(null);
   useEffect(()=>{
+    if (!lang) return;
+    set(previous=>previous?.error ? null : previous);
     let active=true;
     Promise.all(['build-rules','officers','skills','officers/locales/'+lang,'skills/locales/'+lang].map(resource))
       .then(([rules,officers,skills,names,descriptions])=>{
@@ -74,7 +83,7 @@ export function useCatalog(lang,revision=0) {
 export function useAdmin() {
   const [token,set]=useState(null);
   useEffect(()=>{
-    if(!configured)return;
+    if(!configured || !hasStoredSession())return;
     let active=true,sub;
     authClient().then(auth=>{
       if(active) sub=auth.onAuthStateChange((_,s)=>{
@@ -103,9 +112,11 @@ function restRoot(){
 }
 export async function readArchivedVariants(signal){
   const key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY,index=new Map();
+  const root=restRoot();
+  if (!root) return index;
   for(let offset=0;;offset+=200){
-    const url=restRoot()+'/archived_guide_variants?select=anchor,variant&order=anchor,variant&limit=200&offset='+offset;
-    const r=await fetch(url,{headers:key?{apikey:key}:{},signal});
+    const url=root+'/archived_guide_variants?select=anchor,variant&order=anchor,variant&limit=200&offset='+offset;
+    const r=await fetch(url,{headers:key?{apikey:key}:{},signal:readSignal(signal)});
     if(!r.ok)throw Error(String(r.status));
     const rows=await r.json();
     for(const {anchor,variant} of rows){
@@ -127,7 +138,7 @@ export async function readBuilds({id,recommended,sourceBuilds=false,signal}) {
   const rows=[];
   endpoint.searchParams.set('limit','200');
   for(;;) {
-    const r=await fetch(endpoint,{headers:key?{apikey:key}:{},signal});
+    const r=await fetch(endpoint,{headers:key?{apikey:key}:{},signal:readSignal(signal)});
     if(!r.ok)throw Error(String(r.status));
     const page=await r.json();rows.push(...page);
     if(page.length<200 || id) return rows;

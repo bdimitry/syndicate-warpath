@@ -1,6 +1,6 @@
 import {GuideBuildActions,VariantAction,useDirectionBuilds} from './features/builds/GuideBuildActions';
 import {copy as buildCopy} from './features/builds/data';
-import React,{useState} from 'react';
+import React,{useEffect,useState} from 'react';
 import {workbookLoadouts,workbookCopy} from './workbookLoadouts';
 import SkillItem from './SkillItem';
 import GearIcon from './GearIcon';
@@ -27,12 +27,23 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
   const retired=v=>v.option===original&&published.length?archived:directory?.variants?.get(anchor)?.has(v.id);
   const flags=directory?.variants?.get(anchor);
   const options=variants.filter(v=>!flags?.has('deleted:'+v.id)&&(archiveVariant?v.id===archiveVariant:directory?.token||!retired(v))).concat(extraVariants);
-  const [choice,setSelected]=useState(''),current=options.find(v=>v.id===choice)??options[0],loadout=current?.option;
+  // Direct publication links point to the nested card, including before its data arrives.
+  const [choice,setSelected]=useState(()=>typeof location!=='undefined'&&location.hash.startsWith('#build-')?location.hash.slice(7):'');
+  const current=options.find(v=>v.id===choice)??options[0],loadout=current?.option;
+  useEffect(()=>{
+    if(!extraVariants.length)return;
+    const followHash=()=>{if(location.hash.startsWith('#build-'))setSelected(location.hash.slice(7));};
+    window.addEventListener('hashchange',followHash);
+    return ()=>window.removeEventListener('hashchange',followHash);
+  },[extraVariants.length]);
+  useEffect(()=>{
+    if(current?.card&&location.hash==='#build-'+current.id)document.getElementById('build-'+current.id)?.scrollIntoView();
+  },[current?.id]);
   if(!current)return null;
   const selector=options.length>1&&<label className="build-variant-select">{t.requirements}
     <select value={current.id} onChange={e=>setSelected(e.target.value)}>{options.map((v,i)=><option key={v.id} value={v.id}>{v.id==='original'?workbookCopy[lang].original:buildCopy[lang].skillVariant+' '+(i+1)}{v.nickname?' · '+v.nickname:''}</option>)}</select>
   </label>;
-  if(current.card)return <div id={anchor} data-pair={pair.join('+')}>{selector}{current.card}</div>;
+  if(current.card)return <div id={anchor} className="build-variant-card" data-pair={pair.join('+')}>{selector}{current.card}</div>;
   const names=pair.map(id=>officers[id][lang] ?? officers[id].en);
   const portraitSize=id=>officers[id].portrait||(id==='scavenger'?{width:136,height:192}:{width:216,height:180});
   return <div id={archiveVariant?undefined:anchor} className={`tank-pair officer-build-card${featured ? ' tank-pair-featured' : ''}`} data-pair={pair.join('+')}>

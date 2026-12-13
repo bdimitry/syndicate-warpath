@@ -14,7 +14,7 @@
   "secondary": "Sposób myślenia SyndiCate",
   "strip": [
     "Jeden sojusz",
-    "Siedem języków",
+    "Osiem języków",
     "Wspólny cel"
   ],
   "eyebrow": "TWOJ NASTĘPNY RUCH",
@@ -43,11 +43,17 @@
   ],
   "principle": "SIŁA · STRATEGIA · JEDNOŚĆ",
   "manifest": "Silny gracz wygrywa bitwę. Silny sojusz zmienia wynik wojny.",
-  "body": "Budujemy wspólny dom dla doświadczenia SyndiCate: jasne wyjaśnienia, praktyczne decyzje i wiedza, którą warto się dzielić. W siedmiu językach. Mając jeden cel: razem rosnąć w siłę.",
+  "body": "Budujemy wspólny dom dla doświadczenia SyndiCate: jasne wyjaśnienia, praktyczne decyzje i wiedza, którą warto się dzielić. W ośmiu językach. Mając jeden cel: razem rosnąć w siłę.",
   "about": "Zbudowany dla SyndiCate. Otwarte dla wszystkich.",
   "footer": "Nieoficjalny projekt fanowski. Nie powiązany z twórcami Warpath.",
   "close": "Zamknij",
   "notice": "Ta sekcja jest w przygotowaniu. Możesz przeglądać tematy na stronie głównej; poradniki zostaną dodane po przejrzeniu materiału.",
   "dialog": "Sekcja w przygotowaniu",
-  "skip": "Przejdź do treści"
+  "skip": "Przejdź do treści",
+  "language": "Język",
+  "notFound": "Nie znaleziono strony",
+  "backHome": "Wróć na stronę główną",
+  "brandLine": "Siła · Strategia · Jedność",
+  "allianceLabel": "Sojusz Warpath",
+  "requiresJs": "Włącz JavaScript w przeglądarce, aby korzystać z interaktywnych funkcji tej strony."
 }

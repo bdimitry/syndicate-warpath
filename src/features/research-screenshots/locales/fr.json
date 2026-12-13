@@ -1,31 +1,31 @@
 {
-  "deferTitle": "La défense flexible et la frappe de précision peuvent attendre",
-  "defer": "La défense flexible et la frappe de précision ne sont pas requises pour accéder à la recherche de niveau 200. Débloquez d’abord le plafond de la faction de votre unité principale afin que les dépenses sur ces deux nœuds secondaires ne le retardent pas. Revenez-y une fois que le premier plafond de faction est ouvert ou plus tard, en fonction des besoins de votre liste.",
+  "deferTitle": "Deux recherches qui peuvent attendre",
+  "defer": "Vous pouvez débloquer le niveau 200 sans Défense flexible ni Frappe de précision. Réservez d’abord vos points à la faction de votre unité principale. Revenez à ces recherches quand votre formation en aura besoin.",
   "industry": [
     "Industrie",
-    "Arbre de l'industrie ancienne avec plusieurs nœuds marqués Max.",
-    "Recherchez Max dans tout l’arbre. Cette capture d'écran montre sa première section."
+    "Début de la branche Industrie avec plusieurs recherches au niveau maximum.",
+    "Seul le début de la branche est visible. Faites défiler la liste pour vérifier que chaque recherche est au maximum."
   ],
   "advanced": [
     "Industrie avancée",
-    "Nœuds Advanced Industry ultérieurs affichant les rangs 4/5 et 3/4.",
-    "Le nœud logistique des matériaux est toujours au 3/4. Des nœuds comme celui-ci restent sur votre liste si vous souhaitez compléter l'arbre entier."
+    "Fin de la branche Industrie avancée avec des recherches aux niveaux 4/5 et 3/4.",
+    "La logistique des matériaux est à 3/4 sur la capture. Il reste un niveau."
   ],
   "city": [
-    "Honneurs de la ville : la route vers Liberator",
-    "Arbre des honneurs de la ville tardive avec la carte Libérateur et 6/10 nœuds à gauche.",
-    "Utilisez Liberator comme point de terminaison. Après l'avoir atteint, revenez aux nœuds en dessous de leur maximum, comme les nœuds 6/10 montrés ici."
+    "Honneurs de la ville · Vers Liberator",
+    "Fin des Honneurs de la ville avec la carte Liberator et des recherches à 6/10 sur la gauche.",
+    "À gauche de Liberator, le niveau 6/10 suffit pour cet exemple de premier passage. Complétez les quatre niveaux restants à votre retour."
   ],
   "military": [
-    "Arbre militaire : cartes de faction en route vers 120",
-    "Les cartes de faction des gardes soviétiques, des troupes de chars et des divisions mécanisées.",
-    "Trouvez la colonne des emblèmes de faction et ouvrez la carte de votre faction. Vérifiez le bouchon dans sa description avant de commencer la recherche."
+    "Recherches militaires · Cartes de faction et niveau 120",
+    "Cartes de la Garde soviétique, des troupes blindées et de la division mécanisée.",
+    "Repérez l’emblème de votre faction et ouvrez sa carte. Vérifiez le niveau indiqué dans la description avant de lancer la recherche."
   ],
   "level200": [
-    "Arbre militaire : nœuds secondaires et cartes de faction",
-    "Défense flexible et frappe de précision à côté de trois cartes de faction.",
-    "Défense flexible. Le 2/10 affiché correspond à la progression de ce compte.",
-    "Frappe de précision. Le 7/10 affiché correspond à la progression de ce compte.",
-    "Les cartes de faction sont à droite. Pour votre premier plafond de niveau 200, choisissez la carte de faction de votre unité principale."
+    "Recherches militaires · Recherches annexes et cartes de faction",
+    "Défense flexible et Frappe de précision à côté de trois cartes de faction.",
+    "Sur ce compte, Défense flexible est au niveau 2/10.",
+    "Frappe de précision est à 7/10. Vous n’avez pas à reproduire ce niveau.",
+    "À droite, choisissez la carte portant l’emblème de la faction de votre unité principale."
   ]
 }

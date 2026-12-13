@@ -43,7 +43,7 @@ export default function ResearchGuide({ lang }) {
           <p className="research-route">{t.summary}</p>
           <div className="research-flow">
             {t.stages.map((stage, i) => <React.Fragment key={stage.title}>
-              <section className={`research-flow-stage research-flow-stage-${i + 1}`}>
+              <div className="research-flow-stage">
                 <div className="research-flow-number">0{i + 1}</div>
                 <div className="research-flow-content">
                   <h2>{stage.title}</h2>
@@ -61,18 +61,19 @@ export default function ResearchGuide({ lang }) {
                     </div>)}
                   </div>}
                   {i > 0 && <a className="research-action-link research-stage-link" href={`#research-${i}`}>
-                    {lang === 'ru' ? 'Перейти к разбору этапа' : stage.title}<span aria-hidden="true">↗</span>
+                    {t.stageLink}<span aria-hidden="true">↗</span>
                   </a>}
                 </div>
-              </section>
+              </div>
               {i < t.stages.length - 1 && <div className="research-flow-connector" aria-hidden="true"><span>↓</span></div>}
             </React.Fragment>)}
           </div>
         </div>
 
         {t.stages.map((stage, i) => <section id={`research-${i}`} key={stage.title}>
-          <p className="eyebrow">0{i + 1} / SYNDICATE FIELD MANUAL</p>
-          <h2>{stage.title}</h2><p>{stage.text}</p><Why lang={lang}>{why.research[i]}</Why>
+          <h2>{stage.title}</h2><p>{stage.text}</p>
+          <div className="research-gate"><strong>{t.finish}</strong><p>{stage.gate}</p></div>
+          <Why lang={lang}>{why.research[i]}</Why>
           {stage.tracks && <div className="research-parallel"><h3>{t.parallel}</h3><dl>
             {stage.tracks.map(([title, text], index) => <div key={title}>
               <dt>{title}</dt>
@@ -87,7 +88,6 @@ export default function ResearchGuide({ lang }) {
             <div className="lesson-callout"><h3>{visuals.deferTitle}</h3><p>{visuals.defer}</p></div>
             {renderScreenshot('level200', 'research-node-200')}
           </>}
-          <div className="research-gate"><strong>{t.finish}</strong><p>{stage.gate}</p></div>
         </section>)}
         <p className="lesson-warning">{t.reminder}</p>
         <p className="lesson-source">{t.attribution}</p>

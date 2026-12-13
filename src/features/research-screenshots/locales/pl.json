@@ -8,24 +8,24 @@
   ],
   "advanced": [
     "Zaawansowany przemysł",
-    "Dalsza część drzewa z węzłami 4/5 i 3/4.",
-    "Węzeł logistyki materiałów ma jeszcze 3/4. Jeśli chcesz ukończyć całą gałąź, takie węzły wciąż wymagają pracy."
+    "Dalsza część gałęzi z badaniami na poziomach 4/5 i 3/4.",
+    "Na zrzucie ekranu logistyka materiałów ma poziom 3/4. Brakuje jeszcze jednego poziomu."
   ],
   "city": [
-    "Honory Miasta: droga do Liberator",
-    "Końcowa część drzewa z kartą Liberator i węzłami 6/10 po lewej.",
-    "Liberator wyznacza koniec drogi. Po dotarciu do niego wróć do węzłów poniżej maksimum, takich jak pokazane 6/10."
+    "Honory Miasta · Droga do karty Liberator",
+    "Końcowa część gałęzi z kartą Liberator i badaniami na poziomie 6/10 po lewej.",
+    "Na pierwszym etapie można zostawić widoczne po lewej badania na poziomie 6/10. Przy powrocie do Honorów uzupełnij brakujące cztery poziomy."
   ],
   "military": [
-    "Drzewo wojskowe: karty frakcji w drodze do 120",
-    "Trzy karty frakcji w drzewie wojskowym.",
-    "Znajdź kolumnę emblematów i otwórz kartę swojej frakcji. Przed rozpoczęciem badania sprawdź limit w opisie."
+    "Badania wojskowe · Karty frakcji na drodze do poziomu 120",
+    "Karty Gwardii Radzieckiej, Wojsk Pancernych i Dywizji Zmechanizowanej.",
+    "Znajdź godło swojej frakcji i otwórz jej kartę. Przed rozpoczęciem badania sprawdź poziom w opisie."
   ],
   "level200": [
-    "Drzewo wojskowe: boczne węzły i karty frakcji",
+    "Badania wojskowe · Poboczne badania i karty frakcji",
     "Elastyczna obrona i Precyzyjne uderzenie obok trzech kart frakcji.",
-    "Elastyczna obrona. 2/10 to postęp konta ze zrzutu.",
-    "Precyzyjne uderzenie. 7/10 to postęp konta ze zrzutu.",
-    "Karty frakcji są po prawej. Aby otworzyć pierwszy limit 200, wybierz kartę frakcji głównej jednostki."
+    "Na tym koncie Elastyczna obrona ma poziom 2/10.",
+    "Precyzyjne uderzenie ma tu poziom 7/10. Nie musisz osiągać tego samego poziomu.",
+    "Po prawej wybierz kartę z godłem frakcji swojej głównej jednostki."
   ]
 }

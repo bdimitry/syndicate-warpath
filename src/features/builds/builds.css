@@ -145,3 +145,11 @@
 .tank-guide .officer-build-card .build-classification {padding:.65rem 1rem 0}
 .tank-guide .officer-build-card .build-tags,.tank-guide .officer-build-card .build-pair-title {margin-block:0 .5rem}
 .tank-guide .published-build .build-body > p {color:#e3dccf}
+.build-variant-card {min-width:0}
+.build-variant-card > .build-variant-select {color:inherit}
+.guide-builds {scroll-margin-top:calc(var(--header-height,72px) + 9rem)}
+.guide-builds > details {border-top:1px solid #c7bfae}
+.guide-builds > details > summary {padding-block:1rem;cursor:pointer;font-weight:700}
+.guide-builds .build-results > div {min-width:0}
+.guide-builds .build-results > div > a {display:inline-block;padding-block:.75rem;text-decoration:underline}
+.guide-builds .build-results > div:not(:has([data-pair])) {display:none}

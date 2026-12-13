@@ -7,7 +7,7 @@
   "catalog": "Catalogue des officiers",
   "builder": "Créer une composition",
   "introBuild": "Choisissez un duo pour votre unité et comparez les compositions.",
-  "introRec": "Compositions officielles de SyndiCate.",
+  "introRec": "Compositions officielles de SyndiCate et compositions approuvées de la communauté.",
   "introCat": "Sélectionnez un officier pour consulter ses compétences par niveau.",
   "commander": "Commandant",
   "adjutant": "Adjoint",
@@ -99,5 +99,8 @@
   "secondSkill": "Deuxième compétence",
   "linkSkills": "Associer",
   "removePair": "Supprimer la paire",
-  "noPairs": "Aucune compétence associée"
+  "noPairs": "Aucune compétence associée",
+  "sortLabel": "Trier par",
+  "sortDefault": "Ordre du catalogue",
+  "sortName": "Nom"
 }

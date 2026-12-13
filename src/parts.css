@@ -15,7 +15,7 @@
 .card-parts .card-body { margin-top: 20px; }
 .card-parts .card-body p { max-width: 650px; }
 .parts-guide aside nav { gap: 12px; }
-.guide-layout article .part-shot-note { font-size: 12px; color: #ac9b8c; margin: -24px 0 42px; line-height: 1.8; }
+.guide-layout article .part-shot-note { font-size: 13px; color: #464940; margin: -24px 0 42px; line-height: 1.8; }
 .part-shot { margin: 30px 0 38px; padding: 18px; border: 1px solid #ffffff22; background: #181616; }
 .part-shot figcaption { font-size: 16px; line-height: 1.7; font-weight: 800; margin-bottom: 16px; }
 .part-shot-open { display: block; width: 100%; padding: 0; border: 0; background: #242020; color: #e8cdbb; text-align: end; }

@@ -1,0 +1,59 @@
+{
+  "title": "Bauprioritäten",
+  "intro": "SyndiCate gibt der Mauer, dem Feuerturm, der Luftverteidigung, dem Forschungszentrum und dem Ingenieursbüro Vorrang. Wählen Sie außerdem ein oder zwei Kasernen, Werften oder Hangars für Ihre wichtigsten Einheiten. Bauen Sie andere Gebäude bei Bedarf aus.",
+  "tag": "BASIS / KONSTRUKTION",
+  "back": "Zur Startseite",
+  "toc": "Entwicklungsplan",
+  "ready": "Anleitung öffnen",
+  "headings": [
+    "Welche Gebäude haben Vorrang?",
+    "Mauer, Feuerturm und Luftverteidigung",
+    "Forschungszentrum",
+    "Ingenieursbüro",
+    "Ein oder zwei Gebäude für Ihre wichtigsten Einheiten",
+    "Wann sind andere Gebäude an der Reihe?",
+    "Überprüfen Sie die Anforderungen"
+  ],
+  "principle": "Wählen Sie ein Gebäude aus dieser Gruppe. Falls der Ausbau eine höhere Stufe der Kommandozentrale oder eines anderen Gebäudes erfordert, erfüllen Sie diese Voraussetzung und kehren dann zu Ihrem Ziel zurück.",
+  "principleWhy": "So bleiben Materialien für Verteidigung, Forschung, Produktion und die von Ihnen eingesetzten Truppen verfügbar.",
+  "stages": [
+    {
+      "title": "Mauer, Feuerturm und Luftverteidigung",
+      "text": "Bauen Sie alle drei aus, auch wenn für die nächste Stufe der Kommandozentrale nur die Mauer erforderlich ist.",
+      "why": "Die Mauer ist nur ein Teil Ihrer Verteidigung. Wer sich allein nach den Vorgaben der Kommandozentrale richtet, vernachlässigt leicht den Turm und die Luftverteidigung.",
+      "check": "Vergleichen Sie die Stufen der drei Verteidigungsanlagen."
+    },
+    {
+      "title": "Forschungszentrum",
+      "text": "Planen Sie den Ausbau frühzeitig ein. Prüfen Sie, welche Stufe Ihr nächstes Forschungsvorhaben erfordert.",
+      "why": "Ist das Zentrum rechtzeitig fertig, können Sie ohne Baupause im gewählten Zweig weiterforschen.",
+      "check": "Öffnen Sie die gewünschte Forschung und prüfen Sie die Voraussetzungen."
+    },
+    {
+      "title": "Ingenieursbüro",
+      "text": "Bauen Sie das Ingenieursbüro aus und geben Sie die Materialien für Ihr nächstes Bauvorhaben frühzeitig in Auftrag.",
+      "why": "Auch mit reichlich Rohstoffen müssen Sie unter Umständen auf fehlendes Baumaterial warten.",
+      "check": "Vergleichen Sie die Baukosten mit dem Lagerbestand und den laufenden Produktionsaufträgen."
+    },
+    {
+      "title": "Ein oder zwei Gebäude für Ihre wichtigsten Einheiten",
+      "text": "Wählen Sie Kasernen für Bodentruppen, Werften für Schiffe oder Hangars für Flugzeuge. Konzentrieren Sie sich auf ein oder zwei Gebäude für die Einheiten, die Sie am häufigsten einsetzen.",
+      "why": "Beim Ausbau aller Gebäude verbrauchen Sie auch Material für selten eingesetzte Truppen.",
+      "check": "Prüfen Sie, welche Einheit das Gebäude nutzt."
+    }
+  ],
+  "checkLabel": "Vor dem Ausbau",
+  "cycleTitle": "Wann sind andere Gebäude an der Reihe?",
+  "cycle": [
+    "Wählen Sie ein Gebäude mit hoher Priorität.",
+    "Prüfen Sie Kosten und Voraussetzungen. Geben Sie fehlende Materialien in Auftrag.",
+    "Bauen Sie ein anderes Gebäude aus, wenn es Ihr Bauvorhaben freischaltet oder einen konkreten Bedarf Ihrer Basis deckt.",
+    "Kehren Sie dann zum ursprünglichen Bauvorhaben zurück."
+  ],
+  "cycleWhy": "So erfüllen Sie die Voraussetzung, ohne Material auf die gesamte Basis zu verteilen.",
+  "verification": "Dies sind SyndiCate-Prioritäten, keine Abhängigkeitstabelle für jede Version und Ebene. Liliths Base-Redesign-Beiträge betreffen Update 3.0 und bieten historischen Kontext. Überprüfen Sie genaue Abhängigkeiten, Build-Index, Namen und Kosten im aktuellen Client.",
+  "verificationWhy": "Mechanik und Namen haben sich geändert, sodass ein alter Leitfaden keinen obligatorischen Turm, keine Kaserne oder keinen Flugplatz auf Ihrer Ebene festlegt. Der Upgrade-Bildschirm zeigt die Bedingung an, die Sie jetzt erfüllen müssen.",
+  "sourceLabel": "Quellen",
+  "researchLink": "Reihenfolge der Forschung →",
+  "eventsLink": "Ressourcenkalender →"
+}

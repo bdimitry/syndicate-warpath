@@ -14,7 +14,7 @@
   "secondary": "The SyndiCate mindset",
   "strip": [
     "One alliance",
-    "Seven languages",
+    "Eight languages",
     "A shared objective"
   ],
   "eyebrow": "YOUR NEXT MOVE",
@@ -43,11 +43,17 @@
   ],
   "principle": "STRENGTH · STRATEGY · UNITY",
   "manifest": "A strong player wins a battle. A strong alliance changes the outcome of the war.",
-  "body": "We are building a shared home for SyndiCate’s experience: clear explanations, practical decisions and knowledge worth sharing. In seven languages. With one objective: growing stronger together.",
+  "body": "We are building a shared home for SyndiCate’s experience: clear explanations, practical decisions and knowledge worth sharing. In eight languages. With one objective: growing stronger together.",
   "about": "Built for SyndiCate. Open to everyone.",
   "footer": "Unofficial fan project. Not affiliated with the developers of Warpath.",
   "close": "Close",
   "notice": "This section is being prepared. You can explore the topics on the homepage; guides will be added after the material is reviewed.",
   "dialog": "Section in development",
-  "skip": "Skip to content"
+  "skip": "Skip to content",
+  "language": "Language",
+  "notFound": "Page not found",
+  "backHome": "Back to home",
+  "brandLine": "Strength · Strategy · Unity",
+  "allianceLabel": "Warpath alliance",
+  "requiresJs": "Enable JavaScript in your browser to use the interactive features on this page."
 }

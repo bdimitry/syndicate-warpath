@@ -14,7 +14,7 @@
   "secondary": "L’état d’esprit SyndiCate",
   "strip": [
     "Une alliance",
-    "Sept langues",
+    "Huit langues",
     "Un objectif partagé"
   ],
   "eyebrow": "VOTRE PROCHAINE ÉTAPE",
@@ -43,11 +43,17 @@
   ],
   "principle": "FORCE · STRATÉGIE · UNITÉ",
   "manifest": "Un joueur fort gagne une bataille. Une alliance forte change l’issue de la guerre.",
-  "body": "Nous construisons une maison commune pour l’expérience de SyndiCate : des explications claires, des décisions pratiques et des connaissances qui méritent d’être partagées. En sept langues. Avec un objectif : devenir plus forts ensemble.",
+  "body": "Nous construisons une maison commune pour l’expérience de SyndiCate : des explications claires, des décisions pratiques et des connaissances qui méritent d’être partagées. En huit langues. Avec un objectif : devenir plus forts ensemble.",
   "about": "Conçu pour SyndiCate. Ouvert à tous.",
   "footer": "Projet de fan non officiel. Non affilié aux développeurs de Warpath.",
   "close": "Fermer",
   "notice": "Cette rubrique est en cours de préparation. Vous pouvez explorer les sujets sur la page d'accueil ; des guides seront ajoutés après la révision du matériel.",
   "dialog": "Rubrique en développement",
-  "skip": "Passer au contenu"
+  "skip": "Passer au contenu",
+  "language": "Langue",
+  "notFound": "Page introuvable",
+  "backHome": "Retour à l’accueil",
+  "brandLine": "Force · Stratégie · Unité",
+  "allianceLabel": "Alliance Warpath",
+  "requiresJs": "Activez JavaScript dans votre navigateur pour utiliser les fonctions interactives de cette page."
 }

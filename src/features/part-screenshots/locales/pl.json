@@ -19,7 +19,7 @@
       "points": [
         "Filtruj wpis. To okno kontroluje, które plany są wyświetlane; filtrowanie niczego nie konwertuje.",
         "Kategorie kampowe i uniwersalne. Przejrzyj uniwersalne plany osobno: uniwersalny nie oznacza niechciany.",
-        "Typ jednostki. Każdy typ jest obecnie sprawdzany. Na przykład, aby zachować plany haubic, wyświetl tylko niechciane typy i odznacz „Гаубицы” (Haubice). Sprawdź jakość srebra na kartach; ten ekran nie ma oddzielnego filtra jakości.",
+        "Typ jednostki. Obecnie zaznaczone są wszystkie typy. Na przykład, aby zachować plany haubic, wyświetl tylko niechciane typy i odznacz „Гаубицы” (Haubice). Sprawdź jakość srebra na kartach; ten ekran nie ma oddzielnego filtra jakości.",
         "Naciśnij „ОК”, wróć do kart i sprawdź faktyczny wybór przed zatwierdzeniem konwersji. Filtr wyświetlania nie chroni przed nieprawidłowym wyborem zbiorczym."
       ]
     },

@@ -3491,5 +3491,76 @@
     "name": "Coração Destemido",
     "description": "Quando a Tropa deste Oficial conseguir um Ataque Crítico utilizando uma habilidade do Oficial, causará Dano adicional de habilidade ao alvo (Taxa de Dano: ${skill_display_num_1}). Este efeito pode ser ativado uma vez a cada 0,5s.",
     "levelLabels": {}
+  },
+  "black-judgement": {
+    "name": "Julgamento Sombrio",
+    "description": "No nível 5, atinge um alvo uma vez com coeficiente de 2.250. Preparo de 8 s. Como capitã de artilharia, fixa o primeiro preparo em 5 s. Os seguintes levam 8 s e podem ser reduzidos.",
+    "levelLabels": {}
+  },
+  "zero-tolerance": {
+    "name": "Tolerância Zero",
+    "description": "Intensidade do dano +${skill_preview_num_1} · Bônus contra escudo ativo +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Intensidade do dano",
+      "skill_preview_num_2": "Bônus contra escudo ativo"
+    }
+  },
+  "maximum-alert": {
+    "name": "Alerta Máximo",
+    "description": "Poder de fogo +${skill_preview_num_1} · Vida +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Poder de fogo",
+      "skill_preview_num_2": "Vida"
+    }
+  },
+  "artillery-punishment": {
+    "name": "Punição de Artilharia",
+    "description": "Artilharia · Bônus de habilidade de oficial +${skill_preview_num_1} · Bônus de ataque normal +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Bônus de habilidade de oficial",
+      "skill_preview_num_2": "Bônus de ataque normal"
+    }
+  },
+  "final-verdict": {
+    "name": "Veredito Final",
+    "description": "Após o despertar, a artilharia também atinge até 3 unidades ao alcance com coeficiente de 750, limitado a 50% da vida máxima de cada alvo.",
+    "levelLabels": {}
+  },
+  "rusty-scrap": {
+    "name": "Reciclagem de sucata",
+    "description": "Após 8 s de preparo, causa dano de habilidade a um inimigo. Seus tanques ganham Retaliação por 5 s. O dano do contra-ataque se limita a 15% da vida máxima do alvo.\nCoeficiente de dano ${skill_preview_num_1} · Coeficiente de contra-ataque ${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Coeficiente de dano",
+      "skill_preview_num_2": "Coeficiente de contra-ataque"
+    }
+  },
+  "rusty-armor": {
+    "name": "Blindagem soldada",
+    "description": "Vida +${skill_preview_num_1} · Resistência a dano +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Vida",
+      "skill_preview_num_2": "Resistência a dano"
+    }
+  },
+  "rusty-craft": {
+    "name": "Artesanato exclusivo",
+    "description": "Disponível no nível 20 do oficial.\nIntensidade do dano +${skill_preview_num_1} · Resistência a dano +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Intensidade do dano",
+      "skill_preview_num_2": "Resistência a dano"
+    }
+  },
+  "rusty-temper": {
+    "name": "Têmpera a quente",
+    "description": "Disponível no nível 30 do oficial. Quando os tanques sofrem dano, ambos os bônus duram 8 s e acumulam até 4 vezes.\nBônus de habilidade de oficial +${skill_preview_num_1} · Poder de fogo +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Bônus de habilidade de oficial",
+      "skill_preview_num_2": "Poder de fogo"
+    }
+  },
+  "rusty-zone": {
+    "name": "Zona de proteção restrita",
+    "description": "Quando todas as outras habilidades atingem o nível máximo, os tanques ganham 10% de chance de crítico em ataques normais e habilidades de oficial. Sofrer dano superior a 5% da vida máxima em 0,5 s concede Retaliação por 5 s com coeficiente 500, limitada a 15% da vida máxima do alvo. Ativa no máximo uma vez a cada 30 s.",
+    "levelLabels": {}
   }
 }

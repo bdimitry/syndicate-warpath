@@ -3491,5 +3491,76 @@
     "name": "Waleczne serce",
     "description": "Gdy oddział tego oficera wykona uderzenie krytyczne za pomocą zdolności oficera, zada celowi dodatkowe obr. od zdolności (współczynnik obr. ${skill_display_num_1}). Ten efekt może się aktywować raz na 0,5 s.",
     "levelLabels": {}
+  },
+  "black-judgement": {
+    "name": "Czarny sąd",
+    "description": "Na poziomie 5 raz trafia jeden cel ze współczynnikiem 2250. Przygotowanie trwa 8 s. Jako dowódca artylerii ustala czas pierwszego przygotowania na 5 s. Kolejne trwają 8 s i można je skrócić.",
+    "levelLabels": {}
+  },
+  "zero-tolerance": {
+    "name": "Zero tolerancji",
+    "description": "Intensywność obrażeń +${skill_preview_num_1} · Dodatkowo przeciw aktywnej tarczy +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Intensywność obrażeń",
+      "skill_preview_num_2": "Dodatkowo przeciw aktywnej tarczy"
+    }
+  },
+  "maximum-alert": {
+    "name": "Pełna czujność",
+    "description": "Siła ognia +${skill_preview_num_1} · Zdrowie +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Siła ognia",
+      "skill_preview_num_2": "Zdrowie"
+    }
+  },
+  "artillery-punishment": {
+    "name": "Kara artyleryjska",
+    "description": "Artyleria · Premia do umiejętności oficera +${skill_preview_num_1} · Premia do zwykłego ataku +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Premia do umiejętności oficera",
+      "skill_preview_num_2": "Premia do zwykłego ataku"
+    }
+  },
+  "final-verdict": {
+    "name": "Ostateczny werdykt",
+    "description": "Po przebudzeniu artyleria dodatkowo trafia do 3 jednostek w zasięgu ze współczynnikiem 750, do 50% maksymalnego zdrowia każdego celu.",
+    "levelLabels": {}
+  },
+  "rusty-scrap": {
+    "name": "Przeróbka złomu",
+    "description": "Po 8 s przygotowania zadaje wrogowi obrażenia umiejętnością. Czołgi otrzymują Odwet na 5 s. Obrażenia kontrataku ograniczone są do 15% maksymalnego zdrowia celu.\nWspółczynnik obrażeń ${skill_preview_num_1} · Współczynnik kontrataku ${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Współczynnik obrażeń",
+      "skill_preview_num_2": "Współczynnik kontrataku"
+    }
+  },
+  "rusty-armor": {
+    "name": "Spawany pancerz",
+    "description": "Zdrowie +${skill_preview_num_1} · Odporność na obrażenia +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Zdrowie",
+      "skill_preview_num_2": "Odporność na obrażenia"
+    }
+  },
+  "rusty-craft": {
+    "name": "Wyjątkowy kunszt",
+    "description": "Od poziomu oficera 20.\nIntensywność obrażeń +${skill_preview_num_1} · Odporność na obrażenia +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Intensywność obrażeń",
+      "skill_preview_num_2": "Odporność na obrażenia"
+    }
+  },
+  "rusty-temper": {
+    "name": "Hartowanie na gorąco",
+    "description": "Od poziomu oficera 30. Gdy czołgi otrzymują obrażenia, obie premie trwają 8 s i kumulują się do 4 razy.\nPremia do umiejętności oficera +${skill_preview_num_1} · Siła ognia +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Premia do umiejętności oficera",
+      "skill_preview_num_2": "Siła ognia"
+    }
+  },
+  "rusty-zone": {
+    "name": "Zakazana strefa ochrony",
+    "description": "Gdy pozostałe umiejętności osiągną maksimum, szansa na trafienie krytyczne czołgów przy zwykłych atakach i umiejętnościach oficera rośnie o 10%. Po otrzymaniu w 0,5 s obrażeń przekraczających 5% maksymalnego zdrowia jednostka zyskuje Odwet na 5 s ze współczynnikiem 500, do 15% maksymalnego zdrowia celu. Efekt działa najwyżej raz na 30 s.",
+    "levelLabels": {}
   }
 }

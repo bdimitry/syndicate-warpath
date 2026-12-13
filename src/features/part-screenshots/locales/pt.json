@@ -19,7 +19,7 @@
       "points": [
         "Entrada de filtro. Esta janela controla quais plantas são mostradas; a filtragem não converte nada.",
         "Categorias camp e universais. Revise os projetos universais separadamente: universal não significa indesejado.",
-        "Tipo de unidade. Cada tipo está atualmente verificado. Por exemplo, para manter os projetos dos obuses, exiba apenas os tipos indesejados e desmarque “Гаубицы” (Obuses). Verifique a qualidade da prata nos cartões; esta tela não possui filtro de qualidade separado.",
+        "Tipo de unidade. Todos os tipos estão selecionados. Por exemplo, para manter os projetos dos obuses, exiba apenas os tipos indesejados e desmarque “Гаубицы” (Obuses). Verifique a qualidade da prata nos cartões; esta tela não possui filtro de qualidade separado.",
         "Pressione “ОК”, retorne aos cartões e inspecione a seleção real antes de confirmar a conversão. Um filtro de exibição não protege contra uma seleção em massa incorreta."
       ]
     },

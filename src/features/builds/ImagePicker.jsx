@@ -30,5 +30,7 @@ export default function ImagePicker({label,value,options,onChange,t,clearable=fa
 }
 export function officerOption(o,c){
   const loc=c.names[o.id];
-  return {id:o.id,name:loc.name,image:o.portrait,group:o.specialBar?'P2W':'F2P',detail:loc.labels.join(' · ')};
+  const ambiguous=c.officers.some(other=>other.id!==o.id&&c.names[other.id].name===loc.name);
+  const name=ambiguous&&loc.fullName ? loc.name+' · '+loc.fullName : loc.name;
+  return {id:o.id,name,image:o.portrait,group:o.specialBar==null?'':o.specialBar?'P2W':'F2P',detail:loc.labels.join(' · ')};
 }

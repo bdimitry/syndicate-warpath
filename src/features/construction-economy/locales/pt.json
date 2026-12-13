@@ -6,10 +6,10 @@
   "exceptionLabel": "Quando abrir uma exceção",
   "freeze": [
     {
-      "title": "Não destrua todos os cinco quartéis igualmente",
-      "text": "Concentre os materiais em um ou dois quartéis relevantes e com requisitos obrigatórios de CC. Adie os outros; desenvolva níveis de unidades, peças e pesquisas para seu exército principal.",
-      "why": "Isso evita gastos de materiais de construção em formações não utilizadas. Os níveis dos quartéis afetam a capacidade e a velocidade de treinamento, peças que não substituem. Tratar o Quartel como quase inútil após o desbloqueio de um nível não é uma regra universal.",
-      "exception": "Atualize um quartel necessário quando isso limitar sua formação principal, treinamento, reabastecimento ou uma atualização necessária."
+      "title": "Edifícios das tropas menos usadas",
+      "text": "Adie as melhorias de casernas, estaleiros e hangares que não atendem às suas unidades principais.",
+      "why": "Melhorar todos os edifícios consome materiais em tropas que você raramente usa.",
+      "exception": "Melhore outro edifício quando isso liberar a melhoria escolhida ou atender a uma necessidade específica da base."
     },
     {
       "title": "Produtores de recursos: mire em torno de 15–20 e depois faça uma pausa",
@@ -32,8 +32,8 @@
       "exception": "A produção de materiais e a própria modernização do edifício são ações diferentes. Combine cada efeito tecnológico com seu gargalo real."
     },
     {
-      "title": "Engenharia: produza um passo à frente",
-      "text": "Mantenha as linhas disponíveis ocupadas com os pedidos necessários. Enquanto prepara o próximo CC, produza vigas/perfis de aço desbloqueados, asfalto, concreto e outros materiais de acordo com os custos reais do próximo objetivo, incluindo o Muro.",
+      "title": "Antecipe a produção para a próxima obra",
+      "text": "Desconte do custo da próxima obra os materiais que já tem em estoque e coloque o que falta na fila de produção.",
       "why": "A produção antecipada elimina a espera que, de outra forma, só começaria após a descoberta de uma escassez. Preencher slots com materiais desnecessários pode atrasar o pedido necessário.",
       "exception": "Mude a fila quando os requisitos ou o estoque mudarem. Verifique os nomes dos materiais e a disponibilidade no nível do seu Centro de Engenharia."
     },

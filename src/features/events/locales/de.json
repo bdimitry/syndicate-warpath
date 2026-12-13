@@ -1,0 +1,93 @@
+{
+  "title": "Ressourcenkalender und Jurisdiction",
+  "intro": "Sparen Sie für ein konkretes Ziel. Wenn Wochentag und Eventphase zusammenpassen, können Sie für dieselbe Aktion zusätzliche Belohnungen erhalten.",
+  "tag": "WIRTSCHAFT / VERANSTALTUNGEN",
+  "back": "Zurück nach Hause",
+  "toc": "In diesem Ratgeber",
+  "ready": "Lesen Sie den Leitfaden",
+  "headings": [
+    "Wochenkalender",
+    "So funktioniert Jurisdiction",
+    "Warum Battle Honors?",
+    "Vor dem Einsatz Ihrer Vorräte",
+    "Quellen"
+  ],
+  "note": "Eine Planungsreferenz für den normalen Wochenzyklus, kein serverspezifischer Zeitplan. Tage folgen dem Zurücksetzen des Spiels. Überprüfen Sie das aktive Ereignis, bevor Sie Geld ausgeben. Neue Städte und Updates können unterschiedliche Aufgaben haben.",
+  "columns": [
+    "Tag",
+    "Geplante Aktion",
+    "In Jurisdiction prüfen"
+  ],
+  "days": [
+    [
+      "Montag",
+      "Sammeln Sie Geld, Stahl und Öl auf der Karte. Schicken Sie die Lastwagen regelmäßig los.",
+      "Gibt es Punkte fürs Sammeln? Das Öffnen von Ressourcenpaketen zählt nicht unbedingt dazu."
+    ],
+    [
+      "Dienstag",
+      "Erhöhen Sie die Gebäudestärke oder beschleunigen Sie die Materialproduktion. Nutzen Sie Ausrüstungsschlüssel nur für eine passende Aufgabe.",
+      "Prüfen Sie schon in der ersten Phase, ob Gebäudestärke, Produktionsbeschleunigungen oder Schlüssel zählen. Verlassen Sie sich bei Schlüsseln nie allein auf den Kalender."
+    ],
+    [
+      "Mittwoch",
+      "Schließen Sie Forschungen ab und setzen Sie Forschungsbeschleunigungen ein.",
+      "Technologiestärke und beschleunigte Minuten werden getrennt gewertet."
+    ],
+    [
+      "Donnerstag",
+      "Nutzen Sie Universal- und Fraktionsgutscheine sowie zugelassene universelle Einheitenfragmente.",
+      "Prüfen Sie, welche Gutscheine oder welche Zusammenstellungen zählen. Bleiben Sie bei Ihrer Hauptfraktion."
+    ],
+    [
+      "Freitag",
+      "Schließen Sie nützliche Bau- oder Forschungsvorhaben ab.",
+      "Prüfen Sie, ob der geplante Zuwachs an Gebäude- oder Technologiestärke zählt."
+    ],
+    [
+      "Samstag",
+      "Beschleunigen Sie die Materialproduktion oder die Forschung.",
+      "Prüfen Sie die Art der Beschleunigung. Materialproduktion und Gebäudestärke sind getrennte Ziele."
+    ],
+    [
+      "Sonntag",
+      "Wählen Sie je nach Aufgabenliste sinnvolle Verbesserungen, Sammeln oder Raven-Beute.",
+      "Prüfen Sie die aktuelle Phase. Nicht jede Wochenaufgabe zählt in jeder Phase."
+    ]
+  ],
+  "definition": "Jurisdiction ist ein eigenes Event mit vierstündigen Phasen. Jede Phase hat eigene Aufgaben und drei Belohnungsschwellen. Aufgaben, Punkte und Belohnungen werden beim Phasenwechsel zurückgesetzt. Punkte werden nicht übertragen.",
+  "clock": "Bühnengrenzen",
+  "utc": "UTC",
+  "local": "Ihre Ortszeit",
+  "timeNote": "Konvertiert anhand der Zeitzone Ihres Browsers für heute. Die Ortszeiten können sich mit der Sommerzeit ändern. Der In-Game-Timer hat Vorrang.",
+  "steps": [
+    [
+      "Beide Events prüfen",
+      "Vergleichen Sie das Thema von Battle Honors oder Daily Arms Race mit der aktuellen Aufgabenliste von Jurisdiction. Ähnliche Namen bedeuten nicht immer dieselbe Wertung."
+    ],
+    [
+      "Ein erreichbares Ziel wählen",
+      "Berechnen Sie, wie viele Punkte Ihre Vorräte einbringen können, und wählen Sie eine konkrete Belohnungsschwelle."
+    ],
+    [
+      "Die Wertungen abstimmen",
+      "Schließen Sie beispielsweise am Mittwoch eine Forschung ab, wenn Technologiestärke zählt. Werden auch beschleunigte Minuten gewertet, können passende Beschleunigungen weitere Punkte bringen."
+    ],
+    [
+      "Den Rest aufheben",
+      "Prüfen Sie nach der Zielbelohnung den Aufwand für die nächste Schwelle. Heben Sie bei Bedarf Vorräte für spätere passende Phasen auf."
+    ]
+  ],
+  "why": "Bei knappen Vorräten empfiehlt SyndiCate, größere geplante Ausgaben für Battle Honors aufzuheben. Anders als beim üblichen Daily Arms Race enthalten dort bestimmte Belohnungen zusätzlich Offiziersstatuen. So können Sie Ihre Offiziere ohne einen separaten Kauf weiterentwickeln.",
+  "overlap": "Eine sinnvolle Aktion kann Ihre Basis voranbringen und zugleich Punkte für Battle Honors und Jurisdiction liefern.",
+  "whyMore": "Die Aktion muss in beiden aktiven Events Punkte bringen und Ihre Vorräte müssen für das Ziel ausreichen. Rechnen Sie bei Battle Honors und dem normalen Wochenrennen nicht mit zwei gleichzeitigen Belohnungen. Prüfen Sie im Spiel die Anzahl der Statuen, die Punkte und die Voraussetzungen. Die Forschung in „City Honors“ und die Eventregeln können diese Werte beeinflussen.",
+  "exception": "Verschieben Sie wichtige Bauvorhaben, Forschungen in „City Honors“ und Allianzoperationen nicht allein wegen des Kalenders. Sammeln Sie täglich weiter und sparen Sie vor allem Gutscheine, Schlüssel und Beschleunigungen.",
+  "checks": [
+    "Ich habe ein konkretes Entwicklungsziel.",
+    "Das aktive Wochenevent vergibt Punkte für meine Aktion.",
+    "Die aktuelle Phase von Jurisdiction zählt dieselben Ressourcen oder dasselbe Ergebnis.",
+    "Ich kann die gewählte Belohnung erreichen und den Rest aufheben."
+  ],
+  "caution": "Es gibt keine allgemeingültige Regel, immer 80 Gutscheine auszugeben oder immer die dritte Kiste zu nehmen. Nutzen Sie Ihre aktuellen Schwellenwerte und Kontoboni.",
+  "sources": "Stand vom 29. Oktober 2026. Einige Zeitpläne aus der Community sind veraltet oder widersprechen einander. Die genaue Aufgabenfolge und die Höhe der Belohnungen können abweichen."
+}

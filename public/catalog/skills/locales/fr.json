@@ -3491,5 +3491,76 @@
     "name": "Cœur intrépide",
     "description": "Lorsque la troupe de cet officier réalise une Frappe critique avec une compétence d'officier, elle inflige des dégâts de compétence supplémentaires à la cible (coefficient DGT ${skill_display_num_1}). Cet effet peut être déclenché une fois toutes les 0,5 s.",
     "levelLabels": {}
+  },
+  "black-judgement": {
+    "name": "Jugement noir",
+    "description": "Au niveau 5, frappe une cible une fois avec un coefficient de 2 250. Préparation de 8 s. Comme capitaine d’artillerie, fixe la première préparation à 5 s. Les suivantes durent 8 s et peuvent être raccourcies.",
+    "levelLabels": {}
+  },
+  "zero-tolerance": {
+    "name": "Tolérance zéro",
+    "description": "Intensité des dégâts +${skill_preview_num_1} · Bonus contre un bouclier actif +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Intensité des dégâts",
+      "skill_preview_num_2": "Bonus contre un bouclier actif"
+    }
+  },
+  "maximum-alert": {
+    "name": "Alerte maximale",
+    "description": "Puissance de feu +${skill_preview_num_1} · PV +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Puissance de feu",
+      "skill_preview_num_2": "PV"
+    }
+  },
+  "artillery-punishment": {
+    "name": "Châtiment d'artillerie",
+    "description": "Artillerie · Bonus de compétence d’officier +${skill_preview_num_1} · Bonus d’attaque normale +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Bonus de compétence d’officier",
+      "skill_preview_num_2": "Bonus d’attaque normale"
+    }
+  },
+  "final-verdict": {
+    "name": "Verdict final",
+    "description": "Après l’éveil, l’artillerie touche aussi jusqu’à 3 unités à portée avec un coefficient de 750, dans la limite de 50 % des PV maximum de chaque cible.",
+    "levelLabels": {}
+  },
+  "rusty-scrap": {
+    "name": "Recyclage de ferraille",
+    "description": "Après 8 s de préparation, inflige des dégâts de compétence à un ennemi. Ses chars bénéficient de Représailles pendant 5 s. Les dégâts de contre-attaque sont plafonnés à 15 % des PV maximum de la cible.\nCoefficient de dégâts ${skill_preview_num_1} · Coefficient de contre-attaque ${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Coefficient de dégâts",
+      "skill_preview_num_2": "Coefficient de contre-attaque"
+    }
+  },
+  "rusty-armor": {
+    "name": "Blindage soudé",
+    "description": "PV +${skill_preview_num_1} · Résistance aux dégâts +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "PV",
+      "skill_preview_num_2": "Résistance aux dégâts"
+    }
+  },
+  "rusty-craft": {
+    "name": "Savoir-faire exclusif",
+    "description": "Disponible au niveau 20 de l’officier.\nIntensité des dégâts +${skill_preview_num_1} · Résistance aux dégâts +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Intensité des dégâts",
+      "skill_preview_num_2": "Résistance aux dégâts"
+    }
+  },
+  "rusty-temper": {
+    "name": "Trempe à chaud",
+    "description": "Disponible au niveau 30 de l’officier. Lorsque ses chars subissent des dégâts, les deux bonus durent 8 s et se cumulent jusqu’à 4 fois.\nBonus de compétence d’officier +${skill_preview_num_1} · Puissance de feu +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Bonus de compétence d’officier",
+      "skill_preview_num_2": "Puissance de feu"
+    }
+  },
+  "rusty-zone": {
+    "name": "Zone de protection interdite",
+    "description": "Lorsque toutes les autres compétences sont au maximum, les chars gagnent 10 % de chances de coup critique pour les attaques normales et les compétences d’officier. Subir des dégâts supérieurs à 5 % de leurs PV maximum en 0,5 s confère Représailles pendant 5 s, coefficient 500, plafonné à 15 % des PV maximum de la cible. Une fois toutes les 30 s au plus.",
+    "levelLabels": {}
   }
 }

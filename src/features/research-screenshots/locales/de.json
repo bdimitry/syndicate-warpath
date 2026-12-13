@@ -1,0 +1,31 @@
+{
+  "deferTitle": "Diese beiden Forschungen können warten",
+  "defer": "Stufe 200 lässt sich auch ohne Flexible Verteidigung und Präzisionsschlag freischalten. Verwenden Sie Ihre Punkte zuerst für die Fraktion Ihrer Haupteinheit. Holen Sie diese Forschungen nach, sobald Ihre Aufstellung davon profitiert.",
+  "industry": [
+    "Industrie",
+    "Anfang des Industriezweigs mit mehreren Forschungen auf der Höchststufe.",
+    "Hier ist nur der Anfang zu sehen. Scrollen Sie nach unten und prüfen Sie, ob überall „Max“ steht."
+  ],
+  "advanced": [
+    "Fortgeschrittene Industrie",
+    "Späterer Abschnitt der fortgeschrittenen Industrie mit Forschungen auf Stufe 4/5 und 3/4.",
+    "Die Materiallogistik steht hier bei 3/4. Es fehlt noch eine Stufe."
+  ],
+  "city": [
+    "City Honors · Der Weg zu Liberator",
+    "Ende von „City Honors“ mit der Karte Liberator und Forschungen auf Stufe 6/10 links daneben.",
+    "Die Stufe 6/10 links von Liberator ist beim ersten Durchgang in Ordnung. Holen Sie die vier fehlenden Stufen beim zweiten Durchgang nach."
+  ],
+  "military": [
+    "Militärforschung · Fraktionskarten auf dem Weg zu Stufe 120",
+    "Die Fraktionskarten „Sowjetische Garde“, „Panzertruppen“ und „Mechanisierte Division“.",
+    "Suchen Sie das Emblem Ihrer Fraktion und öffnen Sie die Karte. Prüfen Sie die Stufe in der Beschreibung, bevor Sie die Forschung starten."
+  ],
+  "level200": [
+    "Militärforschung · Nebenzweige und Fraktionskarten",
+    "Flexible Verteidigung und Präzisionsschlag neben drei Fraktionskarten.",
+    "Flexible Verteidigung steht auf diesem Konto bei 2/10.",
+    "Präzisionsschlag steht hier bei 7/10. Sie müssen diese Stufe nicht ebenfalls erreichen.",
+    "Wählen Sie rechts die Karte mit dem Fraktionsemblem Ihrer Haupteinheit aus."
+  ]
+}

@@ -3491,5 +3491,76 @@
     "name": "القلب الشجاع",
     "description": "عندما تقوم قوات هذا الضابط بتنفيذ ضربة حاسمة باستخدام مهارة الضابط، فإنها تلحق ضررًا إضافيًا بالهدف (معامل الضرر ${skill_display_num_1}). يمكن تفعيل هذا التأثير مرة كل 0.5 ثانية.",
     "levelLabels": {}
+  },
+  "black-judgement": {
+    "name": "الحكم الأسود",
+    "description": "في المستوى الخامس تضرب هدفًا مرة واحدة بمعامل ٢٢٥٠. يستغرق التحضير ٨ ثوانٍ. عندما تقود المدفعية يثبت وقت إعداد مهارة الضابط الأولى عند ٥ ثوانٍ. تستغرق المهارات اللاحقة ٨ ثوانٍ ويمكن تقليلها.",
+    "levelLabels": {}
+  },
+  "zero-tolerance": {
+    "name": "عدم التسامح",
+    "description": "شدة الضرر +${skill_preview_num_1} · زيادة ضد هدف بدرع نشط +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "شدة الضرر",
+      "skill_preview_num_2": "زيادة ضد هدف بدرع نشط"
+    }
+  },
+  "maximum-alert": {
+    "name": "أقصى درجة تأهب",
+    "description": "القوة النارية +${skill_preview_num_1} · الصحة +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "القوة النارية",
+      "skill_preview_num_2": "الصحة"
+    }
+  },
+  "artillery-punishment": {
+    "name": "العقاب بالمدفعية",
+    "description": "المدفعية · تعزيز مهارة الضابط +${skill_preview_num_1} · تعزيز الهجوم العادي +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مهارة الضابط",
+      "skill_preview_num_2": "تعزيز الهجوم العادي"
+    }
+  },
+  "final-verdict": {
+    "name": "الحكم النهائي",
+    "description": "بعد الإيقاظ تصيب المدفعية أيضًا حتى ٣ وحدات ضمن المدى بمعامل ٧٥٠ وبحد أقصى ٥٠٪ من الصحة القصوى لكل هدف.",
+    "levelLabels": {}
+  },
+  "rusty-scrap": {
+    "name": "إعادة تشكيل الخردة",
+    "description": "بعد تحضير مدته ٨ ثوانٍ يلحق ضرر مهارة بعدو. تكتسب وحدة الدبابات تأثير الرد لمدة ٥ ثوانٍ. حد ضرر الهجوم المضاد ١٥٪ من صحة الهدف القصوى.\nمعامل الضرر ${skill_preview_num_1} · معامل الهجوم المضاد ${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر",
+      "skill_preview_num_2": "معامل الهجوم المضاد"
+    }
+  },
+  "rusty-armor": {
+    "name": "الدرع الملحوم",
+    "description": "الصحة +${skill_preview_num_1} · مقاومة الضرر +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "الصحة",
+      "skill_preview_num_2": "مقاومة الضرر"
+    }
+  },
+  "rusty-craft": {
+    "name": "الحرفية الخاصة",
+    "description": "يفتح عند مستوى الضابط ٢٠.\nشدة الضرر +${skill_preview_num_1} · مقاومة الضرر +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "شدة الضرر",
+      "skill_preview_num_2": "مقاومة الضرر"
+    }
+  },
+  "rusty-temper": {
+    "name": "التقسية الحرارية",
+    "description": "يفتح عند مستوى الضابط ٣٠. عندما تتلقى وحدة الدبابات ضررًا تدوم المكافأتان ٨ ثوانٍ وتتراكمان حتى ٤ مرات.\nتعزيز مهارة الضابط +${skill_preview_num_1} · القوة النارية +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز مهارة الضابط",
+      "skill_preview_num_2": "القوة النارية"
+    }
+  },
+  "rusty-zone": {
+    "name": "منطقة الرعاية المحظورة",
+    "description": "يفتح عند بلوغ جميع المهارات الأخرى أقصى مستوى. تزيد فرصة الضربة الحرجة لهجمات الدبابات العادية ومهارات الضابط بنسبة ١٠٪. إذا تلقت الوحدة خلال نصف ثانية ضررًا يتجاوز ٥٪ من صحتها القصوى، تكتسب تأثير الرد لمدة ٥ ثوانٍ بمعامل ٥٠٠ وبحد أقصى ١٥٪ من صحة الهدف القصوى. يتفعّل مرة واحدة كل ٣٠ ثانية كحد أقصى.",
+    "levelLabels": {}
   }
 }

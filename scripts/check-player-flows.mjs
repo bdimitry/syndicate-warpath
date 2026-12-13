@@ -1,10 +1,6 @@
 import assert from 'node:assert/strict';
-import {chromium} from 'playwright';
-import {siteUrl} from '../site.config.js';
-
-const base = new URL(process.env.TEST_SITE_URL || siteUrl.pathname, 'http://127.0.0.1:4173');
-const langs = ['ru', 'en', 'ar', 'vi', 'pl', 'pt', 'fr'];
-const browser = await chromium.launch({executablePath:process.env.CHROMIUM_EXECUTABLE});
+import {localeCodes as langs} from '../src/languages.js';
+import {withBrowser,isolate,ready} from './audit-browser.mjs';
 
 async function checkQuiz(page, topic, size) {
   await page.locator('main select').selectOption(topic);
@@ -27,22 +23,28 @@ async function checkQuiz(page, topic, size) {
   assert.deepEqual(summary.match(/\d+/g), ['1','1',String(size - 2)]);
   assert.equal(await page.locator('.quiz-solution').count(), size);
   await page.reload();
+  await ready(page,'quiz');
   await page.locator('main select').waitFor();
   assert.equal(await fields.count(), 0);
 }
 
-try {
+await withBrowser(async (browser,previewBase)=>{
+  const base = new URL(process.env.TEST_SITE_URL || previewBase);
+  if (!['localhost','127.0.0.1'].includes(base.hostname)) throw Error('Use an isolated local test server');
   for (const width of [390, 1440]) {
     const page = await browser.newPage({viewport:{width, height:900}});
+    await isolate(page,base);
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     for (const lang of langs) {
       await page.goto(new URL(lang + '/', base).href);
+      await ready(page,'');
       await page.locator('.dispatch-stories a[href$="/quiz/"]').click();
+      await ready(page,'quiz');
       await page.locator('main select').waitFor();
       assert.equal(await page.locator('html').getAttribute('dir'), lang === 'ar' ? 'rtl' : 'ltr');
-      for (const topic of ['parts', 'units', 'general']) {
-        await checkQuiz(page, topic, topic === 'general' ? 25 : 10);
+      for (const topic of ['parts', 'units', 'general','synapse']) {
+        await checkQuiz(page, topic, topic === 'general' ? 25 : topic === 'synapse' ? 20 : 10);
       }
       await page.goto(new URL(lang + '/admin/', base).href);
       await page.locator('input[autocomplete="current-password"]').waitFor();
@@ -52,6 +54,4 @@ try {
     assert.deepEqual(errors, []);
     await page.close();
   }
-} finally {
-  await browser.close();
-}
+});

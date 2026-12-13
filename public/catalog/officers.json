@@ -3340,5 +3340,58 @@
         "12650"
       ]
     }
+  },
+  {
+    "id": "chief-justice",
+    "portrait": "catalog/heads/chief-justice.png",
+    "category": "ground",
+    "specialization": "artillery",
+    "specialBar": null,
+    "gameTags": [],
+    "skills": {
+      "active": [
+        "black-judgement"
+      ],
+      "passive1": [
+        "zero-tolerance"
+      ],
+      "passive2": [
+        "maximum-alert"
+      ],
+      "passive3": [
+        "artillery-punishment"
+      ],
+      "ultimate": [
+        "final-verdict"
+      ]
+    }
+  },
+  {
+    "id": "rusty",
+    "portrait": "catalog/heads/rusty.png",
+    "category": "ground",
+    "specialization": "tank",
+    "specialBar": null,
+    "gameTags": [
+      "field",
+      "skills"
+    ],
+    "skills": {
+      "active": [
+        "rusty-scrap"
+      ],
+      "passive1": [
+        "rusty-armor"
+      ],
+      "passive2": [
+        "rusty-craft"
+      ],
+      "passive3": [
+        "rusty-temper"
+      ],
+      "ultimate": [
+        "rusty-zone"
+      ]
+    }
   }
 ]

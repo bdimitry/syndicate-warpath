@@ -1,56 +1,56 @@
 {
   "title": "Prioridades de construção",
-  "intro": "Plano de SyndiCate: Centro de Comando → Centro de Engenharia → defesas necessárias → Quartel necessário. Cada ciclo visa o próximo nível do Centro de Comando sem nivelar toda a Base igualmente.",
+  "intro": "A SyndiCate prioriza o muro, a torre de tiro, a defesa antiaérea, o Centro de Pesquisa e o Centro de Engenharia. Inclua uma ou duas construções para suas tropas principais, como casernas, estaleiros ou hangares. Melhore os demais edifícios quando precisar.",
   "tag": "BASE / CONSTRUÇÃO",
   "back": "Página inicial",
   "toc": "Plano de desenvolvimento",
   "ready": "Guia aberto",
   "headings": [
-    "Atualize apenas o que atende ao plano",
-    "01 · Centro de Comando",
-    "02 · Centro de Engenharia",
-    "03 · Muro e defesas",
-    "04 · Quartel Necessário",
-    "Repita o ciclo",
+    "O que melhorar primeiro",
+    "Muro, torre de tiro e defesa antiaérea",
+    "Centro de Pesquisa",
+    "Centro de Engenharia",
+    "Um ou dois edifícios para as tropas principais",
+    "Quando melhorar os outros edifícios",
     "Verifique os requisitos"
   ],
-  "principle": "Abra os próximos requisitos de nível do Command Center (CC). Atualize edifícios que atendam a essas condições e mantenham a produção de materiais. Não nivele toda a base igualmente simplesmente para mantê-la arrumada.",
-  "principleWhy": "Cada atualização desnecessária retira materiais do seu próximo objetivo. Um plano focado reduz gastos evitáveis, mas não exclui atualizações necessárias para manter a produção, a pesquisa ou o progresso do seu exército principal.",
+  "principle": "Escolha a próxima melhoria entre esses edifícios. Se ela exigir um nível mais alto do Centro de Comando ou de outro edifício, cumpra essa condição e retome o plano.",
+  "principleWhy": "Assim você reserva materiais para a defesa, a pesquisa, a produção e as tropas que mais usa.",
   "stages": [
     {
-      "title": "Command Center define a direção",
-      "text": "Atualize o CC assim que as condições exibidas forem atendidas e os materiais estiverem prontos. Se não estiver disponível, resolva o requisito específico ausente em vez de atualizar edifícios aleatórios.",
-      "why": "O CC orienta o desenvolvimento da Base e abre novas oportunidades. Não atrase uma atualização CC pronta simplesmente para trazer os edifícios secundários para o mesmo nível.",
-      "check": "Antes de gastar: verifique os requisitos e o custo do próximo nível de CC."
+      "title": "Muro, torre de tiro e defesa antiaérea",
+      "text": "Melhore as três defesas, mesmo quando o próximo nível do Centro de Comando exigir apenas o muro.",
+      "why": "O muro é só parte da defesa. Se você seguir apenas os requisitos do Centro de Comando, a torre e a defesa antiaérea podem ficar para trás.",
+      "check": "Confira o nível das três defesas."
     },
     {
-      "title": "Desenvolver Engenharia junto com o CC",
-      "text": "Mantenha o Centro de Engenharia, seu produtor de materiais de construção, progredindo com o CC. Preparar os materiais do próximo ciclo e utilizar as linhas de produção disponíveis. “Ao lado” significa planejar os dois caminhos de desenvolvimento juntos.",
-      "why": "Os materiais fabricados levam tempo: um estoque de recursos comuns não pode substituir um material acabado que falta. A produção complexa pode tornar-se um constrangimento nos níveis médio e superior. Produza o que falta em sua próxima atualização, em vez de quantidades iguais de tudo.",
-      "check": "Antes de gastar: compare o estoque e as filas de produção com as necessidades da próxima etapa."
+      "title": "Centro de Pesquisa",
+      "text": "Dê prioridade ao centro e veja de que nível você precisa para a próxima pesquisa.",
+      "why": "Se o centro já estiver pronto, você poderá continuar no ramo escolhido sem esperar pela obra.",
+      "check": "Abra a pesquisa que pretende fazer e confira os requisitos."
     },
     {
-      "title": "Muralha, torres e edifícios defensivos",
-      "text": "Verifique a tela de atualização do Wall e os requisitos de CC. Se o jogo exigir uma torre, Torre de Vigia ou outra construção defensiva, eleve essa construção ao nível exibido. Não trate um “Centro de Defesa” como obrigatório em todas as fases sem um requisito no jogo.",
-      "why": "As dependências necessárias devem ser concluídas para avançar a atualização de destino. No entanto, uma cadeia fixa de Parede → Torre → Centro de Defesa para cada nível não foi verificada; atualizações desnecessárias podem simplesmente consumir materiais.",
-      "check": "Antes de gastar: siga a dependência exibida em vez de uma lista de construção universal."
+      "title": "Centro de Engenharia",
+      "text": "Melhore o centro e programe com antecedência a produção dos materiais para a próxima obra.",
+      "why": "Mesmo com recursos comuns em abundância, você pode perder tempo esperando por um material de construção.",
+      "check": "Compare o custo da melhoria com seu estoque e a fila de produção."
     },
     {
-      "title": "Quartel para o trabalho atual",
-      "text": "Atualize o quartel necessário para o estágio atual ou para o seu exército principal. Concentre-se em um ou dois quartéis relevantes, quando apropriado; não nivele automaticamente os outros igualmente. Atualize o campo de aviação e o Centro de Pesquisa quando exigido pelo jogo ou pelo seu plano de desenvolvimento.",
-      "why": "Atualizar cada quartel espalha materiais em direções que você ainda não pode usar. “Mínimo” não deve bloquear pesquisas, unidades ou reabastecimento necessários: uma atualização útil pode ser justificada pelo seu papel, mesmo quando não é um pré-requisito direto de CC.",
-      "check": "Antes de gastar: identifique a dependência ou função que a atualização desbloqueia."
+      "title": "Um ou dois edifícios para as tropas principais",
+      "text": "Escolha casernas para as tropas terrestres, estaleiros para os navios ou hangares para os aviões. Concentre-se em um ou dois edifícios das unidades que mais usa.",
+      "why": "Melhorar todos os edifícios consome materiais em tropas que você raramente usa.",
+      "check": "Confira qual unidade usa o edifício."
     }
   ],
-  "checkLabel": "Ponto de verificação de atualização",
-  "cycleTitle": "Um ciclo, um próximo objetivo",
+  "checkLabel": "Antes de melhorar",
+  "cycleTitle": "Quando melhorar os outros edifícios",
   "cycle": [
-    "Inspecione o próximo nível de CC e observe as condições ausentes.",
-    "Compare os materiais necessários com o estoque e coloque na fila a escassez.",
-    "Complete as defesas, quartéis ou outros edifícios necessários, se mostrado pelo jogo.",
-    "Atualize o CC e verifique os requisitos e a produção novamente."
+    "Escolha a próxima melhoria entre os edifícios prioritários.",
+    "Confira o custo e os requisitos. Coloque os materiais que faltam na fila de produção.",
+    "Melhore outro edifício quando isso liberar a melhoria escolhida ou atender a uma necessidade específica da base.",
+    "Depois, volte ao edifício prioritário."
   ],
-  "cycleWhy": "A verificação após cada nível evita gastos com uma lista desatualizada. Se for necessário um limite de Índice de Construção em vez de um edifício específico, alcance o limite exibido com atualizações úteis em vez de inventar um edifício obrigatório.",
+  "cycleWhy": "Você atende aos requisitos sem gastar materiais em toda a base.",
   "verification": "Estas são prioridades SyndiCate, não uma tabela de dependência para cada versão e nível. As postagens de redesenho da base de Lilith referem-se à atualização 3.0 e fornecem contexto histórico. Verifique as dependências exatas, Build Index, nomes e custos no cliente atual.",
   "verificationWhy": "A mecânica e os nomes mudaram, então um guia antigo não estabelece uma torre, quartel ou campo de aviação obrigatório no seu nível. A tela de atualização mostra a condição que você precisa atender agora.",
   "sourceLabel": "Material de verificação",

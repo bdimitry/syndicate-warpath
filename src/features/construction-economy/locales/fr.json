@@ -6,10 +6,10 @@
   "exceptionLabel": "Quand faire une exception",
   "freeze": [
     {
-      "title": "Ne nivelez pas les cinq casernes de la même manière",
-      "text": "Concentrez les matériaux sur une ou deux casernes pertinentes et sur les exigences obligatoires du CC. Reportez les autres ; développez des niveaux d'unités, des pièces et des recherches pour votre armée principale.",
-      "why": "Cela évite de dépenser des matériaux de construction dans des formations inutilisées. Les niveaux des casernes affectent la capacité et la vitesse d’entraînement, que les pièces ne remplacent pas. Traiter les casernes comme presque inutiles après le déverrouillage d’un niveau n’est pas une règle universelle.",
-      "exception": "Améliorez une caserne nécessaire lorsque cela limite votre formation principale, votre entraînement, votre réapprovisionnement ou une mise à niveau requise."
+      "title": "Bâtiments des unités de réserve",
+      "text": "Reportez les améliorations des casernes, chantiers navals et hangars qui ne servent pas à vos unités principales.",
+      "why": "Améliorer tous les bâtiments consommerait des matériaux pour des unités que vous utilisez rarement.",
+      "exception": "Améliorez un autre bâtiment si cela débloque votre projet ou répond à un besoin précis de la base."
     },
     {
       "title": "Producteurs de ressources : visez environ 15 à 20, puis faites une pause",
@@ -32,8 +32,8 @@
       "exception": "La production de matériaux et la modernisation du bâtiment lui-même sont des actions différentes. Faites correspondre chaque effet technologique à votre goulot d’étranglement réel."
     },
     {
-      "title": "Ingénierie : produire avec une longueur d’avance",
-      "text": "Gardez les lignes disponibles occupées avec les commandes nécessaires. Lors de la préparation du prochain CC, produisez des poutres/profilés en acier non verrouillés, de l'asphalte, du béton et d'autres matériaux en fonction des coûts réels du prochain objectif, y compris le mur.",
+      "title": "Anticipez les besoins du prochain chantier",
+      "text": "Avant de lancer la production, déduisez les stocks disponibles des quantités nécessaires au prochain chantier. Commandez les matériaux manquants.",
       "why": "La production anticipée supprime l’attente qui autrement ne commencerait qu’après la découverte d’une pénurie. Remplir les emplacements avec des matériaux inutiles peut au contraire retarder la commande nécessaire.",
       "exception": "Modifiez la file d'attente lorsque les besoins ou le stock changent. Vérifiez les noms des matériaux et leur disponibilité au niveau de votre centre d'ingénierie."
     },

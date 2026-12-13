@@ -49,7 +49,10 @@ export default function Editor({c,t,lang,token,official=false}) {
     try {
       const r=await writeApi(official?'/api/admin/builds':'/api/builds','POST',{unit:unitId,...roles,tasks,nickname,...(buildDescription.trim()?{description:buildDescription}:{})},token&&official?token:null);
       setResult(r);
-    } catch(e){setError(t.failed+' · '+e.message);}
+    } catch(e){
+      const field = e.message.split('.').map(key=>Object.hasOwn(t,key)&&typeof t[key]==='string'?t[key]:'').filter(Boolean);
+      setError([t.failed,...field].join(' · '));
+    }
     finally {setBusy(false);}
   }
   return <form className="build-form" onSubmit={submit}>

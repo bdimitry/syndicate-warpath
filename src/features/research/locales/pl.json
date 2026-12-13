@@ -1,54 +1,55 @@
 {
-  "title": "Badania: plan progresji SyndiCate",
-  "intro": "Najpierw ekonomia i wyróżnienie miasta, a następnie skoncentruj się na jednej podstawowej jednostce. Postępuj zgodnie z etapami w odpowiedniej kolejności, zamiast rozkładać badania na każdy typ oddziału.",
+  "title": "Co badać w pierwszej kolejności",
+  "intro": "W SyndiCate zaczynamy od przemysłu. Równolegle zmierzamy do końca Honorów Miasta i odblokowujemy poziom 120 dla głównej jednostki. Później wybieramy jedną gałąź i rozwijamy ją aż do osiągnięcia celu.",
   "tag": "BADANIA / ROZWÓJ",
   "back": "Powrót do domu",
   "ready": "Przeczytaj przewodnik",
-  "toc": "Trasa progresji",
-  "parallel": "Trzy równoległe tory",
-  "finish": "Kiedy iść dalej",
-  "summary": "Przemysł + Zaawansowany przemysł → ukończ Honory Miasta → limit 200 poziomu → pierwsza docelowa karta jednostki → zrównoważony rozwój.",
+  "stageLink": "Zobacz szczegóły etapu",
+  "toc": "Kolejność badań",
+  "parallel": "Trzy równoległe kierunki",
+  "finish": "Kiedy przejść dalej",
+  "summary": "Ukończ obie gałęzie przemysłu i Honory Miasta. Następnie odblokuj poziom 200 dla jednej frakcji i zdobądź pierwszą kartę wybranej jednostki.",
   "stages": [
     {
-      "title": "Ekonomia, trasa City Honors i poziom 120",
-      "text": "Twoim głównym priorytetem jest pełna maksymalizacja przemysłu i zaawansowanego przemysłu. Równolegle pracuj nad ostatecznymi badaniami w zakresie Honoru Miasta i odblokuj limit poziomu 120 dla wybranej jednostki bojowej.",
+      "title": "Przemysł, Honory Miasta i poziom 120",
+      "text": "Najpierw rozwijaj Przemysł i Zaawansowany przemysł. Badania wojskowe ogranicz na razie do tych, które odblokują poziom 120 dla głównej jednostki. W Honorach Miasta dotrzyj do ostatniego badania.",
       "tracks": [
         [
-          "Ekonomia",
-          "Max obie gałęzie przemysłu. Nie porzucajcie ich na rzecz szeroko zakrojonych badań wojskowych."
+          "Gospodarka",
+          "Ukończ obie gałęzie przemysłu. Sprawdź badania zarówno na początku, jak i na końcu każdej gałęzi."
         ],
         [
-          "Honory miejskie",
-          "Dotrzyj do końcowych badań, ulepszając węzły pośrednie tylko na tyle, na ile wymagają tego wymagania wstępne. Następnie następuje pełne ukończenie całej gałęzi."
+          "Honory Miasta",
+          "Za pierwszym razem zdobywaj tylko tyle poziomów, ile potrzeba do odblokowania kolejnego badania w drodze do karty Liberator."
         ],
         [
-          "Jednostka podstawowa",
-          "Zbadaj limit poziomu 120 dla jednostki, której potrzebujesz. Spowoduje to odblokowanie zatyczki; nie poziomuje automatycznie jednostki do 120."
+          "Główna jednostka",
+          "Odblokuj poziom 120 dla jednostki, którą najczęściej walczysz. Potem nadal trzeba podnieść poziom samej jednostki."
         ]
       ],
-      "gate": "Obie gałęzie przemysłu są ukończone, droga do końcowych badań nad tytułem City Honors została oczyszczona i odblokowany został maksymalny poziom 120 poziomu docelowej jednostki."
+      "gate": "Obie gałęzie przemysłu są ukończone, droga do karty Liberator jest otwarta, a główną jednostkę możesz rozwinąć do poziomu 120."
     },
     {
-      "title": "W pełni zmaksymalizuj Honory Miasta",
-      "text": "Wróć do pozostałych węzłów i zmaksymalizuj wszystkie badania nad Honorami Miasta. Pierwszy etap spełniał minimalne wymagania wstępne; teraz ukończ całą gałąź.",
-      "gate": "Każdy węzeł badawczy „City Honors” ma maksimum."
+      "title": "Ukończ Honory Miasta",
+      "text": "Wróć do pominiętych poziomów. Jeśli na przykład widzisz badanie zaawansowanej walki za 60–120 punktów, zachowaj te punkty na kolejny poziom Honorów.",
+      "gate": "Przejrzyj całą gałąź. Każde badanie powinno osiągnąć maksymalny poziom."
     },
     {
-      "title": "Odblokuj limit 200 dla pierwszej frakcji",
-      "text": "Według planu SyndiCate ukończ Honory Miasta, a potem odblokuj limit poziomu 200 dla frakcji głównej jednostki.",
-      "gate": "Limit poziomu 200 jest otwarty dla frakcji głównej jednostki."
+      "title": "Odblokuj poziom 200 dla jednej frakcji",
+      "text": "Sprawdź, do której frakcji należy główna jednostka. Po ukończeniu Honorów odblokuj poziom 200 dla tej frakcji.",
+      "gate": "W opisie badania sprawdź, czy poziom 200 jest już dostępny dla wybranej frakcji."
     },
     {
-      "title": "Jeden typ jednostki, aż do pierwszej karty docelowej",
-      "text": "Rozwijaj zaawansowane badania dla jednego potrzebnego typu jednostki, aż zdobędziesz pierwszą kartę dla swojej docelowej jednostki. Nie podążaj jednocześnie kilkoma równie głębokimi ścieżkami.",
-      "gate": "Zdobywa się pierwszą kartę celu na wybranej ścieżce badawczej."
+      "title": "Zdobądź pierwszą kartę swojej jednostki",
+      "text": "W badaniach zaawansowanych wybierz rodzaj wojsk. Rozwijaj tę gałąź, aż zdobędziesz pierwszą kartę wybranej jednostki.",
+      "gate": "Po zdobyciu karty możesz wybrać kolejny cel."
     },
     {
-      "title": "Stopniowo równoważ potrzebne badania",
-      "text": "Po tym kamieniu milowym stale ulepszaj badania związane z twoją armią i jej zadaniami. Zrównoważone środki wśród przydatnych ścieżek, a nie równe wydatki na każdą gałąź.",
-      "gate": "Utrzymuj użyteczną równowagę dla swojej obecnej armii."
+      "title": "Wybierz kolejną jednostkę do wzmocnienia",
+      "text": "Po zdobyciu pierwszej karty zastanów się, z czym twoja armia ma problemy w walce. Wybierz jedno przydatne badanie i doprowadź je do końca.",
+      "gate": "Po ukończeniu badania ponownie oceń swój skład, zanim wybierzesz kolejne ulepszenie."
     }
   ],
-  "reminder": "City Honors składa się z dwóch odrębnych faz: najpierw należy spełnić minimalne wymagania wstępne w kierunku końcowych badań, a następnie zmaksymalizować całą gałąź. Dopiero później następuje badanie limitu poziomu 200.",
-  "attribution": "Polityka postępu zapewniona przez kierownictwo SyndiCate. Nazwy poszczególnych węzłów i koszty nie są zgadywane; wybierz je dla swojej jednostki docelowej w grze."
+  "reminder": "Droga do karty Liberator jest już otwarta? To dopiero pierwszy etap. Przed badaniem poziomu 200 uzupełnij pominięte poziomy w Honorach Miasta.",
+  "attribution": "Taką kolejność badań zaleca dowództwo SyndiCate."
 }

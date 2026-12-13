@@ -3491,5 +3491,76 @@
     "name": "Dauntless Heart",
     "description": "When this Officer's Troop lands a Critical Strike with an Officer skill, deals extra skill Dmg to the target (Dmg Coefficient ${skill_display_num_1}). This effect can be triggered once every 0.5s.",
     "levelLabels": {}
+  },
+  "black-judgement": {
+    "name": "Black Judgement",
+    "description": "At level 5, hits one target once with a coefficient of 2,250. Preparation takes 8s. As artillery captain, fixes the first officer skill preparation at 5s. Later casts take 8s and can benefit from time reductions.",
+    "levelLabels": {}
+  },
+  "zero-tolerance": {
+    "name": "Zero Tolerance",
+    "description": "Damage intensity +${skill_preview_num_1} · Extra against an active shield +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Damage intensity",
+      "skill_preview_num_2": "Extra against an active shield"
+    }
+  },
+  "maximum-alert": {
+    "name": "Maximum Alert",
+    "description": "Firepower +${skill_preview_num_1} · HP +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower",
+      "skill_preview_num_2": "HP"
+    }
+  },
+  "artillery-punishment": {
+    "name": "Artillery Punishment",
+    "description": "Artillery · Officer skill boost +${skill_preview_num_1} · Normal attack boost +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer skill boost",
+      "skill_preview_num_2": "Normal attack boost"
+    }
+  },
+  "final-verdict": {
+    "name": "Final Verdict",
+    "description": "After awakening, artillery also hits up to 3 troops in attack range with a coefficient of 750, capped at 50% of each target’s maximum HP.",
+    "levelLabels": {}
+  },
+  "rusty-scrap": {
+    "name": "Scrap Metal Rework",
+    "description": "Prepares for 8s and deals skill damage to an enemy. His tank troop gains Retaliation for 5s. Counterattack damage is capped at 15% of the target’s maximum HP.\nDamage coefficient ${skill_preview_num_1} · Counterattack coefficient ${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Damage coefficient",
+      "skill_preview_num_2": "Counterattack coefficient"
+    }
+  },
+  "rusty-armor": {
+    "name": "Welded Armor",
+    "description": "HP +${skill_preview_num_1} · Damage resistance +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "HP",
+      "skill_preview_num_2": "Damage resistance"
+    }
+  },
+  "rusty-craft": {
+    "name": "Exclusive Craftsmanship",
+    "description": "Unlocks at officer level 20.\nDamage intensity +${skill_preview_num_1} · Damage resistance +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Damage intensity",
+      "skill_preview_num_2": "Damage resistance"
+    }
+  },
+  "rusty-temper": {
+    "name": "Hot Tempering",
+    "description": "Unlocks at officer level 30. When his tank troop takes damage, both bonuses last 8s and stack up to 4 times.\nOfficer skill boost +${skill_preview_num_1} · Firepower +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer skill boost",
+      "skill_preview_num_2": "Firepower"
+    }
+  },
+  "rusty-zone": {
+    "name": "Restricted Care Zone",
+    "description": "Unlocks when all other skills reach maximum level. His tank troop gains 10% critical hit chance for normal attacks and officer skills. Taking damage exceeding 5% of its maximum HP within 0.5s grants Retaliation for 5s, with a coefficient of 500 and a cap of 15% of the target’s maximum HP. This can trigger once every 30s.",
+    "levelLabels": {}
   }
 }

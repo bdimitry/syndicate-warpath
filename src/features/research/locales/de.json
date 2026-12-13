@@ -1,0 +1,55 @@
+{
+  "title": "Was Sie zuerst erforschen sollten",
+  "intro": "Bei SyndiCate beginnen wir mit der Industrie. Arbeiten Sie parallel auf das Ende von „City Honors“ hin und schalten Sie Stufe 120 für Ihre Haupteinheit frei. Bleiben Sie danach jeweils bei einem Zweig, bis Sie Ihr Ziel erreicht haben.",
+  "tag": "FORSCHUNG / ENTWICKLUNG",
+  "back": "Zurück nach Hause",
+  "ready": "Lesen Sie den Leitfaden",
+  "stageLink": "Details zur Etappe",
+  "toc": "Forschungsplan",
+  "parallel": "Drei parallele Forschungsziele",
+  "finish": "Wann geht es weiter?",
+  "summary": "Schließen Sie beide Industriezweige und „City Honors“ ab. Schalten Sie dann Stufe 200 für eine Fraktion frei und arbeiten Sie auf Ihre erste Einheitenkarte hin.",
+  "stages": [
+    {
+      "title": "Industrie, City Honors und Stufe 120",
+      "text": "Geben Sie Industrie und Fortgeschrittener Industrie Vorrang. Beschränken Sie die Militärforschung vorerst auf die Voraussetzungen für Stufe 120 Ihrer Haupteinheit. Arbeiten Sie sich in „City Honors“ bis zur letzten Forschung vor.",
+      "tracks": [
+        [
+          "Wirtschaft",
+          "Schließen Sie beide Industriezweige ab. Prüfen Sie auch die ersten Forschungsstufen jedes Zweigs."
+        ],
+        [
+          "City Honors",
+          "Nehmen Sie beim ersten Durchgang nur so viele Stufen mit, wie die jeweils nächste Forschung auf dem Weg zu Liberator voraussetzt."
+        ],
+        [
+          "Haupteinheit",
+          "Schalten Sie Stufe 120 für die am häufigsten eingesetzte Einheit frei. Die Einheit selbst müssen Sie anschließend noch auf diese Stufe bringen."
+        ]
+      ],
+      "gate": "Beide Industriezweige sind abgeschlossen, der Weg zu Liberator ist frei und Ihre Haupteinheit kann Stufe 120 erreichen."
+    },
+    {
+      "title": "Schließen Sie City Honors ab",
+      "text": "Holen Sie die ausgelassenen Stufen nach. Wenn Sie zum Beispiel eine Forschung in „Advanced Combat“ für 60–120 Punkte sehen, sparen Sie diese Punkte für die nächste Stufe von „City Honors“ auf.",
+      "gate": "Prüfen Sie den gesamten Zweig. Jede Forschung sollte die höchste Stufe erreicht haben."
+    },
+    {
+      "title": "Schalten Sie Stufe 200 für eine Fraktion frei",
+      "text": "Prüfen Sie, zu welcher Fraktion Ihre Haupteinheit gehört. Schalten Sie nach Abschluss von „City Honors“ Stufe 200 für diese Fraktion frei.",
+      "gate": "Prüfen Sie in der Forschungsbeschreibung, ob Stufe 200 für die gewählte Fraktion freigeschaltet ist."
+    },
+    {
+      "title": "Holen Sie sich die erste Karte Ihrer Einheit",
+      "text": "Wählen Sie in der fortgeschrittenen Forschung den gewünschten Einheitentyp. Folgen Sie diesem Zweig bis zur ersten Karte Ihrer Zieleinheit.",
+      "gate": "Sobald Sie die Karte haben, können Sie das nächste Ziel wählen."
+    },
+    {
+      "title": "Welche Einheit braucht als Nächstes Unterstützung?",
+      "text": "Überlegen Sie nach der ersten Karte, wo Ihre Armee im Kampf Schwierigkeiten hat. Wählen Sie ein passendes Forschungsvorhaben und schließen Sie es ab.",
+      "gate": "Prüfen Sie danach Ihre Aufstellung erneut, bevor Sie die nächste Forschung auswählen."
+    }
+  ],
+  "reminder": "Ist der Weg zu Liberator frei? Damit ist der erste Durchgang geschafft. Holen Sie die ausgelassenen Stufen in „City Honors“ nach, bevor Sie Stufe 200 erforschen.",
+  "attribution": "Diese Reihenfolge empfiehlt die Führung von SyndiCate."
+}

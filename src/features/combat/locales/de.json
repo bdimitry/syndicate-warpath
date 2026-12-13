@@ -1,0 +1,65 @@
+{
+  "title": "Kampfmechanik",
+  "back": "Feldhandbuch",
+  "intro": "Artillerieeinsätze, Basisanvisierung und Reservezermürbung: Aktionen, Gründe und Tests im Gefecht.",
+  "caution": "Die vollständigen Serveralgorithmen sind nicht öffentlich. Dies ist eine theoretische und taktische Anleitung aus dem bereitgestellten Chat, kein bewährtes universelles SyndiCate-Optimum. Historische Zeitangaben und Hypothesen müssen in der aktuellen Version überprüft werden.",
+  "test": "Was zu testen ist",
+  "source": "Quellen- und Beweisgrenzen",
+  "sourceLink": "Original-Chat – detaillierte Kampfmechanik",
+  "sourceNote": "Angepasst an den mitgelieferten Chat. Seine Verweise auf ältere Leitfäden stellen keine aktuellen versteckten Mechanismen dar; Nicht verifizierte numerische Zeitangaben werden nicht als Regeln behandelt.",
+  "sections": [
+    [
+      "Kampfzyklus und Wirksamkeit",
+      [
+        "Ein nützliches Modell: Befehl → Verfügbarkeits- und Reichweitenprüfung → Annäherung und Vorbereitung → Angriffs- und Schadensverarbeitung → nächste Aktion. Dies ist ein konzeptionelles Diagramm, keine verifizierte Serversequenz.",
+        "Berücksichtigen Sie den Schaden pro Schuss, die Angriffshäufigkeit, die tatsächliche Schusszeit und die Überlebensfähigkeit. Ein höherer Schadenswert allein entscheidet nicht über das Ergebnis."
+      ],
+      "Annäherungs- und Leerlaufzeiten reduzieren die Schadensverfügbarkeit. Eine dauerhafte Deckung kann der Artillerie Zeit zum Feuern geben; Hoher Schaden bietet keinen Vorteil, wenn er vor dem Schießen zerstört wird.",
+      "Verwenden Sie identische Aufstellungen und Bedingungen. Zeichnen Sie den Befehl, den ersten Schuss, die nachfolgenden Angriffe und den Rückzug auf."
+    ],
+    [
+      "Kurze Artillerieeinsätze",
+      [
+        "Behalten Sie die Artillerie bis zu einer geeigneten Gelegenheit im Stützpunkt. Wählen Sie ein gefährliches oder verwundbares Ziel aus, überprüfen Sie die Reichweite, befehlen Sie den Angriff und beobachten Sie sowohl das Feuer als auch das einfallende Feuer. Nach einem Angriff oder bei Bedrohung beurteilen Sie die Rückkehr.",
+        "Gegen einen angriffsbereiten leichten Panzer kommt es vor allem auf Distanz und Deckung an. Verfolgen Sie einen sich zurückziehenden Feind nicht mit langsamer Artillerie: Der Ausfall kann zu einer gefährlichen Annäherung werden."
+      ],
+      "Ein kurzer Ausfall schränkt die Gefährdung ein, aber eine zu frühe Rückkehr kann den Angriff unterbrechen. Ein entferntes Ziel erfordert Bewegung; Eine nahegelegene Basis garantiert keine sichere Flucht.",
+      "Gehen Sie nicht davon aus, dass die Rückkehr eingehende Projektile oder Fertigkeiten zunichte macht. Notieren Sie, was mit jedem passiert, nachdem Sie die Garnison betreten haben."
+    ],
+    [
+      "Nachladen und Reichweite",
+      [
+        "Vergleichen Sie Dauerfeuer draußen, Ausfall → Schuss → Rückkehr und einen weiteren Ausfall, bevor das erwartete Nachladen endet. Die Aufrechterhaltung des Nachladefortschritts in der Garnison bleibt eine Hypothese.",
+        "Die Quelle erwähnt eine historische Fünf-Zellen-Range-Taktik, an der Antonina beteiligt war. Überprüfen Sie die aktuelle Fähigkeitsbeschreibung und den tatsächlichen Bereich, bevor Sie sich auf diese Zahl verlassen. Ein aktiver Verteidiger kann mit Artillerie ausfallen."
+      ],
+      "Wenn das Nachladen im Inneren fortgesetzt wird, können kurze Einsätze die Gefährdung zwischen den Angriffen verringern. Wenn es zurückgesetzt wird, verringern häufige Rückkehrvorgänge die Feuerrate. Ein Reichweitenvorteil hängt von den tatsächlichen Fähigkeiten des Verteidigers ab.",
+      "Messen Sie die Schussabstände in allen drei Fällen mit identischen Offizieren und Bedingungen. Bewegung separat testen."
+    ],
+    [
+      "Angriffs- und Basiszielen",
+      [
+        "Praktischer Ablauf: Zuerst greift ein robuster Panzer an → Beobachten Sie das Verteidigungsziel → Bringen Sie Artillerie ins Spiel → Überwachen Sie die Neuausrichtung und Rückzugsmöglichkeiten. Verwenden Sie sichtbares Feuer statt einer festen Verzögerung.",
+        "Erster Angreifer, nächstgelegenes Ziel, Zielerhaltung, Bedrohungsneubewertung und ereignisgesteuerter Wechsel sind mögliche Modelle, keine bestätigten Regeln. Mehrere können zusammenarbeiten."
+      ],
+      "Durch den gestaffelten Einstieg können Sie prüfen, ob der Panzer beschossen wird, bevor Sie Artillerie freilegen. Wenn die Basis das Ziel wechselt, bietet der ursprüngliche Befehl keine Deckung mehr.",
+      "Angriffsreihenfolge umkehren und dann nur die Distanz ändern. Testen Sie separat Rückzug, Zerstörung und Garnisonsrückkehr des ersten Ziels. Wechseln aufzeichnen und wiederholen: Eine Schlacht kann keine Regel festlegen."
+    ],
+    [
+      "Reserveabnutzung",
+      [
+        "Getrennter Kampfschaden, Einheitenwiederherstellung und Reserveerschöpfung. Setzen Sie den Kill-Zähler nicht eins zu eins mit dem Reserveverbrauch gleich.",
+        "Wählen Sie ein akzeptables Ziel, kämpfen Sie kurz, ziehen Sie beschädigte Einheiten ab und überprüfen Sie es, bevor Sie es wiederholen. Vergleichen Sie die Verluste beider Seiten, Ihren Reservebestand und Ihre Fähigkeit, weiter zu kämpfen. Der Bestand und die Wiederherstellungsrate des Feindes sind möglicherweise unbekannt."
+      ],
+      "Eine hohe Anzahl getöteter Gegner ist keine Garantie für einen lohnenden Austausch: Ihre eigenen Verluste können dazu führen, dass Sie nicht zuerst kämpfen. Stoppen Sie ungünstige Wiederholungen; Der Angriff auf eine starke Statistikbasis kann Ihre Reserven erschöpfen.",
+      "Notieren Sie die Reserven vor und nach der Wiederherstellung, nicht nur das Gefechtsergebnis. Das Zahlenbeispiel der Quelle dient der Veranschaulichung und stellt keinen Umrechnungskoeffizienten dar."
+    ],
+    [
+      "Weitere kontrollierte Tests",
+      [
+        "Studieren Sie Durchschlagskraft und Panzerung, aktive Fertigkeitsvorbereitung, fokussiertes versus geteiltes Feuer, manuelle Befehlsaufhebung, Zielen nach Rückkehr, Entfernungsmessung, Volley-Timing, Basisposition und Offizier-Buff-Interaktionen separat."
+      ],
+      "Die gleichzeitige Veränderung mehrerer Faktoren verschleiert die Ursache. Video- und wiederholbare Bedingungen helfen dabei, Beobachtungen von Annahmen zu unterscheiden, bevor Allianzempfehlungen ausgesprochen werden.",
+      "Ändern Sie jeweils einen Faktor. Speichern Sie die Spielversion, Aufstellung, Offiziere, Fähigkeiten, Positionen und das mit Zeitstempel versehene Video. Erfassen Sie bei einem Angriff den Eröffnungsangriff des Panzers, den Artillerieaustritt und das Festhalten oder Wechseln des Ziels durch die Basis."
+    ]
+  ]
+}

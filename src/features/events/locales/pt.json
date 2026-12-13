@@ -1,6 +1,6 @@
 {
   "title": "Calendário de recursos e Jurisdiction",
-  "intro": "Economize com um propósito. Gaste no dia e no palco certos para ganhar mais recompensas pela mesma ação.",
+  "intro": "Guarde recursos para um objetivo específico. Escolher o dia e a etapa certos pode render mais recompensas pela mesma ação.",
   "tag": "ECONOMIA / EVENTOS",
   "back": "De volta para casa",
   "toc": "Neste guia",
@@ -8,54 +8,54 @@
   "headings": [
     "Calendário semanal",
     "Como funciona Jurisdiction",
-    "Por que honras de batalha",
+    "Por que escolher Battle Honors",
     "Antes de gastar",
     "Fontes"
   ],
   "note": "Uma referência de planejamento para o ciclo semanal normal, não uma programação específica do servidor. Os dias seguem a reinicialização do jogo. Verifique o evento ativo antes de gastar; novas cidades e atualizações podem ter tarefas diferentes.",
   "columns": [
     "Dia",
-    "Planeje seus gastos",
-    "Check-in Jurisdiction"
+    "O que planejar",
+    "O que conferir em Jurisdiction"
   ],
   "days": [
     [
       "Segunda-feira",
-      "Reúna fundos, aço e petróleo no mapa. Mantenha os caminhões ocupados.",
-      "Acumulando pontos. Não presuma que a abertura de itens de recursos conta como coleta."
+      "Colete fundos, aço e petróleo no mapa. Mantenha os caminhões em atividade.",
+      "A coleta rende pontos? Abrir pacotes de recursos nem sempre conta como coleta."
     ],
     [
       "Terça-feira",
-      "A construção de energia e a produção de materiais aumentam. Chaves de engrenagem apenas para uma tarefa correspondente.",
-      "Construindo poder, picos de produção ou uso de chaves. Verifique a primeira etapa, mas nunca abra chaves apenas com base no calendário."
+      "Aumente o poder dos edifícios ou acelere a produção de materiais. Use chaves de equipamento só quando houver uma tarefa correspondente.",
+      "Desde a primeira etapa, confira se o poder dos edifícios, os aceleradores de produção ou as chaves dão pontos. Não use chaves só por causa do calendário."
     ],
     [
       "Quarta-feira",
-      "Conclua tecnologias e use corridas de pesquisa.",
-      "O poder da tecnologia e os minutos de ponta são condições de pontuação distintas."
+      "Conclua tecnologias e use aceleradores de pesquisa.",
+      "O poder das tecnologias e os minutos de aceleração têm critérios de pontuação distintos."
     ],
     [
       "Quinta-feira",
-      "Cupons universais e de facção; fragmentos de unidades universais elegíveis.",
-      "Verifique o cupom exato ou tarefa de montagem. Continue investindo em sua facção principal."
+      "Use cupons universais e de facção e os fragmentos universais de unidade aceitos.",
+      "Confira o tipo de cupom ou a tarefa de montagem. Mantenha o foco na sua facção principal."
     ],
     [
       "Sexta-feira",
-      "Poder de construção e tecnologia: conclua atualizações úteis.",
-      "Combine o estágio com o aumento de potência que você planejou."
+      "Conclua melhorias úteis de edifícios ou tecnologias.",
+      "Confira se o aumento de poder previsto conta para a etapa."
     ],
     [
       "Sábado",
-      "A produção de materiais e a pesquisa correm.",
-      "O tipo de pressa correto. A produção material não é a construção de poder."
+      "Acelere a produção de materiais ou a pesquisa.",
+      "Confira o tipo de acelerador aceito. Produzir materiais e aumentar o poder dos edifícios são objetivos diferentes."
     ],
     [
       "Domingo",
-      "Dia misto: atualizações úteis, coleta e saque Raven conforme listado.",
-      "Combine sua ação com o palco. Nem todas as tarefas semanais contam em todas as etapas."
+      "Conforme a lista, faça melhorias úteis, colete recursos ou obtenha saques da Raven.",
+      "Confira se a ação conta para a etapa. Nem toda tarefa semanal vale pontos em todas as etapas."
     ]
   ],
-  "definition": "Jurisdiction é um evento separado com etapas de quatro horas. Cada um tem suas próprias ações de pontuação e três limites de recompensa. Tarefas, pontos e recompensas são redefinidos na próxima etapa; os pontos não são transferidos.",
+  "definition": "Jurisdiction é um evento separado com etapas de quatro horas. Cada etapa tem tarefas próprias e três metas de recompensa. As tarefas, os pontos e as recompensas são reiniciados a cada etapa. Os pontos não passam para a próxima.",
   "clock": "Limites do palco",
   "utc": "UTC",
   "local": "Seu horário local",
@@ -63,30 +63,30 @@
   "steps": [
     [
       "Confira os dois eventos",
-      "Leia o tema Battle Honors ou Daily Arms Race e a lista de pontuação ativa Jurisdiction. Nomes semelhantes não garantem tarefas correspondentes."
+      "Compare o tema de Battle Honors ou Daily Arms Race com a lista atual de pontuação de Jurisdiction. Nomes parecidos podem indicar tarefas diferentes."
     ],
     [
-      "Escolha uma recompensa acessível",
-      "Calcule quantos pontos seu estoque pode ganhar. Mire em um limite específico."
+      "Escolha uma recompensa ao seu alcance",
+      "Calcule quantos pontos seus recursos podem render e escolha uma meta específica."
     ],
     [
-      "Alinhe a pontuação",
-      "Por exemplo, termine uma tecnologia na quarta-feira durante uma etapa que pontua poder de pesquisa. Se os minutos de rush também contarem, os rushes elegíveis também ganham pontos."
+      "Combine os critérios de pontuação",
+      "Por exemplo, na quarta-feira, conclua uma tecnologia durante uma etapa que pontue o poder tecnológico. Se os minutos de aceleração também contarem, os aceleradores aceitos darão pontos extras."
     ],
     [
-      "Pare e guarde o restante",
-      "Após a recompensa desejada, avalie o custo de ir mais longe. Divida os suprimentos em estágios posteriores, em vez de gastar demais em um."
+      "Guarde o restante",
+      "Depois de atingir a meta, avalie o custo da próxima recompensa. Se for melhor, divida seus recursos entre outras etapas compatíveis."
     ]
   ],
-  "why": "Com suprimentos limitados, os grandes gastos planejados geralmente são mais bem guardados para as Honras de Batalha: ao contrário da Corrida Armamentista Diária normal, ela adiciona estátuas de oficiais em marcos de recompensa relevantes. Isso ajuda a desenvolver oficiais sem uma compra separada.",
-  "overlap": "Um gasto útil → progresso da conta + pontos Battle Honors + pontos Jurisdiction correspondentes.",
-  "whyMore": "Isso funciona quando a pontuação da ação em eventos ativos e seu estoque atinge as recompensas desejadas. Não trate o Battle Honors e a corrida semanal comum como duas camadas de recompensa simultâneas. Verifique valores de estátuas, pontos e acesso a recompensas no jogo; A pesquisa do City Honors e as regras do evento podem afetá-los.",
-  "exception": "Não atrase o progresso da base crítica, a pesquisa do City Honors ou as operações da aliança apenas por causa do calendário. Continue reunindo diariamente. Priorize guardar suprimentos controláveis: cupons, chaves e corridas.",
+  "why": "Quando os recursos são limitados, vale a pena reservar os maiores gastos planejados para Battle Honors. Em comparação com o Daily Arms Race habitual, algumas metas também dão estátuas de oficiais. Elas ajudam a desenvolver os oficiais sem uma compra à parte.",
+  "overlap": "Uma ação útil pode desenvolver a conta e render pontos em Battle Honors e Jurisdiction.",
+  "whyMore": "A ação deve valer pontos nos dois eventos ativos e seus recursos devem bastar para atingir a meta. Não some as recompensas de Battle Honors às da corrida semanal comum. Confira no jogo a quantidade de estátuas, os pontos e os requisitos das recompensas. As pesquisas das Honras da Cidade e as regras do evento podem afetá-los.",
+  "exception": "Não adie melhorias essenciais da base, pesquisas das Honras da Cidade ou operações da aliança só por causa do calendário. Colete recursos todos os dias e guarde principalmente cupons, chaves e aceleradores.",
   "checks": [
-    "Tenho uma meta de desenvolvimento útil, não apenas uma meta de pontos.",
-    "O evento semanal ativo pontua minha ação.",
-    "O Jurisdiction atual pontua o mesmo recurso ou resultado.",
-    "Posso alcançar a recompensa escolhida e ficar com o restante."
+    "Tenho um objetivo de desenvolvimento específico.",
+    "O evento semanal ativo dá pontos pela minha ação.",
+    "A etapa atual de Jurisdiction pontua o mesmo recurso ou resultado.",
+    "Posso obter a recompensa escolhida e guardar o restante."
   ],
   "caution": "Não existe uma regra universal para gastar sempre 80 cupons ou levar sempre a terceira caixa. Use seus limites atuais e bônus de conta.",
   "sources": "Verificado em 29 de outubro de 2026. Fontes comunitárias; alguns horários são antigos e conflitantes. Este guia não promete uma rotação exata de tarefas por hora ou uma recompensa total garantida."

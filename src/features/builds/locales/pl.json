@@ -7,7 +7,7 @@
   "catalog": "Katalog oficerów",
   "builder": "Kreator zestawu",
   "introBuild": "Dobierz parę do jednostki i porównaj zestawy graczy.",
-  "introRec": "Oficjalne zestawy SyndiCate.",
+  "introRec": "Oficjalne zestawy SyndiCate i zatwierdzone zestawy graczy.",
   "introCat": "Wybierz oficera, aby sprawdzić efekty umiejętności na kolejnych poziomach.",
   "commander": "Dowódca",
   "adjutant": "Adiutant",
@@ -99,5 +99,8 @@
   "secondSkill": "Druga umiejętność",
   "linkSkills": "Połącz umiejętności",
   "removePair": "Usuń parę",
-  "noPairs": "Brak powiązanych umiejętności"
+  "noPairs": "Brak powiązanych umiejętności",
+  "sortLabel": "Sortowanie",
+  "sortDefault": "Kolejność w katalogu",
+  "sortName": "Według imienia"
 }

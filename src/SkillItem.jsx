@@ -15,7 +15,7 @@ export default function SkillItem({item,lang,id,catalog}){
   const source=skillIcons[item?.name];
   const skillId=id??officialNames[item?.name]?.key?.match(/^OfficerSkillDesc#skill_name#(\d+)$/)?.[1];
   const details=catalog??(loaded?.lang===lang?loaded:null);
-  const record=details?.skillById[skillId],loc=details?.descriptions[skillId];
+  const record=details?.skillById?.[skillId],loc=details?.descriptions?.[skillId];
   const title=loc?.name??(item?loadoutName(item.name,lang):id);
   const owner=record&&details.officers.find(o=>[o.skills,o.enhancedSkills].some(slots=>slots&&Object.values(slots).flat().includes(skillId)));
   const ownerName=source?.owner?.[lang]??details?.names?.[owner?.id]?.name;
@@ -36,7 +36,7 @@ export default function SkillItem({item,lang,id,catalog}){
     loadPairs().then(pairs=>{if(active)setGuidePairs(pairs)}).catch(()=>{});
     return ()=>{active=false};
   },[open,catalog]);
-  const analogs=[...((catalog?.analogs??guidePairs)?.get(skillId)??[])].filter(id=>details?.descriptions[id]);
+  const analogs=[...((catalog?.analogs??guidePairs)?.get(skillId)??[])].filter(id=>details?.descriptions?.[id]&&details.skillById?.[id]);
   useEffect(()=>{
     if(!open)return;
     const outside=e=>{if(!root.current?.contains(e.target))setOpen(false)};

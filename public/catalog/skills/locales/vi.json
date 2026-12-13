@@ -3491,5 +3491,76 @@
     "name": "Trái Tim Gan Dạ",
     "description": "Khi thực hiện được một Đòn Trí Mạng bằng kỹ năng Tướng, Binh Đoàn của Tướng này gây thêm Sát Thương kỹ năng lên mục tiêu (Hệ Số Sát Thương ${skill_display_num_1}). Có thể kích hoạt hiệu ứng này một lần mỗi 0,5 giây.",
     "levelLabels": {}
+  },
+  "black-judgement": {
+    "name": "Thẩm Phán Hắc Ám",
+    "description": "Ở cấp 5, đánh một mục tiêu một lần với hệ số 2.250. Chuẩn bị trong 8 giây. Khi chỉ huy pháo binh, thời gian chuẩn bị kỹ năng sĩ quan đầu tiên cố định ở 5 giây. Các lần sau cần 8 giây và có thể rút ngắn.",
+    "levelLabels": {}
+  },
+  "zero-tolerance": {
+    "name": "Nghiêm Trị Bất Tuân",
+    "description": "Cường độ sát thương +${skill_preview_num_1} · Tăng thêm khi mục tiêu có khiên +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Cường độ sát thương",
+      "skill_preview_num_2": "Tăng thêm khi mục tiêu có khiên"
+    }
+  },
+  "maximum-alert": {
+    "name": "Báo Động Tối Đa",
+    "description": "Hỏa lực +${skill_preview_num_1} · Máu +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Hỏa lực",
+      "skill_preview_num_2": "Máu"
+    }
+  },
+  "artillery-punishment": {
+    "name": "Hình Phạt Pháo Kích",
+    "description": "Pháo binh · Tăng kỹ năng sĩ quan +${skill_preview_num_1} · Tăng tấn công thường +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Tăng kỹ năng sĩ quan",
+      "skill_preview_num_2": "Tăng tấn công thường"
+    }
+  },
+  "final-verdict": {
+    "name": "Phán Quyết Chung Thẩm",
+    "description": "Sau thức tỉnh, pháo binh còn đánh tối đa 3 đơn vị trong tầm với hệ số 750, tối đa 50% máu tối đa của mỗi mục tiêu.",
+    "levelLabels": {}
+  },
+  "rusty-scrap": {
+    "name": "Tái chế phế liệu",
+    "description": "Chuẩn bị 8 giây rồi gây sát thương kỹ năng lên một mục tiêu. Đơn vị xe tăng nhận Phản kích trong 5 giây. Sát thương phản kích tối đa bằng 15% máu tối đa của mục tiêu.\nHệ số sát thương ${skill_preview_num_1} · Hệ số phản công ${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Hệ số sát thương",
+      "skill_preview_num_2": "Hệ số phản công"
+    }
+  },
+  "rusty-armor": {
+    "name": "Giáp hàn",
+    "description": "Máu +${skill_preview_num_1} · Kháng sát thương +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Máu",
+      "skill_preview_num_2": "Kháng sát thương"
+    }
+  },
+  "rusty-craft": {
+    "name": "Tay nghề độc quyền",
+    "description": "Mở ở cấp sĩ quan 20.\nCường độ sát thương +${skill_preview_num_1} · Kháng sát thương +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Cường độ sát thương",
+      "skill_preview_num_2": "Kháng sát thương"
+    }
+  },
+  "rusty-temper": {
+    "name": "Tôi nóng",
+    "description": "Mở ở cấp sĩ quan 30. Khi đơn vị xe tăng chịu sát thương, cả hai hiệu ứng kéo dài 8 giây và cộng dồn tối đa 4 lần.\nTăng kỹ năng sĩ quan +${skill_preview_num_1} · Hỏa lực +${skill_preview_num_2}",
+    "levelLabels": {
+      "skill_preview_num_1": "Tăng kỹ năng sĩ quan",
+      "skill_preview_num_2": "Hỏa lực"
+    }
+  },
+  "rusty-zone": {
+    "name": "Vùng bảo hộ cấm",
+    "description": "Mở khi mọi kỹ năng khác đạt cấp tối đa. Xe tăng tăng 10% cơ hội chí mạng cho đòn đánh thường và kỹ năng sĩ quan. Nếu chịu sát thương vượt 5% máu tối đa trong 0,5 giây, đơn vị nhận Phản kích trong 5 giây với hệ số 500, tối đa 15% máu tối đa của mục tiêu. Kích hoạt tối đa một lần mỗi 30 giây.",
+    "levelLabels": {}
   }
 }

@@ -7,7 +7,7 @@
   "catalog": "Catálogo de oficiais",
   "builder": "Editor de formação",
   "introBuild": "Escolha uma dupla para sua unidade e compare formações.",
-  "introRec": "Formações oficiais do SyndiCate.",
+  "introRec": "Formações oficiais do SyndiCate e formações aprovadas da comunidade.",
   "introCat": "Selecione um oficial para ver os efeitos das habilidades por nível.",
   "commander": "Comandante",
   "adjutant": "Ajudante",
@@ -99,5 +99,8 @@
   "secondSkill": "Segunda habilidade",
   "linkSkills": "Vincular habilidades",
   "removePair": "Remover par",
-  "noPairs": "Nenhuma habilidade vinculada"
+  "noPairs": "Nenhuma habilidade vinculada",
+  "sortLabel": "Ordenar por",
+  "sortDefault": "Ordem do catálogo",
+  "sortName": "Nome"
 }

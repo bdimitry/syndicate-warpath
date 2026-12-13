@@ -13201,5 +13201,288 @@
     ],
     "levelValues": {},
     "icon": "catalog/skill-icons/UI_Freedom_26_Skill_05.png"
+  },
+  {
+    "id": "black-judgement",
+    "kind": "active",
+    "additionalEligible": false,
+    "additionalGroup": null,
+    "applicableUnits": [
+      "rocket_artillery",
+      "howitzer",
+      "anti-tank_artillery"
+    ],
+    "constants": [],
+    "levelValues": {},
+    "icon": "catalog/skill-icons/black-judgement.png"
+  },
+  {
+    "id": "zero-tolerance",
+    "kind": "passive",
+    "additionalEligible": false,
+    "additionalGroup": null,
+    "applicableUnits": [],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "fraction",
+        "values": [
+          0.1,
+          0.13,
+          0.16,
+          0.2,
+          0.25
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "fraction",
+        "values": [
+          0.06,
+          0.09,
+          0.12,
+          0.15,
+          0.2
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/zero-tolerance.png"
+  },
+  {
+    "id": "maximum-alert",
+    "kind": "passive",
+    "additionalEligible": false,
+    "additionalGroup": null,
+    "applicableUnits": [],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "fraction",
+        "values": [
+          0.1,
+          0.14,
+          0.18,
+          0.24,
+          0.3
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "fraction",
+        "values": [
+          0.1,
+          0.14,
+          0.18,
+          0.24,
+          0.3
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/maximum-alert.png"
+  },
+  {
+    "id": "artillery-punishment",
+    "kind": "passive",
+    "additionalEligible": false,
+    "additionalGroup": null,
+    "applicableUnits": [
+      "rocket_artillery",
+      "howitzer",
+      "anti-tank_artillery"
+    ],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "fraction",
+        "values": [
+          0.1,
+          0.14,
+          0.18,
+          0.24,
+          0.3
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "fraction",
+        "values": [
+          0.06,
+          0.09,
+          0.12,
+          0.15,
+          0.2
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/artillery-punishment.png"
+  },
+  {
+    "id": "final-verdict",
+    "kind": "ultimate",
+    "additionalEligible": false,
+    "additionalGroup": null,
+    "applicableUnits": [
+      "rocket_artillery",
+      "howitzer",
+      "anti-tank_artillery"
+    ],
+    "constants": [],
+    "levelValues": {},
+    "icon": null
+  },
+  {
+    "id": "rusty-scrap",
+    "kind": "active",
+    "additionalEligible": false,
+    "additionalGroup": null,
+    "applicableUnits": [
+      "light_tank",
+      "heavy_tank",
+      "medium_tank",
+      "tank_destroyer",
+      "super-heavy_tank",
+      "main_battle_tank",
+      "military_helicopter"
+    ],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "number",
+        "values": [
+          800,
+          1000,
+          1200,
+          1500,
+          2000
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "number",
+        "values": [
+          200,
+          250,
+          310,
+          390,
+          500
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/rusty-scrap.png"
+  },
+  {
+    "id": "rusty-armor",
+    "kind": "passive",
+    "additionalEligible": true,
+    "additionalGroup": "defense",
+    "applicableUnits": [],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "fraction",
+        "values": [
+          0.15,
+          0.18,
+          0.22,
+          0.27,
+          0.35
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "fraction",
+        "values": [
+          0.03,
+          0.045,
+          0.06,
+          0.08,
+          0.1
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/rusty-armor.png"
+  },
+  {
+    "id": "rusty-craft",
+    "kind": "passive",
+    "additionalEligible": true,
+    "additionalGroup": "balance",
+    "applicableUnits": [],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "fraction",
+        "values": [
+          0.05,
+          0.065,
+          0.08,
+          0.1,
+          0.125
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "fraction",
+        "values": [
+          0.05,
+          0.065,
+          0.08,
+          0.1,
+          0.125
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/rusty-craft.png"
+  },
+  {
+    "id": "rusty-temper",
+    "kind": "passive",
+    "additionalEligible": true,
+    "additionalGroup": "action",
+    "applicableUnits": [
+      "light_tank",
+      "heavy_tank",
+      "medium_tank",
+      "tank_destroyer",
+      "super-heavy_tank",
+      "main_battle_tank",
+      "military_helicopter"
+    ],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "fraction",
+        "values": [
+          0.03,
+          0.04,
+          0.05,
+          0.06,
+          0.08
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "fraction",
+        "values": [
+          0.03,
+          0.04,
+          0.05,
+          0.06,
+          0.08
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/rusty-temper.png"
+  },
+  {
+    "id": "rusty-zone",
+    "kind": "ultimate",
+    "additionalEligible": false,
+    "additionalGroup": null,
+    "applicableUnits": [
+      "light_tank",
+      "heavy_tank",
+      "medium_tank",
+      "tank_destroyer",
+      "super-heavy_tank",
+      "main_battle_tank",
+      "military_helicopter"
+    ],
+    "constants": [],
+    "levelValues": {},
+    "icon": "catalog/skill-icons/rusty-zone.png"
   }
 ]

@@ -70,7 +70,7 @@ thead th {background:#292e2a;color:white} tbody th,tbody td {color:var(--carbon)
 .hub-build {border-bottom:1px solid var(--carbon);display:block}
 .hub-build img {width:100%;height:150px;object-fit:contain;background:#ddd9cf}
 .hub-build>div {display:flex;align-items:center;gap:8px;justify-content:space-between}
-.hub-build h3 {font:700 1.35rem/1.25 Georgia,serif}
+.hub-build h2 {font:700 1.35rem/1.25 Georgia,serif}
 .site-nav-dialog {background:#232924;color:#fff;color-scheme:dark}
 footer {background:#171917;color:#d5d1c6} footer .footer-brand {color:#fff}
 :focus-visible {outline:3px solid #df6746;outline-offset:3px}
@@ -93,7 +93,7 @@ footer {background:#171917;color:#d5d1c6} footer .footer-brand {color:#fff}
  .dispatch-stories {gap:28px}
  .hub-builds {grid-template-columns:repeat(2,minmax(0,1fr))}
  .hub-build img {height:100px}
- .hub-build h3 {font-size:1rem}
+ .hub-build h2 {font-size:1rem}
 }
 @media(prefers-reduced-motion:reduce){.story-art img{transition:none}}
 .guide-layout :is(.research-parallel,.parts-choices) :is(dt,dd),
@@ -110,3 +110,44 @@ footer {background:#171917;color:#d5d1c6} footer .footer-brand {color:#fff}
 .header .header-admin {display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:6px 12px;border:1px solid #72766e;border-radius:20px;background:#282c29;color:white;font-size:14px;text-decoration:none}
 .header .header-admin:hover,.header .header-admin:focus-visible {border-color:#e3bf85}
 [dir=rtl] .header .header-admin {order:-1}
+
+/* Long translations must fit without hiding text at narrow widths. */
+.guide-cover h1,.guide-layout :is(h2,h3),.dispatch h1,.hub-build h2,#guide.section>h1 {
+  overflow-wrap:anywhere;
+}
+:lang(de):is(h1,h2,h3) {hyphens:auto}
+.header .brand small {letter-spacing:.08em;text-transform:uppercase}
+.guide-layout article,.guide-layout article section,.guide-layout .calendar-day {min-inline-size:0}
+.skip {color:white}
+.guide-layout aside nav a > span,.guide-layout .calendar-day-title > span,.guide-layout .event-step > span {color:#893f2a}
+.guide-layout .assembly b,.guide-layout .lesson-callout small,
+.guide .parts-references span,.guide-layout .time-grid span {color:#56524c}
+.guide-layout .time-grid span {font-size:.8rem}
+.guide-layout .tank-section-heading > span {color:#2d5945;border-color:#527260}
+.guide-layout .tank-section-p2w > span {color:#70450a;border-color:#88642e}
+@media (scripting: none) { noscript + .build-page > p[role=status] {display:none} }
+main:has(.officer-roster),.build-page:has(>p[role=status]) {min-height:100dvh}
+@media(max-width:1150px) {
+  .header nav {display:none}
+}
+@media(max-width:660px) {
+  .header {display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:7px 9px;padding-block:9px}
+  .header .brand {grid-row:1;grid-column:1;font-size:23px}
+  .header .language {grid-row:1;grid-column:2/-1;margin:0;justify-self:end}
+  .header .language>span {display:none}
+  .header .site-nav-controls {grid-row:2;grid-column:1/3;margin:0;gap:5px;min-width:0}
+  .header .site-nav-controls button {flex:1;min-height:42px;font-size:13px;padding:5px;overflow-wrap:anywhere}
+  .header .header-admin {grid-row:2;grid-column:3;justify-self:end}
+  .header .language select {min-height:42px}
+  .guide-cover h1,#guide.section>h1 {font-size:clamp(1.9rem,9vw,2.55rem);line-height:1.15}
+  .guide-layout article, .guide-cover {overflow-wrap:anywhere}
+  html {scroll-padding-top:135px}
+}
+@media(max-height:460px) {
+  .header {position:relative}
+  html {scroll-padding-top:1rem}
+}
+@media(prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
+  *,*::before,*::after {animation-duration:.01ms!important;transition-duration:.01ms!important;animation-iteration-count:1!important}
+}
