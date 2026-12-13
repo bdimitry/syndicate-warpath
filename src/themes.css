@@ -130,3 +130,43 @@ body{background:var(--paper);color:var(--carbon);accent-color:var(--signal)}
   .dispatch-faces img{width:32px}
 }
 [dir=rtl] :is(h1,h2,h3,.imprint){letter-spacing:normal;line-height:1.4}
+
+/* Published builds keep the officers and their equipment together. */
+#guide.build-library{width:100%;max-width:2880px;padding-inline:clamp(16px,3vw,64px)}
+#guide.build-library>.build-results{grid-template-columns:repeat(auto-fit,minmax(min(100%,650px),1fr));gap:20px;align-items:stretch}
+#guide .published-build{container-type:inline-size;display:block;min-width:0;background:var(--chrome)}
+#guide .published-build .build-body{padding:18px;background:none}
+.pair-heading{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.pair-heading>img{width:94px;height:74px;object-fit:contain}
+.pair-heading>div{min-width:0}
+.pair-meta,.pair-author,.pair-management summary{font-size:14px;line-height:1.5;color:#d6dce1}
+.pair-author{margin-inline-start:auto;max-width:32%}
+#guide .pair-heading .build-pair-title{font:700 clamp(21px,3cqw,30px)/1.2 var(--display);margin:4px 0 0}
+#guide .pair-heading .build-pair-title a{color:white;text-decoration:none}
+#guide .pair-heading .build-variant-select{margin:0;margin-inline-start:auto;width:36%;flex:none;padding:0;background:none;color:white}
+#guide .pair-heading select{color:var(--carbon);font-size:15px}
+#guide .published-build .build-role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#guide .published-build .build-role-panel{display:grid;grid-template-columns:30% minmax(0,1fr);padding:0;background:linear-gradient(115deg,var(--glow),#ffffff08 44%)}
+#guide .published-build .build-portrait{width:100%;height:auto;min-width:0;align-self:center}
+#guide .published-build .build-portrait img{width:100%;max-height:210px;object-fit:contain}
+.role-loadout{padding:16px 12px;min-width:0}
+#guide .role-loadout .build-role-label,#guide .role-loadout .build-field-label{font-size:13px;line-height:1.35;margin:0 0 4px}
+#guide .role-loadout .build-field-label{margin-top:14px;color:#cbcfd3}
+#guide .role-loadout .build-role-name{font:700 19px/1.2 var(--display);color:white}
+#guide .role-loadout :is(.build-gear-item,.build-skill){font-size:15px;gap:8px;color:#f5f6f7}
+.role-loadout .build-item-list{gap:6px}
+.pair-management{margin-top:12px;border-top:1px solid #ffffff25;padding-top:12px}
+.pair-management summary{cursor:pointer;width:fit-content}
+@container (max-width:640px){
+  #guide .published-build .build-role-grid{grid-template-columns:minmax(0,1fr)}
+  .pair-heading{flex-wrap:wrap;gap:8px}
+  .pair-heading>img{width:64px;height:54px}
+  .pair-heading>div{flex:1}
+  #guide .pair-heading .build-variant-select,.pair-author{width:100%;max-width:none}
+  #guide .published-build .build-body{padding:12px}
+  #guide .published-build .build-role-panel{grid-template-columns:26% minmax(0,1fr)}
+}
+
+#guide.build-library .catalog-controls{position:static}
+#guide .published-build .build-body{height:100%}
+#guide .published-build .pair-heading{min-height:74px}

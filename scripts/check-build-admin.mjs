@@ -168,6 +168,7 @@ try{
   await chooseImage(page.locator('.build-filters'),'Офицер','lady-shadow');
   await page.getByRole('combobox',{name:'Категория',exact:true}).selectOption('P2W');await page.getByText('Сборок не найдено').waitFor();
   await page.getByRole('combobox',{name:'Категория',exact:true}).selectOption('F2P');await page.locator('.published-build').waitFor();
+  await page.locator('.pair-management summary').click();
   await page.getByRole('button',{name:'Снять одобрение'}).click();await page.getByText('Сборок не найдено').waitFor();
   console.log('Verified login, persisted session, tasks, filters, approval and withdrawal.');
   const officialId=await submitBuild('Автор',true);

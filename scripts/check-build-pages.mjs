@@ -136,7 +136,7 @@ async function checkPublication(page,mock) {
   await result.waitFor();
   assert.equal(await result.count(),1);
   assert((await result.innerText()).includes('Стальная коса'));
-  await result.locator('summary').first().click();
+  await result.locator('.build-role-grid').waitFor();
   assert.deepEqual(await result.locator('[data-skill]').evaluateAll(items=>items.map(i=>i.dataset.skill)),
     [...fixture.commander.skills,...fixture.adjutant.skills]);
   if (isolated) {

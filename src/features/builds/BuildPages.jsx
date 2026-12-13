@@ -26,7 +26,7 @@ const unitArt = {
   submarine:'submarine', 'anti-submarine-frigate':'antisub', 'anti-aircraft-destroyer':'antiair',
   'armored-destroyer':'armored'
 };
-function Card({row,c,t,lang,token,refresh,expanded=false}){
+function Card({row,c,t,lang,token,refresh,selector,compactAdmin}){
   const {id,data:b}=row;
   const roles=['commander','adjutant'];
   const officerName=role=>c.names[b[role].officer]?.name??b[role].officer;
@@ -35,34 +35,33 @@ function Card({row,c,t,lang,token,refresh,expanded=false}){
     return <div className="build-portrait">{path&&<img src={base+path} alt={officerName(role)} loading="lazy"/>}</div>;
   };
   return <article id={'build-'+id} className="published-build tank-pair officer-build-card">
-    <div className="build-visual">
-      <div className="build-classification"><span>{t[b.status]}</span><span>{b.tier}</span></div>
-      <div className="build-portrait-stage">{portrait('commander')}
-        <div className="build-unit">{unitArt[b.unit]&&<img src={base+'guides/officers/units/'+unitArt[b.unit]+'.png'} alt="" loading="lazy"/>}
-          <div className="build-unit-label"><strong>{t.units[b.unit]}</strong></div>
-        </div>{portrait('adjutant')}
-      </div>
-    </div>
     <div className="build-body">
-      <div className="build-tags">{[b.tasks.primary,...b.tasks.additional].map(task=><span key={task}>{t[task]}</span>)}</div>
-      <h2 className="build-pair-title"><a href={pageUrl(lang,b.status==='official'?'recommendations':'builds')+'?id='+id}><bdi>{officerName('commander')}</bdi> + <bdi>{officerName('adjutant')}</bdi></a></h2>
-      {b.nickname&&<p><bdi>{b.nickname}</bdi></p>}
+      <header className="pair-heading">
+        {unitArt[b.unit]&&<img src={base+'guides/officers/units/'+unitArt[b.unit]+'.png'} alt="" loading="lazy"/>}
+        <div>
+          <div className="pair-meta">{[t[b.status],b.tier,t[b.tasks.primary],...b.tasks.additional.map(task=>t[task])].join(' · ')}</div>
+          <h2 className="build-pair-title"><a href={pageUrl(lang,b.status==='official'?'recommendations':'builds')+'?id='+id}>{t.units[b.unit]}</a></h2>
+        </div>
+        {selector|| (b.nickname&&<bdi className="pair-author">{b.nickname}</bdi>)}
+      </header>
       {b.description&&<p className="published-description" dir="auto">{b.description}</p>}
-      <details className="build-fold" open={expanded}><summary>{t.item} · {t.skills}</summary><div className="build-role-grid">{roles.map((role,i)=>{
+      <div className="build-role-grid">{roles.map((role,i)=>{
         const r=b[role],gear=c.rules.items[r.item]?.name??r.item;
         return <section className={'build-role-panel build-role-'+i} key={role}>
-          <p className="build-role-label">{t[role]}</p><strong className="build-role-name">{officerName(role)}</strong>
+          {portrait(role)}
+          <div className="role-loadout"><p className="build-role-label">{t[role]}</p><strong className="build-role-name">{officerName(role)}</strong>
           <p className="build-field-label">{t.item}</p><div className="build-gear-item"><GearIcon name={gear}/>{loadoutName(gear,lang)}</div>
           <p className="build-field-label">{t.skills}</p>
           {role==='adjutant'&&!r.skills.length&&<p>{t.donated}</p>}
           <ul className="build-item-list">{r.skills.map(id=><SkillItem key={id} id={id} catalog={c} lang={lang}/>)}</ul>
+          </div>
         </section>;
-      })}</div></details>
+      })}</div>
     {(b.sourcePages??[]).map((source,index)=>{
       const [route,anchor]=source.split('#');
       return <a key={source} href={pageUrl(lang,route)+'#'+anchor}>{t.original}{b.sourcePages.length>1?' '+(index+1):''}</a>;
     })}
-    {token&&<BuildActions {...{id,b,t,token,refresh}} rules={c.rules}/>}
+    {token&&<details className="pair-management" open={!compactAdmin}><summary>{t.manageBuild}</summary><BuildActions key={id} {...{id,b,t,token,refresh}} rules={c.rules}/></details>}
     </div>
   </article>;
 }
@@ -81,14 +80,12 @@ function PublishedPair({rows,...props}){
   useEffect(()=>{
     if(location.hash==='#build-'+row.id)document.getElementById('build-'+row.id)?.scrollIntoView();
   },[row.id]);
-  return <div className="build-variant-card">
-    {rows.length>1&&<label className="build-variant-select">{props.t.skillVariant}
+  const selector=rows.length>1&&<label className="build-variant-select">{props.t.skillVariant}
       <select value={row.id} onChange={e=>select(e.target.value)}>
         {rows.map(({id,data},i)=><option key={id} value={id}>{i+1} · {data.tier}{data.nickname?' · '+data.nickname:''}</option>)}
       </select>
-    </label>}
-    <Card key={row.id} row={row} expanded={rows.length>1} {...props}/>
-  </div>;
+    </label>;
+  return <Card row={row} selector={selector} {...props}/>;
 }
 
 function publishedPairs(rows,props){
@@ -162,7 +159,7 @@ function Builds({lang,guides: routeGuides,recommended=false}){
         <Select label={t.taskFilter} value={task} onChange={setTask} options={c.rules.tasks.map(k=>[k,t[k]])}/>
         {!recommended&&<label><input type="checkbox" checked={approved} onChange={e=>setApproved(e.target.checked)}/>{t.approved}</label>}</div></section>}
       {directory?.variantFailed&&<button onClick={directory.refresh}>{t.failed} · {t.retry}</button>}
-      {state?<p role="status">{t[state]}</p>:visibleRows.length||archived.length?<div className={id?"single-result":"build-results"}>{publishedPairs(visibleRows,{c,t,lang,token,refresh:updateRows})}{archived}</div>:pairVariants.size?null:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
+      {state?<p role="status">{t[state]}</p>:visibleRows.length||archived.length?<div className={id?"single-result":"build-results"}>{publishedPairs(visibleRows,{c,t,lang,token,refresh:updateRows,compactAdmin:!id})}{archived}</div>:pairVariants.size?null:<p>{t.empty}</p>}</>:<p role="status">{c?t.failed:t.loading}</p>}
 
     {(c?.error||state==='failed')&&<button type="button" onClick={()=>refresh(v=>v+1)}>{t.retry}</button>}
     {showGuides&&<GuideBuilds lang={lang} t={t} pairVariants={pairVariants}/>}
