@@ -8,12 +8,13 @@ import {copy} from './data';
 const base=import.meta.env.BASE_URL;
 
 function Unit({type,name,href}){
+  const Heading=href?'h2':'h3';
   const combined=type==='artillery';
   return <div className={'build-unit'+(combined?' build-unit-combined':'')}>
     {(combined?['howitzer','rocket']:[type]).filter(Boolean).map(key=>
       <img key={key} src={base+'guides/officers/units/'+key+'.png'} alt="" width="300" height="300" loading="lazy"/>)}
     <div className="build-unit-label">
-      <strong className="build-pair-title">{href?<a href={href}>{name}</a>:name}</strong>
+      <Heading className="build-pair-title">{href?<a href={href}>{name}</a>:name}</Heading>
       <span lang="en" dir="ltr">{unitExamples[type]}</span>
     </div>
     <span className="build-unit-rank" role="img" aria-label={name+' · 9.2'}

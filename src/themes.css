@@ -184,7 +184,7 @@ body{background:var(--paper);color:var(--carbon);accent-color:var(--signal)}
 #guide .pair-heading .build-unit-combined>img+img{inset-inline-start:auto;inset-inline-end:-12%}
 #guide .pair-heading .build-unit-label{margin:0 0 90px}
 #guide .pair-heading .build-unit-label span{margin-top:5px}
-#guide .pair-heading .build-unit-label strong{color:#fff;font-size:clamp(17px,3cqw,23px)}
+#guide .pair-heading .build-unit-label .build-pair-title{margin:0;color:#fff;font-size:clamp(17px,3cqw,23px)}
 #guide .pair-heading .build-unit-rank{--rank-width:86px}
 #guide .pair-heading .build-variant-select,#guide .pair-heading .pair-author{width:100%;max-width:100%;overflow-wrap:anywhere}
 #guide .pair-heading .pair-author{text-align:end}
