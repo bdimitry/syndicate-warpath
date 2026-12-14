@@ -39,13 +39,15 @@ try {
     const dir = join('dist',path);
     await mkdir(dir,{recursive:true});
     await writeFile(join(dir,'index.html'),html);
-    if (path && !hidden) sitemap.push(`  <url><loc>${escape(canonical)}</loc></url>`);
+    if (path && !hidden) sitemap.push(canonical);
   }
   await writePage('en','','');
   for (const lang of locales) {
     for (const page of ['',...guidePages]) await writePage(lang,page,localizedPath(lang,page));
   }
-  await writeFile('dist/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.join('\n')}\n</urlset>\n`);
+  await writeFile('dist/sitemap.txt', sitemap.join('\n') + '\n');
+  const xmlEntries = sitemap.map(url => `  <url><loc>${escape(url)}</loc></url>`);
+  await writeFile('dist/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${xmlEntries.join('\n')}\n</urlset>\n`);
   await writePage('en','404','404.html');
   const robots = (await readFile('public/robots.txt','utf8')).replace(/^Sitemap:.*$/m,'Sitemap: '+absolute('sitemap.xml'));
   await writeFile('dist/robots.txt',robots);
