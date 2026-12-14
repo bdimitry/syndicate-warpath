@@ -1,0 +1,22 @@
+{
+  "best-officers": {
+    "title": "Which Warpath officers should you upgrade first?",
+    "intro": "If you use both light and main battle tanks, start with officers who appear in both groups. That gives you more ways to use your first investment. Check the separate pairing for garrison duty."
+  },
+  "officer-pairs": {
+    "title": "Best Warpath officer pairs by role",
+    "intro": "Pick a role and compare two pairs for that job. Start with the F2P option you can field. Consider the paid option if its skills address a specific problem in your battles."
+  },
+  "fast-progress": {
+    "title": "How to progress faster in Warpath",
+    "intro": "Pick one main unit and identify what blocks its next upgrade. For a level cap, check research. If you lack copies, work out the assembly requirements first."
+  },
+  "first-research": {
+    "title": "What to research first in Warpath",
+    "intro": "SyndiCate starts with industry. Check the requirements for City Honors and level 120 for your main unit alongside it. Alternate these goals if you have one queue."
+  },
+  "tank-builds": {
+    "title": "Best Warpath tank builds for field and garrison",
+    "intro": "Choose where your main battle tank will fight. Compare field combat, base-to-base combat and garrison duty. Follow each pairing to check skill and equipment options."
+  }
+}

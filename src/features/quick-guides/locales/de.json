@@ -1,0 +1,22 @@
+{
+  "best-officers": {
+    "title": "Welche Offiziere zuerst in Warpath verbessern?",
+    "intro": "Für leichte und Kampfpanzer lohnen sich zuerst Offiziere, die in beiden Gruppen vorkommen. So hast du mehr Einsatzmöglichkeiten. Prüfe für die Garnison das eigene Paar."
+  },
+  "officer-pairs": {
+    "title": "Warpath-Offizierspaare nach Einsatz",
+    "intro": "Vergleiche je Aufgabe zwei Paare. Beginne mit der verfügbaren F2P-Option. Bezahle nur, wenn die Fähigkeiten ein konkretes Problem im Kampf lösen."
+  },
+  "fast-progress": {
+    "title": "Schneller vorankommen in Warpath",
+    "intro": "Wähle eine Haupteinheit. Bei einem Levellimit prüfe die Forschung. Fehlen Kopien, berechne zuerst den Bedarf für die Montage."
+  },
+  "first-research": {
+    "title": "Was zuerst in Warpath erforschen?",
+    "intro": "SyndiCate beginnt mit Industrie. Prüfe parallel die Stadtehrungen und Stufe 120 der Haupteinheit. Wechsle bei nur einer Warteschlange zwischen diesen Zielen."
+  },
+  "tank-builds": {
+    "title": "Warpath-Kampfpanzer für Feld und Garnison",
+    "intro": "Vergleiche Feldkampf, Kämpfe zwischen Basen und Garnison. Über die Links der Paare findest du passende Fähigkeiten und Ausrüstung."
+  }
+}

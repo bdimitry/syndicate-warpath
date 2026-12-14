@@ -1,0 +1,22 @@
+{
+  "best-officers": {
+    "title": "Quels officiers améliorer en premier dans Warpath ?",
+    "intro": "Pour les chars légers et les chars de combat, repère les officiers communs aux deux groupes. Tu pourras les utiliser dans plusieurs rôles. Vérifie le duo de garnison séparément."
+  },
+  "officer-pairs": {
+    "title": "Les meilleurs duos de Warpath par rôle",
+    "intro": "Compare deux duos pour chaque mission. Commence par le duo gratuit disponible. Envisage le duo payant si ses compétences résolvent une difficulté précise."
+  },
+  "fast-progress": {
+    "title": "Comment progresser plus vite dans Warpath",
+    "intro": "Choisis une unité principale. Si son niveau est plafonné, vérifie les recherches. Si les exemplaires manquent, calcule les besoins avant de lancer l’assemblage."
+  },
+  "first-research": {
+    "title": "Quelles recherches lancer en premier dans Warpath ?",
+    "intro": "SyndiCate commence par l’industrie. Prépare aussi les honneurs de la ville et le niveau 120 de ton unité principale. Alterne ces objectifs avec une seule file."
+  },
+  "tank-builds": {
+    "title": "Warpath : équiper un char de combat pour le terrain ou la garnison",
+    "intro": "Compare le terrain, les combats entre bases et la garnison. Les liens sous chaque duo permettent de vérifier les compétences et l’équipement."
+  }
+}

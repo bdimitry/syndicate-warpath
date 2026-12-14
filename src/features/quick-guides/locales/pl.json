@@ -1,0 +1,22 @@
+{
+  "best-officers": {
+    "title": "Których oficerów rozwijać najpierw w Warpath?",
+    "intro": "Jeśli grasz czołgami lekkimi i podstawowymi, porównaj oficerów z obu grup. Łatwiej wykorzystasz ich w kilku rolach. Dla garnizonu sprawdź osobną parę."
+  },
+  "officer-pairs": {
+    "title": "Najlepsze pary oficerów w Warpath według roli",
+    "intro": "Porównaj dwie pary do tego samego zadania. Zacznij od dostępnej pary F2P. Płatną rozważ, gdy jej umiejętności rozwiązują konkretny problem w walce."
+  },
+  "fast-progress": {
+    "title": "Jak szybciej rozwijać się w Warpath",
+    "intro": "Wybierz główną jednostkę. Jeśli blokuje cię limit poziomu, sprawdź badania. Gdy brakuje kopii, najpierw oblicz, ilu potrzebujesz do montażu."
+  },
+  "first-research": {
+    "title": "Co badać najpierw w Warpath?",
+    "intro": "SyndiCate zaczyna od przemysłu. Sprawdź też odznaczenia miejskie i wymagania poziomu 120 głównej jednostki. Przy jednej kolejce realizuj cele na zmianę."
+  },
+  "tank-builds": {
+    "title": "Warpath – konfiguracje czołgu do walki w polu i w garnizonie",
+    "intro": "Porównaj walkę w polu, starcia między bazami i garnizon. Pod każdą parą znajdziesz odnośnik do umiejętności i wyposażenia."
+  }
+}

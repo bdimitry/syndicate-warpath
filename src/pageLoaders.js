@@ -1,7 +1,13 @@
 // Vite generates a separate import graph for each screen. The same routes are
 // loaded by the prerenderer so links and the client cannot silently diverge.
 const builds = () => import('./features/builds/BuildPages.jsx');
+const quickGuide = () => import('./QuickGuide.jsx');
 export const loaders = {
+  'best-officers': quickGuide,
+  'officer-pairs': quickGuide,
+  'tank-builds': quickGuide,
+  'fast-progress': quickGuide,
+  'first-research': quickGuide,
   sitemap: () => import('./SiteMap.jsx'),
   construction: () => import('./ConstructionGuide.jsx'),
   units: () => import('./UnitsGuide.jsx'),

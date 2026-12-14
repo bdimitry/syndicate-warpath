@@ -19,7 +19,12 @@ import {adminCopy as admin} from './features/admin/Admin';
 
 import {mapLabels} from './SiteMap';
 const sitemap = Object.fromEntries(localeCodes.map(code => [code,{title:mapLabels[code][0],intro:mapLabels[code][0]+' · SyndiCate Warpath'}]));
-const data = {sitemap, construction, units, research, parts, events, combat, damage, tanks, infantry, artillery,
+import {loadLocales} from './loadLocales';
+const topics = loadLocales(import.meta.glob('./features/quick-guides/locales/*.json', {eager:true, import:'default'}));
+const quickGuides = Object.fromEntries(Object.keys(topics.en).map(key =>
+  [key, Object.fromEntries(localeCodes.map(lang => [lang, topics[lang][key]]))]
+));
+const data = {...quickGuides, sitemap, construction, units, research, parts, events, combat, damage, tanks, infantry, artillery,
   aircraft, naval, sponsors, quiz, admin, officers,
   traffic:Object.fromEntries(localeCodes.map(lang=>[lang,{title:admin[lang].visits}])),
   'skill-analogs':analogCopy, 'official-builder':officialBuilderCopy,
