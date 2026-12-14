@@ -39,6 +39,25 @@ await withBrowser(async(browser,base)=>{
     await page.setViewportSize({width,height:1000})
     for(const theme of themes){
       await page.locator('.theme-picker').selectOption(theme)
+      const cat=page.locator('#pair-light-p2w-catseye-haymaker')
+      const options=cat.locator('.shared-gear')
+      assert.equal(await options.count(),2)
+      assert.equal(await cat.locator('.workbook-gear:visible').count(),0)
+      assert.equal(await cat.locator('.role-loadout .build-gear-item').count(),2)
+      await options.first().click()
+      const dialog=cat.locator('dialog[open]')
+      await dialog.waitFor({timeout:4000})
+      assert.equal(await dialog.locator('li').count(),6)
+      assert(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth+2))
+      await dialog.locator('button').click()
+      if(lang==='ru'&&theme==='tactical'){
+        await cat.scrollIntoViewIfNeeded()
+        await cat.locator('img:visible').evaluateAll(list=>Promise.all(list.map(i=>i.decode())))
+        await cat.screenshot({path:output+'/catseye-'+width+'.png'})
+      }
+      await options.last().click()
+      await page.keyboard.press('Escape')
+      assert.equal(await dialog.count(),0)
       for(const value of [original,'extra']){
         await picker.selectOption(value)
         assert.equal(await pair.locator('.role-loadout:visible').count(),2)

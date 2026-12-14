@@ -5,7 +5,7 @@ import {airGearNames} from './airWorkbook';
 import {navalGearNames} from './navalGear';
 import {loadoutName} from './loadoutNames';
 
-const singleRowCopy = {
+export const singleRowCopy = {
  ru: ['Снаряжение на выбор', 'Сравни бонусы предметов с задачей сборки и выбери доступный вариант. В таблице для этой пары одна строка снаряжения.'],
  fr:['Équipement au choix', 'Comparez les bonus des objets au rôle de ce duo et choisissez parmi les objets disponibles. Le tableau indique une seule ligne d’équipement pour ce duo.'],
  de:['Ausrüstungsoptionen', 'Vergleichen Sie die Boni der verfügbaren Gegenstände mit der Aufgabe des Duos. Für dieses Paar enthält die Tabelle eine Zeile mit Ausrüstungsoptionen.'],

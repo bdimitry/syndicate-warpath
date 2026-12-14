@@ -6,7 +6,7 @@ import SkillItem from './SkillItem';
 import PairCard from './features/builds/PairCard';
 
 
-import WorkbookGear from './WorkbookGear.jsx';
+import WorkbookGear,{singleRowCopy} from './WorkbookGear.jsx';
 import {workbookGear,workbookGearCopy} from './workbookGear';
 import {cardCopy,cardContext,referenceLoadouts,noSkillsCopy} from './officerCards';
 import './officerCards.css';
@@ -39,6 +39,7 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
   useEffect(()=>{
     if(current?.card&&location.hash==='#build-'+current.id)document.getElementById('build-'+current.id)?.scrollIntoView();
   },[current?.id]);
+  const gearDialog=React.useRef(null);
   if(!current)return null;
   const selector=options.length>1&&<label className="build-variant-select">{buildCopy[lang].skillVariant}
     <select value={current.id} onChange={e=>setSelected(e.target.value)}>{options.map((v,i)=><option key={v.id} value={v.id}>{v.id==='original'?workbookCopy[lang].original:buildCopy[lang].skillVariant+' '+(i+1)}{v.nickname?' · '+v.nickname:''}</option>)}</select>
@@ -47,6 +48,15 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
   if(current.card)return <div id={anchor} className="build-variant-card" data-pair={pair.join('+')}>
     {React.cloneElement(current.card,{selector,guideUnit:unit,reason})}
   </div>;
+
+  const gearLabel=singleRowCopy[lang][0];
+  const preview=stagedGear&&(stagedGear.rows?.[0]??stagedGear.options??stagedGear.target??[]);
+  const gearButton=stagedGear&&<button type="button" className="build-gear-item shared-gear" aria-haspopup="dialog"
+    onClick={()=>gearDialog.current.showModal()}>
+    <span aria-hidden="true">{preview.slice(0,2).map(item=><img key={item} alt="" loading="lazy"
+      src={import.meta.env.BASE_URL+'guides/officers/gear/workbook/'+item+'.png'}/>)}</span>
+    {gearLabel}
+  </button>;
   const roles=pair.map((id,index)=>{
     const role=loadout?.officers[index];
     return {
@@ -54,7 +64,7 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
       label:loadout&&loadout.rolesAssigned!==false?(index===0?buildCopy[lang].commander:buildCopy[lang].adjutant):t.officer+' '+(index+1),
       gear:role?.gear?.name,
       level:role?.gear&&(loadout.copy?loadout.copy[lang].level:t.exampleLevel),
-      pendingGear:role&&!stagedGear&&!role.gear&&<p className="build-pending">{workbookCopy[lang].gear}</p>,
+      pendingGear:gearButton||role&&!role.gear&&<p className="build-pending">{workbookCopy[lang].gear}</p>,
       skills:role?.noSkillsToTrain?<p className="build-no-skills">{noSkillsCopy[lang]}</p>:
         role?.skills.length?<ul className="build-item-list">{role.skills.map(item=>
           <SkillItem key={item.name} item={item} lang={lang}/>)}</ul>:
@@ -69,7 +79,13 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
     meta={[label,context.mode&&t.modes[context.mode]].filter(Boolean).join(' · ')}
     description={<>{loadout?.title&&<p className="build-loadout-title" lang="en" dir="ltr">{loadout.title}</p>}
       {loadout===original&&published.map(row=>row.data.description&&<p key={row.id} dir="auto" className="published-description">{row.data.description}</p>)}</>}>
-      {stagedGear&&<WorkbookGear gear={stagedGear} lang={lang}/>}
+      {stagedGear&&<>
+        {roles.every(role=>role.gear)&&gearButton}
+        <dialog className="shared-gear-dialog" ref={gearDialog} aria-label={gearLabel}>
+          <form method="dialog"><button>{buildCopy[lang].close}</button></form>
+          <WorkbookGear gear={stagedGear} lang={lang}/>
+        </dialog>
+      </>}
       <p className="build-role-note">{loadout?(stagedGear&&!stagedGear.naval&&loadout.source==='syndicate-workbooks'?gearCopy.skillsNote:loadout.copy?loadout.copy[lang].note:t.referenceNote):t.rolesNote}</p>
       {loadout&&<span className="build-reference-label">{loadout.copy?loadout.copy[lang].credit:t.reference}</span>}
   </PairCard>;

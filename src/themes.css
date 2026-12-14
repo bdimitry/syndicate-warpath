@@ -203,3 +203,18 @@ body{background:var(--paper);color:var(--carbon);accent-color:var(--signal)}
 
 #guide .pair-card.published-build{margin:0;padding:0}
 #guide .pair-card .build-body .build-loadout-title{margin:0 0 8px}
+
+#guide .pair-card .shared-gear {
+  display:flex;align-items:center;gap:10px;text-align:start;white-space:normal;
+  padding:0;border:0;background:transparent;color:#fff;min-height:48px;
+  text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffffff70
+}
+.shared-gear>span{display:flex;flex:none;align-items:center}
+.shared-gear img{width:34px;height:40px;object-fit:contain}
+.shared-gear img+img{margin-inline-start:-14px;margin-block-start:10px}
+.shared-gear-dialog{width:min(760px,94vw);max-width:none;max-height:88dvh;padding:14px;background:var(--chrome);border:1px solid var(--rule);border-radius:var(--corner);color:white}
+.shared-gear-dialog form{text-align:end}
+.shared-gear-dialog form button{padding:8px 14px;border:1px solid}
+.shared-gear-dialog .workbook-gear{margin-top:10px}
+.shared-gear-dialog :is(h4,h5){color:#efca87;margin:0 0 12px}
+.shared-gear-dialog .workbook-gear p{color:#ddd}
