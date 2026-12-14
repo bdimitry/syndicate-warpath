@@ -9,8 +9,8 @@ const calculatorCopy = loadLocales(import.meta.glob('./features/building-calcula
 
 const labels = loadLocales(import.meta.glob('./features/field-hub/locales/*.json', {eager:true, import:'default'}));
 const categories=[
-  ['officers','recommendations','builds','builder','best-officers','officer-pairs','tank-builds'],
-  ['construction','research','units','parts','fast-progress','first-research'],
+  ['officers','recommendations','builds','builder'],
+  ['construction','research','units','parts'],
   ['events','combat','damage','quiz']
 ];
 

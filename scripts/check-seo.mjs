@@ -2,6 +2,7 @@ import {existsSync, readFileSync, readdirSync} from 'node:fs';
 import {join} from 'node:path';
 import {siteUrl} from '../site.config.js';
 import {direction, localeCodes} from '../src/languages.js';
+import {redirects} from '../src/redirects.js';
 import {allPages, privatePages} from '../src/siteRoutes.js';
 
 // Read the generated HTML, not a hydrated browser DOM. The templates and React
@@ -49,6 +50,11 @@ for (const [path,{lang,page}] of paths) {
   const titles = [...head.matchAll(/<title>([\s\S]*?)<\/title>/gi)];
   const title = decode(titles[0]?.[1] ?? '');
   const description = meta('description');
+  if (!isPrivate) {
+    const schema = JSON.parse(head.match(/<script type="application\/ld\+json">(.+?)<\/script>/)?.[1] || '{}');
+    check(schema.url === canonical && schema.name === title && schema.description === description &&
+      schema.inLanguage === lang && schema['@type'] === 'WebPage', path, 'page schema');
+  }
   check(titles.length === 1 && validText(title) && validText(description), path, 'title or description');
   if (!isPrivate && path) {
     for (const [kind,value] of Object.entries({title,description})) {
@@ -123,7 +129,16 @@ for (const [path,href] of links) {
   }
 }
 const generated = readdirSync('dist',{recursive:true}).filter(name => /(^|[\\/])index\.html$/.test(name));
-check(generated.length === paths.size - 1,'dist','unexpected route count');
+for (const lang of localeCodes) for (const [oldPage,target] of Object.entries(redirects)) {
+  const path = route(lang,oldPage);
+  const url = absolute(route(lang,target));
+  const html = read(path+'index.html');
+  check(expected.has(url) && !expected.has(absolute(path)) &&
+    tags(html,'meta').some(tag=>tag['http-equiv']==='refresh' && tag.content==='0;url='+url) &&
+    tags(html,'link').some(tag=>tag.rel==='canonical' && tag.href===url) &&
+    tags(html,'a')[0]?.href===url,path,'invalid redirect');
+}
+check(generated.length === paths.size - 1 + localeCodes.length*Object.keys(redirects).length,'dist','unexpected route count');
 const sitemap = [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => decode(match[1]));
 check(sitemap.length === expected.size && new Set(sitemap).size === expected.size,'sitemap.xml','missing or duplicate entries');
 for (const canonical of expected) check(sitemap.includes(canonical),'sitemap.xml','missing '+canonical);

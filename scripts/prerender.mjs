@@ -3,6 +3,7 @@ import {join} from 'node:path';
 import {createServer} from 'vite';
 import {siteUrl} from '../site.config.js';
 import {localeCodes as locales, direction} from '../src/languages.js';
+import {redirects} from '../src/redirects.js';
 import {privatePages} from '../src/siteRoutes.js';
 
 const escape = value => value.replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
@@ -20,7 +21,13 @@ try {
     const hidden = privatePages.includes(page) || page === '404';
     const alternates = locales.map(code => `<link rel="alternate" hreflang="${code}" href="${absolute(localizedPath(code,page))}">`);
     alternates.push(`<link rel="alternate" hreflang="x-default" href="${absolute(page ? localizedPath('en',page) : '')}">`);
+    const schema = JSON.stringify({
+      '@context':'https://schema.org', '@type':'WebPage', url:canonical,
+      name:title, description, inLanguage:lang,
+      isPartOf:{'@type':'WebSite', name:'SyndiCate Warpath', url:absolute('')}
+    }).replaceAll('<','\\u003c');
     const metadata = [
+      ...(hidden ? [] : ['<script type="application/ld+json">'+schema+'</script>']),
       `<link rel="canonical" href="${canonical}">`,
       ...(hidden ? ['<meta name="robots" content="noindex,follow">'] : alternates),
       '<meta property="og:type" content="website">',
@@ -43,6 +50,19 @@ try {
   }
   await writePage('en','','');
   for (const lang of locales) {
+    for (const [oldPage,target] of Object.entries(redirects)) {
+      const dir = join('dist',localizedPath(lang,oldPage));
+      const url = escape(absolute(localizedPath(lang,target)));
+      const label = escape(summaries[lang][target].title);
+      const html = [
+        '<!doctype html><html lang="'+lang+'" dir="'+direction(lang)+'"><head><meta charset="utf-8">',
+        '<meta http-equiv="refresh" content="0;url='+url+'">',
+        '<link rel="canonical" href="'+url+'"><title>'+label+'</title></head>',
+        '<body><a href="'+url+'">'+label+'</a></body></html>'
+      ].join('');
+      await mkdir(dir,{recursive:true});
+      await writeFile(join(dir,'index.html'),html);
+    }
     for (const page of ['',...guidePages]) await writePage(lang,page,localizedPath(lang,page));
   }
   await writeFile('dist/sitemap.txt', sitemap.join('\n') + '\n');

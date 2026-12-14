@@ -28,7 +28,15 @@ function ThemePicker({lang}){
   </select>;
 }
 
+import {loadLocales} from './loadLocales';
+const seo = loadLocales(import.meta.glob('./features/seo/locales/*.json', {eager:true, import:'default'}));
+
 export function pageMetadata(lang, page, summaries) {
+  const meta = seo[lang][page];
+  if (meta) {
+    const [headline, description] = meta;
+    return {title:headline.includes('SyndiCate') ? headline : headline+' | SyndiCate', description};
+  }
   const guide = summaries[lang][page];
   if(page==='404')return {title:content[lang].notFound+' | SyndiCate Warpath',description:content[lang].notFound};
   return {
@@ -95,7 +103,7 @@ export default function App({initialLanguage, page, Guide, summaries}) {
     {['officers','builds','builder','admin','quiz','traffic','skill-analogs','official-builder'].includes(page) &&
       <noscript><p className="section">{t.requiresJs}</p></noscript>}
     {page==='404' ? <main className="section" id="guide"><h1>{t.notFound}</h1><a className="text-link" href={home}>{t.backHome}</a></main> :
-      ['tanks','infantry','artillery','aircraft','naval','builds','recommendations'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/></GuideAdminProvider>:Guide ? <Guide page={page} lang={lang} guides={guides} summaries={summaries} traffic={page==='traffic'}/> : <FieldHub lang={lang} guides={guides}/>}
+      ['tanks','infantry','artillery','aircraft','naval','builds','recommendations'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/></GuideAdminProvider>:Guide ? <Guide lang={lang} guides={guides} summaries={summaries} traffic={page==='traffic'}/> : <FieldHub lang={lang} guides={guides}/>}
     {publicGuide && <GuideLinks lang={lang} page={page} guides={guides}/>}
     {publicGuide && <LanguageLinks lang={lang} page={page}/>}
     <footer>
