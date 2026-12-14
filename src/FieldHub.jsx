@@ -1,7 +1,8 @@
 import {loadLocales} from './loadLocales';
 import {pageUrl} from './siteRoutes';
 import React from 'react';
-import {content, languages} from './content';
+import {LanguageLinks} from './SiteMap';
+import {content} from './content';
 import {rationale} from './rationale';
 import Why from './Why';
 const calculatorCopy = loadLocales(import.meta.glob('./features/building-calculator/locales/*.json', {eager:true, import:'default'}));
@@ -13,7 +14,7 @@ const categories=[
   ['events','combat','damage','quiz']
 ];
 
-export default function FieldHub({lang, setLang, guides}) {
+export default function FieldHub({lang, guides}) {
   const t = content[lang];
   const [headquarters, builds, development, tools, calculatorInfo] = labels[lang];
   const link = route => pageUrl(lang, route);
@@ -41,7 +42,7 @@ export default function FieldHub({lang, setLang, guides}) {
         </div>)}</div>
       </section>
       <section id="approach" className="dispatch-editorial"><h2>{t.manifest}</h2><div><p>{t.body}</p><Why lang={lang}>{rationale[lang].home}</Why></div></section>
-      <section id="alliance" className="dispatch-alliance"><h2>{t.about}</h2><div className="language-links">{Object.entries(languages).map(([code,name])=><button type="button" key={code} lang={code} aria-pressed={lang===code} onClick={()=>setLang(code)}>{name}</button>)}</div></section>
+      <section id="alliance" className="dispatch-alliance"><h2>{t.about}</h2><LanguageLinks lang={lang} page=""/></section>
     </div>
   </main>;
 }

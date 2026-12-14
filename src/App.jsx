@@ -5,7 +5,8 @@ import {GuideAdminProvider} from './features/builds/GuideBuildActions';
 import SiteNavigation from './SiteNavigation';
 import FieldHub from './FieldHub';
 import {sponsors} from './Sponsors';
-import {pageUrl} from './siteRoutes';
+import {Breadcrumbs, GuideLinks, LanguageLinks} from './SiteMap';
+import {privatePages, pageUrl} from './siteRoutes';
 import {AccountAction, adminCopy} from './features/admin/Admin';
 
 const themeLabels={
@@ -41,6 +42,7 @@ export default function App({initialLanguage, page, Guide, summaries}) {
   const t = content[lang];
   const home = pageUrl(lang);
   const guides = summaries[lang];
+  const publicGuide = page && page !== "404" && !privatePages.includes(page);
 
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -89,11 +91,15 @@ export default function App({initialLanguage, page, Guide, summaries}) {
       </div></div>
       <a className="header-admin" href={pageUrl(lang,'admin')} aria-label={adminCopy[lang].menu} aria-current={page==='admin'?'page':undefined}>{adminCopy[lang].navAdmin}</a>
     </header>
+    {publicGuide && <Breadcrumbs lang={lang} title={guides[page].title}/>}
     {['officers','builds','builder','admin','quiz','traffic','skill-analogs','official-builder'].includes(page) &&
       <noscript><p className="section">{t.requiresJs}</p></noscript>}
     {page==='404' ? <main className="section" id="guide"><h1>{t.notFound}</h1><a className="text-link" href={home}>{t.backHome}</a></main> :
-      ['tanks','infantry','artillery','aircraft','naval','builds','recommendations'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/></GuideAdminProvider>:Guide ? <Guide lang={lang} guides={guides} traffic={page==='traffic'}/> : <FieldHub lang={lang} setLang={changeLanguage} guides={guides}/>}
+      ['tanks','infantry','artillery','aircraft','naval','builds','recommendations'].includes(page)?<GuideAdminProvider><Guide lang={lang} guides={guides}/></GuideAdminProvider>:Guide ? <Guide lang={lang} guides={guides} summaries={summaries} traffic={page==='traffic'}/> : <FieldHub lang={lang} guides={guides}/>}
+    {publicGuide && <GuideLinks lang={lang} page={page} guides={guides}/>}
+    {publicGuide && <LanguageLinks lang={lang} page={page}/>}
     <footer>
+      <a className="footer-sponsors" href={pageUrl(lang,"sitemap")}>{guides.sitemap.title}</a>
       <a className="footer-brand" href={home}>SyndiCate<span>{t.brandLine}</span></a>
       <p>{t.footer}</p>
       <a className="footer-sponsors" href={pageUrl(lang, 'sponsors')} aria-current={page === 'sponsors' ? 'page' : undefined}>{sponsors[lang].title}</a>

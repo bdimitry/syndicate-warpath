@@ -2,6 +2,7 @@
 // loaded by the prerenderer so links and the client cannot silently diverge.
 const builds = () => import('./features/builds/BuildPages.jsx');
 export const loaders = {
+  sitemap: () => import('./SiteMap.jsx'),
   construction: () => import('./ConstructionGuide.jsx'),
   units: () => import('./UnitsGuide.jsx'),
   research: () => import('./ResearchGuide.jsx'),

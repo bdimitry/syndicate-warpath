@@ -17,7 +17,9 @@ import {analogCopy} from './features/builds/AnalogBuilder';
 import {officialBuilderCopy,builderCopy,communityCopy,recommendedCopy} from './features/builds/BuildPages';
 import {adminCopy as admin} from './features/admin/Admin';
 
-const data = {construction, units, research, parts, events, combat, damage, tanks, infantry, artillery,
+import {mapLabels} from './SiteMap';
+const sitemap = Object.fromEntries(localeCodes.map(code => [code,{title:mapLabels[code][0],intro:mapLabels[code][0]+' · SyndiCate Warpath'}]));
+const data = {sitemap, construction, units, research, parts, events, combat, damage, tanks, infantry, artillery,
   aircraft, naval, sponsors, quiz, admin, officers,
   traffic:Object.fromEntries(localeCodes.map(lang=>[lang,{title:admin[lang].visits}])),
   'skill-analogs':analogCopy, 'official-builder':officialBuilderCopy,

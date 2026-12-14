@@ -25,6 +25,7 @@ const links = [];
 const errors = [];
 const labels = new Map();
 const guideLayouts = new Map();
+const outgoing = new Map();
 const check = (ok, path, message) => {
   if (!ok) errors.push((path || '/')+' '+message);
 };
@@ -94,7 +95,9 @@ for (const [path,{lang,page}] of paths) {
   if (!guideLayouts.has(page)) guideLayouts.set(page,layout);
   check(guideLayouts.get(page)===layout,path,'inconsistent annotations or explanation count');
   ids.set(url,new Set(anchors));
-  for (const {href} of tags(staticHtml,'a')) {
+  const anchorsOnPage = tags(staticHtml,'a');
+  outgoing.set(url, anchorsOnPage.map(({href}) => href).filter(Boolean));
+  for (const {href} of anchorsOnPage) {
     check(href && href !== '#',path,'empty link');
     if (href) links.push([path,href]);
   }
@@ -124,6 +127,17 @@ check(generated.length === paths.size - 1,'dist','unexpected route count');
 const sitemap = [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => decode(match[1]));
 check(sitemap.length === expected.size && new Set(sitemap).size === expected.size,'sitemap.xml','missing or duplicate entries');
 for (const canonical of expected) check(sitemap.includes(canonical),'sitemap.xml','missing '+canonical);
+const reachable = new Set([absolute('')]);
+for (const source of reachable) {
+  for (const href of outgoing.get(source) ?? []) {
+    if (!URL.canParse(href,source)) continue;
+    const target = new URL(href,source);
+    target.hash = '';
+    if (expected.has(target.href)) reachable.add(target.href);
+  }
+}
+for (const url of expected) check(reachable.has(url),url,'unreachable from homepage via HTML links');
+check(read('sitemap.txt').trim() === sitemap.join('\n'),'sitemap.txt','differs from XML');
 const robots = read('robots.txt');
 const maps = [...robots.matchAll(/^\s*Sitemap:\s*(\S+)/gim)].map(match => match[1]);
 check(maps.length === 1 && maps[0] === absolute('sitemap.xml'),'robots.txt','sitemap URL');
