@@ -116,10 +116,9 @@
   },
   "20320": {
     "name": "Fortifié",
-    "description": "Augmente l'<wiki|param=amplify_dmg>intensité DGT</wiki> de la troupe de cet officier de ${skill_preview_num_1} lorsqu'elle est en garnison dans votre base.\nVous pouvez récupérer ${skill_preview_num_2} min d'objets de ruée de matériaux de construction gratuitement chaque jour.",
+    "description": "Augmente l'<wiki|param=amplify_dmg>intensité DGT</wiki> de la troupe de cet officier de ${skill_preview_num_1} lorsqu'elle est en garnison dans votre base.",
     "levelLabels": {
-      "skill_preview_num_1": "Bonus d'intensité DGT",
-      "skill_preview_num_2": "Ruée de matériaux de construction quotidienne"
+      "skill_preview_num_1": "Bonus d'intensité DGT"
     }
   },
   "20330": {
@@ -151,10 +150,9 @@
   },
   "20220": {
     "name": "Contre-attaque",
-    "description": "Augmente l'<wiki|param=amplify_dmg>intensité DGT</wiki> de la troupe de cet officier de ${skill_preview_num_1} lorsqu'elle est en garnison dans votre base.\nVous pouvez récupérer ${skill_preview_num_2} point(s) d'énergie gratuitement chaque jour.",
+    "description": "Augmente l'<wiki|param=amplify_dmg>intensité DGT</wiki> de la troupe de cet officier de ${skill_preview_num_1} lorsqu'elle est en garnison dans votre base.",
     "levelLabels": {
-      "skill_preview_num_1": "Bonus d'intensité DGT",
-      "skill_preview_num_2": "Énergie quotidienne"
+      "skill_preview_num_1": "Bonus d'intensité DGT"
     }
   },
   "20230": {
@@ -847,10 +845,9 @@
   },
   "30120": {
     "name": "Volonté de fer",
-    "description": "Augmente de ${skill_preview_num_1} la <wiki|param=amplify_dmg_resist>résistance DGT</wiki> de la troupe de cet officier.\nVous pouvez récupérer ${skill_preview_num_2} min d'objets de ruée de technologie gratuitement chaque jour.",
+    "description": "Augmente de ${skill_preview_num_1} la <wiki|param=amplify_dmg_resist>résistance DGT</wiki> de la troupe de cet officier.",
     "levelLabels": {
-      "skill_preview_num_1": "Bonus de résistance DGT",
-      "skill_preview_num_2": "Ruée de technologie quotidienne"
+      "skill_preview_num_1": "Bonus de résistance DGT"
     }
   },
   "30130": {
@@ -2218,7 +2215,7 @@
   },
   "32530": {
     "name": "Mirage",
-    "description": "Augmente la <wiki|param=normal_attack_resilience>résilience d'attaque normale</wiki> des chars et hélicoptères de cet officier de ${skill_preview_num_1} et octroie à la troupe ${skill_preview_num_2} % de chances d'esquiver les attaques ennemies.",
+    "description": "Augmente la <wiki|param=normal_attack_resilience>résilience d'attaque normale</wiki> des chars et hélicoptères de cet officier de ${skill_preview_num_1} et octroie à la troupe ${skill_preview_num_2} de chances d'esquiver les attaques ennemies.",
     "levelLabels": {
       "skill_preview_num_1": "Bonus de résilience d'attaque normale",
       "skill_preview_num_2": "Taux d'esquive"
@@ -3491,76 +3488,114 @@
     "name": "Cœur intrépide",
     "description": "Lorsque la troupe de cet officier réalise une Frappe critique avec une compétence d'officier, elle inflige des dégâts de compétence supplémentaires à la cible (coefficient DGT ${skill_display_num_1}). Cet effet peut être déclenché une fois toutes les 0,5 s.",
     "levelLabels": {}
-  },
+  },
   "black-judgement": {
     "name": "Jugement noir",
-    "description": "Au niveau 5, frappe une cible une fois avec un coefficient de 2 250. Préparation de 8 s. Comme capitaine d’artillerie, fixe la première préparation à 5 s. Les suivantes durent 8 s et peuvent être raccourcies.",
-    "levelLabels": {}
+    "description": "Temps prép. : ${skill_display_num_1} s\nInflige des dégâts de compétence à un ennemi une fois (coefficient DGT ${skill_preview_num_1}). En garnison avec une troupe d'artillerie en tant que capitaine, obtient l'effet <wiki|param=lock_first_prepare_time>Assaut préventif</wiki> : le temps de préparation de la première compétence d'officier est fixé à ${skill_display_num_2} s et n'est plus affecté par d'autres effets de réduction ; après le premier lancement, le temps de préparation suivant revient à ${skill_display_num_1} s et peut être réduit par d'autres effets.",
+    "levelLabels": {
+      "skill_preview_num_1": "Coefficient DGT"
+    }
   },
   "zero-tolerance": {
     "name": "Tolérance zéro",
-    "description": "Intensité des dégâts +${skill_preview_num_1} · Bonus contre un bouclier actif +${skill_preview_num_2}",
+    "description": "Augmente l'<wiki|param=amplify_dmg>intensité DGT</wiki> de la troupe de cet officier de ${skill_preview_num_1}. Quand elle attaque un ennemi avec un bouclier actif, augmente l'<wiki|param=amplify_dmg>intensité DGT</wiki> de la troupe de ${skill_preview_num_2} supplémentaires.",
     "levelLabels": {
-      "skill_preview_num_1": "Intensité des dégâts",
-      "skill_preview_num_2": "Bonus contre un bouclier actif"
+      "skill_preview_num_1": "Bonus d'intensité DGT",
+      "skill_preview_num_2": "Bonus d'intensité DGT"
     }
   },
   "maximum-alert": {
     "name": "Alerte maximale",
-    "description": "Puissance de feu +${skill_preview_num_1} · PV +${skill_preview_num_2}",
+    "description": "Augmente la puissance de feu de la troupe de cet officier de ${skill_preview_num_1} et ses PV de ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Puissance de feu",
-      "skill_preview_num_2": "PV"
+      "skill_preview_num_1": "Bonus de puissance de feu",
+      "skill_preview_num_2": "Bonus de PV"
     }
   },
   "artillery-punishment": {
     "name": "Châtiment d'artillerie",
-    "description": "Artillerie · Bonus de compétence d’officier +${skill_preview_num_1} · Bonus d’attaque normale +${skill_preview_num_2}",
+    "description": "Augmente le <wiki|param=officerskill_boost>boost de compétences d'officier</wiki> de la troupe d'artillerie de cet officier de ${skill_preview_num_1} et son <wiki|param=normal_attack_boost>boost d'attaque normale</wiki> de ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Bonus de compétence d’officier",
-      "skill_preview_num_2": "Bonus d’attaque normale"
+      "skill_preview_num_1": "Bonus de boost de compétences d'officier",
+      "skill_preview_num_2": "Bonus de boost d'attaque normale"
     }
   },
   "final-verdict": {
     "name": "Verdict final",
-    "description": "Après l’éveil, l’artillerie touche aussi jusqu’à 3 unités à portée avec un coefficient de 750, dans la limite de 50 % des PV maximum de chaque cible.",
+    "description": "Temps prép. : ${skill_display_num_1} s\nInflige des dégâts de compétence à un ennemi une fois (coefficient DGT ${skill_display_num_2}). En garnison avec une troupe d'artillerie, inflige des <wiki|param=damage_spatter>DGT de zone</wiki> supplémentaires à ${skill_display_num_3} troupes max à portée d'attaque (coefficient DGT ${skill_display_num_4} ; ces dégâts ne peuvent pas dépasser ${skill_display_num_5} des PV max de la cible) ; en garnison avec une troupe d'artillerie en tant que capitaine, obtient l'effet <wiki|param=lock_first_prepare_time>Assaut préventif</wiki> : le temps de préparation de la première compétence d'officier est fixé à ${skill_display_num_6} s et n'est plus affecté par d'autres effets de réduction ; après le premier lancement, le temps de préparation suivant revient à ${skill_display_num_1} s et peut être réduit par d'autres effets.",
     "levelLabels": {}
   },
   "rusty-scrap": {
-    "name": "Recyclage de ferraille",
-    "description": "Après 8 s de préparation, inflige des dégâts de compétence à un ennemi. Ses chars bénéficient de Représailles pendant 5 s. Les dégâts de contre-attaque sont plafonnés à 15 % des PV maximum de la cible.\nCoefficient de dégâts ${skill_preview_num_1} · Coefficient de contre-attaque ${skill_preview_num_2}",
+    "name": "Modification de ferraille",
+    "description": "Temps prép. : ${skill_display_num_1} s\nInflige des DGT de compétence à un ennemi (coefficient DGT ${skill_preview_num_1}), et la troupe de chars de cet officier obtient <wiki|param=counter_land>Représailles</wiki> (coefficient DGT ${skill_preview_num_2} ; ces dégâts ne peuvent pas dépasser ${skill_display_num_2} des PV max de la cible) pendant ${skill_display_num_3} s.",
     "levelLabels": {
-      "skill_preview_num_1": "Coefficient de dégâts",
-      "skill_preview_num_2": "Coefficient de contre-attaque"
+      "skill_preview_num_1": "Coefficient DGT",
+      "skill_preview_num_2": "Coefficient DGT de contre-attaque"
     }
   },
   "rusty-armor": {
     "name": "Blindage soudé",
-    "description": "PV +${skill_preview_num_1} · Résistance aux dégâts +${skill_preview_num_2}",
+    "description": "Augmente les PV de la troupe de cet officier de ${skill_preview_num_1} et sa <wiki|param=amplify_dmg_resist>résistance DGT</wiki> de ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "PV",
-      "skill_preview_num_2": "Résistance aux dégâts"
+      "skill_preview_num_1": "Bonus de PV",
+      "skill_preview_num_2": "Bonus de résistance DGT"
     }
   },
   "rusty-craft": {
     "name": "Savoir-faire exclusif",
-    "description": "Disponible au niveau 20 de l’officier.\nIntensité des dégâts +${skill_preview_num_1} · Résistance aux dégâts +${skill_preview_num_2}",
+    "description": "Augmente l'<wiki|param=amplify_dmg>intensité DGT</wiki> de la troupe de cet officier de ${skill_preview_num_1} et sa <wiki|param=amplify_dmg_resist>résistance DGT</wiki> de ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Intensité des dégâts",
-      "skill_preview_num_2": "Résistance aux dégâts"
+      "skill_preview_num_1": "Bonus d'intensité DGT",
+      "skill_preview_num_2": "Bonus de résistance DGT"
     }
   },
   "rusty-temper": {
-    "name": "Trempe à chaud",
-    "description": "Disponible au niveau 30 de l’officier. Lorsque ses chars subissent des dégâts, les deux bonus durent 8 s et se cumulent jusqu’à 4 fois.\nBonus de compétence d’officier +${skill_preview_num_1} · Puissance de feu +${skill_preview_num_2}",
+    "name": "Forge ardente",
+    "description": "Lorsque la troupe de chars de cet officier subit des dégâts, augmente le <wiki|param=officerskill_boost>boost de compétences d'officier</wiki> de ${skill_preview_num_1} et la puissance de feu de ${skill_preview_num_2} pendant ${skill_display_num_1} s. Cumulable jusqu'à ${skill_display_num_2} fois.",
     "levelLabels": {
-      "skill_preview_num_1": "Bonus de compétence d’officier",
-      "skill_preview_num_2": "Puissance de feu"
+      "skill_preview_num_1": "Bonus de boost de compétences d'officier",
+      "skill_preview_num_2": "Bonus de puissance de feu"
     }
   },
   "rusty-zone": {
-    "name": "Zone de protection interdite",
-    "description": "Lorsque toutes les autres compétences sont au maximum, les chars gagnent 10 % de chances de coup critique pour les attaques normales et les compétences d’officier. Subir des dégâts supérieurs à 5 % de leurs PV maximum en 0,5 s confère Représailles pendant 5 s, coefficient 500, plafonné à 15 % des PV maximum de la cible. Une fois toutes les 30 s au plus.",
+    "name": "Zone interdite sensible",
+    "description": "Augmente les chances de frappe critique des attaques normales et des compétences d'officier de la troupe de chars de cet officier de ${skill_display_num_1}. Si la troupe subit des dégâts dépassant ${skill_display_num_3} de ses PV max en ${skill_display_num_2} s, elle obtient immédiatement <wiki|param=counter_land>Représailles</wiki> (coefficient DGT ${skill_display_num_4} ; ces dégâts ne peuvent pas dépasser ${skill_display_num_5} des PV max de la cible) pendant ${skill_display_num_6} s. Cet effet peut se déclencher au plus une fois toutes les ${skill_display_num_7} s.",
+    "levelLabels": {}
+  },
+  "22911": {
+    "name": "Jugement noir",
+    "description": "Temps prép. : ${skill_display_num_1} s\nInflige des dégâts de compétence à un ennemi une fois (coefficient DGT ${skill_preview_num_1}). En garnison avec une troupe d'artillerie en tant que capitaine, obtient l'effet <wiki|param=lock_first_prepare_time>Assaut préventif</wiki> : le temps de préparation de la première compétence d'officier est fixé à ${skill_display_num_2} s et n'est plus affecté par d'autres effets de réduction ; après le premier lancement, le temps de préparation suivant revient à ${skill_display_num_1} s et peut être réduit par d'autres effets.",
+    "levelLabels": {
+      "skill_preview_num_1": "Coefficient DGT"
+    }
+  },
+  "22921": {
+    "name": "Tolérance zéro",
+    "description": "Augmente l'<wiki|param=amplify_dmg>intensité DGT</wiki> de la troupe de cet officier de ${skill_preview_num_1}. Quand elle attaque un ennemi avec un bouclier actif, augmente l'<wiki|param=amplify_dmg>intensité DGT</wiki> de la troupe de ${skill_preview_num_2} supplémentaires.",
+    "levelLabels": {
+      "skill_preview_num_1": "Bonus d'intensité DGT",
+      "skill_preview_num_2": "Bonus d'intensité DGT"
+    }
+  },
+  "22931": {
+    "name": "Alerte maximale",
+    "description": "Augmente la puissance de feu de la troupe de cet officier de ${skill_preview_num_1} et ses PV de ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Bonus de puissance de feu",
+      "skill_preview_num_2": "Bonus de PV"
+    }
+  },
+  "22941": {
+    "name": "Châtiment d'artillerie",
+    "description": "Augmente le <wiki|param=officerskill_boost>boost de compétences d'officier</wiki> de la troupe d'artillerie de cet officier de ${skill_preview_num_1} et son <wiki|param=normal_attack_boost>boost d'attaque normale</wiki> de ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Bonus de boost de compétences d'officier",
+      "skill_preview_num_2": "Bonus de boost d'attaque normale"
+    }
+  },
+  "22951": {
+    "name": "Verdict final",
+    "description": "Temps prép. : ${skill_display_num_1} s\nInflige des dégâts de compétence à un ennemi une fois (coefficient DGT ${skill_display_num_2}). En garnison avec une troupe d'artillerie, inflige des <wiki|param=damage_spatter>DGT de zone</wiki> supplémentaires à ${skill_display_num_3} troupes max à portée d'attaque (coefficient DGT ${skill_display_num_4} ; ces dégâts ne peuvent pas dépasser ${skill_display_num_5} des PV max de la cible) ; en garnison avec une troupe d'artillerie en tant que capitaine, obtient l'effet <wiki|param=lock_first_prepare_time>Assaut préventif</wiki> : le temps de préparation de la première compétence d'officier est fixé à ${skill_display_num_6} s et n'est plus affecté par d'autres effets de réduction ; après le premier lancement, le temps de préparation suivant revient à ${skill_display_num_1} s et peut être réduit par d'autres effets.",
     "levelLabels": {}
   }
 }

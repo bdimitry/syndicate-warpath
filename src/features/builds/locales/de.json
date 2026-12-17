@@ -77,7 +77,10 @@
     "anti-aircraft-destroyer": "Flugabwehrzerstörer",
     "armored-destroyer": "Panzerzerstörer"
   },
-  "enhanced": "Erweiterte Version",
+  "awakeningRequirement": "Wird freigeschaltet, sobald alle vier anderen Fähigkeiten die Höchststufe erreicht haben.",
+  "generation1": "Generation 1 · vor Servertag 75",
+  "generation5": "Generation 5 · ab Servertag 75",
+  "generation6": "Generation 6 · ab Servertag 75",
   "original": "Ursprüngliche Empfehlung",
   "taskFilter": "Aufgabe",
   "attack": "Angriff",

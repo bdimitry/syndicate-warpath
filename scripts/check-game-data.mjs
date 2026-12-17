@@ -101,8 +101,10 @@ for (const o of officers.values()) {
 assert.deepEqual(new Set(owners.keys()),new Set(skills.keys()),'Orphan skills');
 const unitLabels = new Set(Object.values(rules.units).flatMap(u=>[u.clientLabel,...u.relatedClientLabels??[]]));
 for (const s of skills.values()) {
-  if (s.icon) png(s.icon);
-  else assert.equal(s.id,'final-verdict','Missing icon '+s.id);
+  assert(s.icon,'Missing icon '+s.id);
+  png(s.icon);
+  if(['20220','20320','30120'].includes(s.id))
+    assert.deepEqual(Object.keys(s.levelValues),['skill_preview_num_1'],'Combat effects only '+s.id);
   if (s.additionalEligible) {
     assert.equal(s.kind,'passive',s.id);
     assert(['attack','defense','action','balance'].includes(s.additionalGroup),s.id);

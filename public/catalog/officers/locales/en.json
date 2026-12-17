@@ -1139,13 +1139,15 @@
     ],
     "career": "Ship Captain",
     "country": "UK"
-  },
+  },
   "chief-justice": {
     "name": "Chief Justice",
     "fullName": "",
     "biography": "",
     "labels": [
-      "Artillery"
+      "Artillery",
+      "Garrison",
+      "Attack"
     ]
   },
   "rusty": {

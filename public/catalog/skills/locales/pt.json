@@ -116,10 +116,9 @@
   },
   "20320": {
     "name": "Fortificada",
-    "description": "Aumenta a <wiki|param=amplify_dmg>Intensidade do Dano</wiki> da Tropa deste Oficial em ${skill_preview_num_1} quando estiver em guarnição na sua Base.\nVocê pode coletar ${skill_preview_num_2}min de itens de Acelerador de Materiais de Construção gratuitamente a cada dia.",
+    "description": "Aumenta a <wiki|param=amplify_dmg>Intensidade do Dano</wiki> da Tropa deste Oficial em ${skill_preview_num_1} quando estiver em guarnição na sua Base.",
     "levelLabels": {
-      "skill_preview_num_1": "Bônus de Intensidade do Dano",
-      "skill_preview_num_2": "Acelerador de Materiais de Construção Diário"
+      "skill_preview_num_1": "Bônus de Intensidade do Dano"
     }
   },
   "20330": {
@@ -151,10 +150,9 @@
   },
   "20220": {
     "name": "Contra-Ataque",
-    "description": "Aumenta a <wiki|param=amplify_dmg>Intensidade do Dano</wiki> da Tropa deste Oficial em ${skill_preview_num_1} quando está em guarnição na sua Base.\nVocê pode coletar ${skill_preview_num_2} de Energia gratuitamente a cada dia.",
+    "description": "Aumenta a <wiki|param=amplify_dmg>Intensidade do Dano</wiki> da Tropa deste Oficial em ${skill_preview_num_1} quando está em guarnição na sua Base.",
     "levelLabels": {
-      "skill_preview_num_1": "Bônus de Intensidade do Dano",
-      "skill_preview_num_2": "Energia Diária"
+      "skill_preview_num_1": "Bônus de Intensidade do Dano"
     }
   },
   "20230": {
@@ -847,10 +845,9 @@
   },
   "30120": {
     "name": "Vontade de Ferro",
-    "description": "Aumenta a <wiki|param=amplify_dmg_resist>Resistência contra Dano</wiki> da Tropa deste Oficial em ${skill_preview_num_1}.\nVocê pode coletar itens de ${skill_preview_num_2}min de Acelerador de Pesquisa gratuitamente a cada dia.",
+    "description": "Aumenta a <wiki|param=amplify_dmg_resist>Resistência contra Dano</wiki> da Tropa deste Oficial em ${skill_preview_num_1}.",
     "levelLabels": {
-      "skill_preview_num_1": "Bônus de Resistência contra Dano",
-      "skill_preview_num_2": "Acelerador de Pesquisa Diário"
+      "skill_preview_num_1": "Bônus de Resistência contra Dano"
     }
   },
   "30130": {
@@ -3491,76 +3488,114 @@
     "name": "Coração Destemido",
     "description": "Quando a Tropa deste Oficial conseguir um Ataque Crítico utilizando uma habilidade do Oficial, causará Dano adicional de habilidade ao alvo (Taxa de Dano: ${skill_display_num_1}). Este efeito pode ser ativado uma vez a cada 0,5s.",
     "levelLabels": {}
-  },
+  },
   "black-judgement": {
     "name": "Julgamento Sombrio",
-    "description": "No nível 5, atinge um alvo uma vez com coeficiente de 2.250. Preparo de 8 s. Como capitã de artilharia, fixa o primeiro preparo em 5 s. Os seguintes levam 8 s e podem ser reduzidos.",
-    "levelLabels": {}
+    "description": "Tempo de Preparo: ${skill_display_num_1}s\nCausa Dano de Habilidade a um inimigo uma vez (Taxa de Dano: ${skill_preview_num_1}). Quando em guarnição com uma Tropa de Artilharia como Capitã, ganha o efeito <wiki|param=lock_first_prepare_time>Ataque Preventivo</wiki>: o Tempo de Preparo da primeira Habilidade de Oficial é fixado em ${skill_display_num_2}s e não é mais afetado por outros efeitos de redução; após o primeiro lançamento, o Tempo de Preparo subsequente reverte para ${skill_display_num_1}s e pode ser reduzido por outros efeitos.",
+    "levelLabels": {
+      "skill_preview_num_1": "Taxa de Dano"
+    }
   },
   "zero-tolerance": {
     "name": "Tolerância Zero",
-    "description": "Intensidade do dano +${skill_preview_num_1} · Bônus contra escudo ativo +${skill_preview_num_2}",
+    "description": "Aumenta a <wiki|param=amplify_dmg>Intensidade do Dano</wiki> da Tropa deste Oficial em ${skill_preview_num_1}. Ao atacar um inimigo com um Escudo ativo, aumenta a <wiki|param=amplify_dmg>Intensidade do Dano</wiki> da Tropa em mais ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Intensidade do dano",
-      "skill_preview_num_2": "Bônus contra escudo ativo"
+      "skill_preview_num_1": "Bônus de Intensidade do Dano",
+      "skill_preview_num_2": "Bônus de Intensidade do Dano"
     }
   },
   "maximum-alert": {
     "name": "Alerta Máximo",
-    "description": "Poder de fogo +${skill_preview_num_1} · Vida +${skill_preview_num_2}",
+    "description": "Aumenta o Poder de Fogo da Tropa deste Oficial em ${skill_preview_num_1} e seus PV em ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Poder de fogo",
-      "skill_preview_num_2": "Vida"
+      "skill_preview_num_1": "Bônus de Poder de Fogo",
+      "skill_preview_num_2": "Bônus de PV"
     }
   },
   "artillery-punishment": {
     "name": "Punição de Artilharia",
-    "description": "Artilharia · Bônus de habilidade de oficial +${skill_preview_num_1} · Bônus de ataque normal +${skill_preview_num_2}",
+    "description": "Aumenta o <wiki|param=officerskill_boost>Reforço da Habilidade de Oficial</wiki> da Tropa de Artilharia desta Oficial em ${skill_preview_num_1} e seu <wiki|param=normal_attack_boost>Reforço do Ataque Normal</wiki> em ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Bônus de habilidade de oficial",
-      "skill_preview_num_2": "Bônus de ataque normal"
+      "skill_preview_num_1": "Bônus de Reforço da Habilidade de Oficial",
+      "skill_preview_num_2": "Bônus de Reforço do Ataque Normal"
     }
   },
   "final-verdict": {
     "name": "Veredito Final",
-    "description": "Após o despertar, a artilharia também atinge até 3 unidades ao alcance com coeficiente de 750, limitado a 50% da vida máxima de cada alvo.",
+    "description": "Tempo de Preparo: ${skill_display_num_1}s\nCausa Dano de Habilidade a um inimigo uma vez (Taxa de Dano: ${skill_display_num_2}). Quando em guarnição com uma Tropa de Artilharia, causa <wiki|param=damage_spatter>Dano em Área</wiki> adicional a até ${skill_display_num_3} Tropas dentro do alcance de ataque (Taxa de Dano: ${skill_display_num_4}; este dano não pode exceder ${skill_display_num_5} dos PV Máx. do alvo); quando em guarnição com uma Tropa de Artilharia como Capitã, ganha o efeito <wiki|param=lock_first_prepare_time>Ataque Preventivo</wiki>: o Tempo de Preparo da primeira Habilidade de Oficial é fixado em ${skill_display_num_6}s e não é mais afetado por outros efeitos de redução; após o primeiro lançamento, o Tempo de Preparo subsequente reverte para ${skill_display_num_1}s e pode ser reduzido por outros efeitos.",
     "levelLabels": {}
   },
   "rusty-scrap": {
-    "name": "Reciclagem de sucata",
-    "description": "Após 8 s de preparo, causa dano de habilidade a um inimigo. Seus tanques ganham Retaliação por 5 s. O dano do contra-ataque se limita a 15% da vida máxima do alvo.\nCoeficiente de dano ${skill_preview_num_1} · Coeficiente de contra-ataque ${skill_preview_num_2}",
+    "name": "Modificação com Sucata",
+    "description": "Tempo de Preparo: ${skill_display_num_1}s\nCausa Dano de Habilidade a um inimigo (Taxa de Dano: ${skill_preview_num_1}), e a Tropa de Tanques deste Oficial ganha <wiki|param=counter_land>Retaliação</wiki> (Taxa de Dano: ${skill_preview_num_2}; este dano não pode exceder ${skill_display_num_2} dos PV máximos do alvo) por ${skill_display_num_3}s.",
     "levelLabels": {
-      "skill_preview_num_1": "Coeficiente de dano",
-      "skill_preview_num_2": "Coeficiente de contra-ataque"
+      "skill_preview_num_1": "Taxa de Dano",
+      "skill_preview_num_2": "Taxa de Dano de Contra-ataque"
     }
   },
   "rusty-armor": {
-    "name": "Blindagem soldada",
-    "description": "Vida +${skill_preview_num_1} · Resistência a dano +${skill_preview_num_2}",
+    "name": "Blindagem Soldada",
+    "description": "Aumenta os PV da Tropa deste Oficial em ${skill_preview_num_1} e sua <wiki|param=amplify_dmg_resist>Resistência contra Dano</wiki> em ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Vida",
-      "skill_preview_num_2": "Resistência a dano"
+      "skill_preview_num_1": "Bônus de PV",
+      "skill_preview_num_2": "Bônus de Resistência contra Dano"
     }
   },
   "rusty-craft": {
-    "name": "Artesanato exclusivo",
-    "description": "Disponível no nível 20 do oficial.\nIntensidade do dano +${skill_preview_num_1} · Resistência a dano +${skill_preview_num_2}",
+    "name": "Habilidade Manual Exclusiva",
+    "description": "Aumenta a <wiki|param=amplify_dmg>Intensidade do Dano</wiki> da Tropa deste Oficial em ${skill_preview_num_1} e sua <wiki|param=amplify_dmg_resist>Resistência contra Dano</wiki> em ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Intensidade do dano",
-      "skill_preview_num_2": "Resistência a dano"
+      "skill_preview_num_1": "Bônus de Intensidade do Dano",
+      "skill_preview_num_2": "Bônus de Resistência contra Dano"
     }
   },
   "rusty-temper": {
-    "name": "Têmpera a quente",
-    "description": "Disponível no nível 30 do oficial. Quando os tanques sofrem dano, ambos os bônus duram 8 s e acumulam até 4 vezes.\nBônus de habilidade de oficial +${skill_preview_num_1} · Poder de fogo +${skill_preview_num_2}",
+    "name": "Forjado em Chamas",
+    "description": "Quando a Tropa de Tanques deste Oficial sofre dano, aumenta o <wiki|param=officerskill_boost>Reforço da Habilidade de Oficial</wiki> em ${skill_preview_num_1} e o Poder de Fogo em ${skill_preview_num_2} por ${skill_display_num_1}s. Acumula-se até ${skill_display_num_2} vezes.",
     "levelLabels": {
-      "skill_preview_num_1": "Bônus de habilidade de oficial",
-      "skill_preview_num_2": "Poder de fogo"
+      "skill_preview_num_1": "Bônus de Reforço da Habilidade de Oficial",
+      "skill_preview_num_2": "Bônus de Poder de Fogo"
     }
   },
   "rusty-zone": {
-    "name": "Zona de proteção restrita",
-    "description": "Quando todas as outras habilidades atingem o nível máximo, os tanques ganham 10% de chance de crítico em ataques normais e habilidades de oficial. Sofrer dano superior a 5% da vida máxima em 0,5 s concede Retaliação por 5 s com coeficiente 500, limitada a 15% da vida máxima do alvo. Ativa no máximo uma vez a cada 30 s.",
+    "name": "Zona Proibida Delicada",
+    "description": "Aumenta a chance de Ataque Crítico dos Ataques Normais e das Habilidades de Oficial da Tropa de Tanques deste Oficial em ${skill_display_num_1}. Se a Tropa sofrer dano que exceda ${skill_display_num_3} dos seus PV máximos dentro de ${skill_display_num_2}s, ela ganhará imediatamente <wiki|param=counter_land>Retaliação</wiki> (Taxa de Dano: ${skill_display_num_4}; este dano não pode exceder ${skill_display_num_5} dos PV máximos do alvo) por ${skill_display_num_6}s. Este efeito pode ser acionado no máximo uma vez a cada ${skill_display_num_7}s.",
+    "levelLabels": {}
+  },
+  "22911": {
+    "name": "Julgamento Sombrio",
+    "description": "Tempo de Preparo: ${skill_display_num_1}s\nCausa Dano de Habilidade a um inimigo uma vez (Taxa de Dano: ${skill_preview_num_1}). Quando em guarnição com uma Tropa de Artilharia como Capitã, ganha o efeito <wiki|param=lock_first_prepare_time>Ataque Preventivo</wiki>: o Tempo de Preparo da primeira Habilidade de Oficial é fixado em ${skill_display_num_2}s e não é mais afetado por outros efeitos de redução; após o primeiro lançamento, o Tempo de Preparo subsequente reverte para ${skill_display_num_1}s e pode ser reduzido por outros efeitos.",
+    "levelLabels": {
+      "skill_preview_num_1": "Taxa de Dano"
+    }
+  },
+  "22921": {
+    "name": "Tolerância Zero",
+    "description": "Aumenta a <wiki|param=amplify_dmg>Intensidade do Dano</wiki> da Tropa deste Oficial em ${skill_preview_num_1}. Ao atacar um inimigo com um Escudo ativo, aumenta a <wiki|param=amplify_dmg>Intensidade do Dano</wiki> da Tropa em mais ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Bônus de Intensidade do Dano",
+      "skill_preview_num_2": "Bônus de Intensidade do Dano"
+    }
+  },
+  "22931": {
+    "name": "Alerta Máximo",
+    "description": "Aumenta o Poder de Fogo da Tropa deste Oficial em ${skill_preview_num_1} e seus PV em ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Bônus de Poder de Fogo",
+      "skill_preview_num_2": "Bônus de PV"
+    }
+  },
+  "22941": {
+    "name": "Punição de Artilharia",
+    "description": "Aumenta o <wiki|param=officerskill_boost>Reforço da Habilidade de Oficial</wiki> da Tropa de Artilharia desta Oficial em ${skill_preview_num_1} e seu <wiki|param=normal_attack_boost>Reforço do Ataque Normal</wiki> em ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Bônus de Reforço da Habilidade de Oficial",
+      "skill_preview_num_2": "Bônus de Reforço do Ataque Normal"
+    }
+  },
+  "22951": {
+    "name": "Veredito Final",
+    "description": "Tempo de Preparo: ${skill_display_num_1}s\nCausa Dano de Habilidade a um inimigo uma vez (Taxa de Dano: ${skill_display_num_2}). Quando em guarnição com uma Tropa de Artilharia, causa <wiki|param=damage_spatter>Dano em Área</wiki> adicional a até ${skill_display_num_3} Tropas dentro do alcance de ataque (Taxa de Dano: ${skill_display_num_4}; este dano não pode exceder ${skill_display_num_5} dos PV Máx. do alvo); quando em guarnição com uma Tropa de Artilharia como Capitã, ganha o efeito <wiki|param=lock_first_prepare_time>Ataque Preventivo</wiki>: o Tempo de Preparo da primeira Habilidade de Oficial é fixado em ${skill_display_num_6}s e não é mais afetado por outros efeitos de redução; após o primeiro lançamento, o Tempo de Preparo subsequente reverte para ${skill_display_num_1}s e pode ser reduzido por outros efeitos.",
     "levelLabels": {}
   }
 }

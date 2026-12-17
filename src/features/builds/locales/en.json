@@ -77,7 +77,10 @@
     "anti-aircraft-destroyer": "Anti-Aircraft Destroyer",
     "armored-destroyer": "Armored Destroyer"
   },
-  "enhanced": "Enhanced version",
+  "awakeningRequirement": "Unlocks when all four other skills reach their maximum level.",
+  "generation1": "Generation 1 · before server day 75",
+  "generation5": "Generation 5 · from server day 75",
+  "generation6": "Generation 6 · from server day 75",
   "original": "Original recommendation",
   "taskFilter": "Task",
   "attack": "Attack",

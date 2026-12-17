@@ -1139,13 +1139,15 @@
     ],
     "career": "Capitão do Navio",
     "country": "Reino Unido"
-  },
+  },
   "chief-justice": {
     "name": "Chefe de Justiça",
     "fullName": "",
     "biography": "",
     "labels": [
-      "Artilharia"
+      "Artilharia",
+      "Guarnecer",
+      "Ataque"
     ]
   },
   "rusty": {

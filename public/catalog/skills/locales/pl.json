@@ -116,10 +116,9 @@
   },
   "20320": {
     "name": "Umocnienie",
-    "description": "Zwiększa o ${skill_preview_num_1} <wiki|param=amplify_dmg>przyrost obr.</wiki> oddziału tego oficera stacjonującego w garnizonie twojej bazy.\nMożesz codziennie bezpłatnie odebrać przedmioty zapewniające ${skill_preview_num_2} min przyspieszenia materiałów budowlanych.",
+    "description": "Zwiększa o ${skill_preview_num_1} <wiki|param=amplify_dmg>przyrost obr.</wiki> oddziału tego oficera stacjonującego w garnizonie twojej bazy.",
     "levelLabels": {
-      "skill_preview_num_1": "Wzmocnienie przyrostu obr.",
-      "skill_preview_num_2": "Codzienne przyspieszenie materiałów budowlanych"
+      "skill_preview_num_1": "Wzmocnienie przyrostu obr."
     }
   },
   "20330": {
@@ -151,10 +150,9 @@
   },
   "20220": {
     "name": "Kontratak",
-    "description": "Zwiększa o ${skill_preview_num_1} <wiki|param=amplify_dmg>przyrost obr.</wiki> oddziału tego oficera stacjonującego w garnizonie twojej bazy.\nMożesz codziennie bezpłatnie odebrać ${skill_preview_num_2} pkt energii.",
+    "description": "Zwiększa o ${skill_preview_num_1} <wiki|param=amplify_dmg>przyrost obr.</wiki> oddziału tego oficera stacjonującego w garnizonie twojej bazy.",
     "levelLabels": {
-      "skill_preview_num_1": "Wzmocnienie przyrostu obr.",
-      "skill_preview_num_2": "Codzienna energia"
+      "skill_preview_num_1": "Wzmocnienie przyrostu obr."
     }
   },
   "20230": {
@@ -847,10 +845,9 @@
   },
   "30120": {
     "name": "Żelazna wola",
-    "description": "Zwiększa o ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>odporność oddziału tego oficera na obr.</wiki>\nMożesz codziennie bezpłatnie odebrać przedmioty zapewniające ${skill_preview_num_2} min przyspieszenia technologii.",
+    "description": "Zwiększa o ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>odporność oddziału tego oficera na obr.</wiki>",
     "levelLabels": {
-      "skill_preview_num_1": "Wzmocnienie odporności na obr.",
-      "skill_preview_num_2": "Codzienne przyspieszenie technologii"
+      "skill_preview_num_1": "Wzmocnienie odporności na obr."
     }
   },
   "30130": {
@@ -3491,76 +3488,114 @@
     "name": "Waleczne serce",
     "description": "Gdy oddział tego oficera wykona uderzenie krytyczne za pomocą zdolności oficera, zada celowi dodatkowe obr. od zdolności (współczynnik obr. ${skill_display_num_1}). Ten efekt może się aktywować raz na 0,5 s.",
     "levelLabels": {}
-  },
+  },
   "black-judgement": {
     "name": "Czarny sąd",
-    "description": "Na poziomie 5 raz trafia jeden cel ze współczynnikiem 2250. Przygotowanie trwa 8 s. Jako dowódca artylerii ustala czas pierwszego przygotowania na 5 s. Kolejne trwają 8 s i można je skrócić.",
-    "levelLabels": {}
+    "description": "Czas przygotowania: ${skill_display_num_1} s\nZadaje wrogowi obr. od zdolności jeden raz (współczynnik obr. ${skill_preview_num_1}). Gdy stacjonuje w garnizonie z oddziałem artylerii jako kapitan, zyskuje efekt <wiki|param=lock_first_prepare_time>szturmu wyprzedzającego</wiki>: czas przygotowania pierwszej zdolności oficera zostaje ustalony na ${skill_display_num_2} s i nie podlega już innym efektom skrócenia; po pierwszym użyciu kolejny czas przygotowania powraca do ${skill_display_num_1} s i może zostać skrócony przez inne efekty.",
+    "levelLabels": {
+      "skill_preview_num_1": "Współczynnik obr."
+    }
   },
   "zero-tolerance": {
     "name": "Zero tolerancji",
-    "description": "Intensywność obrażeń +${skill_preview_num_1} · Dodatkowo przeciw aktywnej tarczy +${skill_preview_num_2}",
+    "description": "Zwiększa <wiki|param=amplify_dmg>przyrost obr.</wiki> oddziału tego oficera o ${skill_preview_num_1}. Gdy atakuje wroga z aktywną tarczą, zwiększa <wiki|param=amplify_dmg>przyrost obr.</wiki> oddziału o dodatkowe ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Intensywność obrażeń",
-      "skill_preview_num_2": "Dodatkowo przeciw aktywnej tarczy"
+      "skill_preview_num_1": "Wzmocnienie przyrostu obr.",
+      "skill_preview_num_2": "Wzmocnienie przyrostu obr."
     }
   },
   "maximum-alert": {
     "name": "Pełna czujność",
-    "description": "Siła ognia +${skill_preview_num_1} · Zdrowie +${skill_preview_num_2}",
+    "description": "Zwiększa o ${skill_preview_num_1} siłę ognia i o ${skill_preview_num_2} PZ oddziału tego oficera.",
     "levelLabels": {
-      "skill_preview_num_1": "Siła ognia",
-      "skill_preview_num_2": "Zdrowie"
+      "skill_preview_num_1": "Wzmocnienie siły ognia",
+      "skill_preview_num_2": "Wzmocnienie PZ"
     }
   },
   "artillery-punishment": {
     "name": "Kara artyleryjska",
-    "description": "Artyleria · Premia do umiejętności oficera +${skill_preview_num_1} · Premia do zwykłego ataku +${skill_preview_num_2}",
+    "description": "Zwiększa <wiki|param=officerskill_boost>premię do zdolności oficera</wiki> oddziału artylerii tego oficera o ${skill_preview_num_1} oraz jego <wiki|param=normal_attack_boost>premię do ataku zwykłego</wiki> o ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Premia do umiejętności oficera",
-      "skill_preview_num_2": "Premia do zwykłego ataku"
+      "skill_preview_num_1": "Wzmocnienie premii do zdolności oficera",
+      "skill_preview_num_2": "Wzmocnienie premii do ataku zwykłego"
     }
   },
   "final-verdict": {
     "name": "Ostateczny werdykt",
-    "description": "Po przebudzeniu artyleria dodatkowo trafia do 3 jednostek w zasięgu ze współczynnikiem 750, do 50% maksymalnego zdrowia każdego celu.",
+    "description": "Czas przygotowania: ${skill_display_num_1} s\nZadaje wrogowi obr. od zdolności jeden raz (współczynnik obr. ${skill_display_num_2}). Gdy stacjonuje w garnizonie z oddziałem artylerii, zadaje dodatkowe <wiki|param=damage_spatter>obrażenia obszarowe</wiki> maksymalnie ${skill_display_num_3} oddziałom w zasięgu ataku (współczynnik obr. ${skill_display_num_4}, przy czym obrażenia te nie mogą przekroczyć ${skill_display_num_5} maks. PZ celu). Gdy stacjonuje w garnizonie z oddziałem artylerii jako kapitan, zyskuje efekt <wiki|param=lock_first_prepare_time>szturmu wyprzedzającego</wiki>: czas przygotowania pierwszej zdolności oficera zostaje ustalony na ${skill_display_num_6} s i nie podlega już innym efektom skrócenia; po pierwszym użyciu kolejny czas przygotowania powraca do ${skill_display_num_1} s i może zostać skrócony przez inne efekty.",
     "levelLabels": {}
   },
   "rusty-scrap": {
-    "name": "Przeróbka złomu",
-    "description": "Po 8 s przygotowania zadaje wrogowi obrażenia umiejętnością. Czołgi otrzymują Odwet na 5 s. Obrażenia kontrataku ograniczone są do 15% maksymalnego zdrowia celu.\nWspółczynnik obrażeń ${skill_preview_num_1} · Współczynnik kontrataku ${skill_preview_num_2}",
+    "name": "Modyfikacja złomu",
+    "description": "Czas przygotowania: ${skill_display_num_1} s\nZadaje wrogowi obr. od zdolności (współczynnik obr. ${skill_preview_num_1}), a oddział czołgów tego oficera zyskuje <wiki|param=counter_land>Odwet</wiki> (współczynnik obr. ${skill_preview_num_2}, przy czym te obrażenia nie mogą przekroczyć ${skill_display_num_2} maks. PZ celu) na ${skill_display_num_3} s.",
     "levelLabels": {
-      "skill_preview_num_1": "Współczynnik obrażeń",
-      "skill_preview_num_2": "Współczynnik kontrataku"
+      "skill_preview_num_1": "Współczynnik obr.",
+      "skill_preview_num_2": "Współczynnik obrażeń z kontrataku"
     }
   },
   "rusty-armor": {
     "name": "Spawany pancerz",
-    "description": "Zdrowie +${skill_preview_num_1} · Odporność na obrażenia +${skill_preview_num_2}",
+    "description": "Zwiększa PZ oddziału tego oficera o ${skill_preview_num_1} i jego <wiki|param=amplify_dmg_resist>odporność na obr.</wiki> o ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Zdrowie",
-      "skill_preview_num_2": "Odporność na obrażenia"
+      "skill_preview_num_1": "Wzmocnienie PZ",
+      "skill_preview_num_2": "Wzmocnienie odporności na obr."
     }
   },
   "rusty-craft": {
-    "name": "Wyjątkowy kunszt",
-    "description": "Od poziomu oficera 20.\nIntensywność obrażeń +${skill_preview_num_1} · Odporność na obrażenia +${skill_preview_num_2}",
+    "name": "Ekskluzywne rzemiosło",
+    "description": "Zwiększa <wiki|param=amplify_dmg>przyrost obr.</wiki> i <wiki|param=amplify_dmg_resist>odporność na obr.</wiki> oddziału tego oficera o odpowiednio ${skill_preview_num_1} i ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Intensywność obrażeń",
-      "skill_preview_num_2": "Odporność na obrażenia"
+      "skill_preview_num_1": "Wzmocnienie przyrostu obr.",
+      "skill_preview_num_2": "Wzmocnienie odporności na obr."
     }
   },
   "rusty-temper": {
-    "name": "Hartowanie na gorąco",
-    "description": "Od poziomu oficera 30. Gdy czołgi otrzymują obrażenia, obie premie trwają 8 s i kumulują się do 4 razy.\nPremia do umiejętności oficera +${skill_preview_num_1} · Siła ognia +${skill_preview_num_2}",
+    "name": "Wykute w ogniu",
+    "description": "Gdy oddział czołgów tego oficera otrzymuje obrażenia, zwiększa <wiki|param=officerskill_boost>premię do zdolności oficera</wiki> o ${skill_preview_num_1} i siłę ognia o ${skill_preview_num_2} na ${skill_display_num_1} s. Efekt kumuluje się maksymalnie ${skill_display_num_2} razy.",
     "levelLabels": {
-      "skill_preview_num_1": "Premia do umiejętności oficera",
-      "skill_preview_num_2": "Siła ognia"
+      "skill_preview_num_1": "Wzmocnienie premii do zdolności oficera",
+      "skill_preview_num_2": "Wzmocnienie siły ognia"
     }
   },
   "rusty-zone": {
-    "name": "Zakazana strefa ochrony",
-    "description": "Gdy pozostałe umiejętności osiągną maksimum, szansa na trafienie krytyczne czołgów przy zwykłych atakach i umiejętnościach oficera rośnie o 10%. Po otrzymaniu w 0,5 s obrażeń przekraczających 5% maksymalnego zdrowia jednostka zyskuje Odwet na 5 s ze współczynnikiem 500, do 15% maksymalnego zdrowia celu. Efekt działa najwyżej raz na 30 s.",
+    "name": "Wrażliwa zakazana strefa",
+    "description": "Zwiększa szansę na uderzenie krytyczne ataków zwykłych i zdolności oficera oddziału czołgów tego oficera o ${skill_display_num_1}. Jeśli oddział otrzyma obrażenia przekraczające ${skill_display_num_3} jego maks. PZ w ciągu ${skill_display_num_2} s, natychmiast zyskuje <wiki|param=counter_land>Odwet</wiki> (współczynnik obr. ${skill_display_num_4}, przy czym te obrażenia nie mogą przekroczyć ${skill_display_num_5} maks. PZ celu) na ${skill_display_num_6} s. Efekt może się aktywować maksymalnie raz na ${skill_display_num_7} s.",
+    "levelLabels": {}
+  },
+  "22911": {
+    "name": "Czarny sąd",
+    "description": "Czas przygotowania: ${skill_display_num_1} s\nZadaje wrogowi obr. od zdolności jeden raz (współczynnik obr. ${skill_preview_num_1}). Gdy stacjonuje w garnizonie z oddziałem artylerii jako kapitan, zyskuje efekt <wiki|param=lock_first_prepare_time>szturmu wyprzedzającego</wiki>: czas przygotowania pierwszej zdolności oficera zostaje ustalony na ${skill_display_num_2} s i nie podlega już innym efektom skrócenia; po pierwszym użyciu kolejny czas przygotowania powraca do ${skill_display_num_1} s i może zostać skrócony przez inne efekty.",
+    "levelLabels": {
+      "skill_preview_num_1": "Współczynnik obr."
+    }
+  },
+  "22921": {
+    "name": "Zero tolerancji",
+    "description": "Zwiększa <wiki|param=amplify_dmg>przyrost obr.</wiki> oddziału tego oficera o ${skill_preview_num_1}. Gdy atakuje wroga z aktywną tarczą, zwiększa <wiki|param=amplify_dmg>przyrost obr.</wiki> oddziału o dodatkowe ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Wzmocnienie przyrostu obr.",
+      "skill_preview_num_2": "Wzmocnienie przyrostu obr."
+    }
+  },
+  "22931": {
+    "name": "Pełna czujność",
+    "description": "Zwiększa o ${skill_preview_num_1} siłę ognia i o ${skill_preview_num_2} PZ oddziału tego oficera.",
+    "levelLabels": {
+      "skill_preview_num_1": "Wzmocnienie siły ognia",
+      "skill_preview_num_2": "Wzmocnienie PZ"
+    }
+  },
+  "22941": {
+    "name": "Kara artyleryjska",
+    "description": "Zwiększa <wiki|param=officerskill_boost>premię do zdolności oficera</wiki> oddziału artylerii tego oficera o ${skill_preview_num_1} oraz jego <wiki|param=normal_attack_boost>premię do ataku zwykłego</wiki> o ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Wzmocnienie premii do zdolności oficera",
+      "skill_preview_num_2": "Wzmocnienie premii do ataku zwykłego"
+    }
+  },
+  "22951": {
+    "name": "Ostateczny werdykt",
+    "description": "Czas przygotowania: ${skill_display_num_1} s\nZadaje wrogowi obr. od zdolności jeden raz (współczynnik obr. ${skill_display_num_2}). Gdy stacjonuje w garnizonie z oddziałem artylerii, zadaje dodatkowe <wiki|param=damage_spatter>obrażenia obszarowe</wiki> maksymalnie ${skill_display_num_3} oddziałom w zasięgu ataku (współczynnik obr. ${skill_display_num_4}, przy czym obrażenia te nie mogą przekroczyć ${skill_display_num_5} maks. PZ celu). Gdy stacjonuje w garnizonie z oddziałem artylerii jako kapitan, zyskuje efekt <wiki|param=lock_first_prepare_time>szturmu wyprzedzającego</wiki>: czas przygotowania pierwszej zdolności oficera zostaje ustalony na ${skill_display_num_6} s i nie podlega już innym efektom skrócenia; po pierwszym użyciu kolejny czas przygotowania powraca do ${skill_display_num_1} s i może zostać skrócony przez inne efekty.",
     "levelLabels": {}
   }
 }

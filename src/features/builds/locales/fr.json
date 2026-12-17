@@ -77,7 +77,10 @@
     "anti-aircraft-destroyer": "Destroyer anti-aérien",
     "armored-destroyer": "Destroyer blindé"
   },
-  "enhanced": "Version améliorée",
+  "awakeningRequirement": "Se débloque lorsque les quatre autres compétences atteignent leur niveau maximal.",
+  "generation1": "1re génération · avant le jour 75 du serveur",
+  "generation5": "5e génération · dès le jour 75 du serveur",
+  "generation6": "6e génération · dès le jour 75 du serveur",
   "original": "Recommandation d’origine",
   "taskFilter": "Mission",
   "attack": "Attaque",

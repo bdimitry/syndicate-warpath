@@ -36,6 +36,10 @@ async function checkCatalog(page,lang) {
   const open=async (button,o)=>{
     await button.click();
     await detail.waitFor();
+    if(o.enhancedSkills){
+      const t=json("src/features/builds/locales/"+lang+".json");
+      assert.deepEqual(await detail.locator(":scope > section > h3").allTextContents(),[t.generation1,t['generation'+o.enhancedGeneration]]);
+    }
     assert.equal(await detail.locator('h2').textContent(),names[o.id].name);
     const skillIds=[o.skills,o.enhancedSkills].filter(Boolean).flatMap(slots=>Object.values(slots).flat());
     assert.deepEqual(await detail.locator('.skill-detail h3').allTextContents(),skillIds.map(id=>descriptions[id].name));
@@ -46,6 +50,9 @@ async function checkCatalog(page,lang) {
     await fits(page);
   };
   await open(officers.last(),roster.at(-1));
+  for(const officer of roster.filter(o=>o.enhancedSkills)){
+    await open(officers.nth(roster.indexOf(officer)),officer);
+  }
   const collator=new Intl.Collator(lang);
   await sort.selectOption('name');
   const sorted=roster.toSorted((a,b)=>collator.compare(names[a.id].name,names[b.id].name));

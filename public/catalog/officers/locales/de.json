@@ -1145,7 +1145,9 @@
     "fullName": "",
     "biography": "",
     "labels": [
-      "Artillerie"
+      "Artillerie",
+      "Garnison",
+      "Angriff"
     ]
   },
   "rusty": {

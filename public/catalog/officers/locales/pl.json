@@ -1139,13 +1139,15 @@
     ],
     "career": "Kapitan statku",
     "country": "Wielka Brytania"
-  },
+  },
   "chief-justice": {
     "name": "Najwyższa Sędzina",
     "fullName": "",
     "biography": "",
     "labels": [
-      "Artyleria"
+      "Artyleria",
+      "Garnizon",
+      "Atak"
     ]
   },
   "rusty": {

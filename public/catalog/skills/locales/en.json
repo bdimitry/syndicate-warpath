@@ -116,10 +116,9 @@
   },
   "20320": {
     "name": "Fortified",
-    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when it is garrisoned in your Base.\nYou can claim ${skill_preview_num_2} min of Building Material Rush items for free each day.",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when it is garrisoned in your Base.",
     "levelLabels": {
-      "skill_preview_num_1": "Dmg Intensity Buff",
-      "skill_preview_num_2": "Daily Building Materials Rush"
+      "skill_preview_num_1": "Dmg Intensity Buff"
     }
   },
   "20330": {
@@ -151,10 +150,9 @@
   },
   "20220": {
     "name": "Counterattack",
-    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when it is garrisoned in your Base.\nYou can claim ${skill_preview_num_2} Energy for free each day.",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} when it is garrisoned in your Base.",
     "levelLabels": {
-      "skill_preview_num_1": "Dmg Intensity Buff",
-      "skill_preview_num_2": "Daily Energy"
+      "skill_preview_num_1": "Dmg Intensity Buff"
     }
   },
   "20230": {
@@ -847,10 +845,9 @@
   },
   "30120": {
     "name": "Iron Will",
-    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.\nYou can claim ${skill_preview_num_2}min of Tech Rush items for free each day.",
+    "description": "Increases the <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> of this Officer's Troop by ${skill_preview_num_1}.",
     "levelLabels": {
-      "skill_preview_num_1": "Dmg Resist Buff",
-      "skill_preview_num_2": "Daily Tech Rush"
+      "skill_preview_num_1": "Dmg Resist Buff"
     }
   },
   "30130": {
@@ -3491,76 +3488,114 @@
     "name": "Dauntless Heart",
     "description": "When this Officer's Troop lands a Critical Strike with an Officer skill, deals extra skill Dmg to the target (Dmg Coefficient ${skill_display_num_1}). This effect can be triggered once every 0.5s.",
     "levelLabels": {}
-  },
+  },
   "black-judgement": {
     "name": "Black Judgement",
-    "description": "At level 5, hits one target once with a coefficient of 2,250. Preparation takes 8s. As artillery captain, fixes the first officer skill preparation at 5s. Later casts take 8s and can benefit from time reductions.",
-    "levelLabels": {}
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Dmg to an enemy once (Dmg Coefficient ${skill_preview_num_1}). When garrisoned with an Artillery Troop as the Captain, gains the <wiki|param=lock_first_prepare_time>Preemptive Assault</wiki> effect: the Prep Time of the first Officer Skill is fixed at ${skill_display_num_2}s and is no longer affected by other reduction effects; after the first cast, the subsequent Prep Time reverts to ${skill_display_num_1}s and can be reduced by other effects.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
   },
   "zero-tolerance": {
     "name": "Zero Tolerance",
-    "description": "Damage intensity +${skill_preview_num_1} · Extra against an active shield +${skill_preview_num_2}",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. When attacking an enemy with an active Shield, increases the Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> by an extra ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Damage intensity",
-      "skill_preview_num_2": "Extra against an active shield"
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
     }
   },
   "maximum-alert": {
     "name": "Maximum Alert",
-    "description": "Firepower +${skill_preview_num_1} · HP +${skill_preview_num_2}",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Firepower",
-      "skill_preview_num_2": "HP"
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
     }
   },
   "artillery-punishment": {
     "name": "Artillery Punishment",
-    "description": "Artillery · Officer skill boost +${skill_preview_num_1} · Normal attack boost +${skill_preview_num_2}",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Artillery Troop by ${skill_preview_num_1} and its <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> by ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Officer skill boost",
-      "skill_preview_num_2": "Normal attack boost"
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Normal Attack Boost Buff"
     }
   },
   "final-verdict": {
     "name": "Final Verdict",
-    "description": "After awakening, artillery also hits up to 3 troops in attack range with a coefficient of 750, capped at 50% of each target’s maximum HP.",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Dmg to an enemy once (Dmg Coefficient ${skill_display_num_2}). When garrisoned with an Artillery Troop, deals additional <wiki|param=damage_spatter>AoE Dmg</wiki> up to ${skill_display_num_3} Troops within attack range (Dmg Coefficient ${skill_display_num_4}; this damage cannot exceed ${skill_display_num_5} of the target's Max HP); when garrisoned with an Artillery Troop as the Captain, gains the <wiki|param=lock_first_prepare_time>Preemptive Assault</wiki> effect: the Prep Time of the first Officer Skill is fixed at ${skill_display_num_6}s and is no longer affected by other reduction effects; after the first cast, the subsequent Prep Time reverts to ${skill_display_num_1}s and can be reduced by other effects.",
     "levelLabels": {}
   },
   "rusty-scrap": {
-    "name": "Scrap Metal Rework",
-    "description": "Prepares for 8s and deals skill damage to an enemy. His tank troop gains Retaliation for 5s. Counterattack damage is capped at 15% of the target’s maximum HP.\nDamage coefficient ${skill_preview_num_1} · Counterattack coefficient ${skill_preview_num_2}",
+    "name": "Scrap Modification",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Dmg to an enemy (Dmg Coefficient ${skill_preview_num_1}), and this Officer's Tank Troop gains <wiki|param=counter_land>Retaliation</wiki> (Dmg Coefficient ${skill_preview_num_2}; this damage cannot exceed ${skill_display_num_2} of the target's max HP) for ${skill_display_num_3}s.",
     "levelLabels": {
-      "skill_preview_num_1": "Damage coefficient",
-      "skill_preview_num_2": "Counterattack coefficient"
+      "skill_preview_num_1": "Dmg Coefficient",
+      "skill_preview_num_2": "Counterattack Damage Coefficient"
     }
   },
   "rusty-armor": {
     "name": "Welded Armor",
-    "description": "HP +${skill_preview_num_1} · Damage resistance +${skill_preview_num_2}",
+    "description": "Increases the HP of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "HP",
-      "skill_preview_num_2": "Damage resistance"
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
     }
   },
   "rusty-craft": {
     "name": "Exclusive Craftsmanship",
-    "description": "Unlocks at officer level 20.\nDamage intensity +${skill_preview_num_1} · Damage resistance +${skill_preview_num_2}",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1} and its <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> by ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "Damage intensity",
-      "skill_preview_num_2": "Damage resistance"
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
     }
   },
   "rusty-temper": {
-    "name": "Hot Tempering",
-    "description": "Unlocks at officer level 30. When his tank troop takes damage, both bonuses last 8s and stack up to 4 times.\nOfficer skill boost +${skill_preview_num_1} · Firepower +${skill_preview_num_2}",
+    "name": "Forged in Flame",
+    "description": "When this Officer's Tank Troop takes damage, increases <wiki|param=officerskill_boost>Officer Skill Boost</wiki> by ${skill_preview_num_1} and Firepower by ${skill_preview_num_2} for ${skill_display_num_1}s. Stacks up to ${skill_display_num_2} times.",
     "levelLabels": {
-      "skill_preview_num_1": "Officer skill boost",
-      "skill_preview_num_2": "Firepower"
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Firepower Buff"
     }
   },
   "rusty-zone": {
-    "name": "Restricted Care Zone",
-    "description": "Unlocks when all other skills reach maximum level. His tank troop gains 10% critical hit chance for normal attacks and officer skills. Taking damage exceeding 5% of its maximum HP within 0.5s grants Retaliation for 5s, with a coefficient of 500 and a cap of 15% of the target’s maximum HP. This can trigger once every 30s.",
+    "name": "Tender Forbidden Zone",
+    "description": "Increases the Critical Strike chance of Normal Attacks and Officer Skills of this Officer's Tank Troop by ${skill_display_num_1}. If the Troop takes damage exceeding ${skill_display_num_3} of its max HP within ${skill_display_num_2}s, it immediately gains <wiki|param=counter_land>Retaliation</wiki> (Dmg Coefficient ${skill_display_num_4}; this damage cannot exceed ${skill_display_num_5} of the target's max HP) for ${skill_display_num_6}s. This effect can be triggered at most once every ${skill_display_num_7}s.",
+    "levelLabels": {}
+  },
+  "22911": {
+    "name": "Black Judgement",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Dmg to an enemy once (Dmg Coefficient ${skill_preview_num_1}). When garrisoned with an Artillery Troop as the Captain, gains the <wiki|param=lock_first_prepare_time>Preemptive Assault</wiki> effect: the Prep Time of the first Officer Skill is fixed at ${skill_display_num_2}s and is no longer affected by other reduction effects; after the first cast, the subsequent Prep Time reverts to ${skill_display_num_1}s and can be reduced by other effects.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Coefficient"
+    }
+  },
+  "22921": {
+    "name": "Zero Tolerance",
+    "description": "Increases the <wiki|param=amplify_dmg>Dmg Intensity</wiki> of this Officer's Troop by ${skill_preview_num_1}. When attacking an enemy with an active Shield, increases the Troop's <wiki|param=amplify_dmg>Dmg Intensity</wiki> by an extra ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Intensity Buff",
+      "skill_preview_num_2": "Dmg Intensity Buff"
+    }
+  },
+  "22931": {
+    "name": "Maximum Alert",
+    "description": "Increases the Firepower of this Officer's Troop by ${skill_preview_num_1} and its HP by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Firepower Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "22941": {
+    "name": "Artillery Punishment",
+    "description": "Increases the <wiki|param=officerskill_boost>Officer Skill Boost</wiki> of this Officer's Artillery Troop by ${skill_preview_num_1} and its <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> by ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "Officer Skill Boost Buff",
+      "skill_preview_num_2": "Normal Attack Boost Buff"
+    }
+  },
+  "22951": {
+    "name": "Final Verdict",
+    "description": "Prep Time: ${skill_display_num_1}s\nDeals Skill Dmg to an enemy once (Dmg Coefficient ${skill_display_num_2}). When garrisoned with an Artillery Troop, deals additional <wiki|param=damage_spatter>AoE Dmg</wiki> up to ${skill_display_num_3} Troops within attack range (Dmg Coefficient ${skill_display_num_4}; this damage cannot exceed ${skill_display_num_5} of the target's Max HP); when garrisoned with an Artillery Troop as the Captain, gains the <wiki|param=lock_first_prepare_time>Preemptive Assault</wiki> effect: the Prep Time of the first Officer Skill is fixed at ${skill_display_num_6}s and is no longer affected by other reduction effects; after the first cast, the subsequent Prep Time reverts to ${skill_display_num_1}s and can be reduced by other effects.",
     "levelLabels": {}
   }
 }

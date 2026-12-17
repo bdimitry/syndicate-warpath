@@ -1139,13 +1139,15 @@
     ],
     "career": "Capitaine de navire",
     "country": "Royaume-Uni"
-  },
+  },
   "chief-justice": {
     "name": "Juge suprême",
     "fullName": "",
     "biography": "",
     "labels": [
-      "Artillerie"
+      "Artillerie",
+      "Garnison",
+      "Attaque"
     ]
   },
   "rusty": {

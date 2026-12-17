@@ -77,7 +77,10 @@
     "anti-aircraft-destroyer": "Niszczyciel przeciwlotniczy",
     "armored-destroyer": "Niszczyciel opancerzony"
   },
-  "enhanced": "Wzmocniona wersja",
+  "awakeningRequirement": "Odblokowuje się, gdy pozostałe cztery umiejętności osiągną maksymalny poziom.",
+  "generation1": "1. generacja · przed 75. dniem serwera",
+  "generation5": "5. generacja · od 75. dnia serwera",
+  "generation6": "6. generacja · od 75. dnia serwera",
   "original": "Oryginalne zalecenie",
   "taskFilter": "Zadanie",
   "attack": "Atak",

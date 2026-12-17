@@ -116,10 +116,9 @@
   },
   "20320": {
     "name": "Gia Cường",
-    "description": "Tăng <wiki|param=amplify_dmg>Cường Độ Sát Thương</wiki> cho Binh Đoàn của Tướng này thêm ${skill_preview_num_1} khi đồn trú trong Căn Cứ của bạn.\nBạn có thể nhận miễn phí ${skill_preview_num_2} phút vật phẩm Tăng Tốc Nguyên Liệu Xây Dựng mỗi ngày.",
+    "description": "Tăng <wiki|param=amplify_dmg>Cường Độ Sát Thương</wiki> cho Binh Đoàn của Tướng này thêm ${skill_preview_num_1} khi đồn trú trong Căn Cứ của bạn.",
     "levelLabels": {
-      "skill_preview_num_1": "Hiệu Ứng Có Lợi Cường Độ Sát Thương",
-      "skill_preview_num_2": "Tăng Tốc Nguyên Liệu Xây Dựng Hàng Ngày"
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Cường Độ Sát Thương"
     }
   },
   "20330": {
@@ -151,10 +150,9 @@
   },
   "20220": {
     "name": "Phản Công",
-    "description": "Tăng <wiki|param=amplify_dmg>Cường Độ Sát Thương</wiki> cho Binh Đoàn của Tướng này thêm ${skill_preview_num_1} khi đồn trú trong Căn Cứ của bạn.\nBạn có thể nhận miễn phí ${skill_preview_num_2} Năng Lượng mỗi ngày.",
+    "description": "Tăng <wiki|param=amplify_dmg>Cường Độ Sát Thương</wiki> cho Binh Đoàn của Tướng này thêm ${skill_preview_num_1} khi đồn trú trong Căn Cứ của bạn.",
     "levelLabels": {
-      "skill_preview_num_1": "Hiệu Ứng Có Lợi Cường Độ Sát Thương",
-      "skill_preview_num_2": "Năng Lượng Hàng Ngày"
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Cường Độ Sát Thương"
     }
   },
   "20230": {
@@ -847,10 +845,9 @@
   },
   "30120": {
     "name": "Ý Chí Sắt Thép",
-    "description": "Tăng <wiki|param=amplify_dmg_resist>Kháng Sát Thương</wiki> cho Binh Đoàn của Tướng này thêm ${skill_preview_num_1}.\nBạn có thể nhận miễn phí ${skill_preview_num_2} phút vật phẩm Tăng Tốc Công Nghệ mỗi ngày.",
+    "description": "Tăng <wiki|param=amplify_dmg_resist>Kháng Sát Thương</wiki> cho Binh Đoàn của Tướng này thêm ${skill_preview_num_1}.",
     "levelLabels": {
-      "skill_preview_num_1": "Hiệu Ứng Có Lợi Kháng Sát Thương",
-      "skill_preview_num_2": "Tăng Tốc Công Nghệ Hàng Ngày"
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Kháng Sát Thương"
     }
   },
   "30130": {
@@ -3491,76 +3488,114 @@
     "name": "Trái Tim Gan Dạ",
     "description": "Khi thực hiện được một Đòn Trí Mạng bằng kỹ năng Tướng, Binh Đoàn của Tướng này gây thêm Sát Thương kỹ năng lên mục tiêu (Hệ Số Sát Thương ${skill_display_num_1}). Có thể kích hoạt hiệu ứng này một lần mỗi 0,5 giây.",
     "levelLabels": {}
-  },
+  },
   "black-judgement": {
-    "name": "Thẩm Phán Hắc Ám",
-    "description": "Ở cấp 5, đánh một mục tiêu một lần với hệ số 2.250. Chuẩn bị trong 8 giây. Khi chỉ huy pháo binh, thời gian chuẩn bị kỹ năng sĩ quan đầu tiên cố định ở 5 giây. Các lần sau cần 8 giây và có thể rút ngắn.",
-    "levelLabels": {}
+    "name": "Thẩm Phán Hắc Ám",
+    "description": "Thời Gian Chuẩn Bị: ${skill_display_num_1} giây\nGây Sát Thương Kỹ Năng lên một kẻ địch một lần (Hệ Số Sát Thương ${skill_preview_num_1}). Khi đồn trú cùng Binh Đoàn Pháo Binh với tư cách là Thủ Lĩnh, nhận hiệu ứng <wiki|param=lock_first_prepare_time>Tiến Công Phủ Đầu</wiki>: Thời Gian Chuẩn Bị của Kỹ Năng Tướng đầu tiên được cố định ở ${skill_display_num_2} giây và không còn bị ảnh hưởng bởi các hiệu ứng giảm khác; sau lần thi triển đầu tiên, Thời Gian Chuẩn Bị tiếp theo trở lại về ${skill_display_num_1} giây và có thể giảm đi bởi các hiệu ứng khác.",
+    "levelLabels": {
+      "skill_preview_num_1": "Hệ Số Sát Thương"
+    }
   },
   "zero-tolerance": {
-    "name": "Nghiêm Trị Bất Tuân",
-    "description": "Cường độ sát thương +${skill_preview_num_1} · Tăng thêm khi mục tiêu có khiên +${skill_preview_num_2}",
+    "name": "Nghiêm Trị Bất Tuân",
+    "description": "Tăng <wiki|param=amplify_dmg>Cường Độ Sát Thương</wiki> cho Binh Đoàn của Tướng này thêm ${skill_preview_num_1}. Khi tấn công kẻ địch có Khiên hiện hoạt, tăng <wiki|param=amplify_dmg>Cường Độ Sát Thương</wiki> cho Binh Đoàn thêm ${skill_preview_num_2} nữa.",
     "levelLabels": {
-      "skill_preview_num_1": "Cường độ sát thương",
-      "skill_preview_num_2": "Tăng thêm khi mục tiêu có khiên"
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Cường Độ Sát Thương",
+      "skill_preview_num_2": "Hiệu Ứng Có Lợi Cường Độ Sát Thương"
     }
   },
   "maximum-alert": {
-    "name": "Báo Động Tối Đa",
-    "description": "Hỏa lực +${skill_preview_num_1} · Máu +${skill_preview_num_2}",
+    "name": "Báo Động Tối Đa",
+    "description": "Tăng Hỏa Lực thêm ${skill_preview_num_1} và Sinh Lực thêm ${skill_preview_num_2} cho Binh Đoàn của Tướng này.",
     "levelLabels": {
-      "skill_preview_num_1": "Hỏa lực",
-      "skill_preview_num_2": "Máu"
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Hỏa Lực",
+      "skill_preview_num_2": "Hiệu Ứng Có Lợi Sinh Lực"
     }
   },
   "artillery-punishment": {
-    "name": "Hình Phạt Pháo Kích",
-    "description": "Pháo binh · Tăng kỹ năng sĩ quan +${skill_preview_num_1} · Tăng tấn công thường +${skill_preview_num_2}",
+    "name": "Hình Phạt Pháo Kích",
+    "description": "Tăng <wiki|param=officerskill_boost>Cường Hóa Kỹ Năng Tướng</wiki> thêm ${skill_preview_num_1} và <wiki|param=normal_attack_boost>Cường Hóa Đòn Tấn Công Thường</wiki> thêm ${skill_preview_num_2} cho Binh Đoàn Pháo Binh của Tướng này.",
     "levelLabels": {
-      "skill_preview_num_1": "Tăng kỹ năng sĩ quan",
-      "skill_preview_num_2": "Tăng tấn công thường"
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Cường Hóa Kỹ Năng Tướng",
+      "skill_preview_num_2": "Hiệu Ứng Có Lợi Cường Hóa Đòn Tấn Công Thường"
     }
   },
   "final-verdict": {
-    "name": "Phán Quyết Chung Thẩm",
-    "description": "Sau thức tỉnh, pháo binh còn đánh tối đa 3 đơn vị trong tầm với hệ số 750, tối đa 50% máu tối đa của mỗi mục tiêu.",
+    "name": "Phán Quyết Chung Thẩm",
+    "description": "Thời Gian Chuẩn Bị: ${skill_display_num_1} giây\nGây Sát Thương Kỹ Năng lên một kẻ địch một lần (Hệ Số Sát Thương ${skill_display_num_2}). Khi đồn trú cùng Binh Đoàn Pháo Binh, gây thêm <wiki|param=damage_spatter>Sát Thương Diện Rộng</wiki> lên tối đa ${skill_display_num_3} Binh Đoàn trong phạm vi tấn công (Hệ Số Sát Thương ${skill_display_num_4}; sát thương này không được vượt quá ${skill_display_num_5} Sinh Lực Tối Đa của mục tiêu); khi đồn trú cùng Binh Đoàn Pháo Binh với tư cách là Thủ Lĩnh, nhận hiệu ứng <wiki|param=lock_first_prepare_time>Tiến Công Phủ Đầu</wiki>: Thời Gian Chuẩn Bị của Kỹ Năng Tướng đầu tiên được cố định ở ${skill_display_num_6} giây và không còn bị ảnh hưởng bởi các hiệu ứng giảm khác; sau lần thi triển đầu tiên, Thời Gian Chuẩn Bị tiếp theo trở lại về ${skill_display_num_1} giây và có thể giảm đi bởi các hiệu ứng khác.",
     "levelLabels": {}
   },
   "rusty-scrap": {
-    "name": "Tái chế phế liệu",
-    "description": "Chuẩn bị 8 giây rồi gây sát thương kỹ năng lên một mục tiêu. Đơn vị xe tăng nhận Phản kích trong 5 giây. Sát thương phản kích tối đa bằng 15% máu tối đa của mục tiêu.\nHệ số sát thương ${skill_preview_num_1} · Hệ số phản công ${skill_preview_num_2}",
+    "name": "Cải Tiến Phế Liệu",
+    "description": "Thời Gian Chuẩn Bị: ${skill_display_num_1} giây\nGây Sát Thương Kỹ Năng lên một kẻ địch (Hệ Số Sát Thương ${skill_preview_num_1}), và Binh Đoàn Xe Tăng của Tướng này nhận trạng thái <wiki|param=counter_land>Phản Kích</wiki> (Hệ Số Sát Thương ${skill_preview_num_2}; sát thương này không vượt quá ${skill_display_num_2} Sinh Lực tối đa của mục tiêu) trong ${skill_display_num_3} giây.",
     "levelLabels": {
-      "skill_preview_num_1": "Hệ số sát thương",
-      "skill_preview_num_2": "Hệ số phản công"
+      "skill_preview_num_1": "Hệ Số Sát Thương",
+      "skill_preview_num_2": "Hệ Số Sát Thương Phản Công"
     }
   },
   "rusty-armor": {
-    "name": "Giáp hàn",
-    "description": "Máu +${skill_preview_num_1} · Kháng sát thương +${skill_preview_num_2}",
+    "name": "Giáp Hàn",
+    "description": "Tăng Sinh Lực thêm ${skill_preview_num_1} và <wiki|param=amplify_dmg_resist>Kháng Sát Thương</wiki> thêm ${skill_preview_num_2} cho Binh Đoàn của Tướng này.",
     "levelLabels": {
-      "skill_preview_num_1": "Máu",
-      "skill_preview_num_2": "Kháng sát thương"
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Sinh Lực",
+      "skill_preview_num_2": "Hiệu Ứng Có Lợi Kháng Sát Thương"
     }
   },
   "rusty-craft": {
-    "name": "Tay nghề độc quyền",
-    "description": "Mở ở cấp sĩ quan 20.\nCường độ sát thương +${skill_preview_num_1} · Kháng sát thương +${skill_preview_num_2}",
+    "name": "Kỹ Thuật Chế Tác Độc Quyền",
+    "description": "Tăng <wiki|param=amplify_dmg>Cường Độ Sát Thương</wiki> thêm ${skill_preview_num_1} và <wiki|param=amplify_dmg_resist>Kháng Sát Thương</wiki> thêm ${skill_preview_num_2} cho Binh Đoàn của Tướng này.",
     "levelLabels": {
-      "skill_preview_num_1": "Cường độ sát thương",
-      "skill_preview_num_2": "Kháng sát thương"
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Cường Độ Sát Thương",
+      "skill_preview_num_2": "Hiệu Ứng Có Lợi Kháng Sát Thương"
     }
   },
   "rusty-temper": {
-    "name": "Tôi nóng",
-    "description": "Mở ở cấp sĩ quan 30. Khi đơn vị xe tăng chịu sát thương, cả hai hiệu ứng kéo dài 8 giây và cộng dồn tối đa 4 lần.\nTăng kỹ năng sĩ quan +${skill_preview_num_1} · Hỏa lực +${skill_preview_num_2}",
+    "name": "Tôi Luyện Trong Lửa",
+    "description": "Khi Binh Đoàn Xe Tăng của Tướng này nhận sát thương, tăng <wiki|param=officerskill_boost>Cường Hóa Kỹ Năng Tướng</wiki> thêm ${skill_preview_num_1} và Hỏa Lực thêm ${skill_preview_num_2} trong ${skill_display_num_1} giây. Có thể cộng dồn tối đa ${skill_display_num_2} lần.",
     "levelLabels": {
-      "skill_preview_num_1": "Tăng kỹ năng sĩ quan",
-      "skill_preview_num_2": "Hỏa lực"
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Cường Hóa Kỹ Năng Tướng",
+      "skill_preview_num_2": "Hiệu Ứng Có Lợi Hỏa Lực"
     }
   },
   "rusty-zone": {
-    "name": "Vùng bảo hộ cấm",
-    "description": "Mở khi mọi kỹ năng khác đạt cấp tối đa. Xe tăng tăng 10% cơ hội chí mạng cho đòn đánh thường và kỹ năng sĩ quan. Nếu chịu sát thương vượt 5% máu tối đa trong 0,5 giây, đơn vị nhận Phản kích trong 5 giây với hệ số 500, tối đa 15% máu tối đa của mục tiêu. Kích hoạt tối đa một lần mỗi 30 giây.",
+    "name": "Vùng Cấm Dịu Êm",
+    "description": "Tăng tỷ lệ Đòn Trí Mạng cho Đòn Tấn Công Thường và Kỹ Năng Tướng của Binh Đoàn Xe Tăng của Tướng này thêm ${skill_display_num_1}. Nếu nhận sát thương vượt quá ${skill_display_num_3} Sinh Lực tối đa của mình trong vòng ${skill_display_num_2} giây, Binh Đoàn ngay lập tức nhận trạng thái <wiki|param=counter_land>Phản Kích</wiki> (Hệ Số Sát Thương ${skill_display_num_4}; sát thương này không vượt quá ${skill_display_num_5} Sinh Lực tối đa của mục tiêu) trong ${skill_display_num_6} giây. Có thể kích hoạt hiệu ứng này tối đa một lần mỗi ${skill_display_num_7} giây.",
+    "levelLabels": {}
+  },
+  "22911": {
+    "name": "Thẩm Phán Hắc Ám",
+    "description": "Thời Gian Chuẩn Bị: ${skill_display_num_1} giây\nGây Sát Thương Kỹ Năng lên một kẻ địch một lần (Hệ Số Sát Thương ${skill_preview_num_1}). Khi đồn trú cùng Binh Đoàn Pháo Binh với tư cách là Thủ Lĩnh, nhận hiệu ứng <wiki|param=lock_first_prepare_time>Tiến Công Phủ Đầu</wiki>: Thời Gian Chuẩn Bị của Kỹ Năng Tướng đầu tiên được cố định ở ${skill_display_num_2} giây và không còn bị ảnh hưởng bởi các hiệu ứng giảm khác; sau lần thi triển đầu tiên, Thời Gian Chuẩn Bị tiếp theo trở lại về ${skill_display_num_1} giây và có thể giảm đi bởi các hiệu ứng khác.",
+    "levelLabels": {
+      "skill_preview_num_1": "Hệ Số Sát Thương"
+    }
+  },
+  "22921": {
+    "name": "Nghiêm Trị Bất Tuân",
+    "description": "Tăng <wiki|param=amplify_dmg>Cường Độ Sát Thương</wiki> cho Binh Đoàn của Tướng này thêm ${skill_preview_num_1}. Khi tấn công kẻ địch có Khiên hiện hoạt, tăng <wiki|param=amplify_dmg>Cường Độ Sát Thương</wiki> cho Binh Đoàn thêm ${skill_preview_num_2} nữa.",
+    "levelLabels": {
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Cường Độ Sát Thương",
+      "skill_preview_num_2": "Hiệu Ứng Có Lợi Cường Độ Sát Thương"
+    }
+  },
+  "22931": {
+    "name": "Báo Động Tối Đa",
+    "description": "Tăng Hỏa Lực thêm ${skill_preview_num_1} và Sinh Lực thêm ${skill_preview_num_2} cho Binh Đoàn của Tướng này.",
+    "levelLabels": {
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Hỏa Lực",
+      "skill_preview_num_2": "Hiệu Ứng Có Lợi Sinh Lực"
+    }
+  },
+  "22941": {
+    "name": "Hình Phạt Pháo Kích",
+    "description": "Tăng <wiki|param=officerskill_boost>Cường Hóa Kỹ Năng Tướng</wiki> thêm ${skill_preview_num_1} và <wiki|param=normal_attack_boost>Cường Hóa Đòn Tấn Công Thường</wiki> thêm ${skill_preview_num_2} cho Binh Đoàn Pháo Binh của Tướng này.",
+    "levelLabels": {
+      "skill_preview_num_1": "Hiệu Ứng Có Lợi Cường Hóa Kỹ Năng Tướng",
+      "skill_preview_num_2": "Hiệu Ứng Có Lợi Cường Hóa Đòn Tấn Công Thường"
+    }
+  },
+  "22951": {
+    "name": "Phán Quyết Chung Thẩm",
+    "description": "Thời Gian Chuẩn Bị: ${skill_display_num_1} giây\nGây Sát Thương Kỹ Năng lên một kẻ địch một lần (Hệ Số Sát Thương ${skill_display_num_2}). Khi đồn trú cùng Binh Đoàn Pháo Binh, gây thêm <wiki|param=damage_spatter>Sát Thương Diện Rộng</wiki> lên tối đa ${skill_display_num_3} Binh Đoàn trong phạm vi tấn công (Hệ Số Sát Thương ${skill_display_num_4}; sát thương này không được vượt quá ${skill_display_num_5} Sinh Lực Tối Đa của mục tiêu); khi đồn trú cùng Binh Đoàn Pháo Binh với tư cách là Thủ Lĩnh, nhận hiệu ứng <wiki|param=lock_first_prepare_time>Tiến Công Phủ Đầu</wiki>: Thời Gian Chuẩn Bị của Kỹ Năng Tướng đầu tiên được cố định ở ${skill_display_num_6} giây và không còn bị ảnh hưởng bởi các hiệu ứng giảm khác; sau lần thi triển đầu tiên, Thời Gian Chuẩn Bị tiếp theo trở lại về ${skill_display_num_1} giây và có thể giảm đi bởi các hiệu ứng khác.",
     "levelLabels": {}
   }
 }

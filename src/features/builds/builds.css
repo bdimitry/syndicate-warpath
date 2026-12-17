@@ -14,7 +14,7 @@
 .officer-roster button{display:grid;align-content:start;justify-items:center;gap:.45rem}
 .officer-roster img{width:4rem;height:5rem;object-fit:contain}.officer-roster button[aria-pressed=true]{border-color:#f1c56e}
 .skill-detail{display:flex;gap:1rem;align-items:flex-start;padding-block:1rem;border-bottom:1px solid #4d4436}
-.skill-detail img{width:3.5rem;height:3.5rem}.skill-detail p{white-space:pre-line}
+.skill-detail img{width:3.5rem;height:3.5rem;object-fit:contain;flex-shrink:0}.skill-detail p{white-space:pre-line}
 .build-page details{margin-block:1rem}.build-page summary{cursor:pointer}
 .build-page .picker-slot{display:flex;align-items:center;gap:.8rem;width:100%;text-align:start;background:#182128}
 .picker-slot>img,.slot-plus{width:3rem;height:3.4rem;object-fit:contain;flex:none}
@@ -153,3 +153,5 @@
 .guide-builds .build-results > div {min-width:0}
 .guide-builds .build-results > div > a {display:inline-block;padding-block:.75rem;text-decoration:underline}
 .guide-builds .build-results > div:not(:has([data-pair])) {display:none}
+
+.build-page .skill-text,.picker-grid button > span{white-space:pre-line}

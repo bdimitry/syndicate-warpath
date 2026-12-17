@@ -77,7 +77,10 @@
     "anti-aircraft-destroyer": "Tàu Khu Trục Đối Không",
     "armored-destroyer": "Tàu Khu Trục Thiết Giáp"
   },
-  "enhanced": "Phiên bản nâng cao",
+  "awakeningRequirement": "Mở khóa khi cả bốn kỹ năng còn lại đạt cấp tối đa.",
+  "generation1": "Thế hệ 1 · trước ngày thứ 75 của máy chủ",
+  "generation5": "Thế hệ 5 · từ ngày thứ 75 của máy chủ",
+  "generation6": "Thế hệ 6 · từ ngày thứ 75 của máy chủ",
   "original": "Đề xuất gốc",
   "taskFilter": "Nhiệm vụ",
   "attack": "Tấn công",

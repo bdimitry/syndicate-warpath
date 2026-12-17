@@ -77,7 +77,10 @@
     "anti-aircraft-destroyer": "Contratorpedeiro Antiaéreo",
     "armored-destroyer": "Contratorpedeiro Blindado"
   },
-  "enhanced": "Versão aprimorada",
+  "awakeningRequirement": "Desbloqueia quando as outras quatro habilidades atingem o nível máximo.",
+  "generation1": "1ª geração · antes do dia 75 do servidor",
+  "generation5": "5ª geração · a partir do dia 75 do servidor",
+  "generation6": "6ª geração · a partir do dia 75 do servidor",
   "original": "Recomendação original",
   "taskFilter": "Tarefa",
   "attack": "Ataque",

@@ -1,5 +1,5 @@
 import React,{useMemo,useState} from 'react';
-import {writeApi,compatibleOfficer,compatibleSkill,description} from './data';
+import {writeApi,compatibleOfficer,compatibleSkill,skillText,skillGenerations} from './data';
 import {pageUrl} from '../../siteRoutes';
 import {loadoutName} from '../../loadoutNames';
 
@@ -75,8 +75,8 @@ export default function Editor({c,t,lang,token,official=false}) {
             const skills=[...role.skills];skills[i]=id;update(name,{skills});
           }} options={options}/>
             {selected&&<details><summary>{c.descriptions[selected.id].name} · {t[selected.additionalGroup]}</summary>
-              <p>{t.level} 5 · {description(selected,c.descriptions[selected.id],5,lang)}</p>
-              {Object.entries(selected.levelValues).map(([k,v])=><p key={k}>{c.descriptions[selected.id].levelLabels[k]} · {new Intl.NumberFormat(lang,{style:v.unit==='fraction'?'percent':'decimal',maximumFractionDigits:3}).format(v.values[4]??v.values.at(-1))}</p>)}
+              <p className="skill-text">{t.level} 5 · {skillText(c,selected.id,5,lang)}</p>
+              {skillGenerations(c,selected.id).length===1&&Object.entries(selected.levelValues).map(([k,v])=><p key={k}>{c.descriptions[selected.id].levelLabels[k]} · {new Intl.NumberFormat(lang,{style:v.unit==='fraction'?'percent':'decimal',maximumFractionDigits:3}).format(v.values[4]??v.values.at(-1))}</p>)}
               {c.analogs.has(selected.id)&&<p>{t.analogs} · {[...c.analogs.get(selected.id)].map(id=>c.descriptions[id].name).join(', ')}</p>}
             </details>}</React.Fragment>;
         })}
@@ -111,6 +111,6 @@ export function skillOptions(c,t,lang,unit){
     return skills.map(s=>{
       let name=c.descriptions[s.id].name;
       if(counts.get(name)>1&&skillOwners.has(s.id))name+=' · '+c.names[skillOwners.get(s.id)].name;
-      return {...s,name,image:s.icon,group:t[s.additionalGroup],detail:t.level+' 5 · '+description(s,c.descriptions[s.id],5,lang)};
+      return {...s,name,image:s.icon,group:t[s.additionalGroup],detail:t.level+' 5 · '+skillText(c,s.id,5,lang)};
     });
 }

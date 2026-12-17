@@ -153,6 +153,24 @@ export function compatibleSkill(s,unit,catalog) {
 export function plain(text='') {
   return text.replace(/<(?:wiki|style|color)(?:[|=][^>]*)?>|<\/(?:wiki|style|color)>/gi,'');
 }
+// A learned skill keeps one selection across the server's generation change.
+export function skillGenerations(c,id) {
+  for(const officer of c.officers){
+    if(!officer.enhancedSkills)continue;
+    for(const [slot,base] of Object.entries(officer.skills)){
+      const enhanced=officer.enhancedSkills[slot];
+      if(!enhanced||(!base.includes(id)&&!enhanced.includes(id)))continue;
+      return [[1,base[0]],[officer.enhancedGeneration,enhanced[0]]];
+    }
+  }
+  return [[null,id]];
+}
+export function skillText(c,id,level,lang) {
+  return skillGenerations(c,id).map(([generation,key])=>{
+    const text=description(c.skillById[key],c.descriptions[key],level,lang);
+    return generation?copy[lang]['generation'+generation]+'\n'+text:text;
+  }).join('\n');
+}
 export function description(s,loc,level,lang) {
   return plain(loc.description).replace(/\$\{(skill_(?:display|preview)_num_(\d+))\}/g,(_,key,n)=>{
     const series=s.levelValues[key];

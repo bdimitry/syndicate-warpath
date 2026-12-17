@@ -1139,13 +1139,15 @@
     ],
     "career": "Thuyền Trưởng Tàu",
     "country": "Vương Quốc Anh"
-  },
+  },
   "chief-justice": {
     "name": "Chánh Án",
     "fullName": "",
     "biography": "",
     "labels": [
-      "Pháo binh"
+      "Pháo Binh",
+      "Đồn Trú",
+      "Tấn Công"
     ]
   },
   "rusty": {

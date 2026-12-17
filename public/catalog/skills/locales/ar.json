@@ -116,10 +116,9 @@
   },
   "20320": {
     "name": "محصَّن",
-    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1} عندما يكون في حامية في قاعدتك.\nيمكنك الحصول على ${skill_preview_num_2} من الدقائق من عناصر تسريع مواد البناء مجاناً كل يوم.",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1} عندما يكون في حامية في قاعدتك.",
     "levelLabels": {
-      "skill_preview_num_1": "تعزيز حدة الضرر",
-      "skill_preview_num_2": "تسريع مواد البناء اليومي"
+      "skill_preview_num_1": "تعزيز حدة الضرر"
     }
   },
   "20330": {
@@ -151,10 +150,9 @@
   },
   "20220": {
     "name": "الهجوم المضاد",
-    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1} عندما يكون في حامية في قاعدتك.\nيمكنك الحصول على ${skill_preview_num_2} من الطاقة مجاناً كل يوم.",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة ضرر</wiki> قوات هذا الضابط بمقدار ${skill_preview_num_1} عندما يكون في حامية في قاعدتك.",
     "levelLabels": {
-      "skill_preview_num_1": "تعزيز حدة الضرر",
-      "skill_preview_num_2": "الطاقة اليومية"
+      "skill_preview_num_1": "تعزيز حدة الضرر"
     }
   },
   "20230": {
@@ -847,10 +845,9 @@
   },
   "30120": {
     "name": "الإرادة الحديدية",
-    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.\nيمكنك الحصول على ${skill_preview_num_2} من الدقائق من عناصر تسريع التقنية مجاناً كل يوم.",
+    "description": "زيادة <wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}.",
     "levelLabels": {
-      "skill_preview_num_1": "تعزيز مقاومة الضرر",
-      "skill_preview_num_2": "تسريع التقنية اليومي"
+      "skill_preview_num_1": "تعزيز مقاومة الضرر"
     }
   },
   "30130": {
@@ -3491,76 +3488,114 @@
     "name": "القلب الشجاع",
     "description": "عندما تقوم قوات هذا الضابط بتنفيذ ضربة حاسمة باستخدام مهارة الضابط، فإنها تلحق ضررًا إضافيًا بالهدف (معامل الضرر ${skill_display_num_1}). يمكن تفعيل هذا التأثير مرة كل 0.5 ثانية.",
     "levelLabels": {}
-  },
+  },
   "black-judgement": {
     "name": "الحكم الأسود",
-    "description": "في المستوى الخامس تضرب هدفًا مرة واحدة بمعامل ٢٢٥٠. يستغرق التحضير ٨ ثوانٍ. عندما تقود المدفعية يثبت وقت إعداد مهارة الضابط الأولى عند ٥ ثوانٍ. تستغرق المهارات اللاحقة ٨ ثوانٍ ويمكن تقليلها.",
-    "levelLabels": {}
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتُلحق ضرر المهارة بعدو مرة واحدة (معامل الضرر ${skill_preview_num_1}). عند التحصن في الحامية مع قوات سلاح المدفعية بصفتها الزعيمة، تكتسب تأثير <wiki|param=lock_first_prepare_time>الهجوم الاستباقي</wiki>: يُثبت وقت الإعداد لمهارة الضابط الأولى عند ${skill_display_num_2} من الثواني ولا يتأثر بتأثيرات التقليل الأخرى؛ وبعد الطرح الأول، يعود وقت الإعداد اللاحق إلى ${skill_display_num_1} من الثواني ويمكن تقليله بواسطة التأثيرات الأخرى.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
   },
   "zero-tolerance": {
     "name": "عدم التسامح",
-    "description": "شدة الضرر +${skill_preview_num_1} · زيادة ضد هدف بدرع نشط +${skill_preview_num_2}",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. عند مهاجمة عدو بدرع نشط، يزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> قواته بمقدار إضافي بقيمة ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "شدة الضرر",
-      "skill_preview_num_2": "زيادة ضد هدف بدرع نشط"
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
     }
   },
   "maximum-alert": {
     "name": "أقصى درجة تأهب",
-    "description": "القوة النارية +${skill_preview_num_1} · الصحة +${skill_preview_num_2}",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "القوة النارية",
-      "skill_preview_num_2": "الصحة"
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
     }
   },
   "artillery-punishment": {
     "name": "العقاب بالمدفعية",
-    "description": "المدفعية · تعزيز مهارة الضابط +${skill_preview_num_1} · تعزيز الهجوم العادي +${skill_preview_num_2}",
+    "description": "زيادة <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات سلاح المدفعية لهذه الضابطة بمقدار ${skill_preview_num_1} و<wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> بمقدار ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "تعزيز مهارة الضابط",
-      "skill_preview_num_2": "تعزيز الهجوم العادي"
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "معزز تعزيز الهجوم العادي"
     }
   },
   "final-verdict": {
     "name": "الحكم النهائي",
-    "description": "بعد الإيقاظ تصيب المدفعية أيضًا حتى ٣ وحدات ضمن المدى بمعامل ٧٥٠ وبحد أقصى ٥٠٪ من الصحة القصوى لكل هدف.",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيُلحق ضرر المهارة بعدو مرة واحدة (معامل الضرر ${skill_display_num_2}). عند التحصن في الحامية مع قوات سلاح المدفعية، يُلحق <wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> إضافيًا لما يصل إلى ${skill_display_num_3} من القوات ضمن مدى الهجوم (معامل الضرر ${skill_display_num_4}؛ ولا يمكن أن يتجاوز هذا الضرر ${skill_display_num_5} من الحد الأقصى لنقاط الصحة للهدف)؛ وعند التحصن في الحامية مع قوات المدفعية بصفته الزعيم، يكتسب تأثير <wiki|param=lock_first_prepare_time>الهجوم الاستباقي</wiki>: يُثبت وقت الإعداد لمهارة الضابط الأولى عند ${skill_display_num_6} من الثواني ولا يتأثر بتأثيرات التقليل الأخرى؛ وبعد الطرح الأول، يعود وقت الإعداد اللاحق إلى ${skill_display_num_1} من الثواني ويمكن تقليله بواسطة التأثيرات الأخرى.",
     "levelLabels": {}
   },
   "rusty-scrap": {
-    "name": "إعادة تشكيل الخردة",
-    "description": "بعد تحضير مدته ٨ ثوانٍ يلحق ضرر مهارة بعدو. تكتسب وحدة الدبابات تأثير الرد لمدة ٥ ثوانٍ. حد ضرر الهجوم المضاد ١٥٪ من صحة الهدف القصوى.\nمعامل الضرر ${skill_preview_num_1} · معامل الهجوم المضاد ${skill_preview_num_2}",
+    "name": "تعديل الخردة",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيلحق ضرر المهارة بعدو (معامل الضرر ${skill_preview_num_1})، وتكتسب قوات الدبابات التابعة لهذا الضابط <wiki|param=counter_land>الانتقام</wiki> (معامل الضرر ${skill_preview_num_2}؛ لا يمكن أن يتجاوز هذا الضرر ${skill_display_num_2} من الحد الأقصى لنقاط صحة الهدف) لمدة ${skill_display_num_3} من الثواني.",
     "levelLabels": {
       "skill_preview_num_1": "معامل الضرر",
-      "skill_preview_num_2": "معامل الهجوم المضاد"
+      "skill_preview_num_2": "معامل ضرر الهجوم المضاد"
     }
   },
   "rusty-armor": {
-    "name": "الدرع الملحوم",
-    "description": "الصحة +${skill_preview_num_1} · مقاومة الضرر +${skill_preview_num_2}",
+    "name": "درع ملحوم",
+    "description": "زيادة نقاط الصحة لقوات هذا الضابط بمقدار ${skill_preview_num_1} و<wiki|param=amplify_dmg_resist>مقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "الصحة",
-      "skill_preview_num_2": "مقاومة الضرر"
+      "skill_preview_num_1": "تعزيز تأثير نقاط الصحة",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
     }
   },
   "rusty-craft": {
-    "name": "الحرفية الخاصة",
-    "description": "يفتح عند مستوى الضابط ٢٠.\nشدة الضرر +${skill_preview_num_1} · مقاومة الضرر +${skill_preview_num_2}",
+    "name": "حرفية فريدة",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>ومقاومة الضرر</wiki> بمقدار ${skill_preview_num_2}.",
     "levelLabels": {
-      "skill_preview_num_1": "شدة الضرر",
-      "skill_preview_num_2": "مقاومة الضرر"
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز مقاومة الضرر"
     }
   },
   "rusty-temper": {
-    "name": "التقسية الحرارية",
-    "description": "يفتح عند مستوى الضابط ٣٠. عندما تتلقى وحدة الدبابات ضررًا تدوم المكافأتان ٨ ثوانٍ وتتراكمان حتى ٤ مرات.\nتعزيز مهارة الضابط +${skill_preview_num_1} · القوة النارية +${skill_preview_num_2}",
+    "name": "مصنوع في اللهب",
+    "description": "عندما تتلقى قوات الدبابات التابعة لهذا الضابط ضررًا، تزيد من <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> بمقدار ${skill_preview_num_1} وقوة النيران بمقدار ${skill_preview_num_2} لمدة ${skill_display_num_1} من الثواني. يمكن التكديس حتى ${skill_display_num_2} من المرات.",
     "levelLabels": {
-      "skill_preview_num_1": "تعزيز مهارة الضابط",
-      "skill_preview_num_2": "القوة النارية"
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "تعزيز تأثير قوة النيران"
     }
   },
   "rusty-zone": {
-    "name": "منطقة الرعاية المحظورة",
-    "description": "يفتح عند بلوغ جميع المهارات الأخرى أقصى مستوى. تزيد فرصة الضربة الحرجة لهجمات الدبابات العادية ومهارات الضابط بنسبة ١٠٪. إذا تلقت الوحدة خلال نصف ثانية ضررًا يتجاوز ٥٪ من صحتها القصوى، تكتسب تأثير الرد لمدة ٥ ثوانٍ بمعامل ٥٠٠ وبحد أقصى ١٥٪ من صحة الهدف القصوى. يتفعّل مرة واحدة كل ٣٠ ثانية كحد أقصى.",
+    "name": "المنطقة المحظورة الرقيقة",
+    "description": "يزيد فرصة الضربة الحاسمة للهجمات العادية ومهارات الضابط لقوات الدبابات التابعة لهذا الضابط بمقدار ${skill_display_num_1}. إذا تلقت القوات ضررًا يتجاوز ${skill_display_num_3} من الحد الأقصى لنقاط صحتها خلال ${skill_display_num_2} من الثواني، فإنها تحصل فورًا على <wiki|param=counter_land>الانتقام</wiki> (معامل الضرر ${skill_display_num_4}؛ لا يمكن أن يتجاوز هذا الضرر ${skill_display_num_5} من الحد الأقصى لنقاط صحة الهدف) لمدة ${skill_display_num_6} من الثواني. يمكن تفعيل هذا التأثير مرة واحدة على الأكثر كل ${skill_display_num_7} من الثواني.",
+    "levelLabels": {}
+  },
+  "22911": {
+    "name": "الحكم الأسود",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nتُلحق ضرر المهارة بعدو مرة واحدة (معامل الضرر ${skill_preview_num_1}). عند التحصن في الحامية مع قوات سلاح المدفعية بصفتها الزعيمة، تكتسب تأثير <wiki|param=lock_first_prepare_time>الهجوم الاستباقي</wiki>: يُثبت وقت الإعداد لمهارة الضابط الأولى عند ${skill_display_num_2} من الثواني ولا يتأثر بتأثيرات التقليل الأخرى؛ وبعد الطرح الأول، يعود وقت الإعداد اللاحق إلى ${skill_display_num_1} من الثواني ويمكن تقليله بواسطة التأثيرات الأخرى.",
+    "levelLabels": {
+      "skill_preview_num_1": "معامل الضرر"
+    }
+  },
+  "22921": {
+    "name": "عدم التسامح",
+    "description": "زيادة <wiki|param=amplify_dmg>حدة الضرر</wiki> لقوات هذا الضابط بمقدار ${skill_preview_num_1}. عند مهاجمة عدو بدرع نشط، يزيد <wiki|param=amplify_dmg>حدة الضرر</wiki> قواته بمقدار إضافي بقيمة ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز حدة الضرر",
+      "skill_preview_num_2": "تعزيز حدة الضرر"
+    }
+  },
+  "22931": {
+    "name": "أقصى درجة تأهب",
+    "description": "تزيد قوة النيران لقوات هذا الضابط بمقدار ${skill_preview_num_1} ونقاط الصحة بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "تعزيز تأثير قوة النيران",
+      "skill_preview_num_2": "تعزيز تأثير نقاط الصحة"
+    }
+  },
+  "22941": {
+    "name": "العقاب بالمدفعية",
+    "description": "زيادة <wiki|param=officerskill_boost>تعزيز مهارة الضابط</wiki> لقوات سلاح المدفعية لهذه الضابطة بمقدار ${skill_preview_num_1} و<wiki|param=normal_attack_boost>تعزيز الهجوم العادي</wiki> بمقدار ${skill_preview_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "معزز تعزيز مهارة الضابط",
+      "skill_preview_num_2": "معزز تعزيز الهجوم العادي"
+    }
+  },
+  "22951": {
+    "name": "الحكم النهائي",
+    "description": "وقت الإعداد: ${skill_display_num_1} من الثواني\nيُلحق ضرر المهارة بعدو مرة واحدة (معامل الضرر ${skill_display_num_2}). عند التحصن في الحامية مع قوات سلاح المدفعية، يُلحق <wiki|param=damage_spatter>ضرر منطقة التأثير</wiki> إضافيًا لما يصل إلى ${skill_display_num_3} من القوات ضمن مدى الهجوم (معامل الضرر ${skill_display_num_4}؛ ولا يمكن أن يتجاوز هذا الضرر ${skill_display_num_5} من الحد الأقصى لنقاط الصحة للهدف)؛ وعند التحصن في الحامية مع قوات المدفعية بصفته الزعيم، يكتسب تأثير <wiki|param=lock_first_prepare_time>الهجوم الاستباقي</wiki>: يُثبت وقت الإعداد لمهارة الضابط الأولى عند ${skill_display_num_6} من الثواني ولا يتأثر بتأثيرات التقليل الأخرى؛ وبعد الطرح الأول، يعود وقت الإعداد اللاحق إلى ${skill_display_num_1} من الثواني ويمكن تقليله بواسطة التأثيرات الأخرى.",
     "levelLabels": {}
   }
 }

@@ -1,5 +1,5 @@
 import React,{useEffect,useState} from 'react';
-import {copy,description,metadata,plain,useCatalog} from './data';
+import {copy,description,metadata,plain,skillText,useCatalog} from './data';
 import {Select} from './Editor';
 import './builds.css';
 
@@ -53,13 +53,14 @@ export default function OfficerCatalog({lang}){
       {o&&<article id="officer-detail"><h2>{c.names[id].name}</h2><p>{[c.names[id].fullName,o.specialBar==null?'':o.specialBar?'P2W':'F2P',...c.names[id].labels].filter(Boolean).join(' · ')}</p>
         {c.names[id].biography&&<details><summary>{t.biography}</summary><p>{plain(c.names[id].biography)}</p></details>}
         <label>{t.level} <select value={level} onChange={e=>setLevel(Number(e.target.value))}>{[1,2,3,4,5].map(n=><option key={n}>{n}</option>)}</select></label>
-        {[o.skills,o.enhancedSkills].filter(Boolean).map((slots,idx)=><section key={idx}>{idx===1&&<h3>{t.enhanced}</h3>}
+        {[o.skills,o.enhancedSkills].filter(Boolean).map((slots,idx)=><section key={idx}>{o.enhancedSkills&&<h3>{idx?t['generation'+o.enhancedGeneration]:t.generation1}</h3>}
           {Object.entries(slots).map(([slot,ids])=>ids.map(skillId=>{
             const s=c.skillById[skillId],loc=c.descriptions[skillId];
-            return <div className="skill-detail" key={slot+skillId}>{s.icon&&<img src={base+s.icon} alt=""/>}<div><small>{t[s.kind]}</small><h3>{loc.name}</h3>
+            return <div className="skill-detail" key={slot+skillId}><img src={base+s.icon} alt=""/><div><small>{t[s.kind]}{s.additionalGroup&&' · '+t[s.additionalGroup]}</small><h3>{loc.name}</h3>
+              {s.kind==='ultimate'&&['chief-justice','rusty'].includes(id)&&<small>{t.awakeningRequirement}</small>}
               <p>{description(s,loc,level,lang)}</p>{Object.entries(s.levelValues).map(([key,v])=><p key={key}>{loc.levelLabels[key]} · <bdi>{v.values.map(n=>new Intl.NumberFormat(lang,{style:v.unit==='fraction'?'percent':'decimal',maximumFractionDigits:3}).format(n)).join(' / ')}</bdi></p>)}
               {c.analogs.has(skillId)&&<details><summary>{t.analogs}</summary>{[...c.analogs.get(skillId)].filter(other=>c.descriptions[other]&&c.skillById[other]).map(other=><section key={other}>
-                <h4>{c.descriptions[other].name}</h4><p>{description(c.skillById[other],c.descriptions[other],level,lang)}</p>
+                <h4>{c.descriptions[other].name}</h4><p className="skill-text">{skillText(c,other,level,lang)}</p>
               </section>)}</details>}</div></div>;
           }))}</section>)}
       </article>}
