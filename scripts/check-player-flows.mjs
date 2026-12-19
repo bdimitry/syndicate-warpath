@@ -42,7 +42,7 @@ await withBrowser(async (browser,previewBase)=>{
       await page.locator('.manual-directory a[href$="/quiz/"]').click();
       await ready(page,'quiz');
       await page.locator('main select').waitFor();
-      assert.equal(await page.locator('html').getAttribute('dir'), lang === 'ar' ? 'rtl' : 'ltr');
+      assert.equal(await page.locator('html').getAttribute('dir'), ['ar', 'fa'].includes(lang) ? 'rtl' : 'ltr');
       for (const topic of ['parts', 'units', 'general','synapse']) {
         await checkQuiz(page, topic, topic === 'general' ? 25 : topic === 'synapse' ? 20 : 10);
       }

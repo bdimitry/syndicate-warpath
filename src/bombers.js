@@ -1,5 +1,6 @@
 const badges = {
- ru:'БОМБАРДИРОВЩИК', fr:"BOMBARDIER", de:"BOMBER",en:'BOMBER', vi:'MÁY BAY NÉM BOM', ar:'قاذفة', pl:'BOMBOWIEC', pt:'BOMBARDEIRO',
+ ru:'БОМБАРДИРОВЩИК', fr:"BOMBARDIER", de:"BOMBER",en:'BOMBER', vi:'MÁY BAY NÉM BOM', "fa":"بمب افکن",
+  ar:'قاذفة', pl:'BOMBOWIEC', pt:'BOMBARDEIRO',
 };
 
 export const bomberGroups = [
@@ -61,7 +62,8 @@ export const bomberCopy = {
   ],
   types:['Máy bay ném bom Liberty','Máy bay ném bom chính xác'],
  },
- ar:{
+ "fa":{"intro":"پنج جفت جنگنده و دو جفت بمب افکن: ساخت SyndiCate، سازگاری با گروه و شرایط مهارت.","headings":["بمب افکن · لیبرتی","بمب افکن های دقیق · پیشتاز و شهدا"],"intros":["Ol’ Stache + Lone Eagle برای بمب افکن آزادی.","Ol’ Stache + Dawn Striker برای بمب افکن های دقیق Vanguard و Martyrs."],"whys":["انتخاب جناح برای پاداش های Lone Eagle's Liberty Bomber است.","SyndiCate این جفت را برای بمب افکن های دقیق این دو جناح توصیه می کند. کلاس هواپیما را قبل از اختصاص آن بررسی کنید."],"reasons":["Ol' Stache بمب افکن را تقویت می کند. Lone Eagle پاداش‌های بازده بمب‌گذاری را به‌طور خاص برای Liberty اضافه می‌کند. هنگام تغییر جناح‌ها، جفت را دوباره ارزیابی کنید زیرا افکت‌های موجود تغییر می‌کنند. پاداش های بیدار نیاز به بیداری دارند.","Ol' Stache و Dawn Striker در طول بمباران آسیب می رسانند و فشار را روی هدف انتخاب شده حفظ می کنند. SyndiCate این جفت را برای Vanguard و Martyrs توصیه می کند. سپر داون استریکر مشروط است. در نظر گرفتن ریسک رهگیری"],"types":["بمب افکن آزادی","بمب افکن دقیق"]},
+  ar:{
   intro:'خمسة أزواج للمقاتلات وزوجان للقاذفات مع تشكيلات SyndiCate وتوافق الفصائل وشروط المهارات.',
   headings:['قاذفة · Liberty','قاذفات دقيقة · Vanguard وMartyrs'],
   intros:['Ol’ Stache + Lone Eagle لقاذفة Liberty.','Ol’ Stache + Dawn Striker للقاذفات الدقيقة من Vanguard وMartyrs.'],

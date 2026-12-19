@@ -6,7 +6,7 @@ import {allPages} from '../src/siteRoutes.js';
 const sizes = [[320,568],[360,800],[375,812],[390,844],[412,915],[430,932],[768,1024],[1024,768],[1366,768],[1440,900],[1920,1080],[2560,1440]];
 const sample = process.argv.includes('--sample');
 const selected = sample ? [[320,568],[1440,900]] : sizes;
-const jobs = (sample ? ['de','ar','ru'] : localeCodes).flatMap(lang=>allPages.map(route=>({lang,route})));
+const jobs = (sample ? ['de','ar','fa','ru'] : localeCodes).flatMap(lang=>allPages.map(route=>({lang,route})));
 const results = [], failures = [];
 
 function inspect([lang,dir]) {
@@ -66,7 +66,7 @@ await withBrowser(async (browser,base)=>{
   }
   await Promise.all(Array.from({length:4},worker));
 });
-const expected = (sample?3:localeCodes.length)*allPages.length*selected.length;
+const expected = (sample?4:localeCodes.length)*allPages.length*selected.length;
 await writeFile(output+'/matrix.json',JSON.stringify({expected,checked:results.length,failures,results},null,1));
 console.log({expected,checked:results.length,issues:failures.length},failures.slice(0,5));
 if(failures.length||results.length!==expected) process.exitCode=1;

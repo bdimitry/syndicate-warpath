@@ -11,7 +11,8 @@ export const singleRowCopy = {
  de:['Ausrüstungsoptionen', 'Vergleichen Sie die Boni der verfügbaren Gegenstände mit der Aufgabe des Duos. Für dieses Paar enthält die Tabelle eine Zeile mit Ausrüstungsoptionen.'],
  en: ['Gear options', 'Compare item bonuses against the build’s role and choose an available option. The workbook gives this pair one gear row.'],
  vi: ['Lựa chọn trang bị', 'So sánh chỉ số trang bị với vai trò đội hình và chọn món hiện có. Bảng có một hàng trang bị cho cặp này.'],
- ar: ['خيارات المعدات', 'قارن مزايا المعدات بدور التشكيلة واختر خياراً متاحاً. يخصص الجدول صف معدات واحداً لهذا الثنائي.'],
+ "fa":["گزینه های دنده","پاداش های آیتم را با نقش ساخت مقایسه کنید و یک گزینه موجود را انتخاب کنید. کتاب کار به این جفت یک ردیف دنده می دهد."],
+  ar: ['خيارات المعدات', 'قارن مزايا المعدات بدور التشكيلة واختر خياراً متاحاً. يخصص الجدول صف معدات واحداً لهذا الثنائي.'],
  pl: ['Opcje wyposażenia', 'Porównaj premie przedmiotów z rolą zestawu i wybierz dostępną opcję. Skoroszyt podaje jeden wiersz wyposażenia dla tej pary.'],
  pt: ['Opções de equipamento', 'Compare os bônus dos itens com a função da formação e escolha uma opção disponível. A planilha traz uma linha de equipamento para esta dupla.'],
 };
@@ -22,7 +23,8 @@ const airGearNote = {
  de:'Jede Zeile zeigt eine Variante aus der Tabelle. Vergleichen Sie die Boni mit der Aufgabe des Duos und Ihrer verfügbaren Ausrüstung. Die Tabelle legt nicht fest, welcher Offizier welchen Gegenstand erhält.',
  en:'Each row shows an option from the workbook. Compare the bonuses with the build’s role and the gear you have. The workbook leaves individual gear assignments open.',
  vi:'Mỗi hàng là một phương án trong bảng. So sánh hiệu ứng với vai trò đội hình và trang bị đang có. Bảng chưa chỉ định món đồ cho từng sĩ quan.',
- ar:'يعرض كل صف خياراً من الجدول. قارن المزايا بدور التشكيلة والمعدات المتوفرة لديك. يترك الجدول توزيع المعدات على الضباط مفتوحاً.',
+ "fa":"هر ردیف یک گزینه از کتاب کار را نشان می دهد. پاداش ها را با نقش ساخت و تجهیزاتی که دارید مقایسه کنید. کتاب کار تکالیف چرخ دنده های فردی را باز می گذارد.",
+  ar:'يعرض كل صف خياراً من الجدول. قارن المزايا بدور التشكيلة والمعدات المتوفرة لديك. يترك الجدول توزيع المعدات على الضباط مفتوحاً.',
  pl:'Każdy wiersz przedstawia wariant ze skoroszytu. Porównaj premie z rolą zestawu i dostępnym wyposażeniem. Skoroszyt pozostawia przydział przedmiotów oficerom otwarty.',
  pt:'Cada linha mostra uma opção da planilha. Compare os bônus com a função da formação e os itens disponíveis. A planilha deixa em aberto a distribuição dos itens entre os oficiais.',
 };
@@ -33,7 +35,8 @@ const navalCopy = {
  de:['Ausrüstung nach Schiffsklasse','Orientieren Sie sich bei dieser Schiffsklasse an den gezeigten Gegenständen. Vergleichen Sie deren Boni mit Ihrer Aufgabe im Kampf.','Falls ein Gegenstand fehlt, nehmen Sie vorübergehend einen beliebigen violetten Ausrüstungsgegenstand. So können Sie den Build nutzen, bis Sie den vorgesehenen Gegenstand erhalten.'],
  en:['Gear by ship class','Use these items as the gear plan for this ship class. Compare their bonuses with your role in battle.','If an item is missing, temporarily use any purple gear. This lets you keep using the build while obtaining the intended item.'],
  vi:['Trang bị theo loại tàu','Dùng các món này làm định hướng trang bị cho loại tàu này. So sánh hiệu ứng với nhiệm vụ trong trận.','Nếu thiếu một món, tạm dùng bất kỳ trang bị tím nào. Bạn có thể tiếp tục dùng đội hình trong lúc tìm món cần thiết.'],
- ar:['المعدات حسب فئة السفينة','استخدم هذه العناصر كخطة معدات لهذه الفئة من السفن. قارن مزاياها بدورك في المعركة.','إذا كان أحد العناصر غير متوفر، استخدم مؤقتاً أي معدات بنفسجية. يتيح ذلك مواصلة استخدام التشكيلة حتى الحصول على العنصر المطلوب.'],
+ "fa":["کلاس دنده با کشتی","از این موارد به عنوان طرح دنده برای این کلاس کشتی استفاده کنید. پاداش های آنها را با نقش خود در نبرد مقایسه کنید.","اگر موردی گم شده است، به طور موقت از هر دنده بنفش استفاده کنید. این به شما امکان می دهد در حین بدست آوردن آیتم مورد نظر، از بیلد استفاده کنید."],
+  ar:['المعدات حسب فئة السفينة','استخدم هذه العناصر كخطة معدات لهذه الفئة من السفن. قارن مزاياها بدورك في المعركة.','إذا كان أحد العناصر غير متوفر، استخدم مؤقتاً أي معدات بنفسجية. يتيح ذلك مواصلة استخدام التشكيلة حتى الحصول على العنصر المطلوب.'],
  pl:['Wyposażenie według klasy okrętu','Traktuj te przedmioty jako plan wyposażenia tej klasy okrętu. Porównaj ich premie ze swoją rolą w bitwie.','Jeśli brakuje przedmiotu, tymczasowo użyj dowolnego fioletowego wyposażenia. Pozwala to korzystać z zestawu podczas zdobywania docelowego przedmiotu.'],
  pt:['Equipamento por classe de navio','Use estes itens como plano de equipamento para esta classe de navio. Compare os bônus com sua função na batalha.','Se faltar um item, use temporariamente qualquer equipamento roxo. Assim você pode continuar usando a formação enquanto obtém o item desejado.'],
 };

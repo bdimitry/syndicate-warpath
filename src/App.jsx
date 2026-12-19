@@ -12,6 +12,7 @@ import {AccountAction, adminCopy} from './features/admin/Admin';
 const themeLabels={
   ru:['Тема','Штаб','Тактика','Хроники'], en:['Theme','Command','Tactical','Chronicles'],
   de:['Design','Zentrale','Taktik','Chronik'], fr:['Thème','Quartier général','Tactique','Chroniques'],
+  "fa":["موضوع","فرمان","تاکتیکی","تواریخ"],
   ar:['المظهر','القيادة','التكتيك','السجلات'], vi:['Giao diện','Chỉ huy','Chiến thuật','Biên niên'],
   pl:['Motyw','Sztab','Taktyka','Kroniki'], pt:['Tema','Comando','Tática','Crônicas']
 };

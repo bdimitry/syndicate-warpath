@@ -6,6 +6,7 @@ export const mapLabels = {
   ru: ['Карта сайта', 'Главная', 'По теме'],
   en: ['Site map', 'Home', 'Related guides'],
   de: ['Sitemap', 'Startseite', 'Passende Anleitungen'],
+  "fa":["نقشه سایت","صفحه اصلی","راهنماهای مرتبط"],
   ar: ['خريطة الموقع', 'الرئيسية', 'أدلة ذات صلة'],
   fr: ['Plan du site', 'Accueil', 'Guides associés'],
   pl: ['Mapa strony', 'Strona główna', 'Powiązane poradniki'],

@@ -1,0 +1,3601 @@
+{
+  "10110": {
+    "name": "تعمیر اضطراری",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n تعمیرات سریع را آغاز می کند و نیروهای خود را بهبود می بخشد (ضریب بهبودی ${skill_preview_num_1}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، این مهارت همچنین <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> خود را به ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب شفا",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "10120": {
+    "name": "ساختمان بلستر",
+    "description": "در هنگام حمله به <wiki|param=fortification>Fortifications</wiki>، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "10130": {
+    "name": "مدهای تانک",
+    "description": "HP تانک ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "10140": {
+    "name": "کنترل آسیب",
+    "description": "این سرباز افسر به طور خودکار ${skill_preview_num_1} HP را در هر ثانیه بازیابی می کند در حالی که <wiki|param=field_deployment> در میدان </wiki> و نه در جنگ مستقر شده است.",
+    "levelLabels": {
+      "skill_preview_num_1": "بازیابی میدانی"
+    }
+  },
+  "10150": {
+    "name": "رام نشدنی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n تعمیرات سریع را آغاز می کند و نیروهای خود را بهبود می بخشد (ضریب بهبودی ${skill_display_num_2}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، این مهارت همچنین <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> خود را به ${skill_display_num_3} برای ${skill_display_num_4} افزایش می دهد و HP اضافی (ضریب بهبودی ${skill_display_num_5} در ثانیه) را برای ${skill_display_num_6} های بعدی بهبود می بخشد.",
+    "levelLabels": {}
+  },
+  "10210": {
+    "name": "تعقیب داغ",
+    "description": "هر بار که سربازان آنها هواپیمای دشمن را ساقط می کنند، قدرت آتش AA را به میزان ${skill_preview_num_1} برای ${skill_display_num_1} افزایش می دهد. می توان تا ${skill_display_num_2} بار روی هم چید.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "10220": {
+    "name": "تورنت آتش",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "10230": {
+    "name": "آس فلایر",
+    "description": "قدرت شلیک هواپیماهای جنگنده این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "10240": {
+    "name": "هدف قفل شده",
+    "description": "قابلیت <wiki|param=raid>Harass</wiki> هواپیماهای جنگنده این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "مزاحم بوف"
+    }
+  },
+  "10250": {
+    "name": "رقصنده آسمان",
+    "description": "هر بار که سربازان آنها هواپیمای دشمن را ساقط می کنند، قدرت شلیک AA را ${skill_display_num_2} برای ${skill_display_num_1} افزایش می دهد. می توان تا ${skill_display_num_3} بار روی هم چید.",
+    "levelLabels": {}
+  },
+  "10310": {
+    "name": "کمک های اولیه رزمی",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\nA کمک‌های اولیه در میدان نبرد را انجام می‌دهد و نیروهای خود را (ضریب بهبودی ${skill_preview_num_1} در ثانیه) برای ${skill_display_num_2}‌های بعدی شفا می‌دهد. اگر این افسر در یک سرباز پیاده نظام باشد، این مهارت ${skill_preview_num_2} HP اضافی را شفا می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب شفا",
+      "skill_preview_num_2": "شفای اضافی"
+    }
+  },
+  "10320": {
+    "name": "آرام شده",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "10330": {
+    "name": "فارماکولوژی",
+    "description": "HP این افسر پیاده نظام را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "10340": {
+    "name": "ضد گلوله",
+    "description": "<wiki|param=blast_guard>Blast Mitigation</wiki> نیروهای این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف کاهش انفجار"
+    }
+  },
+  "10350": {
+    "name": "فرشته دلسوز",
+    "description": "هنگامی که این سرباز پیاده نظام افسری توسط یک مهارت مورد حمله قرار می گیرد، شانس ${skill_display_num_1} برای کاهش Dmg دریافت شده توسط ${skill_display_num_2} را دارد. می توان در هر ${skill_display_num_3} به زمان ${skill_display_num_4} راه اندازی کرد.",
+    "levelLabels": {}
+  },
+  "10410": {
+    "name": "گلوله های بارانی",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n دشمن را با شلیک مسلسل مداوم شلیک می‌کند، Dmg را به دشمن می‌رساند (ضریب Dmg ${skill_preview_num_1}) و زمان بارگذاری این افسر را به ${skill_preview_num_2} برای ${skill_display_num_2} کاهش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "کاهش زمان بارگذاری"
+    }
+  },
+  "10420": {
+    "name": "قهرمان جنگ",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "10430": {
+    "name": "اطفاء حریق",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "10440": {
+    "name": "آتش در اراده",
+    "description": "زمان بارگذاری این افسر را با ${skill_preview_num_1} کاهش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "کاهش زمان بارگذاری"
+    }
+  },
+  "10450": {
+    "name": "سرباز سرباز",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n دشمن را با شلیک مسلسل پیاپی شلیک می کند، Dmg را به دشمن می اندازد (ضریب Dmg ${skill_display_num_2}) و زمان بارگذاری این افسر را به ${skill_display_num_3} برای ${skill_display_num_4} کاهش می دهد.",
+    "levelLabels": {}
+  },
+  "10510": {
+    "name": "غریزه ناب",
+    "description": "شانس فرود آمدن <wiki|param=officer_critical>Critical Strike</wiki> توسط این افسر را با حمله معمولی آن توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی"
+    }
+  },
+  "10520": {
+    "name": "تهدید هدایت شده",
+    "description": "Dmg بحرانی این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg بحرانی اضافی"
+    }
+  },
+  "10530": {
+    "name": "داد و بیداد",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "10540": {
+    "name": "مانور آنتی جی",
+    "description": "سرعت کروز این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "کروز سرعت بوف"
+    }
+  },
+  "10550": {
+    "name": "غیر قابل لمس",
+    "description": "پس از فرود <wiki|param=officer_critical>Critical Strike</wiki> با حمله عادی خود، این افسران هیچ Dmg برای ${skill_display_num_1} دریافت نمی کنند. می توان در هر ${skill_display_num_2} به زمان ${skill_display_num_3} راه اندازی کرد.",
+    "levelLabels": {}
+  },
+  "10610": {
+    "name": "آسمان شپرد",
+    "description": "اگر این افسر در یک گروه هواپیمای جنگنده باشد، قدرت آتش AA تمام هواپیماهای جنگنده دشمن را در شبکه‌های نقشه نقشه ${skill_display_num_1} توسط ${skill_preview_num_1} و <wiki|param=raid>Harass</wiki> آنها را با ${skill_preview_num_2} کاهش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "AA Firepower Debuff",
+      "skill_preview_num_2": "قابلیت آزار و اذیت"
+    }
+  },
+  "10620": {
+    "name": "حفاظت فوق العاده",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} در حالی که توسط یک پایگاه مورد حمله قرار می گیرد افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "10630": {
+    "name": "بازمانده واقعی",
+    "description": "HP هواپیماهای جنگنده این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "10640": {
+    "name": "چلنجر",
+    "description": "<wiki|param=intercept>Intercept</wiki> هواپیماهای جنگنده این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "رهگیری باف"
+    }
+  },
+  "10650": {
+    "name": "پرتوهای بهشتی",
+    "description": "اگر این افسر در یک گروه هواپیمای جنگنده باشد، قدرت آتش AA تمام هواپیماهای جنگنده دشمن را در شبکه های نقشه ${skill_display_num_1} توسط ${skill_display_num_2} و <wiki|param=raid>Harass Capability</wiki> آنها را با ${skill_display_num_3} کاهش می دهد. این مهارت همچنین قدرت آتش زمینی همه بمب افکن های دوستانه را در شبکه های نقشه نقشه ${skill_display_num_4} توسط ${skill_display_num_5} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "10710": {
+    "name": "اول به جنگ",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n یک فریاد رالی بلند می‌کند و شدت <wiki|param=amplify_dmg>Dmg </wiki> این افسر را با ${skill_preview_num_1} برای ${skill_display_num_2} افزایش می‌دهد. همچنین قدرت آتش تمام نیروهای زمینی دوستانه را در شبکه های نقشه نقشه ${skill_display_num_3} توسط ${skill_preview_num_2} برای ${skill_display_num_4} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "10720": {
+    "name": "شیرها به رهبری شیرها",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "10730": {
+    "name": "نه یک قدم به عقب",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "10740": {
+    "name": "دیوار فولادی",
+    "description": "<wiki|param=blast_guard>Blast Mitigation</wiki> نیروهای این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف کاهش انفجار"
+    }
+  },
+  "10751": {
+    "name": "نترس",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n فریاد جمع‌آوری می‌دهد، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_display_num_2} برای ${skill_display_num_3} افزایش می‌دهد. قدرت آتش تمام سربازان نیروی زمینی دوستانه را در شبکه های نقشه نقشه ${skill_display_num_4} توسط ${skill_display_num_5} برای ${skill_display_num_6} افزایش می دهد. هنگامی که به عنوان کاپیتان خدمت می کنید، علاوه بر این، زمان آماده سازی مهارت افسرانی که این نیرو را رهبری می کنند را با ${skill_display_num_7} کاهش می دهد.",
+    "levelLabels": {}
+  },
+  "10810": {
+    "name": "ضربه بزنید و اجرا کنید",
+    "description": "این سرباز هواپیمای جنگنده افسر پس از ورود به نبرد یک جایزه ${skill_preview_num_1} <wiki|param=amplify_dmg>Dmg Intensity</wiki> و یک جایزه ${skill_preview_num_2} به <wiki|param=maneuverability>Maneuverability</wiki> بعد از ${skill_display_num_1} دریافت می کند. این پاداش ها پس از خروج از جنگ از بین می روند.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "مانورپذیری باف"
+    }
+  },
+  "10820": {
+    "name": "ارتش یک نفره",
+    "description": "<wiki|param=intercept>Intercept</wiki> هواپیماهای جنگنده این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "رهگیری باف"
+    }
+  },
+  "10830": {
+    "name": "پاسخ",
+    "description": "این گروه افسری جنگنده پس از طفره رفتن از حمله دشمن، قدرت آتش ${skill_preview_num_1} را برای ${skill_display_num_1} به دست می آورد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "10840": {
+    "name": "بدون عقب نشینی",
+    "description": "شانس فرود آمدن <wiki|param=officer_critical>Critical Strike</wiki> توسط نیروهای هواپیمای جنگنده افسر را با حمله عادی خود توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی"
+    }
+  },
+  "10850": {
+    "name": "نیش دوقلو",
+    "description": "پس از طفره رفتن از حمله دشمن، این سرباز هواپیمای جنگنده افسر فرصت ${skill_display_num_1} برای شلیک موشک به سمت نیروهای نیروی هوایی دشمن (ضریب Dmg ${skill_display_num_2}) را دارد. این مهارت را می توان در هر ${skill_display_num_3} فعال کرد. اگر نوک نیزه را به عنوان افسر نیروی زمینی مستقر کرده باشید، ضریب Dmg این مهارت با ${skill_display_num_4} افزایش می یابد.",
+    "levelLabels": {}
+  },
+  "10910": {
+    "name": "اونجا که درد داره ضربه بزن",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، این مهارت همچنین <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیرو را به ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "10920": {
+    "name": "اپراتور مخفی",
+    "description": "قدرت آتش تانک ها و هلیکوپترهای این افسری را با ${skill_preview_num_1} و سرعت آنها را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "سرباز سرعت بوف"
+    }
+  },
+  "10930": {
+    "name": "ضربه دقیق",
+    "description": "هر زمان که این افسر تانک یا هلیکوپتر به یک نیروی زمینی دشمن حمله کند، حمله شانس ${skill_display_num_1} دارد تا <wiki|param=armor_breaking>Breach</wiki> را به هدف برای ${skill_display_num_2} اعمال کند و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> هدف را با ${skill_preview_num_1} کاهش دهد. می توان هر ${skill_display_num_3} یک بار راه اندازی کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Reduction"
+    }
+  },
+  "10940": {
+    "name": "بارگذاری مجدد سریع",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. در صورت هدایت یک شکارچی تانک یا هلیکوپتر، زمان بارگذاری را تا ${skill_display_num_1} کاهش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "10950": {
+    "name": "چه کسی جرات می کند برنده می شود",
+    "description": "هرگاه این تانک افسری یا سرباز هلیکوپتر به یک نیروی زمینی دشمن حمله کند، با احتمال ${skill_display_num_1} <wiki|param=armor_breaking> Breach </wiki> را به مدت ${skill_display_num_2} ثانیه روی هدف اعمال کند و مقاومت <wiki|param=amplify_dmg_resist> Dmg هدف </wiki> را به میزان ${skill_display_num_3} کاهش دهد. می توان هر ${skill_display_num_4} ثانیه یک بار راه اندازی کرد. اگر هدفی قبلاً تحت تأثیر Breach قرار گرفته باشد، این مهارت در عوض به هدف آسیب وارد می کند (ضریب Dmg ${skill_display_num_5}).",
+    "levelLabels": {}
+  },
+  "11010": {
+    "name": "عدالت برقرار است",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n با تفنگ ساچمه‌ای خود به دشمن حمله می‌کند، Dmg (ضریب Dmg ${skill_preview_num_1}) را به نیروی زمینی دشمن می‌دهد و سرعت نیروهای آن را ${skill_display_num_2} برای ${skill_display_num_3} کاهش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "11020": {
+    "name": "خانه در محدوده",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} افزایش می دهد. قدرت آتش را با یک ${skill_display_num_1} اضافی در حین مبارزه با <wiki|param=active_alliance_territory>AActive Alliance Territory</wiki> افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "11030": {
+    "name": "مرده",
+    "description": "شانس فرود آمدن <wiki|param=officer_critical>Critical Strike</wiki> توسط این افسر را با حمله معمولی آن توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی"
+    }
+  },
+  "11040": {
+    "name": "جنایتکار",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "11050": {
+    "name": "فرشته نگهبان",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n دشمن را با تفنگ ساچمه ای منفجر می کند، Dmg (ضریب Dmg ${skill_display_num_2}) را به نیروهای نیروی زمینی دشمن می دهد و سرعت سربازان را ${skill_display_num_3} برای ${skill_display_num_4} کاهش می دهد. همچنین <wiki|param=amplify_dmg>Dmg Intensity</wiki> و سرعت سربازی این افسر را با ${skill_display_num_5} برای ${skill_display_num_6} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "11110": {
+    "name": "اعتصاب جراحی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک گروه توپخانه باشد، ضریب Dmg مهارت ${skill_preview_num_2} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف ضریب Dmg"
+    }
+  },
+  "11120": {
+    "name": "خودت را بشناس",
+    "description": "سرعت پرتاب مهارت این افسر را با ${skill_preview_num_1} در هنگام رهبری یک سرباز توپخانه افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "سرعت بازیگری مهارت"
+    }
+  },
+  "11130": {
+    "name": "هدایت دقیق",
+    "description": "در هنگام حمله به <wiki|param=fortification>Fortifications</wiki>، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "11140": {
+    "name": "آگاهی از موقعیت",
+    "description": "قدرت آتش توپخانه این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگام مبارزه در خارج از منطقه <wiki|param=active_alliance_territory>Active Alliance Territory</wiki>، قدرت آتش را با ${skill_display_num_1} اضافی افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "11150": {
+    "name": "دست تخریب",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این نیروی افسری را در برابر پایگاه های متخاصم توسط ${skill_display_num_1} هنگام رهبری یک سرباز توپخانه افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "11210": {
+    "name": "خوب آموزش دیده",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n رگباری از پوسته ها را شلیک می کند و Dmg را به دشمن می زند (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک گروه توپخانه باشد، این مهارت همچنین زمان بارگیری نیروهای او را ${skill_preview_num_2} برای ${skill_display_num_2} کاهش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "کاهش زمان بارگذاری"
+    }
+  },
+  "11220": {
+    "name": "کادت توپخانه",
+    "description": "قدرت آتش توپخانه این افسری را توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "11230": {
+    "name": "شوک و هیبت",
+    "description": "این ارتش توپخانه افسری شانس ${skill_preview_num_1} برای <wiki|param=officer_silenced>silence</wiki> نیروی زمینی دشمن برای ${skill_display_num_1} دارد. هر ${skill_display_num_2} یک بار می تواند راه اندازی شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "شانس"
+    }
+  },
+  "11240": {
+    "name": "در برابر همه شانس",
+    "description": "اگر HP فعلی آن کمتر از هدفی باشد که به آن حمله می کند، <wiki|param=amplify_dmg>Dmg شدت </wiki> ارتش توپخانه افسری را به ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "11250": {
+    "name": "هنر جنگ",
+    "description": "برد موثر ارتش توپخانه این افسر را به اندازه 1 نقشه گرید افزایش می دهد (برد مؤثر نیروهای افسری را می توان تا 1 نقشه گرید افزایش داد).",
+    "levelLabels": {}
+  },
+  "11310": {
+    "name": "غول کش",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n یک موشک انداز را شلیک می کند تا Dmg را به دشمن برساند (ضریب Dmg ${skill_preview_num_1}). سپس این مهارت Dmg اضافی را بر اساس ضخامت زره دشمن (ضریب ${skill_preview_num_2} Dmg برای هر ${skill_display_num_2}mm ضخامت زره) می پردازد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "11320": {
+    "name": "HEAT دور",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسران را با ${skill_preview_num_1} به تانک ها و هلیکوپترها می فروشد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "11330": {
+    "name": "تکه تکه شدن",
+    "description": "شانس فرود آمدن <wiki|param=officer_critical>Critical Strike</wiki> توسط این افسر را با حمله معمولی آن توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی"
+    }
+  },
+  "11340": {
+    "name": "بهترین از بهترین ها",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگامی که این افسر در آنجا پادگان است، مقاومت Dmg پایگاه شما را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Dmg Base's Resist Buff"
+    }
+  },
+  "11350": {
+    "name": "طوفان آتش",
+    "description": "<wiki|param=normal_attack_boost>Normal Attack Boost</wiki> این افسر را با ${skill_display_num_1} افزایش می دهد و حملات عادی آن ${skill_display_num_2} از کل <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> دشمن را نادیده می گیرد و مقدار نادیده گرفته شده روی ${skill_display_num_3} محدود می شود.",
+    "levelLabels": {}
+  },
+  "11410": {
+    "name": "قدرت تسخیر ناپذیر",
+    "description": "هر زمان که این افسران افسران هواپیمای جنگنده مورد حمله قرار می گیرند، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را به ${skill_preview_num_1} برای ${skill_display_num_1} افزایش می دهد. می تواند تا ${skill_display_num_2} بار روی هم چیده شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "11420": {
+    "name": "نیش سمی",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگام حمله به دشمن با یک سپر، شدت Dmg نیرو را با ${skill_preview_num_2} اضافی افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "11430": {
+    "name": "دروغ بگو",
+    "description": "HP این نیروی هواپیمای جنگنده افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "11440": {
+    "name": "حیله گری افعی",
+    "description": "هرگاه به این افسر حمله شود، شانس ${skill_display_num_1} برای به دست آوردن یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} وجود دارد. می توان هر ${skill_display_num_3} یک بار راه اندازی کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "11450": {
+    "name": "ازدحام مار",
+    "description": "اگر تأثیر مهارت تاکتیکی این افسر در حداکثر پشته ها باشد، <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> نیروهای افسر را با ${skill_display_num_1} افزایش می دهد. هیچ تاثیری در خارج از جنگ ندارد.",
+    "levelLabels": {}
+  },
+  "11510": {
+    "name": "گلوله های انفجاری",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1} ثانیه \n یک گلوله آتش‌زا را شلیک می‌کند، به دشمن آسیب وارد می‌کند (ضریب Dmg ${skill_preview_num_1})، و باعث می‌شود <wiki|param=officer_burning> سوزاندن </wiki> تا ${skill_display_num_2} نیروهای دشمن در 1 Map Grid به مدت ${skill_display_num_3} ثانیه (ضریب Dmg ${skill_preview_num_2}). اثر سوزاندن <wiki|param=damage_spatter> AoE Dmg </wiki> می پردازد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "11520": {
+    "name": "مقاومت مسلحانه",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> ارتش توپخانه این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "11530": {
+    "name": "Match و Tinder",
+    "description": "هر زمان که این افسر <wiki|param=officer_burning>Burning</wiki> را به دشمن وارد کند، ضریب Dmg اثر سوزاندن را به میزان ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف ضریب Dmg"
+    }
+  },
+  "11540": {
+    "name": "Invictus",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff"
+    }
+  },
+  "11550": {
+    "name": "شعله های جنگ",
+    "description": "هر زمان که ارتش توپخانه این افسر حمله کند، شانس ${skill_display_num_1} برای کاهش زمان آماده سازی مهارت تمام افسران رهبری نیرو را با ${skill_display_num_2} دارد. اگر هدف <wiki|param=officer_burning>burning</wiki> باشد، زمان آماده سازی با ${skill_display_num_3} اضافی کاهش می یابد. می توان هر ${skill_display_num_4} یک بار راه اندازی کرد.",
+    "levelLabels": {}
+  },
+  "11610": {
+    "name": "Shadow Strike",
+    "description": "<wiki|param=normal_attack_boost>Ormal Attack Boost</wiki> این نیروی هواپیمای جنگنده افسری را با ${skill_preview_num_1} و شانس فرود <wiki|param=officer_critical>Critical Strike</wiki> را با حملات عادی توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "نرخ ضربه بحرانی"
+    }
+  },
+  "11620": {
+    "name": "رهگیری صاعقه",
+    "description": "<wiki|param=intercept>Intercept</wiki> هواپیماهای جنگنده این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "رهگیری باف"
+    }
+  },
+  "11630": {
+    "name": "قدرت آتش فوق العاده",
+    "description": "قدرت شلیک این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg>Dmg Intensity</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "11640": {
+    "name": "غریزه شکارچی",
+    "description": "هر زمان که این افسران هواپیمای جنگنده یک واحد هواپیمای دشمن را منهدم کنند، شانس ${skill_display_num_1} برای افزایش نرخ <wiki|param=officer_critical>Critical Strike</wiki> حملات عادی خود را با ${skill_preview_num_1} برای ${skill_display_num_2} دارند.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی"
+    }
+  },
+  "11650": {
+    "name": "خشم علیه ماشین",
+    "description": "هر زمان که این سرباز هواپیمای جنگنده افسری با حملات عادی خود، <wiki|param=officer_critical> ضربه بحرانی </wiki> را فرود آورد، شانس ${skill_display_num_1} وارد شدن به حالت دیوانه برای ${skill_display_num_4} ثانیه دارد که شانس فرود ضربه بحرانی با حملات عادی را تا ${skill_display_num_2} و Dmg بحرانی را ${skill_display_num_3} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "11710": {
+    "name": "تیرانداز تیز",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nMarco دشمن را با شلیک گلوله پاشیده و Dmg را به دشمن می اندازد (ضریب Dmg ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "11720": {
+    "name": "شاهین شاهین",
+    "description": "شانس فرود آمدن <wiki|param=officer_critical>Critical Strike</wiki> توسط این افسر را با حمله معمولی آن توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی"
+    }
+  },
+  "11730": {
+    "name": "استاد هکر",
+    "description": "هر زمان که این افسر به یک نیروی زمینی دشمن حمله می کند، شانس ${skill_preview_num_1} برای تنظیم مجدد زمان بارگذاری هدف و جلوگیری از حمله آنها برای ${skill_display_num_1} دارد. می تواند هر ${skill_display_num_2} یک بار فعال شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "شانس"
+    }
+  },
+  "11740": {
+    "name": "یک تیر، یک کشتن",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. اگر سرباز حداقل ${skill_display_num_1} Map Grid از هدف خود فاصله داشته باشد، شدت Dmg را یک ${skill_preview_num_2} اضافی افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "11750": {
+    "name": "Blindside Barrage",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nMarco دشمن را با Fire Torrent اسپری می کند و به دشمن آسیب می رساند (ضریب Dmg ${skill_display_num_2}). او همچنین SV-001 Metal Slug خود را به سمت هدف می راند و آسیب وارد می کند (ضریب Dmg ${skill_display_num_3}) و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> خود را با ${skill_display_num_4} کاهش می دهد که برای ${skill_display_num_5} دوام می آورد.",
+    "levelLabels": {}
+  },
+  "11810": {
+    "name": "پرتاب نارنجک",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1} s \n یک نارنجک را پرتاب می‌کند، Dmg را به هدف (ضریب Dmg ${skill_preview_num_1} ) و اضافی <wiki|param=damage_spatter> AoE Dmg </wiki> (ضریب Dmg ${skill_preview_num_2}) را به دو سرباز تصادفی دیگر دشمن در ${skill_display_num_2} نقشه شبکه هدف می‌رساند.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "خسارت اضافی"
+    }
+  },
+  "11820": {
+    "name": "S.P.A.R.R.O.W.S.",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگامی که با افسری با مهارت Peregrine Falcons جفت می شود، شانس فرود <wiki|param=officer_critical>Critical Strike</wiki> را با حملات معمولی توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "نرخ ضربه بحرانی"
+    }
+  },
+  "11830": {
+    "name": "توهم آمیز",
+    "description": "این افسر یک شانس ${skill_preview_num_1} برای فرار از حملات دشمن را دارد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dodge Rate"
+    }
+  },
+  "11840": {
+    "name": "قاتل سرگردان",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگامی که HP دشمن هدف به زیر ${skill_display_num_1} می‌رسد، شدت Dmg با ${skill_display_num_2} بیشتر می‌شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "11850": {
+    "name": "باربیکیو ممفیس",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n یک نارنجک پرتاب می‌کند و Dmg (ضریب Dmg ${skill_display_num_2}) را به هدف و <wiki|param=damage_spatter>AoE Dmg</wiki> (ضریب Dmg ${skill_display_num_4}) را به دو دشمن تصادفی دیگر در 1 Map Grid از هدف می‌رساند. این مهارت تاکتیکی همچنین <wiki|param=officer_burning>Burning</wiki> را به نیروهای دشمن تحمیل می‌کند و AoE Dmg را برای ${skill_display_num_6} (ضریب Dmg ${skill_display_num_5}) می‌فروشد.",
+    "levelLabels": {}
+  },
+  "11910": {
+    "name": "باریج توانا",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). هنگامی که این سرباز افسر پادگان است، ضریب Dmg مهارت را با ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "11920": {
+    "name": "نیروی توقف ناپذیر",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> ارتش توپخانه این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "11930": {
+    "name": "دفاع مهیب",
+    "description": "هنگامی که این افسر در پایگاه شما مستقر است، <wiki|param=amplify_dmg>Dmg Intensity</wiki> خود را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> پایگاه شما را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Base's Resist Buff"
+    }
+  },
+  "11940": {
+    "name": "حمله پیشگیرانه",
+    "description": "هر زمان که این افسر ارتش حمله کند، باعث آسیب پذیر شدن نیروهای هدف می شود و سپر هدف تولید شده توسط ${skill_preview_num_1} برای ${skill_display_num_1} کاهش می یابد. می توان هر ${skill_display_num_2} یک بار راه اندازی کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Shield HP Reduction"
+    }
+  },
+  "11950": {
+    "name": "باران ویرانی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n به دشمن آسیب می رساند (ضریب Dmg ${skill_display_num_2}). اگر این افسر در یک گروه توپخانه باشد، این مهارت <wiki|param=damage_spatter>AoE Dmg</wiki> را تا حداکثر ${skill_display_num_3} نیروهای نیروی زمینی اضافی در محدوده (ضریب Dmg ${skill_display_num_4}) ارائه می دهد. ضریب Dmg مهارت را با ${skill_display_num_5} افزایش می دهد زمانی که این سرباز افسر پادگان است.",
+    "levelLabels": {}
+  },
+  "12010": {
+    "name": "نیروی وحشیانه",
+    "description": "زمان آماده سازی: ${skill_display_num_1} ثانیه \n شدت <wiki|param=amplify_dmg> Dmg </wiki> این سرباز افسر را با ${skill_preview_num_1} و <wiki|param=normal_attack_boost> تقویت حمله عادی </wiki> آن را به ${skill_preview_num_2} برای ${skill_display_num_1} ثانیه افزایش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "نرمال اتک بوست باف"
+    }
+  },
+  "12020": {
+    "name": "غرش الهام بخش",
+    "description": "قدرت آتش پیاده نظام این افسری را توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "12030": {
+    "name": "زوزه ترسناک",
+    "description": "حملات این افسران پیاده نظام هدف خود را کاهش می دهد و سرعت سرباز هدف را ${skill_preview_num_1} برای ${skill_display_num_1} کاهش می دهد. این اثر می تواند یک بار در هر ${skill_display_num_2} فعال شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "کاهش سرعت سربازان"
+    }
+  },
+  "12040": {
+    "name": "همسفر شجاع",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "12050": {
+    "name": "خشم بدوی",
+    "description": "حملات این افسران پیاده نظام شانس ${skill_display_num_1} برای ارسال مهارت Dmg به هدف خود دارند (ضریب Dmg ${skill_display_num_2}). این اثر می تواند یک بار در هر ${skill_display_num_3} فعال شود.",
+    "levelLabels": {}
+  },
+  "12110": {
+    "name": "حمله وحشیانه",
+    "description": "هنگام پرواز با بمب‌افکن‌های پیشتاز یا شهدا، این سرباز افسری مهارت Dmg را به یک هدف می‌رساند (ضریب Dmg ${skill_preview_num_1}). \n اگر افسر در یک گروه بمب افکن لیبرتی باشد، <wiki|param=bombing_efficiency> راندمان بمباران </wiki> را با ${skill_preview_num_2} و <wiki|param=amplify_dmg> شدت Dmg </wiki> را با ${skill_preview_num_3} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف بازدهی بمباران",
+      "skill_preview_num_3": "باف شدت Dmg"
+    }
+  },
+  "12120": {
+    "name": "چشم عقابی",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "12130": {
+    "name": "انعطاف پذیری فولاد",
+    "description": "<wiki|param=intercept_resilience>Intercept Resilience</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "رهگیری باف انعطاف پذیری"
+    }
+  },
+  "12140": {
+    "name": "قدرت شکارچی",
+    "description": "<wiki|param=stability>Stability</wiki> این افسران بمب افکن را توسط ${skill_preview_num_1} و قدرت آتش آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف پایداری",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "12150": {
+    "name": "ویرانی بالدار",
+    "description": "هنگام پرواز با بمب افکن های پیشتاز یا شهدا، این گروه افسری مهارت Dmg را به یک هدف می رسانند (ضریب Dmg ${skill_display_num_1}). اگر هیچ نیروی متحد یا ائتلافی در یک شبکه نقشه وجود نداشته باشد (ضریب Dmg ${skill_display_num_2}) دوباره مهارت Dmg را به هدف ارسال می کند. \n هنگام پرواز با بمب افکن های لیبرتی، <wiki|param=bombing_efficiency> راندمان بمباران </wiki> این سرباز افسری را ${skill_display_num_3} و <wiki|param=amplify_dmg> شدت Dmg </wiki> آن را ${skill_display_num_4} افزایش می دهد. اگر هدف ثابت باشد، شدت Dmg بیشتر می شود ${skill_display_num_5}.",
+    "levelLabels": {}
+  },
+  "12210": {
+    "name": "اگر جرات داری بکش!",
+    "description": "زمان آماده سازی: ${skill_display_num_1} s \n <wiki|param=officer_provoked> </wiki> یک نیروی زمینی دشمن را برای ${skill_display_num_2} ثانیه تحریک می کند، <wiki|param=amplify_dmg> Dmg Intensity </wiki> این سرباز افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist> Dmg Resist </wiki> آن را ${skill_preview_num_2} برای ${skill_display_num_3} ثانیه افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "12220": {
+    "name": "بولسی!",
+    "description": "<wiki|param=normal_attack_boost>Ormal Attack Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=firing_accuracy>Firing Accuracy</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "آسیب افزایش حمله معمولی",
+      "skill_preview_num_2": "باف دقت شلیک"
+    }
+  },
+  "12230": {
+    "name": "بیایید برقصیم، شریک!",
+    "description": "هرگاه به این افسر حمله شود، شانس ${skill_display_num_1} برای به دست آوردن ${skill_preview_num_1} <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> برای ${skill_display_num_2} دارد. می تواند تا ${skill_display_num_3} بار روی هم چیده شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "12240": {
+    "name": "فقط گرم شدن!",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} هر ${skill_display_num_1} در طول نبرد افزایش می دهد. می تواند تا ${skill_display_num_2} بار روی هم چیده شود و پس از ترک نبرد منقضی می شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "12250": {
+    "name": "حالا یا هرگز!",
+    "description": "در طول نبرد، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_display_num_2} هر ${skill_display_num_1} افزایش می دهد. این افکت می تواند تا ${skill_display_num_3} بار روی هم قرار گیرد و پس از ترک نبرد منقضی می شود. در ماکزیمم پشته‌ها، حملات سربازان فرصت ${skill_display_num_4} برای ارسال مهارت اضافی به هدف دارند (ضریب Dmg ${skill_display_num_5})، که می‌تواند یک بار در هر ${skill_display_num_6} فعال شود.",
+    "levelLabels": {}
+  },
+  "12310": {
+    "name": "لبه تیغه",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این نیروی هواپیمای جنگنده افسری را با ${skill_preview_num_1} و شانس فرود <wiki|param=officer_critical>Critical Strike</wiki> را با حمله عادی آن توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "نرخ ضربه بحرانی"
+    }
+  },
+  "12320": {
+    "name": "تسلیحات تطبیقی",
+    "description": "<wiki|param=intercept>Intercept</wiki> نیروی هواپیمای جنگنده این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg>Dmg شدت </wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Intercept Buff:",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "12330": {
+    "name": "دنده استاندارد",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "12340": {
+    "name": "تجهیزات تاکتیکی",
+    "description": "<wiki|param=maneuverability>Maneuverability</wiki> این نیروی هواپیمای جنگنده افسر را توسط ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "مانورپذیری باف",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "12350": {
+    "name": "Blade of Annihilation",
+    "description": "این گروه افسری جنگنده پس از فرود <wiki|param=officer_critical>Critical Strike</wiki> با حملات عادی خود دوباره به دشمن حمله خواهد کرد و با ضریب Dmg (ضریب Dmg ${skill_display_num_1}) برخورد می کند. می تواند هر ${skill_display_num_2} یک بار فعال شود.",
+    "levelLabels": {}
+  },
+  "12410": {
+    "name": "قفل هدف",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "12420": {
+    "name": "سفر دریایی",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "12430": {
+    "name": "تصمیم مارینر",
+    "description": "<wiki|param=normal_attack_boost>Ormal Attack Boost</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "تقویت حمله عادی"
+    }
+  },
+  "12440": {
+    "name": "پیشتاز ناوگان",
+    "description": "سرعت کشتی های جنگی این افسر را ${skill_preview_num_1} افزایش می دهد و زمان بارگیری آنها را ${skill_preview_num_2} کاهش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "سرباز سرعت بوف",
+      "skill_preview_num_2": "کاهش زمان بارگذاری"
+    }
+  },
+  "12450": {
+    "name": "شجاعت قهرمانانه",
+    "description": "وقتی این افسران وارد نبرد می شوند، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_display_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "12510": {
+    "name": "براوادو",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n به کشتی های جنگی این افسر یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} می دهد. <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_2} برای ${skill_display_num_3} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "12520": {
+    "name": "تاکتیک های بقا",
+    "description": "HP نیروی این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "12530": {
+    "name": "خوش شانس",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "12540": {
+    "name": "دفاع زیرک",
+    "description": "<wiki|param=intercept_ability_show>Missile Defense</wiki> کشتی های جنگی این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "دفاع موشکی باف"
+    }
+  },
+  "12550": {
+    "name": "افسانه زنده",
+    "description": "هر زمان که کشتی های جنگی این افسر مورد حمله قرار می گیرند، شانس ${skill_display_num_1} برای بازیابی HP (ضریب شفا ${skill_display_num_2}) دارند. می تواند هر ${skill_display_num_3} یک بار راه اندازی شود.",
+    "levelLabels": {}
+  },
+  "12610": {
+    "name": "رگبار رعد و برق",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n شانس ضربه بحرانی مهارت های افسر را با ${skill_preview_num_1} برای ${skill_display_num_2} افزایش می دهد. رگبارهای ${skill_display_num_2} را به سمت دشمن شلیک می کند و با هر رگبار Dmg مهارت برخورد می کند (ضریب Dmg ${skill_preview_num_2} در هر رگبار).",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "12620": {
+    "name": "استراتژی جسورانه",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. به ازای هر شبکه نقشه از فاصله بین سربازان آنها و هدفش، شدت Dmg آن با ${skill_display_num_1} اضافی افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "12630": {
+    "name": "برتری تاکتیکی",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "12640": {
+    "name": "ناوگان سنگر",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "12650": {
+    "name": "قلب بیهوده",
+    "description": "هنگامی که این افسر یک ضربه حیاتی با مهارت افسری وارد می کند، Dmg مهارت اضافی را به هدف می زند (ضریب Dmg ${skill_display_num_1}). این اثر می تواند هر 0.5 ثانیه یک بار فعال شود.",
+    "levelLabels": {}
+  },
+  "12710": {
+    "name": "وظیفه نجات",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n به کشتی های جنگی این افسر یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "12720": {
+    "name": "سخت مثل جزر و مد",
+    "description": "HP نیروی این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "12730": {
+    "name": "افزایش استقامت",
+    "description": "<wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "12740": {
+    "name": "موج شکن",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "12750": {
+    "name": "ریپ تاید",
+    "description": "هنگامی که کشتی های جنگی این افسر سپر خود را از دست می دهند، ${skill_display_num_1} <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> برای ${skill_display_num_2} به دست می آورند.",
+    "levelLabels": {}
+  },
+  "12810": {
+    "name": "مصونیت لاومن",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n به این سرباز افسر یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} می دهد. اگر این سرباز افسر کمتر از ${skill_display_num_3} HP دارد، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> خود را به ${skill_preview_num_2} برای ${skill_display_num_4} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "12820": {
+    "name": "دفاع عادلانه",
+    "description": "<wiki|param=normal_attack_resilience> انعطاف پذیری حمله عادی </wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال ارتکاب ارتجاعی",
+      "skill_preview_num_2": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "12830": {
+    "name": "عدالت مطلق",
+    "description": "هنگامی که این افسر توسط نیروهای مستقر در پایگاه دشمن مورد حمله قرار می گیرد، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> خود را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "12840": {
+    "name": "حکم قضایی",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "12850": {
+    "name": "مجوز کشتن",
+    "description": "هنگام حمله به یک پایگاه، مهارت تاکتیکی داور، وضعیت <wiki|param=officer_pk>Challenged</wiki> را برای تمام سربازان دشمن که تا ${skill_display_num_1} طول می کشد، اعمال می کند.",
+    "levelLabels": {}
+  },
+  "12910": {
+    "name": "نقض وحشیانه",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\nDmg مهارت را به یک سرباز هدف (ضریب Dmg ${skill_preview_num_1}) می‌دهد و <wiki|param=armor_breaking>Breach</wiki> را اعمال می‌کند و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> هدف را به ${skill_display_num_2} برای ${skill_display_num_3} کاهش می‌دهد. اگر هدف قبلاً تحت تأثیر Breach قرار گرفته باشد، این مهارت مدت زمان اثر را بازنشانی می‌کند و دوباره Skill Dmg (ضریب Dmg ${skill_display_num_4}) را دریافت می‌کند.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "12920": {
+    "name": "Crushing Combatives",
+    "description": "<wiki|param=normal_attack_boost>Normal Attack Boost</wiki> نیروهای پیاده نظام افسری را توسط ${skill_preview_num_1} و <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "نرمال ارتکاب ارتجاعی"
+    }
+  },
+  "12930": {
+    "name": "زره پوش",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را در برابر تانک ها و هلیکوپترها توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "12940": {
+    "name": "سرعت دقیق",
+    "description": "<wiki|param=firing_accuracy>Firing Accuracy</wiki> نیروهای پیاده نظام افسری را توسط ${skill_preview_num_1} و سرعت سربازان آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف دقت شلیک",
+      "skill_preview_num_2": "سرباز سرعت بوف"
+    }
+  },
+  "12950": {
+    "name": "رفلکس سوئیفت",
+    "description": "هنگام حمله به یک سرباز دشمن، این سرباز پیاده نظام افسری شانس ${skill_display_num_1} را دارد تا زمان آماده سازی مهارت افسران خود را با ${skill_display_num_2} کاهش دهد. این اثر را می توان یک بار در هر ${skill_display_num_3} فعال کرد.",
+    "levelLabels": {}
+  },
+  "13010": {
+    "name": "سپر مقدس",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n به این سرباز افسر یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} می دهد. اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، ضریب سپر مهارت ${skill_display_num_3} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "13020": {
+    "name": "شارژ ارتجاعی",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> تانک یا هلیکوپتر این افسر را با ${skill_preview_num_1} در هنگام آسیب دیدن از نیروهای پادگان افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "13030": {
+    "name": "نیروی جنگجو",
+    "description": "HP تانک ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "13040": {
+    "name": "سرسختی قبیله ای",
+    "description": "هر زمان که این افسران وارد نبرد می شوند، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر و تمام نیروهای متحد نزدیک در داخل ${skill_display_num_1} Map Grids را با ${skill_preview_num_1} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "13050": {
+    "name": "غیرت زندونی",
+    "description": "اگر این افسر تانک یا هلیکوپتر در هنگام حمله به یک پایگاه، ${skill_display_num_1} از حداکثر HP خود را از دست بدهد، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> تمام نیروهای توپخانه متحد در داخل ${skill_display_num_2} Map Grids را با ${skill_display_num_3} برای ${skill_display_num_4} افزایش می دهد. این مهارت فقط یک بار در هر نبرد می تواند فعال شود.",
+    "levelLabels": {}
+  },
+  "13110": {
+    "name": "سورپرایز بمب",
+    "description": "این نیروی افسری بمب افکن با هر بار بمباران، Dmg مهارت را به هدف می پردازد (ضریب Dmg ${skill_preview_num_1}). همچنین، هر زمان که این نیرو آسیب وارد کند، شانس ${skill_display_num_1} برای برخورد Dmg مهارتی به یک هدف تصادفی (ضریب Dmg ${skill_preview_num_2}) دارد. این اثر می تواند تا ${skill_display_num_2} بار در هر دوره بمباران ایجاد کند.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "13120": {
+    "name": "مشت آتشین",
+    "description": "در هنگام حمله به نیروهای دشمن، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "13130": {
+    "name": "مهمان نوازی خصمانه",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسران بمب افکن را توسط ${skill_preview_num_1} و <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "نرمال اتک بوست باف"
+    }
+  },
+  "13140": {
+    "name": "شیرجه هوایی",
+    "description": "<wiki|param=bombing_efficiency>Bombing Efficiency</wiki> این افسران بمب افکن را توسط ${skill_preview_num_1} و HP آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف بازدهی بمباران",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13150": {
+    "name": "قلعه آفنس",
+    "description": "هر زمان که این افسران بمب افکن آسیب وارد کنند، ${skill_display_num_1} آن آسیب به Shield برای ${skill_display_num_3} تبدیل می شود. Shield HP نمی تواند از ${skill_display_num_2} حداکثر HP سرباز تجاوز کند.",
+    "levelLabels": {}
+  },
+  "13210": {
+    "name": "براکتینگ آتش",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر ارتش توپخانه این افسر پادگان باشد، این ضریب Dmg با ${skill_display_num_2} افزایش می یابد و Dmg مهارت تقویت شده <wiki|param=officer_dmg_share>shared</wiki> با 1 سرباز دشمن در شبکه های نقشه ${skill_display_num_3} خواهد بود. اگر هیچ نیروی دشمن در آن محدوده حضور نداشته باشد، Dmg به اشتراک گذاشته نخواهد شد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "13220": {
+    "name": "آتش کالیبره شده",
+    "description": "هنگامی که در یک سرباز توپخانه هستید، قدرت آتش سربازان را با ${skill_preview_num_1} و HP را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13230": {
+    "name": "حفره تقویت کنید",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. اگر نیروهای آنها در پایگاه شما مستقر هستند، <wiki|param=amplify_dmg>Dmg Intensity</wiki> آن به ${skill_preview_num_2} بیشتر می شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "13240": {
+    "name": "بریک شات",
+    "description": "هنگامی که این افسر به یک دشمن حمله می کند، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> دشمن را به ${skill_preview_num_1} برای ${skill_display_num_1} کاهش می دهد. اگر این سرباز افسری در پایگاه مستقر باشد، کاهش <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> بیشتر با ${skill_preview_num_2} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Reduction",
+      "skill_preview_num_2": "Dmg Resist Reduction"
+    }
+  },
+  "13250": {
+    "name": "گرد معجزه",
+    "description": "هنگامی که نیروهای توپخانه افسری به یک دشمن محافظت شده حمله می کنند، Dmg مهارتی را می پردازد که سپر دشمن را نادیده می گیرد (ضریب Dmg ${skill_display_num_1}). می توان هر ${skill_display_num_2} یک بار راه اندازی کرد.",
+    "levelLabels": {}
+  },
+  "13310": {
+    "name": "بال چکشی",
+    "description": "هنگامی که در یک گروه بمب افکن هستید، هر دوره بمباران دو بار Dmg مهارت را به هدف می رساند (ضریب Dmg ${skill_preview_num_1}). هر زمان که این سرباز افسری آسیب وارد کند، هدف <wiki|param=officer_trapped>trapped</wiki> برای ${skill_preview_num_2} است. محرک های مکرر مدت زمان تله را بازنشانی می کنند.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "زمان تله"
+    }
+  },
+  "13320": {
+    "name": "اسکای لنس",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسران بمب افکن را با ${skill_preview_num_1} افزایش می دهد. هنگام حمله به نیروهای دشمن، <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیروی بمب‌افکن با ${skill_preview_num_2} بیشتر می‌شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "13330": {
+    "name": "او را به خانه بیاور",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "13340": {
+    "name": "مربی آس",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13350": {
+    "name": "رول پیروزی",
+    "description": "هنگامی که در یک گروه بمب افکن هستید، هر دوره بمباران دوبار Dmg مهارت را به هدف می رساند (ضریب Dmg ${skill_display_num_1}) و AoE Dmg را به نیروهای دشمن تا ${skill_display_num_2} در شبکه <wiki|param=officer_bomb_range>Perimeter Grids</wiki> هدف (ضریب Dmg ${skill_display_num_3}) ارسال می کند. هر زمان که این سرباز افسری آسیب وارد کند، هدف <wiki|param=officer_trapped>trapped</wiki> برای ${skill_display_num_4} است. محرک های مکرر مدت زمان تله را بازنشانی می کنند.",
+    "levelLabels": {}
+  },
+  "13410": {
+    "name": "Cross-Domain Strike",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nDmg مهارت را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، این مهارت همچنین <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیرو را به ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "13420": {
+    "name": "شارژ شکل",
+    "description": "هر زمان که این افسر تانک یا هلیکوپتر به یک نیروی زمینی دشمن حمله می کند، <wiki|param=armor_breaking>Breach</wiki> را به سرباز هدف برای ${skill_display_num_1} اعمال می کند و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> هدف را با ${skill_preview_num_1} کاهش می دهد. می توان هر ${skill_display_num_2} یک بار راه اندازی کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Reduction"
+    }
+  },
+  "13430": {
+    "name": "بینایی تطبیقی",
+    "description": "هنگامی که این افسر در یک سرباز تانک یا هلیکوپتر است، نرخ ضربه بحرانی حمله عادی سرباز را تا ${skill_preview_num_1} افزایش می دهد. پس از طفره رفتن سرباز از یک حمله، قدرت آتش آن توسط ${skill_preview_num_2} برای ${skill_display_num_1} افزایش می یابد و تا ${skill_display_num_2} برابر می شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی",
+      "skill_preview_num_2": "قدرت آتش"
+    }
+  },
+  "13440": {
+    "name": "کلاهک سفارشی",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "13450": {
+    "name": "تریاژ مسیر",
+    "description": "هنگامی که این افسر در یک شکارچی تانک یا هلیکوپتر است، سرباز یک شانس اضافی ${skill_display_num_1} Dodge به دست می آورد. هنگامی که این افسر در یک سرباز تانک یا هلیکوپتر است، نیرو هنگام ورود به جنگ، یک <wiki|param=diminishing>diminishing</wiki> ${skill_display_num_2} برای ${skill_display_num_3}s دریافت می کند.",
+    "levelLabels": {}
+  },
+  "13510": {
+    "name": "قاب تقویت شده",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n به این سرباز افسر یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} می دهد. در حالی که این نیرو در پایگاه مستقر است، <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیروهای پادگان شما را با ${skill_display_num_3} برای ${skill_display_num_4} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "13520": {
+    "name": "دستورالعمل معمار",
+    "description": "قدرت آتش تانک ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg>Dmg Intensity</wiki> آنها را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "13530": {
+    "name": "خط تسلیم ناپذیر",
+    "description": "HP نیروی این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "13540": {
+    "name": "طرح تاکتیکی",
+    "description": "<wiki|param=normal_attack_boost>Normal Attack Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "نرمال ارتکاب ارتجاعی"
+    }
+  },
+  "13550": {
+    "name": "پروتکل گریدلاک",
+    "description": "<wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> تانک ها و هلیکوپترهای این افسر را توسط ${skill_display_num_1} و <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> آنها توسط ${skill_display_num_2} افزایش می دهد. هنگامی که این سرباز افسری در پایگاه مستقر است، <wiki|param=officerskill_resilience_base>Base Offer Skill Resilience</wiki> را با ${skill_display_num_3} و <wiki|param=normal_attack_resilience_base>Base Normal Attack Resilience</wiki> را با ${skill_display_num_4} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "13610": {
+    "name": "تاثیر زنجیره ای",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\nDmg مهارت به دشمن هدف (ضریب Dmg ${skill_preview_num_1}). هنگامی که در یک سرباز تانک یا هلیکوپتر هستید، همچنین AoE Dmg اضافی را به دشمنان دیگر تا ${skill_display_num_3} در شبکه نقشه نقشه ${skill_display_num_2} هدف (ضریب Dmg ${skill_preview_num_2}) ارسال می کند.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف ضریب AoE Dmg"
+    }
+  },
+  "13620": {
+    "name": "حذف بی رحمانه",
+    "description": "در حالی که در میدان هستید، <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> توسط ${skill_preview_num_1} و <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> توسط ${skill_preview_num_2} برای تانک یا هلیکوپتر این افسر افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "نرمال ارتکاب ارتجاعی"
+    }
+  },
+  "13630": {
+    "name": "استاد دزد",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_2} افزایش می دهد و شانس ضربه بحرانی حملات عادی و مهارت افسران را توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "13640": {
+    "name": "گربه گریس",
+    "description": "هر زمان که این افسر تانک یا هلیکوپتر وارد یک نبرد غیر محاصره شود، یک سپر برای ${skill_display_num_1} (ضریب سپر ${skill_preview_num_1}) به دست می آورد. می تواند هر ${skill_display_num_2} یک بار راه اندازی شود. سپر بلافاصله پس از درگیری با یک پایگاه دشمن حذف می شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "13650": {
+    "name": "دزدی کامل",
+    "description": "در زمان حضور در میدان، هر زمان که این افسر تانک یا سرباز هلیکوپتر به یک نیروی زمینی دشمن حمله معمولی یا مهارت Dmg انجام دهد، <wiki|param=steal_buff>Seize</wiki> را اعمال می کند و ${skill_display_num_1} Dmg Intensity و ${skill_display_num_2} Dmg Resist را از هدف ${skill_display_num_3} به دست می آورد. می تواند تا ${skill_display_num_4} بار روی هم چیده شود.",
+    "levelLabels": {}
+  },
+  "13710": {
+    "name": "نوازنده جاز",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n آسیب مهارت به دشمن (ضریب آسیب ${skill_preview_num_1}) و افزایش قدرت آتش افسر و همه نیروهای نیروی زمینی متحد در شبکه‌های نقشه نقشه ${skill_display_num_2} توسط ${skill_preview_num_2} برای ${skill_display_num_3} افزایش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "13711": {
+    "name": "نوازنده جاز",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n آسیب مهارت به دشمن (ضریب آسیب ${skill_preview_num_1}) و افزایش قدرت آتش افسر و همه نیروهای نیروی زمینی متحد در شبکه‌های نقشه نقشه ${skill_display_num_2} توسط ${skill_preview_num_2} برای ${skill_display_num_3} افزایش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "13720": {
+    "name": "شب کارناوال",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13721": {
+    "name": "شب کارناوال",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13730": {
+    "name": "نازنین سربازان",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "13731": {
+    "name": "نازنین سربازان",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "13740": {
+    "name": "شارژ مجدد رایگان",
+    "description": "هنگامی که نیروهای افسر وارد نبرد می شوند، <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> ${skill_preview_num_1} افزایش می یابد. علاوه بر این، قابلیت افسر مهارت Dmg برای افسران و همه نیروهای نیروی زمینی متحد در شبکه‌های نقشه ${skill_display_num_1} به میزان ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می‌یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر مهارت انعطاف پذیری",
+      "skill_preview_num_2": "تاب آوری افسر Skill Crit Dmg افزایش می یابد"
+    }
+  },
+  "13741": {
+    "name": "شارژ مجدد رایگان",
+    "description": "هنگامی که نیروهای افسر وارد نبرد می شوند، <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> ${skill_preview_num_1} افزایش می یابد. علاوه بر این، <wiki|param=officerskill_critical_damage_resist>Officer Skill Crit Dmg Resilience</wiki> برای افسران و تمام نیروهای نیروی زمینی متحد در داخل شبکه نقشه نقشه ${skill_display_num_1} ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر مهارت انعطاف پذیری",
+      "skill_preview_num_2": "تاب آوری افسر Skill Crit Dmg افزایش می یابد"
+    }
+  },
+  "13750": {
+    "name": "نسون دورما",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1} ثانیه\nبه دشمن آسیب مهارتی وارد می‌کند (ضریب آسیب ${skill_display_num_2}). قدرت آتش یگان افسر و همهٔ یگان‌های زمینی متحد در شعاع ${skill_display_num_3} خانه به میزان ${skill_display_num_4} برای ${skill_display_num_5} ثانیه افزایش می‌یابد. یک یگان زمینی خودی یا متحد در شعاع ${skill_display_num_6} خانه بلافاصله مهارت تاکتیکی فرمانده‌اش را روی هدف اجرا می‌کند. هر یگان می‌تواند هر ${skill_display_num_7} ثانیه یک بار این اثر را فعال کند.",
+    "levelLabels": {}
+  },
+  "13751": {
+    "name": "نسون دورما",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1} ثانیه\nبه دشمن آسیب مهارتی وارد می‌کند (ضریب آسیب ${skill_display_num_2}). قدرت آتش یگان افسر و همهٔ یگان‌های زمینی متحد در شعاع ${skill_display_num_3} خانه به میزان ${skill_display_num_4} برای ${skill_display_num_5} ثانیه افزایش می‌یابد. یک یگان زمینی خودی یا متحد در شعاع ${skill_display_num_6} خانه بلافاصله مهارت تاکتیکی فرمانده‌اش را روی هدف اجرا می‌کند. هر یگان می‌تواند هر ${skill_display_num_7} ثانیه یک بار این اثر را فعال کند.",
+    "levelLabels": {}
+  },
+  "13810": {
+    "name": "کارشناس نجات",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "13820": {
+    "name": "آب عمیق",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "13830": {
+    "name": "روح دریا",
+    "description": "<wiki|param=normal_attack_boost>Ormal Attack Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=officerskill_boost>Officer Skill Boost</wiki> توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "افسر Skill Boost Buff"
+    }
+  },
+  "13840": {
+    "name": "شکارچی گنج",
+    "description": "برای هر شبکه نقشه اضافی بین نیروهای زیردریایی این افسر و هدف، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن ${skill_preview_num_1} افزایش می یابد. برای هر شبکه نقشه اضافی بین نیروهای ناوچه ضد زیردریایی افسر و هدف، <wiki|param=amplify_dmg>Dmg Intensity</wiki> آن ${skill_preview_num_2} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "مقاومت Dmg زیردریایی در هر شبکه نقشه افزایش می یابد",
+      "skill_preview_num_2": "شدت Dmg ناوچه ضد زیردریایی در هر شبکه نقشه افزایش می یابد"
+    }
+  },
+  "13850": {
+    "name": "دزدی بزرگ",
+    "description": "شدت <wiki|param=amplify_dmg>Dmg </wiki> این افسر را با ${skill_display_num_2} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> را با ${skill_display_num_3} افزایش می دهد. هنگام رهبری یک ناوچه ضد زیردریایی، <wiki|param=amplify_dmg>Dmg Intensity</wiki> با ${skill_display_num_4} اضافی افزایش می یابد. هنگام رهبری یک سرباز زیردریایی، برد تشخیص ضد زیردریایی دشمن در برابر زیردریایی های این افسر توسط شبکه نقشه ${skill_display_num_1} کاهش می یابد.",
+    "levelLabels": {}
+  },
+  "20110": {
+    "name": "خوشه ای",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n نارنجک های ضد زره پرتاب می کند و Dmg را به دشمن می زند (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز پیاده نظام باشد، ضریب Dmg مهارت را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف ضریب Dmg"
+    }
+  },
+  "20120": {
+    "name": "بی دلهره",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "20130": {
+    "name": "تقویت کننده روحیه",
+    "description": "قدرت آتش پیاده نظام این افسری را توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "20140": {
+    "name": "تقویت کننده پناهگاه",
+    "description": "<wiki|param=bunker_dmg_resist_coefficient>Bunker Dmg Resist Coefficient</wiki> این افسران پیاده نظام را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب مقاومت Dmg انبار"
+    }
+  },
+  "20150": {
+    "name": "انتقام",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1} ثانیه \n نارنجک‌های ضد زره را پرتاب می‌کند، Dmg (ضریب Dmg ${skill_display_num_2} ) را به دشمن و <wiki|param=damage_spatter> AoE Dmg </wiki> (ضریب Dmg ${skill_display_num_4}) را به نیروهای تصادفی دشمن در ${skill_display_num_3} شبکه‌های نقشه می‌دهد. اگر این افسر در یک سرباز پیاده نظام باشد، ضریب Dmg ضربه نارنجک اولیه این مهارت را با ${skill_display_num_5} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "20210": {
+    "name": "ترور",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n دشمن را با بمباران دقیق هدف قرار می‌دهد و Dmg را به نیروهای دشمن می‌دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک گروه توپخانه باشد، ضریب Dmg مهارت را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف ضریب Dmg"
+    }
+  },
+  "20220": {
+    "name": "ضد حمله",
+    "description": "هنگامی که در پایگاه شما مستقر است، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "20230": {
+    "name": "برد بلند",
+    "description": "قدرت آتش توپخانه این افسری را توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "20240": {
+    "name": "کاریزما",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff"
+    }
+  },
+  "20250": {
+    "name": "سرزمین مادری",
+    "description": "برد موثر ارتش توپخانه این افسر را به اندازه 1 نقشه گرید افزایش می دهد (برد مؤثر نیروهای افسری را می توان تا 1 نقشه گرید افزایش داد).",
+    "levelLabels": {}
+  },
+  "20310": {
+    "name": "فرماندهی نبرد",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\nPercy به نیروهای خود الهام می‌بخشد، Dmg را به دشمن می‌دهد (ضریب Dmg ${skill_preview_num_1}) و قدرت آتش نیروهای خود را با ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "20320": {
+    "name": "مستحکم شده",
+    "description": "هنگامی که در پایگاه شما مستقر است، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "20330": {
+    "name": "افسونگر",
+    "description": "HP نیروی این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "20340": {
+    "name": "خط تامین",
+    "description": "<wiki|param=blast_guard>Blast Mitigation</wiki> نیروهای این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف کاهش انفجار"
+    }
+  },
+  "20350": {
+    "name": "آتش خط مقدم",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nPercy نیروهای خود را الهام می بخشد، Dmg را به دشمن می دهد (ضریب Dmg ${skill_display_num_2}) و قدرت آتش همه نیروهای شما را در شبکه های نقشه ${skill_display_num_3} توسط ${skill_display_num_4} برای ${skill_display_num_5} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "20410": {
+    "name": "استادکار",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مین های زمینی از پیش قرار داده شده را منفجر می کند و به دشمن آسیب می رساند (ضریب Dmg ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "20420": {
+    "name": "استاد مبدل",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "20430": {
+    "name": "بقای ناهموار",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "20440": {
+    "name": "گیاه‌شناس",
+    "description": "این سرباز افسر به طور خودکار ${skill_preview_num_1} HP را در هر ثانیه بازیابی می کند در حالی که <wiki|param=field_deployment> در میدان </wiki> و نه در جنگ مستقر شده است.",
+    "levelLabels": {
+      "skill_preview_num_1": "بازیابی میدانی"
+    }
+  },
+  "20450": {
+    "name": "چاشنی مین",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مین های زمینی از پیش قرار داده شده را منفجر می کند و Dmg را به دشمن می زند (ضریب Dmg ${skill_display_num_2}). مین های زمینی نیز <wiki|param=officer_trapped>trap</wiki> نیروهای نیروی زمینی را برای ${skill_display_num_3} ها، از حرکت آنها جلوگیری می کند.",
+    "levelLabels": {}
+  },
+  "20510": {
+    "name": "آتش اشباع",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n دشمن را با خمپاره بمباران می کند و Dmg را به دشمن می زند (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک گروه توپخانه است، <wiki|param=blast_radius>Blast Radius</wiki> خود را به ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "شعاع انفجار باف"
+    }
+  },
+  "20520": {
+    "name": "Bunker Strike",
+    "description": "در هنگام حمله به <wiki|param=fortification>Fortifications</wiki>، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "20530": {
+    "name": "پوشش بالستیک",
+    "description": "قدرت آتش توپخانه این افسری را توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "20540": {
+    "name": "مستربلستر",
+    "description": "<wiki|param=blast_radius>Blast Radius</wiki> ارتش توپخانه این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "شعاع انفجار باف"
+    }
+  },
+  "20550": {
+    "name": "طوفان شعله",
+    "description": "زمان بارگذاری نیروهای توپخانه این افسر را توسط ${skill_display_num_1} کاهش می دهد.",
+    "levelLabels": {}
+  },
+  "20610": {
+    "name": "گلایدر بی صدا",
+    "description": "<wiki|param=maneuverability>Maneuverability</wiki> و <wiki|param=stability>Stability</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگام حمله، سربازان شانس ${skill_display_num_1} برای به دست آوردن یک سپر (ضریب سپر ${skill_preview_num_2}) برای ${skill_display_num_2} دارند. می توان هر ${skill_display_num_3} زمان(های) ${skill_display_num_4} را فعال کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "مانورپذیری و پایداری باف",
+      "skill_preview_num_2": "ضریب سپر"
+    }
+  },
+  "20620": {
+    "name": "خواست سرد",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "20630": {
+    "name": "کاراپاس",
+    "description": "HP نیروی این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "20640": {
+    "name": "دوره رمز و راز",
+    "description": "<wiki|param=maneuverability>Maneuverability</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "مانورپذیری باف"
+    }
+  },
+  "20650": {
+    "name": "شب گریز",
+    "description": "هنگامی که این افسر از یک حمله طفره می رود، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> خود را به ${skill_display_num_1} برای ${skill_display_num_2} افزایش می دهد. می تواند تا ${skill_display_num_3} بار روی هم چیده شود.",
+    "levelLabels": {}
+  },
+  "20710": {
+    "name": "تقویت کننده زره",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n زره‌های این افسر را تقویت می‌کند و یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "20720": {
+    "name": "تقویت کننده آسیب",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "20730": {
+    "name": "روکش",
+    "description": "<wiki|param=blast_guard>Blast Mitigation</wiki> تانک یا هلیکوپتر این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف کاهش انفجار"
+    }
+  },
+  "20740": {
+    "name": "بدون ترس",
+    "description": "HP تانک یا هلیکوپتر این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آنها را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "20750": {
+    "name": "غیر قابل نفوذ",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n زره این افسر را تقویت می کند و به آن یک سپر (ضریب سپر ${skill_display_num_2}) برای ${skill_display_num_3} می دهد. هنگامی که نیروها در پایگاه مستقر هستند، <wiki|param=officerskill_resilience_base>Base Offer Skill Resilience</wiki> را با ${skill_display_num_4} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "20810": {
+    "name": "انفجار زنجیره ای",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n بارهای انفجاری پرتاب می کند و Dmg را به دشمن می اندازد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز پیاده نظام باشد، ضریب Dmg مهارت های بازیافتی در <wiki|param=fortification>Fortifications</wiki> را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف ضریب Dmg"
+    }
+  },
+  "20820": {
+    "name": "آموزش نارنجک",
+    "description": "در هنگام حمله به <wiki|param=fortification>Fortifications</wiki>، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "20830": {
+    "name": "قلعه پیاده روی",
+    "description": "HP نیروی این افسر را ${skill_preview_num_1} افزایش می دهد اما سرعت سرباز آن را ${skill_display_num_1} کاهش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "20840": {
+    "name": "بهترین تخلف",
+    "description": "قدرت آتش پیاده نظام این افسری را توسط ${skill_preview_num_1} افزایش می دهد. در حالت Bunker، قدرت آتش پیاده نظام را با ${skill_preview_num_2} اضافی افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "قدرت آتش اضافی"
+    }
+  },
+  "20850": {
+    "name": "اتهام نقض",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n تخریب، پرتاب مواد منفجره به سمت نیروهای دشمن، ارسال Dmg به دشمن (ضریب Dmg ${skill_display_num_2}) را انجام می دهد. اگر این افسر در یک سرباز پیاده نظام باشد، ضریب Dmg مهارت های بازیافتی در <wiki|param=fortification>Fortifications</wiki> را با ${skill_display_num_3} افزایش می دهد. مواد منفجره پرتاب شده پس از ${skill_display_num_4} دوباره منفجر می شود و <wiki|param=damage_spatter>AoE Dmg</wiki> را به هدف و تمام نیروهای دشمن در 1 Map Grid (ضریب Dmg ${skill_display_num_5}) می رساند. Dmg انفجار دوم با ${skill_display_num_6} برای هر ضربه اضافی سرباز کاهش می یابد.",
+    "levelLabels": {}
+  },
+  "20910": {
+    "name": "آتش اشباع",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nآتش توپخانه از آسمان می بارد و Dmg را به دشمن می رساند (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک گروه توپخانه است، <wiki|param=blast_boost>Blast Boost</wiki> خود را به ${skill_preview_num_2} برای ${skill_display_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "Blast Boost Buff"
+    }
+  },
+  "20920": {
+    "name": "تسلیم ناپذیر",
+    "description": "HP توپخانه این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "20930": {
+    "name": "نبرد اسکار",
+    "description": "قدرت آتش توپخانه این افسری را توسط ${skill_preview_num_1} افزایش می دهد. اگر این افسر در یک گروه موشک پرتاب باشد، این مهارت قدرت شلیک را با ${skill_display_num_1} اضافی افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "20940": {
+    "name": "قتل عام",
+    "description": "هر زمان که این افسر یک واحد دشمن را می کشد، فرصت ${skill_preview_num_1} دارد تا زمان آماده سازی مهارت های خود را با ${skill_display_num_1} کوتاه کند. این مهارت را می توان در زمان ${skill_display_num_3} هر ${skill_display_num_2} فعال کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "شانس"
+    }
+  },
+  "20950": {
+    "name": "شهاب های شعله ور",
+    "description": "حملات این ارتش توپخانه افسری دارای شانس ${skill_display_num_1} برای وارد کردن <wiki|param=officer_burning>Burning</wiki> به هدف برای ${skill_display_num_3} (ضریب Dmg ${skill_display_num_2}) است.",
+    "levelLabels": {}
+  },
+  "21010": {
+    "name": "قاتل بدنه هواپیما",
+    "description": "در حالی که این گروه افسری جنگنده در حال نبرد با نیروهای نیروی هوایی دشمن است، Dmg را به دشمن می زند (ضریب Dmg ${skill_preview_num_1}) و شانس ${skill_display_num_2} دارد تا هر ${skill_display_num_1} به خود Dmg بدهد (ضریب Dmg ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "21020": {
+    "name": "غریزه قاتل",
+    "description": "قدرت شلیک این سرباز هواپیمای جنگنده افسری را با ${skill_preview_num_1} و <wiki|param=intercept>Intercept</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "رهگیری باف"
+    }
+  },
+  "21030": {
+    "name": "وحشیانه",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "21040": {
+    "name": "خونخواهی خاموش شده",
+    "description": "این سرباز هواپیمای جنگنده افسر شانس ${skill_display_num_1} برای بازیابی HP پس از کشتن یک واحد دشمن (ضریب شفا ${skill_preview_num_1}) دارد. می تواند هر ${skill_display_num_2} یک بار فعال شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب شفا"
+    }
+  },
+  "21050": {
+    "name": "ستاره در حال سقوط",
+    "description": "هنگام نبرد جنگندهٔ این افسر با یگان هوایی دشمن، هر ${skill_display_num_1} ثانیه به دشمن آسیب وارد می‌کند (ضریب آسیب ${skill_display_num_2}). با احتمال ${skill_display_num_3} سرعت پرواز دشمن را به میزان ${skill_display_num_4} برای ${skill_display_num_5} ثانیه کاهش می‌دهد و با احتمال ${skill_display_num_6} به خودش آسیب می‌زند (ضریب آسیب ${skill_display_num_7}).",
+    "levelLabels": {}
+  },
+  "21110": {
+    "name": "پنجه ببر",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n با موشک‌های ${skill_display_num_2} تا ${skill_display_num_3} تماس می‌گیرد و Dmg را به دشمن می‌رساند (ضریب Dmg ${skill_preview_num_1} در هر موشک).",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "21120": {
+    "name": "دفاع از ملت",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} افزایش می دهد. وقتی در <wiki|param=active_alliance_territory>Active Alliance Territory</wiki> هستید، یک ${skill_display_num_1} اضافی قدرت آتش را افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "21130": {
+    "name": "فقط علت",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "21140": {
+    "name": "اپراتور کهنه کار",
+    "description": "این افسر به طور خودکار ${skill_preview_num_1} HP را در هر ثانیه بازیابی می کند در حالی که <wiki|param=field_deployment> در میدان </wiki> و نه در جنگ مستقر شده است.",
+    "levelLabels": {
+      "skill_preview_num_1": "بازیابی میدانی"
+    }
+  },
+  "21150": {
+    "name": "ببر را رها کن",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n با مجموعه‌ای از موشک‌های ${skill_display_num_2} تماس می‌گیرد و Dmg را به دشمن می‌رساند (ضریب Dmg ${skill_display_num_3} برای هر موشک).",
+    "levelLabels": {}
+  },
+  "21210": {
+    "name": "شارژ سواره نظام",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> خود را به ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "نرمال ارتکاب ارتجاعی"
+    }
+  },
+  "21220": {
+    "name": "آموزش جهنمی",
+    "description": "HP تانک یا هلیکوپتر این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آنها را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "21230": {
+    "name": "دریل های دراکونی",
+    "description": "سرعت تانک ها و هلیکوپترهای این افسری را ${skill_preview_num_1} و سرعت تمرین آنها را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "سرباز سرعت بوف",
+      "skill_preview_num_2": "سرعت تمرین"
+    }
+  },
+  "21240": {
+    "name": "حتی کیلد",
+    "description": "هنگامی که این افسر تانک یا هلیکوپتر توسط یک مهارت مورد حمله قرار می گیرد، آنها یک شانس ${skill_display_num_1} برای کاهش Dmg دریافت شده توسط ${skill_preview_num_1} دارند. می توان هر ${skill_display_num_2} یک بار راه اندازی کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "کاهش DMG مهارت"
+    }
+  },
+  "21250": {
+    "name": "جنگ زندگی است",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> تانک یا هلیکوپتر این افسر را با ${skill_display_num_1} افزایش می دهد. هر زمان که نیرو وارد نبرد می شود زمانی که <wiki|param=field_deployment> در میدان </wiki> مستقر می شود، یک سپر (ضریب سپر ${skill_display_num_2}) برای ${skill_display_num_3} به دست می آورد.",
+    "levelLabels": {}
+  },
+  "21310": {
+    "name": "Loaded For Bear",
+    "description": "<wiki|param=bombing_efficiency>Bombing Efficiency</wiki> این افسر افسر را با ${skill_preview_num_1} افزایش می دهد. علاوه بر این، هر بار بمباران، Dmg مهارت بیشتری را به اهداف خود می دهد (ضریب Dmg ${skill_preview_num_2}). Dmg مهارت به ازای هر ضربه اضافی به هدف ${skill_display_num_1} کاهش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف بازدهی بمباران",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "21320": {
+    "name": "تداخل الکترونیکی",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "21330": {
+    "name": "برخاست سریع",
+    "description": "<wiki|param=maneuverability>Maneuverability</wiki> این افسران بمب افکن را توسط ${skill_preview_num_1} و سرعت کروز آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "مانورپذیری باف",
+      "skill_preview_num_2": "کروز سرعت بوف"
+    }
+  },
+  "21340": {
+    "name": "ایجاد یک اسپلش",
+    "description": "قدرت آتش بمب افکن های این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "21350": {
+    "name": "مرگ از بالا",
+    "description": "<wiki|param=bombing_efficiency>Bombing Efficiency</wiki> این افسر بمب افکن را توسط ${skill_display_num_1} افزایش می دهد. علاوه بر این، هر بار بمباران، Dmg مهارت بیشتری را به اهداف خود می دهد (ضریب Dmg ${skill_display_num_2}). Dmg مهارت به ازای هر ضربه اضافی به هدف ${skill_display_num_3} کاهش می یابد.",
+    "levelLabels": {}
+  },
+  "21410": {
+    "name": "رهیاب جنگل",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nاین سرباز افسر یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} به دست می آورد. اگر این افسر در یک سرباز پیاده نظام باشد، ضریب سپر مهارت ${skill_display_num_3} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "21420": {
+    "name": "راهنمای بقا",
+    "description": "<wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "21430": {
+    "name": "سنگرهای پنهان",
+    "description": "HP نیروی پیاده نظام افسری را با ${skill_preview_num_1} و <wiki|param=blast_guard>Blast Mitigation</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "باف کاهش انفجار"
+    }
+  },
+  "21440": {
+    "name": "پشتیبانی سریع",
+    "description": "هر زمان که نیروهای پیاده نظام این افسر وارد نبرد می شوند، قدرت آتش خود و تا 2 سرباز نیروی زمینی دوستانه در نزدیکی خود را با ${skill_preview_num_1} برای ${skill_display_num_1} افزایش می دهند.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "21450": {
+    "name": "یک روز دیگر زندگی کن",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> نیروهای پیاده نظام افسری را با ${skill_display_num_1} افزایش می دهد. به ازای هر ${skill_display_num_2} HP که سرباز از دست می دهد، مقاومت Dmg آن با ${skill_display_num_3} اضافی (تا ${skill_display_num_4}) افزایش می یابد.",
+    "levelLabels": {}
+  },
+  "21510": {
+    "name": "نمایش قدرت",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، شانس خود را برای فرود <wiki|param=officer_critical>Critical Strike</wiki> با حملات معمولی توسط ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "نرخ ضربه بحرانی"
+    }
+  },
+  "21520": {
+    "name": "تحرک تاکتیکی",
+    "description": "قدرت آتش تانک ها و هلیکوپترهای این افسر را توسط ${skill_preview_num_1} افزایش می دهد. اگر این افسر در یک گروه تانک سبک باشد، قدرت آتش آن با ${skill_preview_num_2} اضافی افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "21530": {
+    "name": "ادغام به سایه ها",
+    "description": "<wiki|param=normal_attack_boost>Ormal Attack Boost</wiki> این افسر را با ${skill_preview_num_1} و شانس فرود <wiki|param=officer_critical>Critical Strike</wiki> را با حملات عادی توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "نرخ ضربه بحرانی"
+    }
+  },
+  "21540": {
+    "name": "خصومت",
+    "description": "هر زمان که تانک یا هلیکوپتر این افسر یک <wiki|param=officer_critical>Critical Strike</wiki> را با حملات عادی خود فرود آورد، <wiki|param=amplify_dmg>Dmg Intensity</wiki> آن را به ${skill_preview_num_1} برای ${skill_display_num_1} افزایش می دهد. می تواند تا ${skill_display_num_2} بار روی هم چیده شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "21550": {
+    "name": "راپیر را از غلاف خارج کنید",
+    "description": "هر زمان که تانک یا هلیکوپتر این افسر یک <wiki|param=officer_critical>Critical Strike</wiki> را با حملات معمولی خود فرود آورد، <wiki|param=amplify_dmg>Dmg Intensity</wiki> آن را به ${skill_display_num_1} برای ${skill_display_num_2} افزایش می دهد. این افکت می تواند تا ${skill_display_num_3} بار روی هم قرار گیرد. در حداکثر پشته‌ها، سرباز هر زمان که یک ضربه بحرانی (ضریب Dmg ${skill_display_num_4}) می‌گیرد، Dmg مهارت بیشتری می‌دهد. این اثر را می توان یک بار در هر ${skill_display_num_5} فعال کرد.",
+    "levelLabels": {}
+  },
+  "21610": {
+    "name": "برنامه های افزودنی غیرمجاز",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n به این سرباز افسر یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} می دهد. اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> خود را به ${skill_preview_num_2} برای ${skill_display_num_3} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "21620": {
+    "name": "حفاظت از عالم اموات",
+    "description": "<wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگامی که نیروها در پایگاه مستقر هستند، <wiki|param=normal_attack_resilience_base>Base Normal Attack Resilience</wiki> را به ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال ارتکاب ارتجاعی",
+      "skill_preview_num_2": "نرمال ارتکاب ارتجاعی"
+    }
+  },
+  "21630": {
+    "name": "آرسنال بی ته",
+    "description": "قدرت آتش تانک ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} و HP آنها را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "21640": {
+    "name": "سکه شانس",
+    "description": "هر زمان که این افسر ارتش حمله می کند، او در هر ${skill_display_num_1} یک سکه می زند. اگر سکه رو به بالا فرود آید، شدت <wiki|param=amplify_dmg>Dmg نیرو </wiki> را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> را با ${skill_preview_num_2} افزایش می‌دهد. این افکت می تواند تا ${skill_display_num_2} بار روی هم قرار گیرد و پس از ترک مبارزه منقضی شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "21650": {
+    "name": "سلطان قاچاقچی",
+    "description": "هنگامی که این افسر در پایگاه شما مستقر است، <wiki|param=officerskill_resilience_base>Base Officer Skill Resilience</wiki> را با ${skill_display_num_1} و نرخ بازیابی پایه HP را با ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "21710": {
+    "name": "تعقیب خاموش",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر هیچ دشمنی در 1 Map Grid از نیروهای افسری نباشد، Dmg مهارت اضافی را به هدف ارسال می کند (ضریب Dmg ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "21711": {
+    "name": "تعقیب خاموش",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر هیچ دشمنی در 1 Map Grid از نیروهای افسری نباشد، Dmg مهارت اضافی را به هدف ارسال می کند (ضریب Dmg ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "21720": {
+    "name": "اینتل مستر",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. در حالی که در میدان حضور دارید، <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیروهای آنها با ${skill_preview_num_2} اضافی افزایش یافته است.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "21721": {
+    "name": "اینتل مستر",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. در حالی که در میدان حضور دارید، <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیروهای آنها با ${skill_preview_num_2} اضافی افزایش یافته است.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "21730": {
+    "name": "اتصالات مخفی",
+    "description": "<wiki|param=normal_attack_boost>Ormal Attack Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=officerskill_boost>Officer Skill Boost</wiki> توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "افسر Skill Boost Buff"
+    }
+  },
+  "21731": {
+    "name": "اتصالات مخفی",
+    "description": "<wiki|param=normal_attack_boost>Ormal Attack Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=officerskill_boost>Officer Skill Boost</wiki> توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "افسر Skill Boost Buff"
+    }
+  },
+  "21740": {
+    "name": "تسلط مرگبار",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "21741": {
+    "name": "تسلط مرگبار",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "21750": {
+    "name": "جبهه خاموش",
+    "description": "زمان آماده سازی: ${skill_display_num_1} ثانیه \n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_display_num_2}). اگر هیچ دشمنی در 1 Map Grid از این افسر نباشد، Dmg مهارت اضافی را به آن دشمن می دهد (ضریب Dmg ${skill_display_num_3}). \n یک حمله هوایی را فراخوانی می کند و <wiki|param=damage_spatter> AoE </wiki> Dmg (ضریب Dmg ${skill_display_num_6} ) را به حداکثر ${skill_display_num_5} دشمنان در ${skill_display_num_4} Map Grids از هدف اولیه می رساند. AoE Dmg نمی‌تواند از ${skill_display_num_7} حداکثر HP دشمن تجاوز کند.",
+    "levelLabels": {}
+  },
+  "21751": {
+    "name": "جبهه خاموش",
+    "description": "زمان آماده سازی: ${skill_display_num_1} ثانیه \n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_display_num_2}). اگر هیچ دشمنی در 1 Map Grid از این افسر نباشد، Dmg مهارت اضافی را به آن دشمن می دهد (ضریب Dmg ${skill_display_num_3}). \n یک حمله هوایی را فراخوانی می کند و <wiki|param=damage_spatter> AoE </wiki> Dmg (ضریب Dmg ${skill_display_num_6} ) را به حداکثر ${skill_display_num_5} دشمنان در ${skill_display_num_4} Map Grids از هدف اولیه می رساند. AoE Dmg نمی‌تواند از ${skill_display_num_7} حداکثر HP دشمن تجاوز کند.",
+    "levelLabels": {}
+  },
+  "21810": {
+    "name": "ایستادگی جسورانه",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n برای حمله هوایی، ارسال Dmg به دشمن (ضریب Dmg ${skill_preview_num_1}) فراخوان می‌دهد. اگر هدف بیش از ${skill_display_num_2} HP باقی مانده باشد، حمله هوایی Dmg اضافی (ضریب Dmg ${skill_preview_num_2}) دریافت می کند.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "21820": {
+    "name": "دفاع نهایی",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> کشتی های جنگی این افسر را توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff"
+    }
+  },
+  "21830": {
+    "name": "قلعه اقیانوس",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "21840": {
+    "name": "ضد سالوو",
+    "description": "<wiki|param=intercept_ability_show>Missile Defense</wiki> کشتی های جنگی این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "دفاع موشکی باف"
+    }
+  },
+  "21850": {
+    "name": "موج شکن",
+    "description": "هر زمان که این افسر یک واحد دشمن را می کشد، شانس ${skill_display_num_1} دارد تا زمان آماده سازی مهارت های خود را 1 ثانیه کوتاه کند. این مهارت را می توان یک بار در هر ${skill_display_num_2} فعال کرد.",
+    "levelLabels": {}
+  },
+  "21910": {
+    "name": "کنترل هوشمند",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک گروه توپخانه باشد، این مهارت دارای شانس ${skill_preview_num_2} است که زمان آماده سازی مهارت های افسری سربازان خود را 1 ثانیه کاهش دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "شانس"
+    }
+  },
+  "21920": {
+    "name": "پروتکل های اتوماسیون",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "21930": {
+    "name": "او بمب",
+    "description": "در هنگام حمله به <wiki|param=fortification>Fortifications</wiki>، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "21940": {
+    "name": "موقعیت های مستحکم",
+    "description": "شدت <wiki|param=amplify_dmg>Dmg</wiki> ارتش توپخانه این افسر به ${skill_preview_num_1} افزایش می یابد. اگر این افسر در یک گروه موشک پرتاب باشد، شدت Dmg نیرو با ${skill_preview_num_2} اضافی افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "21950": {
+    "name": "اعتصاب نابودی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_display_num_2}). اگر هدف یک <wiki|param=fortification>Fortification</wiki> (ضریب Dmg ${skill_display_num_3}) باشد، Dmg مهارت اضافی را ارائه می دهد. اگر این افسر در یک گروه توپخانه باشد، این مهارت شانس ${skill_display_num_4} را دارد که زمان آماده سازی مهارت های افسری نیروهای خود را به میزان 1 ثانیه کاهش دهد.",
+    "levelLabels": {}
+  },
+  "22010": {
+    "name": "دیوار آهنی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n به این سرباز افسر یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} می دهد. اگر این افسر در یک گروه تانک فوق سنگین باشد، <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> سرباز را با ${skill_preview_num_2} برای ${skill_display_num_3} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر",
+      "skill_preview_num_2": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "22020": {
+    "name": "هسته فولادی",
+    "description": "HP تانک ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "22030": {
+    "name": "صفحات تقویت شده",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> تانک یا هلیکوپتر این افسر را با ${skill_preview_num_1} در هنگام آسیب دیدن از نیروهای پادگان افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "22040": {
+    "name": "رگبار سنگین",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "22050": {
+    "name": "محاصره شکن",
+    "description": "Dmg قلم گرفته شده توسط این افسر تانک یا هلیکوپتر توسط ${skill_display_num_1} برای ${skill_display_num_2} ها هنگام ورود به جنگ کاهش می یابد.",
+    "levelLabels": {}
+  },
+  "22110": {
+    "name": "هدف قفل شده است",
+    "description": "این نیروی افسری بمب افکن با هر بار بمباران، Dmg مهارت را به هدف می پردازد (ضریب Dmg ${skill_preview_num_1}).",
+    "levelLabels": {
+      "skill_preview_num_1": "باف ضریب Dmg"
+    }
+  },
+  "22120": {
+    "name": "بمب نفوذی",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "22130": {
+    "name": "حمله هوایی متمرکز",
+    "description": "قدرت آتش بمب افکن های این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "22140": {
+    "name": "مهاجم مصمم",
+    "description": "هنگامی که این افسر بمب افکن مورد حمله قرار می گیرد، شانس ${skill_display_num_1} برای به دست آوردن یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} ها را دارد. هر ${skill_display_num_3} یک بار می تواند راه اندازی شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "22150": {
+    "name": "اجرای دقیق",
+    "description": "این نیروی افسری بمب افکن با هر بار بمباران، Dmg مهارت را به هدف می پردازد (ضریب Dmg ${skill_display_num_1}). برای هر یک از نیروهای دشمن که هدف را احاطه کرده اند، Dmg مهارت اضافی می دهد (ضریب Dmg ${skill_display_num_2}).",
+    "levelLabels": {}
+  },
+  "22210": {
+    "name": "راه قصاص",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). سپس این مهارت Dmg اضافی را بر اساس فاصله بین نیروهای افسر و هدف (ضریب ${skill_display_num_2} Dmg برای هر شبکه نقشه اضافی فاصله) نشان می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف ضریب Dmg"
+    }
+  },
+  "22220": {
+    "name": "سلووس های بی امان",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> ارتش توپخانه این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگام حمله به نیروهای دشمن <wiki|param=field_deployment> در میدان </wiki>، شدت Dmg با ${skill_preview_num_2} اضافی افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "22230": {
+    "name": "سلطه دوگانه",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "22240": {
+    "name": "اورتور تلافی",
+    "description": "هنگامی که نیروهای توپخانه افسری توسط یک مهارت مورد حمله قرار می گیرند، شانس ${skill_display_num_1} برای کاهش Dmg از این حمله توسط ${skill_preview_num_1} را دارند. می توان هر ${skill_display_num_2} یک بار راه اندازی کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "کاهش DMG مهارت"
+    }
+  },
+  "22250": {
+    "name": "رگبار انتقام",
+    "description": "اگر این افسر در یک گروه توپخانه باشد، هر رگبار شلیک شده توسط نیرو یک شانس ${skill_display_num_1} برای ارسال مهارت اضافی Dmg (ضریب Dmg ${skill_display_num_2}) به سرباز هدف دارد. این اثر را می توان یک بار در هر ${skill_display_num_3} فعال کرد.",
+    "levelLabels": {}
+  },
+  "22310": {
+    "name": "مسیر طوفان",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). هنگامی که در یک سرباز توپخانه هستید، همچنین AoE Dmg اضافی را به هدف و تا دشمنان ${skill_display_num_3} در شبکه های نقشه ${skill_display_num_2} (ضریب Dmg ${skill_preview_num_2}) ارسال می کند.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "22320": {
+    "name": "ضربات اندازه گیری شده",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "22330": {
+    "name": "هایلندرز گریت",
+    "description": "در حین حضور در میدان، Skill Casting Speed توسط ${skill_preview_num_1} و Critical Strike توسط ${skill_preview_num_2} برای حملات عادی و مهارت های افسری این افسر افسر افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "مهارت های افسر سرعت بازیگری",
+      "skill_preview_num_2": "نرخ ضربه بحرانی"
+    }
+  },
+  "22340": {
+    "name": "افق های وسیع",
+    "description": "Dmg حیاتی را با ${skill_preview_num_1} برای حملات عادی و مهارت‌های افسران ارتش توپخانه این افسر افزایش می‌دهد. Dmg بحرانی را به ازای هر شبکه نقشه اضافی ${skill_display_num_1} بین نیرو و هدفش، ${skill_display_num_2} اضافی افزایش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg بحرانی"
+    }
+  },
+  "22350": {
+    "name": "Grim Resolve",
+    "description": "<wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> ارتش توپخانه این افسر را توسط ${skill_display_num_1} و سرعت سرباز آن را با ${skill_display_num_2} افزایش می دهد. پس از ورود به نبرد، به سربازان یک سپر (ضریب سپر ${skill_display_num_3}) برای ${skill_display_num_4} می دهد. می تواند هر ${skill_display_num_5} یک بار راه اندازی شود.",
+    "levelLabels": {}
+  },
+  "22410": {
+    "name": "حلقه داغ",
+    "description": "هنگامی که این افسر در یک گروه هواپیمای جنگنده است، نرخ حمله معمولی و ضربات بحرانی مهارت سربازان را تا ${skill_preview_num_1} افزایش می‌دهد و در هنگام نبرد هر ${skill_display_num_1} (ضریب Dmg ${skill_preview_num_2}) به هدف می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "22420": {
+    "name": "لغو سیستم",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "22430": {
+    "name": "خلبان با استعداد",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "نرمال اتک بوست باف"
+    }
+  },
+  "22440": {
+    "name": "شکستگی فایروال",
+    "description": "هنگامی که این افسر در یک گروه هواپیمای جنگنده است، قدرت آتش سربازان را با ${skill_preview_num_1} افزایش می دهد. هر زمان که سرباز به Skill Dmg می پردازد، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> هدف را به ${skill_preview_num_2} برای ${skill_display_num_1} کاهش می دهد. هر هواپیمای جنگنده می تواند این اثر را در زمان ${skill_display_num_3} در هر ${skill_display_num_2} ایجاد کند و تا ${skill_display_num_4} بار روی هم قرار گیرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "Dmg Resist Reduction"
+    }
+  },
+  "22450": {
+    "name": "تزریق بار",
+    "description": "هنگامی که این افسر در یک گروه هواپیمای جنگنده است، مقاومت Dmg سرباز را با ${skill_display_num_1} افزایش می دهد. هر زمان که سرباز با مهارت افسری یا حمله معمولی ضربه ای بحرانی می زند، شدت Dmg آن را به ${skill_display_num_2} برای ${skill_display_num_3} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "22510": {
+    "name": "مرثیه آژیر",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n اژدرها را به سمت دشمن پرتاب می کند، مهارت Dmg را 3 بار برخورد می کند (ضریب Dmg ${skill_preview_num_1})، که هر ضربه ${skill_display_num_2} از هم فاصله دارد. هنگامی که این افسر به عنوان دستیار یک سرباز خدمت می کند، ضریب Dmg این مهارت به میزان ${skill_display_num_3} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "22520": {
+    "name": "ناوبری فانتوم",
+    "description": "<wiki|param=normal_attack_boost>Normal Attack Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "نرمال ارتکاب ارتجاعی"
+    }
+  },
+  "22530": {
+    "name": "اکو آبیسال",
+    "description": "قدرت آتش این افسران را با ${skill_preview_num_2} افزایش می دهد و شانس ضربه بحرانی را برای مهارت های مورد استفاده افسران در سرباز توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "22540": {
+    "name": "شکست عمیق",
+    "description": "هنگامی که این افسر به یک دشمن حمله می کند، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> هدف را به ${skill_preview_num_1} برای ${skill_display_num_1} کاهش می دهد. همچنین <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Reduction",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "22550": {
+    "name": "فشار دادن Current",
+    "description": "هر زمان که این افسر یک ضربه حیاتی با مهارت افسری دریافت کند، Dmg حیاتی مهارت های این افسر را با ${skill_display_num_1} برای ${skill_display_num_2} افزایش می دهد. می تواند تا ${skill_display_num_3} بار روی هم چیده شود.",
+    "levelLabels": {}
+  },
+  "22610": {
+    "name": "محاصره شعله ور",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n نیروهای توپخانه افسری <wiki|param=order_26_hot_state>Blazing</wiki> را برای ${skill_display_num_2} بدست می آورند. پس از یک حمله عادی، <wiki|param=officer_burning>Burn</wiki> (ضریب آسیب ${skill_preview_num_1}) را برای ${skill_display_num_3} اعمال می کند. حداکثر هر ${skill_display_num_4} یک بار فعال می شود. در اولین حمله علیه یک سرباز، نیروهای توپخانه افسر بلافاصله <wiki|param=order_26_hot_state>Blazing</wiki> را برای ${skill_display_num_5} بدست می آورند. (اثر Blazing بلافاصله قبل از حمله به یک پایگاه حذف می شود.)",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "22620": {
+    "name": "دور آتش زا",
+    "description": "نیروی توپخانه افسر <wiki|param=amplify_dmg>Dmg Intensity</wiki> ${skill_preview_num_1} افزایش می یابد. ضریب آسیب <wiki|param=officer_burning>Burn</wiki> با ${skill_preview_num_2} اضافی افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "سوزاندن Dmg Buff"
+    }
+  },
+  "22630": {
+    "name": "بیکن هدف",
+    "description": "زمان بارگذاری نیروهای توپخانه افسر به ${skill_preview_num_1} کاهش می یابد و <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> ${skill_preview_num_2} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "کاهش زمان بارگذاری",
+      "skill_preview_num_2": "نرمال ارتکاب ارتجاعی"
+    }
+  },
+  "22640": {
+    "name": "چشم کوران",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "22650": {
+    "name": "آسمان شکن",
+    "description": "برد موثر نیروهای توپخانه افسر با یک شبکه نقشه نقشه ${skill_display_num_1} اضافی (تا حداکثر ${skill_display_num_1} Map Grid) افزایش می یابد.",
+    "levelLabels": {}
+  },
+  "22710": {
+    "name": "سرعت کلید است",
+    "description": "هر گاه به این افسران افسر هواپیمای جنگنده حمله شود، یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_1} به دست می آورد. می توان هر ${skill_display_num_2} یک بار راه اندازی کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "22720": {
+    "name": "فانتوم در ابرها",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "22730": {
+    "name": "رالی استاد",
+    "description": "<wiki|param=normal_attack_resilience> انعطاف پذیری حمله عادی </wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال ارتکاب ارتجاعی",
+      "skill_preview_num_2": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "22740": {
+    "name": "قهرمان مسابقه",
+    "description": "افسر Fighter Plane Troop <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> با ${skill_preview_num_1} افزایش می یابد و اثر آهسته با ${skill_preview_num_2} کاهش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "کاهش آهسته"
+    }
+  },
+  "22750": {
+    "name": "نور زودگذر",
+    "description": "نرخ Dodge سربازان هواپیمای جنگنده افسر به ${skill_display_num_1} افزایش می یابد. پس از هر جاخالی، <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> ${skill_display_num_2} برای ${skill_display_num_3} افزایش می‌یابد و تا ${skill_display_num_4} برابر می‌شود.",
+    "levelLabels": {}
+  },
+  "22810": {
+    "name": "لشکر زرهی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nاین سرباز افسر یک سپر (ضریب سپر ${skill_preview_num_1}) به دست می آورد و قدرت آتش این نیرو را ${skill_display_num_2} برای ${skill_display_num_3} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "22820": {
+    "name": "جلد موبایل",
+    "description": "HP نیروی این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "22830": {
+    "name": "فرمانده تانک",
+    "description": "<wiki|param=firing_accuracy> دقت شلیک</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف دقت شلیک",
+      "skill_preview_num_2": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "22840": {
+    "name": "سرکوب کامل",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "22850": {
+    "name": "خارج از راه من!",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n به این افسر یک سپر می‌دهد (ضریب سپر ${skill_display_num_2})، و قدرت آتش آن و تمام نیروهای نیروی زمینی متحد در شعاع شبکه ${skill_display_num_3} را با ${skill_display_num_4} افزایش می‌دهد. برای ${skill_display_num_5} دوام دارد.",
+    "levelLabels": {}
+  },
+  "22911": {
+    "name": "قضاوت سیاه",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n یک بار Dmg مهارت را به دشمن می‌دهد (ضریب Dmg ${skill_preview_num_1}). هنگامی که با یک سرباز توپخانه به عنوان کاپیتان پادگان می شود، اثر حمله پیشگیرانه <wiki|param=lock_first_prepare_time></wiki> را به دست می آورد: زمان آماده سازی اولین مهارت افسر در ${skill_display_num_2} ثابت می شود و دیگر تحت تأثیر سایر اثرات کاهشی قرار نمی گیرد. پس از اولین بازیگری، زمان آماده سازی بعدی به ${skill_display_num_1} ها برمی گردد و می توان با افکت های دیگر آن را کاهش داد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "22921": {
+    "name": "تحمل صفر",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگام حمله به دشمن با یک سپر فعال، <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیرو را با ${skill_preview_num_2} اضافی افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "22931": {
+    "name": "حداکثر هشدار",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "22941": {
+    "name": "مجازات توپخانه",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> ارتش توپخانه این افسر را توسط ${skill_preview_num_1} و <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "نرمال اتک بوست باف"
+    }
+  },
+  "22951": {
+    "name": "حکم نهایی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n یک بار Dmg مهارت را به دشمن می دهد (ضریب Dmg ${skill_display_num_2}). هنگامی که با یک سرباز توپخانه مستقر می شوید، <wiki|param=damage_spatter>AoE Dmg</wiki> تا ${skill_display_num_3} نیروهای اضافی را در محدوده حمله وارد می کند (ضریب Dmg ${skill_display_num_4}؛ این آسیب نمی تواند از ${skill_display_num_5} حداکثر HP هدف تجاوز کند). هنگامی که با یک سرباز توپخانه به عنوان کاپیتان پادگان می شود، اثر <wiki|param=lock_first_prepare_time>Preemptive Assault</wiki> را به دست می آورد: زمان آماده سازی اولین مهارت افسر در ${skill_display_num_6} ثابت است و دیگر تحت تأثیر سایر اثرات کاهشی قرار نمی گیرد. پس از اولین بازیگری، زمان آماده سازی بعدی به ${skill_display_num_1} ها برمی گردد و می توان با افکت های دیگر آن را کاهش داد.",
+    "levelLabels": {}
+  },
+  "30110": {
+    "name": "شوالیه شجاعت",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n رگبار گلوله های تانک را شلیک می کند و Dmg را به دشمن می رساند (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، ضریب Dmg این مهارت را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف ضریب Dmg"
+    }
+  },
+  "30120": {
+    "name": "اراده آهنین",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "30130": {
+    "name": "منفجر کننده",
+    "description": "قدرت آتش تانک ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "30140": {
+    "name": "بالستیک",
+    "description": "قلم Dmg این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "قلم Dmg Buff"
+    }
+  },
+  "30150": {
+    "name": "استاد جنگ",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> تانک و هلیکوپتر این افسر را در حین مبارزه با ${skill_display_num_1} افزایش می دهد. هیچ تاثیری در خارج از جنگ ندارد.",
+    "levelLabels": {}
+  },
+  "30210": {
+    "name": "رعد و برق",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}) و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این سرباز افسر را با ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "30220": {
+    "name": "Psywar",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "30230": {
+    "name": "استاد تاکتیکی",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "30240": {
+    "name": "تیراندازی دقیق",
+    "description": "قلم Dmg این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "قلم Dmg Buff"
+    }
+  },
+  "30250": {
+    "name": "فانتوم پاور",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n به سرباز دشمن آسیب وارد می‌کند (ضریب Dmg ${skill_display_num_2}) و <wiki|param=armor_breaking>Breach</wiki> را اعمال می‌کند و مقاومت Dmg نیروهای هدف را ${skill_display_num_3} برای ${skill_display_num_4} کاهش می‌دهد. علاوه بر این، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_display_num_5} برای ${skill_display_num_6} افزایش می دهد و سرعت سربازی آن را با ${skill_display_num_7} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "30310": {
+    "name": "Femme Fatale",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n یک بمب فلش را به سمت دشمن پرتاب می کند، Dmg را به هدف می زند (ضریب Dmg ${skill_preview_num_1}) و زمان آماده سازی مهارت افسران خود را 1 ثانیه افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "30320": {
+    "name": "ضعف هدفمند",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "30330": {
+    "name": "سرعت شیطان",
+    "description": "سرعت این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "سرباز سرعت بوف"
+    }
+  },
+  "30340": {
+    "name": "مراقبت رزمی",
+    "description": "این سرباز افسر به طور خودکار ${skill_preview_num_1} HP را در هر ثانیه بازیابی می کند در حالی که <wiki|param=field_deployment> در میدان </wiki> و نه در جنگ مستقر شده است.",
+    "levelLabels": {
+      "skill_preview_num_1": "بازیابی میدانی"
+    }
+  },
+  "30350": {
+    "name": "فلاش کور",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n یک بمب فلش را به سمت دشمن پرتاب می کند، Dmg را به هدف می زند (ضریب Dmg ${skill_display_num_2}) و زمان آماده سازی مهارت افسران خود را 1 ثانیه افزایش می دهد. همچنین <wiki|param=officer_shocked>shocks</wiki> نیروهای دشمن را برای 1 ثانیه.",
+    "levelLabels": {}
+  },
+  "30410": {
+    "name": "بمباران سریع",
+    "description": "<wiki|param=bombing_efficiency>Bombing Efficiency</wiki> این افسران بمب افکن را توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف بازدهی بمباران"
+    }
+  },
+  "30420": {
+    "name": "بمباران شیرجه",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "30430": {
+    "name": "بولسی",
+    "description": "قدرت آتش بمب افکن های این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "30440": {
+    "name": "کنترل دقیق",
+    "description": "<wiki|param=stability>Stability</wiki> این افسران بمب افکن را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف پایداری"
+    }
+  },
+  "30450": {
+    "name": "عدالت رها شده",
+    "description": "به ازای هر بمب ${skill_display_num_1} که این افسر افسر بمب افکن می اندازد، بمب اضافی ${skill_display_num_2} می اندازد.",
+    "levelLabels": {}
+  },
+  "30510": {
+    "name": "نفس اژدها",
+    "description": "بمب‌هایی که توسط این افسران بمب‌افکن پرتاب می‌شوند با زمین شعله‌ور پر می‌شوند و Dmg اضافی را به اهداف می‌رسانند (ضریب Dmg ${skill_preview_num_1}، ${skill_display_num_1} کمتر Dmg به هر هدف اضافی) و <wiki|param=officer_trapped>trapping</wiki> آنها را برای ${skill_preview_num_2}s.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "زمان تله"
+    }
+  },
+  "30520": {
+    "name": "بمب های خانگی",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسران بمب افکن را در برابر تانک ها و هلیکوپترها توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "30530": {
+    "name": "نه برف نه باران",
+    "description": "HP این افسر بمب افکن را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "30540": {
+    "name": "تحویل در میدان جنگ",
+    "description": "سرعت کروز بمب افکن های این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "کروز سرعت بوف"
+    }
+  },
+  "30550": {
+    "name": "وضعیت چسبنده",
+    "description": "زمین شعله ور را پرتاب می کند، به هر ضربه هدف Dmg می دهد (ضریب Dmg ${skill_display_num_1}، آسیب کمتر ${skill_display_num_2} به هر هدف اضافی) و <wiki|param=officer_trapped>trapping</wiki> آنها را برای ${skill_display_num_3}s. این بمباران همچنین <wiki|param=officer_burning>Burning</wiki> را به ضربه دشمنان (ضریب Dmg ${skill_display_num_4}) برای ${skill_display_num_5} وارد می کند.",
+    "levelLabels": {}
+  },
+  "30610": {
+    "name": "آخرین جایگاه",
+    "description": "هنگامی که این افسر افسران هواپیمای جنگنده مورد حمله قرار می‌گیرد، شانس ${skill_display_num_1} برای بدست آوردن پاداش ${skill_preview_num_1} <wiki|param=amplify_dmg>Dmg Intensity</wiki> برای ${skill_display_num_2} دارد. می تواند تا ${skill_display_num_3} بار روی هم چیده شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "30620": {
+    "name": "تسلیحات سبک",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> نیروی هواپیمای جنگنده این افسر در برابر هواپیماهای جنگنده دشمن را با ${skill_preview_num_1} افزایش می دهد، اما شدت Dmg آن را در برابر بمب افکن های دشمن با ${skill_display_num_1} کاهش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "30630": {
+    "name": "کروز مافوق صوت",
+    "description": "سرعت کروز این افسر را با ${skill_preview_num_1} در حالی که در نبرد نیست افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "کروز سرعت بوف"
+    }
+  },
+  "30640": {
+    "name": "زمانی برای قهرمانان",
+    "description": "HP هواپیماهای جنگنده این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "30650": {
+    "name": "ضد حمله ناامیدانه",
+    "description": "وقتی به این افسران افسر هواپیمای جنگنده حمله می شود، شانس ${skill_display_num_1} برای دریافت جایزه ${skill_display_num_2} <wiki|param=amplify_dmg>Dmg Intensity</wiki> برای ${skill_display_num_3} وجود دارد. این افکت می تواند تا ${skill_display_num_4} بار روی هم قرار گیرد. پس از رسیدن به پشته های ${skill_display_num_5}، با راه اندازی این اثر، <wiki|param=damage_spatter>AoE Dmg</wiki> به نیروهای نیروی هوایی دشمن تا ${skill_display_num_6} در محدوده حمله (ضریب Dmg ${skill_display_num_7}) برخورد می کند. هر ${skill_display_num_8} یک بار می تواند راه اندازی شود.",
+    "levelLabels": {}
+  },
+  "30710": {
+    "name": "بمباران سنگین",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nAim، آتش! Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). ضریب Dmg مهارت را به ازای هر شبکه نقشه اضافی بین نیرو و هدفش به میزان ${skill_display_num_3} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "30720": {
+    "name": "قوی تر با سن",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "30730": {
+    "name": "ناوشکن زرهی",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> ارتش توپخانه این افسر را در برابر تانک ها و هلیکوپترها توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "30740": {
+    "name": "افراد ضعیف را هدف قرار دهید",
+    "description": "هنگامی که ارتش توپخانه این افسر به دشمنی با کمتر از ${skill_display_num_1} HP حمله می کند، <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیرو را به ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "30750": {
+    "name": "باران تیغه ها",
+    "description": "حملات این ارتش توپخانه افسری شانس ${skill_display_num_1} را دارد تا فوراً مهارت تاکتیکی سابر ملت را فعال کند.",
+    "levelLabels": {}
+  },
+  "30810": {
+    "name": "نجات دهنده عذاب",
+    "description": "هر زمان که این افسران بمب افکن در یک عملیات بمباران فرستاده می شوند، Dmg اضافی را به دشمنانی که توسط اولین بمب خود مورد اصابت قرار گرفته اند می پردازند (ضریب Dmg ${skill_preview_num_1}، ${skill_display_num_1} کمتر به هر هدف اضافی). هر بمب پرتاب شده، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را به میزان ${skill_preview_num_2} افزایش می دهد (تا ${skill_display_num_2} برابر است).",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "30820": {
+    "name": "ناقوس مرگ",
+    "description": "قدرت آتش بمب افکن های این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "30830": {
+    "name": "خنده دیوانه",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "30840": {
+    "name": "هیجان شکار",
+    "description": "این افسران بمب افکن شانس ${skill_display_num_1} برای بازیابی HP پس از کشتن یک واحد دشمن (ضریب شفا ${skill_preview_num_1}) دارند.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب شفا"
+    }
+  },
+  "30850": {
+    "name": "آخرین نفس",
+    "description": "پس از اتمام یک عملیات بمباران، این گروه افسری بمب افکن یک بمب اضافی پرتاب می کند، Dmg عظیم (ضریب Dmg ${skill_display_num_1}، ${skill_display_num_2} کمتر به هر هدف اضافی)، و افزایش سرعت کروز خود به ${skill_display_num_3} برای ${skill_display_num_4} ها.",
+    "levelLabels": {}
+  },
+  "30910": {
+    "name": "اعتصاب هم افزایی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n یک گلوله توپخانه را به سمت دشمن شلیک می کند (ضریب Dmg ${skill_preview_num_1}). اگر به عنوان کاپیتان سرباز خدمت کنید، <wiki|param=officerskill_boost>Officer Skill Boost</wiki> دستیار خود را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "افسر Skill Boost Buff"
+    }
+  },
+  "30920": {
+    "name": "حفاری",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "30930": {
+    "name": "طناب دوپ",
+    "description": "هنگامی که در پایگاه شما مستقر است، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "30940": {
+    "name": "دکترین قدرت آتش",
+    "description": "قدرت آتش توپخانه این افسری را توسط ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "30950": {
+    "name": "ویرانی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n یک گلوله توپخانه را به سمت دشمن شلیک می کند (ضریب Dmg ${skill_display_num_2}). اگر این افسر در یک گروه توپخانه باشد، <wiki|param=damage_spatter>AoE Dmg</wiki> اضافی را به تا ${skill_display_num_3} نیروهای نیروی زمینی دشمن در 1 شبکه نقشه از هدف ارسال می کند (ضریب Dmg ${skill_display_num_4}، کاهش ${skill_display_num_5} برای هر هدف اضافی). اگر به عنوان کاپیتان سرباز خدمت می کند، <wiki|param=officerskill_boost>Officer Skill Boost</wiki> دستیار خود را با ${skill_display_num_6} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "31010": {
+    "name": "بلا دونا",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n به این افسر یک سپر می‌دهد (ضریب سپر ${skill_preview_num_1})، و قدرت آتش آن و تمام نیروهای نیروی زمینی متحد را در شعاع 1 شبکه به ${skill_preview_num_2} برای ${skill_display_num_3} افزایش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "31020": {
+    "name": "تا دندان مسلح",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "31030": {
+    "name": "یک راه یا دیگری",
+    "description": "<wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "31040": {
+    "name": "خون آبی",
+    "description": "HP تانک ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "31050": {
+    "name": "زیبایی ارزش حفظ کردن",
+    "description": "هنگامی که این افسر در پایگاه پادگان است، هر شیلدی که سرباز از مهارت افسران خود به دست می آورد با ${skill_display_num_1} افزایش می یابد و مستقیماً در پایگاه اعمال می شود. همچنین <wiki|param=normal_attack_resilience_base>Base Normal Attack Resilience</wiki> را با ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "31110": {
+    "name": "محرک",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد و HP نیرو بیش از ${skill_display_num_2} باشد، Dmg اضافی به هدف (ضریب Dmg ${skill_preview_num_2}) می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "31120": {
+    "name": "آنتی بیوتیک ها",
+    "description": "هرگاه به این افسر حمله شود، شانس ${skill_display_num_1} برای بازیابی HP (ضریب شفا ${skill_preview_num_1}) دارد. می تواند هر ${skill_display_num_2} یک بار فعال شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب شفا"
+    }
+  },
+  "31130": {
+    "name": "اعصاب ثابت",
+    "description": "قدرت آتش تانک ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} و HP آنها را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "31140": {
+    "name": "آدرنالین",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff"
+    }
+  },
+  "31150": {
+    "name": "امید منفور",
+    "description": "در هنگام نبرد، <wiki|param=amplify_dmg>Dmg Intensity</wiki> تانک یا هلیکوپتر این افسر را با ${skill_display_num_1} افزایش می دهد، اما <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را به ${skill_display_num_2} کاهش می دهد. هیچ تاثیری در خارج از جنگ ندارد.",
+    "levelLabels": {}
+  },
+  "31210": {
+    "name": "بازپرس",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n هنگامی که این سرباز افسری <wiki|param=field_deployment> در میدان </wiki> مستقر می‌شود، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> نیرو و تمام نیروهای نیروی زمینی در 1 Map Grid توسط ${skill_preview_num_1} برای ${skill_display_num_3} افزایش می‌یابد. هنگامی که سرباز در پایگاه شما پادگان است، مقاومت Dmg پایگاه شما را با ${skill_preview_num_2} برای ${skill_display_num_4} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Dmg Base's Resist Buff"
+    }
+  },
+  "31220": {
+    "name": "دلگرم کننده",
+    "description": "هنگامی که این افسر در پایگاه شما مستقر است، <wiki|param=amplify_dmg>Dmg Intensity</wiki> خود را به ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "31230": {
+    "name": "شما در دوربین هستید",
+    "description": "هر زمان که این افسر به یک نیروی زمینی دشمن حمله کند، این حمله شانس ${skill_display_num_1} را دارد تا به مدت 4 ثانیه به هدف خستگی وارد کند و قدرت شلیک هدف را ${skill_preview_num_1} کاهش دهد. می توان هر ${skill_display_num_2} یک بار راه اندازی کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "کاهش قدرت آتش"
+    }
+  },
+  "31240": {
+    "name": "ارواح برافراشته",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "31250": {
+    "name": "ذهنیت برنده",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1} ثانیه \n هنگامی که <wiki|param=field_deployment> در میدان </wiki> مستقر می‌شود، مقاومت <wiki|param=amplify_dmg_resist> Dmg </wiki> نیروهای این افسر و تمام نیروهای نیروی زمینی شما در ${skill_display_num_2} Map Grid را به میزان ${skill_display_num_3} برای ${skill_display_num_4} ثانیه افزایش می‌دهد. هنگامی که این افسر در پایگاه شما مستقر است، مقاومت Dmg پایگاه را به مدت ${skill_display_num_6} ثانیه ${skill_display_num_5} افزایش می دهد و زمان آماده سازی مهارت افسران پادگان را به میزان ${skill_display_num_7} ثانیه کاهش می دهد.",
+    "levelLabels": {}
+  },
+  "31310": {
+    "name": "منطقه محدود",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز پیاده نظام باشد، این مهارت همچنین مین های زمینی را در اطراف نیروهای خود نصب می کند. این مین‌ها شانس ${skill_display_num_2} برای مقابله با <wiki|param=damage_spatter>AoE Dmg</wiki> (ضریب Dmg ${skill_preview_num_2}) به نیروهای دشمن در شبکه‌های نقشه ${skill_display_num_3} (تا سربازان دشمن ${skill_display_num_4}) دارند.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "31320": {
+    "name": "لباس انفجاری",
+    "description": "هنگامی که این افسران مورد حمله قرار می گیرند، شانس ${skill_display_num_1} برای به دست آوردن یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} ها را دارد. می توان هر ${skill_display_num_3} یک بار راه اندازی کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "31330": {
+    "name": "جوخه بمب",
+    "description": "HP نیروی پیاده نظام افسری را با ${skill_preview_num_1} و <wiki|param=blast_guard>Blast Mitigation</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "باف کاهش انفجار"
+    }
+  },
+  "31340": {
+    "name": "تسلیحات سنگین",
+    "description": "اگر این افسر در یک سرباز پیاده نظام است، <wiki|param=officerskill_boost>Officer Skill Boost</wiki> خود را به ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff"
+    }
+  },
+  "31350": {
+    "name": "جانباز خونین",
+    "description": "<wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> نیروهای پیاده نظام این افسر را با ${skill_display_num_1} افزایش می دهد. متحدین غیر از نوع <wiki|param=fortification>Fortification</wiki> که توسط این سرباز پیاده محافظت می شوند، Dmg کمتری از ${skill_display_num_2} می گیرند.",
+    "levelLabels": {}
+  },
+  "31410": {
+    "name": "خشمگین نبرد",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، سپر به ارزش ${skill_preview_num_2} از Dmg پرداخت شده برای ${skill_display_num_2} را نیز به دست خواهد آورد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "درصد تبدیل سپر"
+    }
+  },
+  "31420": {
+    "name": "تیغه های دندانه دار",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگام حمله به دشمن با یک سپر، شدت Dmg نیرو را با ${skill_preview_num_2} اضافی افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "31430": {
+    "name": "دامنه پروردگار",
+    "description": "اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، HP خود را ${skill_preview_num_1} افزایش می دهد و ${skill_preview_num_2} HP را در هر ثانیه بازیابی می کند در حالی که <wiki|param=field_deployment> در میدان </wiki> مستقر است و نه در جنگ.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "بازیابی میدانی"
+    }
+  },
+  "31440": {
+    "name": "دیوانگی نبرد",
+    "description": "<wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> تانک یا هلیکوپتر این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "31450": {
+    "name": "ممکن است درست می کند",
+    "description": "هنگامی که این افسر در یک سرباز تانک یا هلیکوپتر است، شانس <wiki|param=officer_critical>Critical Strike</wiki> مهارت های افسر آسیب رسان را توسط ${skill_display_num_1} برای همه افسران در نیرو افزایش می دهد.",
+    "levelLabels": {}
+  },
+  "31510": {
+    "name": "سپر قطبی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n به سربازان خود یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_2} می دهد. اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، ضریب سپر مهارت ${skill_display_num_3} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "31520": {
+    "name": "پناهگاه یخبندان",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> تانک یا هلیکوپتر این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "31530": {
+    "name": "روح سرسخت",
+    "description": "HP تانک ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff"
+    }
+  },
+  "31540": {
+    "name": "دل سرد",
+    "description": "<wiki|param=normal_attack_boost>Ormal Attack Boost</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف"
+    }
+  },
+  "31550": {
+    "name": "سرمازدگی",
+    "description": "هرگاه HP تانک یا هلیکوپتر این افسر در نبرد به زیر ${skill_display_num_1} بیفتد، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را به ${skill_display_num_2} افزایش دهید. اگر این افسر در یک گروه تانک فوق سنگین باشد، مقاومت Dmg به مدت 10 ثانیه با ${skill_display_num_3} افزایش می یابد. این مهارت فقط یک بار در هر نبرد می تواند فعال شود.",
+    "levelLabels": {}
+  },
+  "31610": {
+    "name": "انفجار جهنمی",
+    "description": "بمب‌هایی که توسط این افسران بمب افکن پرتاب می‌شوند، <wiki|param=officer_burning>Burning</wiki> را به اهداف خود وارد می‌کنند (ضریب Dmg ${skill_preview_num_1}، ${skill_display_num_1} کمتر به هر هدف اضافی) برای ${skill_display_num_2}.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "31620": {
+    "name": "روابط خانوادگی",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "31630": {
+    "name": "آتش افروز",
+    "description": "هر زمان که این افسران بمب افکن <wiki|param=officer_burning>Burning</wiki> را به دشمن وارد کنند، ضریب Dmg اثر سوزاندن را به ${skill_preview_num_1} افزایش می دهند.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف ضریب Dmg"
+    }
+  },
+  "31640": {
+    "name": "سایه تنها",
+    "description": "هنگامی که این افسر توسط نیروهای نیروی زمینی در حالت AA مورد حمله قرار می گیرد، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> خود را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "31650": {
+    "name": "جشنواره شعله",
+    "description": "هر بار که این گروه افسری بمب افکن <wiki|param=officer_burning>Burning</wiki> را به هدف وارد می کند، شانس ${skill_display_num_1} برای ارسال Dmg اضافی (ضریب Dmg ${skill_display_num_2}) به هدف دارد. می توان هر ثانیه یک بار راه اندازی کرد.",
+    "levelLabels": {}
+  },
+  "31710": {
+    "name": "واکنش زنجیره ای",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر دشمن لکه دار باشد، برای ${skill_display_num_2} با <wiki|param=officer_burning>Burning</wiki> (ضریب Dmg ${skill_preview_num_2}) وارد می شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "31720": {
+    "name": "سوررئالیست",
+    "description": "<wiki|param=normal_attack_boost>Normal Attack Boost</wiki> این افسر را با ${skill_preview_num_1} و Pen Dmg را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "قلم Dmg Buff"
+    }
+  },
+  "31730": {
+    "name": "پوسته رنگ",
+    "description": "هر حمله ارتش توپخانه این افسر، نیروهای دشمن را \"لکه دار\" می کند و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن ها را با ${skill_preview_num_1} برای ${skill_display_num_1} کاهش می دهد. اگر هدف قبلاً رنگ آمیزی شده باشد، یکی دیگر از نیروهای دشمن در داخل 1 Map Grid نیز به طور تصادفی رنگ آمیزی می شود. این مهارت را می توان یک بار در هر ${skill_display_num_2} فعال کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Reduction"
+    }
+  },
+  "31740": {
+    "name": "بیان انفجاری",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "31750": {
+    "name": "تخریب دادائیست",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_display_num_2}). اگر هدف لکه‌دار باشد، <wiki|param=officer_burning>Burning</wiki> را به تمام نیروهای لکه‌دار در 1 شبکه نقشه از آنها (ضریب Dmg ${skill_display_num_3}) برای ${skill_display_num_4} وارد می‌کند.",
+    "levelLabels": {}
+  },
+  "31810": {
+    "name": "شعله انتقام جو",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، این مهارت همچنین <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیرو را به ${skill_preview_num_2} برای ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "31820": {
+    "name": "روحیه قوی",
+    "description": "<wiki|param=normal_attack_boost>Normal Attack Boost</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد و زمان بارگذاری آن را ${skill_preview_num_2} کاهش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "کاهش زمان بارگذاری"
+    }
+  },
+  "31830": {
+    "name": "جنگنده مصمم",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسران تانک و نیروهای هلیکوپتر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آنها را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "31840": {
+    "name": "تمرکز رزمی",
+    "description": "احتمال فرود <wiki|param=officer_critical>Critical Strike</wiki> توسط نیروهای افسری با حملات معمولی توسط ${skill_preview_num_1} و آسیب Critical Strike حملات عادی آن توسط ${skill_preview_num_2} را افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی",
+      "skill_preview_num_2": "بحرانی Dmg Buff"
+    }
+  },
+  "31850": {
+    "name": "غسل تعمید در آتش",
+    "description": "در حالی که این تانک افسری یا سرباز هلیکوپتر در حال حمله به اهداف خود <wiki|param=field_deployment>in در میدان</wiki> هستند، هر ${skill_display_num_1}s HP برابر با ${skill_display_num_3} از Dmg پرداخت شده در ${skill_display_num_2} ها را بازیابی می کند. HP اضافی بازیابی شده به Shield HP for the Troop تبدیل می شود که برای ${skill_display_num_5} دوام می آورد. (Shield HP نمی تواند از ${skill_display_num_4} حداکثر HP سرباز تجاوز کند.)",
+    "levelLabels": {}
+  },
+  "31910": {
+    "name": "حمله سریع",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک سرباز تانک یا هلیکوپتر باشد، ضریب Dmg این مهارت را با ${skill_display_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "31920": {
+    "name": "بونتی هانت",
+    "description": "قدرت آتش تانک ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "31930": {
+    "name": "یاغی بی رحم",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> تانک و هلیکوپتر این افسر را با ${skill_preview_num_1} برای ${skill_display_num_1} ها هنگام ورود به جنگ افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "31940": {
+    "name": "اعلام اعتصاب کرد",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "31950": {
+    "name": "قصد کشتن",
+    "description": "هر زمان که این تانک افسری یا سرباز هلیکوپتر به دشمن حمله می کند، یک اثر قابل انباشته برای ${skill_display_num_1} ها، تا پشته های ${skill_display_num_2} به دست می آورد. ریختن مهارت تاکتیکی این افسر تمام پشته‌های موجود را مصرف می‌کند و ضریب Dmg مهارت را به ${skill_display_num_3} برای هر پشته افزایش می‌دهد.",
+    "levelLabels": {}
+  },
+  "32010": {
+    "name": "حفاظت هوا",
+    "description": "<wiki|param=amplify_dmg_resist> Dmg Resist </wiki> این سرباز هواپیمای جنگنده افسر را به میزان ${skill_preview_num_1} افزایش می‌دهد و به سرباز ${skill_preview_num_2} فرصتی می‌دهد تا از حملات دشمن طفره بروند.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Dodge Rate"
+    }
+  },
+  "32020": {
+    "name": "مانورهای طعمه گذاری",
+    "description": "هر زمان که این گروه افسری جنگنده از حمله دشمن طفره می رود، شدت <wiki|param=amplify_dmg>Dmg </wiki> خود را به ${skill_preview_num_1} برای ${skill_display_num_1} افزایش می دهد. می تواند تا ${skill_display_num_2} بار روی هم چیده شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "32030": {
+    "name": "Cloud Enforcer",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32040": {
+    "name": "تقسیم دفاعی",
+    "description": "<wiki|param=intercept_resilience>Intercept Resilience</wiki> هواپیماهای جنگنده این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "رهگیری باف انعطاف پذیری"
+    }
+  },
+  "32050": {
+    "name": "خشم آرتمیس",
+    "description": "هر زمان که این افسر افسر از حمله هواپیمای جنگنده دشمن طفره می رود، شانس ${skill_display_num_1} دارد تا Dmg مهارتی را به مهاجم بدهد (ضریب Dmg ${skill_display_num_2}). این اثر را می توان یک بار در هر ${skill_display_num_3} فعال کرد.",
+    "levelLabels": {}
+  },
+  "32110": {
+    "name": "شوت تنبیهی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک گروه توپخانه باشد، ضریب Dmg این مهارت ${skill_display_num_2} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "32120": {
+    "name": "گردان وفادار",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. در حالی که <wiki|param=field_deployment> در میدان </wiki> است، شدت Dmg سربازان آنها با ${skill_preview_num_2} اضافی افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "32130": {
+    "name": "چنگال آهنی",
+    "description": "اگر این افسر در یک گروه توپخانه باشد، قدرت آتش سربازان خود را با ${skill_preview_num_2} افزایش می‌دهد و شانس <wiki|param=officer_critical>Critical Strike</wiki> را برای مهارت‌های مورد استفاده افسران در نیروهای خود توسط ${skill_preview_num_1} افزایش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرخ ضربه بحرانی",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "32140": {
+    "name": "اراده بی امان",
+    "description": "اگر این افسر در یک گروه توپخانه باشد، هر زمان که نیروهایش یک <wiki|param=officer_critical>Critical Strike</wiki> را با مهارت آسیب رساندن فرود بیاورند، Dmg مهارت اضافی (ضریب Dmg ${skill_preview_num_1}) را به هدف وارد می کند. این اثر می تواند یک بار در ثانیه فعال شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "32150": {
+    "name": "اقدامات نهایی",
+    "description": "برد موثر ارتش توپخانه این افسر را به اندازه 1 نقشه گرید افزایش می دهد (برد مؤثر نیروهای افسری را می توان تا 1 نقشه گرید افزایش داد).",
+    "levelLabels": {}
+  },
+  "32210": {
+    "name": "حمله کامل بادبانی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک گروه ناوشکن موشک هدایت شونده باشد، ضریب Dmg این مهارت با ${skill_display_num_2} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "32220": {
+    "name": "دکل مستحکم",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff"
+    }
+  },
+  "32230": {
+    "name": "رگبار جزر و مد",
+    "description": "در هنگام حمله به <wiki|param=fortification>Fortifications</wiki>، <wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "32240": {
+    "name": "خشم کانن",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف"
+    }
+  },
+  "32250": {
+    "name": "سلطه تنگه",
+    "description": "شدت <wiki|param=amplify_dmg>Dmg</wiki> نیروهای ناوشکن موشک هدایت شونده افسر را با ${skill_display_num_1} افزایش می دهد و زمان آماده سازی مهارت را به میزان 1 ثانیه برای افسران در نیرو کاهش می دهد.",
+    "levelLabels": {}
+  },
+  "32310": {
+    "name": "فریب کشنده",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر HP هدف کمتر از ${skill_display_num_2} باشد، Dmg مهارت اضافی را به هدف ارائه می دهد (ضریب Dmg ${skill_preview_num_2}).",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "32320": {
+    "name": "کاریزما قاتل",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. در حالی که <wiki|param=field_deployment> در میدان </wiki> است، قدرت آتش سربازان آنها با ${skill_preview_num_2} اضافی افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "32330": {
+    "name": "گام های گریزان",
+    "description": "این افسر یک شانس ${skill_preview_num_1} برای فرار از حملات دشمن را دارد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dodge Rate"
+    }
+  },
+  "32340": {
+    "name": "بلوم فولادی",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32350": {
+    "name": "گمبیت فانتوم",
+    "description": "این گروه افسری شانس ${skill_display_num_1} دارد که نارنجک فلاش بنگ یا گاز اشک آور را به کار گیرد. \n flashbang به مدت 1 ثانیه به هدف <wiki|param=officer_shocked> شوک </wiki> وارد می کند، در حالی که گاز اشک آور زمان آماده سازی مهارت افسر فعلی هدف را 1 ثانیه به تاخیر می اندازد. این مهارت می‌تواند هر ${skill_display_num_2} ثانیه یک‌بار فعال شود، با شانس مساوی برای استقرار هر یک از انواع نارنجک‌ها.",
+    "levelLabels": {}
+  },
+  "32410": {
+    "name": "بلوبورن استرایک",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). اگر این افسر در یک نیروی ناو هواپیمابر باشد، ضریب Dmg این مهارت ${skill_display_num_2} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "32420": {
+    "name": "آرماد فولادی",
+    "description": "HP این نیروی افسری را ${skill_preview_num_1} و HP هواپیمای حامل این افسری را با ${skill_preview_num_2} اضافی افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "32430": {
+    "name": "موج دفاعی",
+    "description": "هنگامی که این افسر در پایگاه شما مستقر است، <wiki|param=amplify_dmg>Dmg Intensity</wiki> خود را به ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "32440": {
+    "name": "نبرد سخت",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32450": {
+    "name": "لبه حامل",
+    "description": "حملات نیروهای ناو هواپیمابر این افسر ${skill_display_num_1} <wiki|param=amplify_dmg>Dmg Intensity</wiki> اضافی را برای هر شبکه نقشه بین خود و هدف به دست می آورند.",
+    "levelLabels": {}
+  },
+  "32510": {
+    "name": "طوفان بی رحم",
+    "description": "زمان آماده سازی: ${skill_display_num_1} s \n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1})، سپس به این افسر افسر افکت کمین برای 8 ثانیه می دهد. \n کمین: هر زمان که سرباز با یک حمله معمولی یک ضربه بحرانی را وارد می کند، Dmg مهارت را نیز انجام می دهد (ضریب آسیب ${skill_preview_num_2}). می تواند تا ${skill_display_num_2} بار در طول مدت اثر تحریک شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب Dmg"
+    }
+  },
+  "32520": {
+    "name": "هسته حرارتی",
+    "description": "اگر این افسر در یک گروه تانک یا هلیکوپتر باشد، زمان بارگذاری نیرو را به میزان ${skill_preview_num_1} کاهش می دهد و نرخ ضربه بحرانی حملات عادی خود را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "کاهش زمان بارگذاری",
+      "skill_preview_num_2": "نرخ ضربه بحرانی"
+    }
+  },
+  "32530": {
+    "name": "جلد سراب",
+    "description": "<wiki|param=normal_attack_resilience>normal Attack Resilience</wiki> تانک‌ها و هلیکوپترهای این افسر را با ${skill_preview_num_1} افزایش می‌دهد و به سربازان آنها فرصتی به ${skill_preview_num_2} می‌دهد تا از حملات دشمن طفره بروند.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال ارتکاب ارتجاعی",
+      "skill_preview_num_2": "Dodge Rate"
+    }
+  },
+  "32540": {
+    "name": "علامت شکارچی",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگامی که HP دشمن هدف بالاتر از ${skill_display_num_1} باشد، شدت Dmg با ${skill_display_num_2} بیشتر می شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg"
+    }
+  },
+  "32550": {
+    "name": "روح تلماسه",
+    "description": "در حالی که در جنگ نیستند، تانک ها و هلیکوپترهای افسری ${skill_display_num_1} HP را در هر ثانیه بازیابی می کنند. پس از ورود به نبرد، این افسران بلافاصله <wiki|param=officer_hidden>Ambush</wiki> را برای ${skill_display_num_2} بدست می آورند.",
+    "levelLabels": {}
+  },
+  "32610": {
+    "name": "جنگنده زمان فرسوده",
+    "description": "هر گاه به این افسران افسر هواپیمای جنگنده حمله شود، یک سپر (ضریب سپر ${skill_preview_num_1}) برای ${skill_display_num_1} به دست می آورد. می توان هر ${skill_display_num_2} یک بار راه اندازی کرد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب سپر"
+    }
+  },
+  "32620": {
+    "name": "جنگ پرنده خشم",
+    "description": "<wiki|param=normal_attack_boost>Normal Attack Boost</wiki> نیروی هواپیمای جنگنده این افسر را توسط ${skill_preview_num_1} و <wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "نرمال ارتکاب ارتجاعی"
+    }
+  },
+  "32630": {
+    "name": "سنگر میراث",
+    "description": "HP نیروی این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32640": {
+    "name": "رهگیری تاکتیکی",
+    "description": "<wiki|param=intercept>Intercept</wiki> هواپیماهای جنگنده این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "رهگیری باف"
+    }
+  },
+  "32650": {
+    "name": "بال های ماندگار",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> نیروی هواپیمای جنگنده این افسر را با ${skill_display_num_1} افزایش می دهد. به ازای هر ${skill_display_num_2} HP که سرباز از دست می دهد، مقاومت Dmg آن با ${skill_display_num_3} اضافی (تا ${skill_display_num_4}) افزایش می یابد.",
+    "levelLabels": {}
+  },
+  "32710": {
+    "name": "تاید پیرسر",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1}). همچنین <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> نیروهای هدف را به ${skill_display_num_2} برای ${skill_display_num_3} کاهش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "32720": {
+    "name": "جزر و مد شکن",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگام حمله به دشمن با یک سپر فعال، <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیرو را با ${skill_preview_num_2} اضافی افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "32730": {
+    "name": "روح سنت مالو",
+    "description": "<wiki|param=normal_attack_resilience>Normal Attack Resilience</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال ارتکاب ارتجاعی"
+    }
+  },
+  "32740": {
+    "name": "استحکام دریایی",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "32750": {
+    "name": "جریان دوگانه",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_display_num_2}). همچنین <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> نیروهای هدف را به ${skill_display_num_3} برای ${skill_display_num_4} کاهش می دهد. اگر گروه هدف دارای یک شیلد فعال باشد، مجدداً Dmg مهارتی را ارسال می کند (ضریب Dmg ${skill_display_num_5}).",
+    "levelLabels": {}
+  },
+  "32810": {
+    "name": "هاندینگ هاوک",
+    "description": "در حالی که این افسر افسر در حال نبرد با یک سرباز دشمن است، هر ${skill_display_num_1} مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1})، شانس ${skill_display_num_2} برای کاهش سرعت کروز دشمن به ${skill_preview_num_2} برای ${skill_display_num_3} دارد. اگر HP نیروی افسری زیر ${skill_display_num_4} باشد، ضریب Dmg مهارت به ${skill_display_num_5} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "کاهش سرعت کروز"
+    }
+  },
+  "32811": {
+    "name": "هاندینگ هاوک",
+    "description": "در حالی که این افسر افسر در حال نبرد با یک سرباز دشمن است، هر ${skill_display_num_1} مهارت Dmg را به دشمن می دهد (ضریب Dmg ${skill_preview_num_1})، شانس ${skill_display_num_2} برای کاهش سرعت کروز دشمن به ${skill_preview_num_2} برای ${skill_display_num_3} دارد. اگر HP نیروی افسری زیر ${skill_display_num_4} باشد، ضریب Dmg مهارت به ${skill_display_num_5} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "کاهش سرعت کروز"
+    }
+  },
+  "32820": {
+    "name": "بال های پنهان",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32821": {
+    "name": "بال های پنهان",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "32830": {
+    "name": "طوفان سرسخت",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. اگر HP Troop کمتر از ${skill_display_num_1} باشد، <wiki|param=officerskill_boost>Officer Skill Boost</wiki> آن با ${skill_preview_num_2} اضافی افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "افسر Skill Boost Buff"
+    }
+  },
+  "32831": {
+    "name": "طوفان سرسخت",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. اگر HP Troop کمتر از ${skill_display_num_1} باشد، <wiki|param=officerskill_boost>Officer Skill Boost</wiki> آن با ${skill_preview_num_2} اضافی افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "افسر Skill Boost Buff"
+    }
+  },
+  "32840": {
+    "name": "پرش درنده",
+    "description": "<wiki|param=intercept>Intercept</wiki> نیروی هواپیمای جنگنده این افسر را توسط ${skill_preview_num_1} و <wiki|param=intercept_resilience>Intercept Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "رهگیری باف",
+      "skill_preview_num_2": "رهگیری باف انعطاف پذیری"
+    }
+  },
+  "32841": {
+    "name": "پرش درنده",
+    "description": "<wiki|param=intercept>Intercept</wiki> نیروی هواپیمای جنگنده این افسر را توسط ${skill_preview_num_1} و <wiki|param=intercept_resilience>Intercept Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "رهگیری باف",
+      "skill_preview_num_2": "رهگیری باف انعطاف پذیری"
+    }
+  },
+  "32850": {
+    "name": "چنگ شاهین",
+    "description": "هنگامی که این افسر افسر به یک دشمن حمله می کند، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> دشمن را به ${skill_display_num_1} برای ${skill_display_num_2} کاهش می دهد. اگر نیروی هدف کند شود، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> خود را با ${skill_display_num_3} اضافی کاهش می دهد.",
+    "levelLabels": {}
+  },
+  "32851": {
+    "name": "چنگ شاهین",
+    "description": "هنگامی که این افسر افسر به یک دشمن حمله می کند، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> دشمن را به ${skill_display_num_1} برای ${skill_display_num_2} کاهش می دهد. اگر نیروی هدف کند شود، <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> خود را با ${skill_display_num_3} اضافی کاهش می دهد.",
+    "levelLabels": {}
+  },
+  "32910": {
+    "name": "مجازات قفل",
+    "description": "زمان آماده سازی: ${skill_display_num_1} ثانیه \n Dmg مهارت را به یک هدف می رساند (ضریب Dmg ${skill_preview_num_1}). \n علاوه بر این، هنگام هدف قرار دادن پایگاه دشمن، زمان آماده‌سازی مهارت افسر را تا ${skill_preview_num_2} ثانیه کاهش می‌دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "کاهش زمان آماده سازی مهارت افسر"
+    }
+  },
+  "32920": {
+    "name": "طعمه علامت گذاری شده",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "32930": {
+    "name": "برادران متعهد",
+    "description": "پس از ورود به نبرد، نیروهای توپخانه این افسر <wiki|param=officerskill_boost> تقویت مهارت افسر </wiki> توسط ${skill_preview_num_1} و <wiki|param=officerskill_resilience> انعطاف پذیری مهارت افسر </wiki> توسط ${skill_preview_num_2} برای همه نیروهای نیروی زمینی دوستانه (از جمله متحدان) در ${skill_display_num_1} شبکه های نقشه برای ${skill_display_num_2} ثانیه افزایش می یابد. \n این هواداران ${skill_display_num_3} برای نیروهای این افسر مؤثرتر هستند.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "32940": {
+    "name": "قفس شکن",
+    "description": "هنگامی که این افسر در یک گروه توپخانه است، هنگام حمله به استحکامات، نیرو ${skill_preview_num_1} <wiki|param=amplify_dmg> Dmg Intensity </wiki> اضافی به دست می آورد. اگر هدف یک پایگاه فرماندهی باشد، Breach را راه اندازی می کند. \n Breach: شدت <wiki|param=amplify_dmg> Dmg </wiki> سرباز را بر اساس حداکثر HP Fortification هدف، تا ${skill_preview_num_2} بیشتر <wiki|param=amplify_dmg> Dmg Intensity </wiki> افزایش می‌دهد. به ازای هر ${skill_display_num_1} 00M از حداکثر HP Fortification، نیروها ${skill_preview_num_3} <wiki|param=amplify_dmg> Dmg Intensity </wiki> به دست می آورند.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "حداکثر شدت Dmg",
+      "skill_preview_num_3": "باف شدت Dmg"
+    }
+  },
+  "32950": {
+    "name": "آتش ماندگار",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nDmg مهارت را به یک هدف (ضریب Dmg ${skill_display_num_2}) می دهد. هنگامی که این افسر در یک گروه توپخانه است، ضربه زدن به همان هدف به طور مکرر ضریب Dmg مهارت را به میزان ${skill_display_num_3} در هر ضربه افزایش می‌دهد و تا ${skill_display_num_4} بار روی هم قرار می‌گیرد. تغییر به یک هدف دیگر، ضریب Dmg اضافی را به صفر بازنشانی می کند. علاوه بر این، هنگام هدف قرار دادن پایگاه دشمن، زمان آماده سازی مهارت افسر را به میزان ${skill_display_num_5} کاهش می دهد.",
+    "levelLabels": {}
+  },
+  "33010": {
+    "name": "مهاجرت ماهی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nDeals آسیب مهارت به دشمن (ضریب آسیب ${skill_preview_num_1}). Offer's Troop <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> ${skill_preview_num_2} افزایش می یابد و افسران <wiki|param=amplify_dmg>Dmg Intensity</wiki> ${skill_display_num_2} کاهش می یابد. ماندگاری ${skill_display_num_3}s",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "33020": {
+    "name": "خون دل ریو",
+    "description": "قدرت شلیک این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg>Dmg Intensity</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "33030": {
+    "name": "طوفان خوان",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> این افسر را توسط ${skill_preview_num_1} و <wiki|param=officerskill_resilience>Officer Skill Resilience</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "افسر مهارت انعطاف پذیری"
+    }
+  },
+  "33040": {
+    "name": "مثل ماهی به آب",
+    "description": "نیروهای ناوشکن موشکی هدایت شونده به +${skill_preview_num_1} مهارت افسری سرعت بازیگری و +${skill_preview_num_2} قدرت شلیک می‌دهند.",
+    "levelLabels": {
+      "skill_preview_num_1": "جایزه سرعت بازیگری مهارت",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "33050": {
+    "name": "قلاب شده!",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nDeals آسیب مهارت به دشمن (ضریب آسیب ${skill_display_num_2}). افسران <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> ${skill_display_num_3} و افسران <wiki|param=amplify_dmg>Dmg Intensity</wiki> ${skill_display_num_4} افزایش می یابد. ماندگاری ${skill_display_num_5}s",
+    "levelLabels": {}
+  },
+  "33110": {
+    "name": "زمین مساعد",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\nDeals آسیب مهارت به دشمن (ضریب آسیب ${skill_preview_num_1}). بر اساس ضخامت زره دشمن (به ازای ضخامت زره ${skill_display_num_2}mm، ضریب ${skill_display_num_3} افزایش می‌یابد).",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "33120": {
+    "name": "مشاور توپخانه",
+    "description": "<wiki|param=normal_attack_boost>Normal Attack Boost</wiki> این افسر را با ${skill_preview_num_1} و Pen Dmg را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "نرمال اتک بوست باف",
+      "skill_preview_num_2": "قلم Dmg Buff"
+    }
+  },
+  "33130": {
+    "name": "تجزیه و تحلیل زمین",
+    "description": "<wiki|param=amplify_dmg_resist>Dmg Resist</wiki> ارتش فرماندهی توپخانه ${skill_preview_num_1} افزایش می یابد و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن در برابر بمب افکن ها ${skill_preview_num_2} افزایش می یابد.",
+    "levelLabels": {
+      "skill_preview_num_1": "Dmg Resist Buff",
+      "skill_preview_num_2": "Dmg مقاومت در برابر بمب افکن ها"
+    }
+  },
+  "33140": {
+    "name": "مشاهده میدانی",
+    "description": "زمان بارگیری افسران به میزان ${skill_preview_num_1} کاهش یافت و <wiki|param=amplify_dmg>Dmg Intensity</wiki> آن ${skill_preview_num_2} افزایش یافت.",
+    "levelLabels": {
+      "skill_preview_num_1": "کاهش زمان بارگذاری",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "33150": {
+    "name": "زمزمه های باد",
+    "description": "هنگامی که ارتش توپخانه تحت فرماندهی حمله می کند، شانس ${skill_display_num_1} برای آسیب رساندن مهارت به نیروهای هدف (ضریب آسیب ${skill_display_num_2}) وجود دارد. حداکثر هر ${skill_display_num_3} یک بار فعال می شود.",
+    "levelLabels": {}
+  },
+  "black-judgement": {
+    "name": "قضاوت سیاه",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1}s\n یک بار Dmg مهارت را به دشمن می‌دهد (ضریب Dmg ${skill_preview_num_1}). هنگامی که با یک سرباز توپخانه به عنوان کاپیتان پادگان می شود، اثر حمله پیشگیرانه <wiki|param=lock_first_prepare_time></wiki> را به دست می آورد: زمان آماده سازی اولین مهارت افسر در ${skill_display_num_2} ثابت می شود و دیگر تحت تأثیر سایر اثرات کاهشی قرار نمی گیرد. پس از اولین بازیگری، زمان آماده سازی بعدی به ${skill_display_num_1} ها برمی گردد و می توان با افکت های دیگر آن را کاهش داد.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg"
+    }
+  },
+  "zero-tolerance": {
+    "name": "تحمل صفر",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} افزایش می دهد. هنگام حمله به دشمن با یک سپر فعال، <wiki|param=amplify_dmg>Dmg Intensity</wiki> نیرو را با ${skill_preview_num_2} اضافی افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "باف شدت Dmg"
+    }
+  },
+  "maximum-alert": {
+    "name": "حداکثر هشدار",
+    "description": "قدرت آتش این افسر را با ${skill_preview_num_1} و HP آن را ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "فایرپور بوف",
+      "skill_preview_num_2": "HP Buff"
+    }
+  },
+  "artillery-punishment": {
+    "name": "مجازات توپخانه",
+    "description": "<wiki|param=officerskill_boost>Officer Skill Boost</wiki> ارتش توپخانه این افسر را توسط ${skill_preview_num_1} و <wiki|param=normal_attack_boost>Normal Attack Boost</wiki> آن را توسط ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "نرمال اتک بوست باف"
+    }
+  },
+  "final-verdict": {
+    "name": "حکم نهایی",
+    "description": "زمان آماده سازی: ${skill_display_num_1}s\n یک بار Dmg مهارت را به دشمن می دهد (ضریب Dmg ${skill_display_num_2}). هنگامی که با یک سرباز توپخانه مستقر می شوید، <wiki|param=damage_spatter>AoE Dmg</wiki> تا ${skill_display_num_3} نیروهای اضافی را در محدوده حمله وارد می کند (ضریب Dmg ${skill_display_num_4}؛ این آسیب نمی تواند از ${skill_display_num_5} حداکثر HP هدف تجاوز کند). هنگامی که با یک سرباز توپخانه به عنوان کاپیتان پادگان می شود، اثر <wiki|param=lock_first_prepare_time>Preemptive Assault</wiki> را به دست می آورد: زمان آماده سازی اولین مهارت افسر در ${skill_display_num_6} ثابت است و دیگر تحت تأثیر سایر اثرات کاهشی قرار نمی گیرد. پس از اولین بازیگری، زمان آماده سازی بعدی به ${skill_display_num_1} ها برمی گردد و می توان با افکت های دیگر آن را کاهش داد.",
+    "levelLabels": {}
+  },
+  "rusty-scrap": {
+    "name": "اصلاح قراضه",
+    "description": "زمان آماده‌سازی: ${skill_display_num_1} ثانیه \n Dmg مهارت را به دشمن می‌رساند (ضریب Dmg ${skill_preview_num_1})، و این سرباز تانک افسر <wiki|param=counter_land> تلافی </wiki> (ضریب Dmg ${skill_preview_num_2} ؛ این آسیب نمی‌تواند از ${skill_display_num_2} از حداکثر HP هدف تجاوز کند) برای ${skill_display_num_3}.",
+    "levelLabels": {
+      "skill_preview_num_1": "ضریب Dmg",
+      "skill_preview_num_2": "ضریب آسیب ضد حمله"
+    }
+  },
+  "rusty-armor": {
+    "name": "زره جوش داده شده",
+    "description": "HP نیروی این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "HP Buff",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "rusty-craft": {
+    "name": "کاردستی انحصاری",
+    "description": "<wiki|param=amplify_dmg>Dmg Intensity</wiki> این افسر را با ${skill_preview_num_1} و <wiki|param=amplify_dmg_resist>Dmg Resist</wiki> آن را با ${skill_preview_num_2} افزایش می دهد.",
+    "levelLabels": {
+      "skill_preview_num_1": "باف شدت Dmg",
+      "skill_preview_num_2": "Dmg Resist Buff"
+    }
+  },
+  "rusty-temper": {
+    "name": "جعلی در شعله",
+    "description": "وقتی این افسر تانک آسیب می‌بیند، <wiki|param=officerskill_boost>Officer Skill Boost</wiki> را با ${skill_preview_num_1} و قدرت آتش را با ${skill_preview_num_2} برای ${skill_display_num_1} افزایش می‌دهد. تا ${skill_display_num_2} بار پشته می شود.",
+    "levelLabels": {
+      "skill_preview_num_1": "افسر Skill Boost Buff",
+      "skill_preview_num_2": "فایرپور بوف"
+    }
+  },
+  "rusty-zone": {
+    "name": "منطقه ممنوعه مناقصه",
+    "description": "شانس ضربه بحرانی حملات عادی و مهارت های افسری نیروهای تانک این افسر را توسط ${skill_display_num_1} افزایش می دهد. اگر لشکر بیش از ${skill_display_num_3} از حداکثر HP خود در ${skill_display_num_2} آسیب وارد کند، بلافاصله <wiki|param=counter_land>Retaliation</wiki> (ضریب Dmg ${skill_display_num_4}؛ این آسیب نمی تواند از ${skill_display_num_5} از حداکثر HP هدف تجاوز کند) برای ${skill_display_num_6} بدست می آورد. این اثر را می توان حداکثر یک بار در هر ${skill_display_num_7} فعال کرد.",
+    "levelLabels": {}
+  }
+}

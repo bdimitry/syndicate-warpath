@@ -14,7 +14,7 @@
   --panel:#ebe2d1; --rule:#c2b69f; --chrome:#292723; --contrast:#fff;
   --corner:2px; --display:Georgia,serif; --glow:#6b4a35; color-scheme:light;
 }
-html:lang(ar){--display:Arial,sans-serif}
+html:lang(ar),html:lang(fa){--display:Arial,sans-serif}
 body{background:var(--paper);color:var(--carbon);accent-color:var(--signal)}
 [data-theme=tactical] body{background-image:linear-gradient(#73dca008 1px,transparent 1px),linear-gradient(90deg,#73dca008 1px,transparent 1px);background-size:32px 32px}
 .header,footer,.site-nav-dialog{background:var(--chrome);border-color:var(--rule)}
