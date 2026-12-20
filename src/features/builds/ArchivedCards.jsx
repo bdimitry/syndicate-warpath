@@ -1,3 +1,4 @@
+import {unitIds} from './guideUnits';
 import React from 'react';
 import OfficerPair from '../../OfficerPair';
 import {officers} from '../../officers';
@@ -10,7 +11,6 @@ import {copy} from './data';
 import catalog from '../../../public/catalog/officers.json';
 
 const sections=[[tanks,tankGroups],[infantry,infantryGroups],[artillery,artilleryGroups],[aircraft,aircraftGroups],[naval,navalGroups]];
-const unitIds={light:['light-tank'],mbt:['main-battle-tank'],superheavy:['super-heavy-tank'],helicopter:['military-helicopter'],artillery:['howitzer','rocket-artillery'],howitzer:['howitzer'],rocket:['rocket-artillery'],antitank:['anti-tank-artillery'],fighter:['fighter-aircraft'],'bomber-liberty':['strategic-bomber'],'bomber-precision':['strategic-bomber'],armored:['armored-destroyer'],submarine:['submarine'],missile:['missile-destroyer'],carrier:['aircraft-carrier'],antiair:['anti-aircraft-destroyer'],antisub:['anti-submarine-frigate'],infantry:['infantry']};
 const paid=new Set(catalog.filter(o=>o.specialBar).map(o=>o.id));
 export function archivedCards(index,{unit,officer,tier,task,approved},lang){
   if(!index?.size||approved)return [];

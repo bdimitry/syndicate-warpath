@@ -145,6 +145,7 @@ export async function readBuilds({id,recommended,sourceBuilds=false,signal}) {
     endpoint.searchParams.set('id','gt.'+page.at(-1).id);
   }
 }
+export const artilleryUnits=['howitzer','rocket-artillery'];
 export function compatibleOfficer(o,unit){return o.category===unit.category && unit.specializations.includes(o.specialization);}
 export function compatibleSkill(s,unit,catalog) {
   return s.additionalEligible && catalog.owners.get(s.id)?.has(unit.category) &&

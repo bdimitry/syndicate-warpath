@@ -56,6 +56,9 @@
   "close": "Zamknij",
   "search": "Szukaj według nazwy",
   "repeatNote": "Po publikacji gracz nie może zmienić pseudonimu ani usunąć zestawu.",
+  "editBuild": "Edytuj konfigurację",
+  "staleBuild": "Konfiguracja uległa zmianie. Odśwież stronę i otwórz ją ponownie.",
+  "bothArtillery": "Pasuje do haubic i wyrzutni rakiet",
   "units": {
     "light-tank": "Czołg lekki",
     "heavy-tank": "Czołg ciężki",
@@ -66,6 +69,7 @@
     "military-helicopter": "Śmigłowiec",
     "infantry": "Piechota",
     "rocket-artillery": "Wyrzutnia rak.",
+    "artillery": "Haubica / Wyrzutnia rak.",
     "howitzer": "Haubica",
     "anti-tank-artillery": "Armata przeciwpan.",
     "fighter-aircraft": "Myśliwiec",

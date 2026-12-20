@@ -44,19 +44,57 @@ class BuildStore {
     public Result publish(Map<String,Object> document) {
         var data=json.writeValueAsString(document);
         lockCompositionRules();
+        return saveComposition(data,null);
+    }
+
+    private Result saveComposition(String data,UUID id) {
         var matches=db.queryForList("""
             select id from builds cross join (select ?::jsonb as candidate) input
-            where data->'unit'=candidate->'unit'
+            where id is distinct from ?::uuid and data->'unit'=candidate->'unit'
               and public.equivalent_role(data->'commander',candidate->'commander')
               and public.equivalent_role(data->'adjutant',candidate->'adjutant')
             order by (build_composition(data)=build_composition(candidate)) desc, data->>'createdAt',id
             limit 1
-            """,UUID.class,data);
+            """,UUID.class,data,id);
+        if(id!=null) {
+            Catalog.require(matches.isEmpty(),"DUPLICATE_BUILD","duplicate");
+            db.update("update builds set data=(data-'nickname'-'description'-'sourcePages') || ?::jsonb where id=?",data,id);
+            return new Result(id,false);
+        }
         if (!matches.isEmpty()) return new Result(matches.getFirst(),false);
         var ids=db.queryForList("insert into builds(data) values (?::jsonb) on conflict (build_composition(data)) do nothing returning id",UUID.class,data);
         if (!ids.isEmpty()) return new Result(ids.getFirst(),true);
         var existing=db.queryForObject("select id from builds where build_composition(data)=build_composition(?::jsonb)",UUID.class,data);
         return new Result(existing,false);
+    }
+
+    @Transactional
+    public Result edit(UUID id,Map<String,Object> document,String version) {
+        lockCompositionRules();
+        var rows=db.queryForList("select data::text from builds where id=? for update",String.class,id);
+        if(rows.isEmpty()) throw new ResponseStatusException(HttpStatus.NOT_FOUND);
+        var previous=json.readTree(rows.getFirst());
+        Catalog.require(Objects.equals(previous.path("updatedAt").asString(null),version),"STALE_BUILD","staleBuild");
+        document.remove("createdAt");
+        document.remove("status");
+        // Suppress the bundled copy after moving the edited card to its current unit and task.
+        for(var source:previous.path("sourcePages")) {
+            var parts=source.asString().split("#",2);
+            if(parts.length==2) archiveVariant(parts[1],"deleted:original",true);
+        }
+        return saveComposition(json.writeValueAsString(document),id);
+    }
+
+    @Transactional
+    public Result editGuide(String anchor,String variant,Map<String,Object> document) {
+        lockCompositionRules();
+        var flags=db.queryForList("select variant from archived_guide_variants where anchor=?",String.class,anchor);
+        Catalog.require(!flags.contains("deleted:"+variant),"STALE_BUILD","staleBuild");
+        if(flags.contains(variant)) document.put("status","official_outdated");
+        var result=publish(document);
+        Catalog.require(result.created(),"DUPLICATE_BUILD","duplicate");
+        archiveVariant(anchor,"deleted:"+variant,true);
+        return result;
     }
 
     @Transactional

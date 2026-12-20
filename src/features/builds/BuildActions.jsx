@@ -1,8 +1,9 @@
 import React,{useState} from 'react';
+import EditBuild from './EditBuild';
 import {TaskFields} from './Editor';
 import {writeApi} from './data';
 
-export default function BuildActions({id,b,t,token,refresh,rules}){
+export default function BuildActions({id,b,t,token,refresh,rules,lang}){
   const [editing,setEditing]=useState(false),[tasks,setTasks]=useState(b.tasks);
   const [busy,setBusy]=useState(false),[error,setError]=useState('');
   const [description,setDescription]=useState('');
@@ -15,7 +16,9 @@ export default function BuildActions({id,b,t,token,refresh,rules}){
   }
   const transitions={community:['approve','approval','PUT'],community_approved:['unapprove','approval','DELETE'],official:['retire','outdated','PUT'],official_outdated:['restore','outdated','DELETE']};
   const [label,path,method]=transitions[b.status];
-  return <div className="build-tools"><button disabled={busy} onClick={()=>action(path,method)}>{t[label]}</button>
+  return <div className="build-tools">
+      <EditBuild key={id} {...{id,b,t,token,refresh,lang}}/>
+      <button disabled={busy} onClick={()=>action(path,method)}>{t[label]}</button>
       <button disabled={busy} onClick={()=>{setTasks(b.tasks);setEditing(editing==='tasks'?false:'tasks');}}>{t.editTasks}</button>
       <button disabled={busy} onClick={()=>{setDescription(b.description??'');setEditing(editing==='description'?false:'description');}}>{t.buildDescription}</button>
       <button disabled={busy} onClick={()=>{setNickname(b.nickname??'');setEditing(editing==='nickname'?false:'nickname');}}>{t.editAuthor}</button>

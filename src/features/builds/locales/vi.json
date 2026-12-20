@@ -56,6 +56,9 @@
   "close": "Đóng",
   "search": "Tìm theo tên",
   "repeatNote": "Sau khi đăng, người chơi không thể đổi biệt danh hoặc xóa đội hình.",
+  "editBuild": "Chỉnh sửa đội hình",
+  "staleBuild": "Đội hình đã thay đổi. Hãy tải lại trang và mở lại.",
+  "bothArtillery": "Dùng cho cả lựu pháo và bệ phóng tên lửa",
   "units": {
     "light-tank": "Xe Tăng Hạng Nhẹ",
     "heavy-tank": "Xe Tăng Hạng Nặng",
@@ -66,6 +69,7 @@
     "military-helicopter": "Trực Thăng",
     "infantry": "Bộ Binh",
     "rocket-artillery": "Dàn Phóng Tên Lửa",
+    "artillery": "Lựu Pháo / Dàn Phóng Tên Lửa",
     "howitzer": "Lựu Pháo",
     "anti-tank-artillery": "Pháo Chống Tăng",
     "fighter-aircraft": "Máy Bay Chiến Đấu",

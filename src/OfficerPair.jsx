@@ -73,7 +73,7 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
   });
   const actions=directory?.token&&(!archiveVariant&&loadout===original&&published.length>0
     ?<GuideBuildActions lang={lang} anchor={anchor}/>
-    :<VariantAction key={current.id} anchor={anchor} variant={current.id} lang={lang}/>);
+    :<VariantAction draft={{pair,loadout,context}} key={current.id} anchor={anchor} variant={current.id} lang={lang}/>);
   return <PairCard id={archiveVariant?undefined:anchor} pair={pair.join('+')} author="SYNDICATE"
     {...{lang,roles,selector,unit,reason,actions,featured}}
     meta={[label,context.mode&&t.modes[context.mode]].filter(Boolean).join(' · ')}

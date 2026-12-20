@@ -56,6 +56,9 @@
   "close": "Schließen",
   "search": "Suche nach Namen",
   "repeatNote": "Nach der Veröffentlichung können Spieler den Spitznamen nicht mehr ändern oder den Build löschen.",
+  "editBuild": "Build bearbeiten",
+  "staleBuild": "Der Build wurde geändert. Lade die Seite neu und öffne ihn erneut.",
+  "bothArtillery": "Für Haubitzen und Raketenwerfer geeignet",
   "units": {
     "light-tank": "Leichter Panzer",
     "heavy-tank": "Schwerer Panzer",
@@ -66,6 +69,7 @@
     "military-helicopter": "Hubschrauber",
     "infantry": "Infanterie",
     "rocket-artillery": "Raketenwerfer",
+    "artillery": "Haubitze / Raketenwerfer",
     "howitzer": "Haubitze",
     "anti-tank-artillery": "Panzerabwehrkanone",
     "fighter-aircraft": "Kampfflugzeug",

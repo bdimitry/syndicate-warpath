@@ -56,6 +56,9 @@
   "close": "Fechar",
   "search": "Buscar por nome",
   "repeatNote": "Após publicar, o jogador não pode alterar o apelido ou excluir a formação.",
+  "editBuild": "Editar configuração",
+  "staleBuild": "A configuração mudou. Atualize a página e abra novamente.",
+  "bothArtillery": "Serve para obuses e lançadores de foguetes",
   "units": {
     "light-tank": "Tanque Leve",
     "heavy-tank": "Tanque Pesado",
@@ -66,6 +69,7 @@
     "military-helicopter": "Helicóptero",
     "infantry": "Infantaria",
     "rocket-artillery": "Lança-foguetes",
+    "artillery": "Obus / Lança-foguetes",
     "howitzer": "Obus",
     "anti-tank-artillery": "Canhão Antitanque",
     "fighter-aircraft": "Caça",

@@ -56,6 +56,9 @@
   "close": "إغلاق",
   "search": "البحث بالاسم",
   "repeatNote": "بعد النشر لا يمكن للاعب تعديل الاسم المستعار أو حذف التشكيلة.",
+  "editBuild": "تعديل التشكيلة",
+  "staleBuild": "تغيرت التشكيلة. حدّث الصفحة وافتحها مجددًا.",
+  "bothArtillery": "يناسب مدافع الهاوتزر وراجمات الصواريخ معًا",
   "units": {
     "light-tank": "دبابة خفيفة",
     "heavy-tank": "دبابة ثقيلة",
@@ -66,6 +69,7 @@
     "military-helicopter": "مروحية",
     "infantry": "المشاة",
     "rocket-artillery": "ق.صواريخ",
+    "artillery": "مدفع هاوتزر / ق.صواريخ",
     "howitzer": "مدفع هاوتزر",
     "anti-tank-artillery": "مدفع مضاد للدبابات",
     "fighter-aircraft": "طائرة مقاتلة",

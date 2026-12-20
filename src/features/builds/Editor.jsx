@@ -1,5 +1,5 @@
 import React,{useMemo,useState} from 'react';
-import {writeApi,compatibleOfficer,compatibleSkill,skillText,skillGenerations} from './data';
+import {artilleryUnits,writeApi,compatibleOfficer,compatibleSkill,skillText,skillGenerations} from './data';
 import {pageUrl} from '../../siteRoutes';
 import {loadoutName} from '../../loadoutNames';
 
@@ -22,15 +22,20 @@ export function TaskFields({tasks,setTasks,t,rules}) {
     <fieldset><legend>{t.additional}</legend>{rules.tasks.filter(k=>k!==tasks.primary).map(k=><label key={k}>
       <input type="checkbox" checked={tasks.additional.includes(k)} onChange={e=>setTasks({...tasks,additional:e.target.checked?[...tasks.additional,k]:tasks.additional.filter(v=>v!==k)})}/>{t[k]}</label>)}</fieldset></>;
 }
-export default function Editor({c,t,lang,token,official=false}) {
-  const [unitId,setUnit]=useState('light-tank');
-  const [roles,setRoles]=useState({commander:blankRole(),adjutant:blankRole()});
-  const [tasks,setTasks]=useState({primary:'field',additional:[]});
-  const [buildDescription,setBuildDescription]=useState('');
-  const [nickname,setNick]=useState('');
+export default function Editor({c,t,lang,token,official=false,initial,onSave}) {
+  const [unitId,setUnit]=useState(initial?.unit==='artillery'?'howitzer':initial?.unit??'light-tank');
+  const [roles,setRoles]=useState({commander:initial?.commander??blankRole(),adjutant:initial?.adjutant??blankRole()});
+  const [tasks,setTasks]=useState(initial?.tasks??{primary:'field',additional:[]});
+  const [buildDescription,setBuildDescription]=useState(initial?.description??'');
+  const [nickname,setNick]=useState(initial?.nickname??'');
   const [result,setResult]=useState(null),[busy,setBusy]=useState(false),[error,setError]=useState('');
+  const [both,setBoth]=useState(initial?.unit==='artillery');
   const unit=c.rules.units[unitId];
-  const pickerSkills=useMemo(()=>skillOptions(c,t,lang,unit),[unit,c,t,lang]);
+  const shared=both&&artilleryUnits.includes(unitId);
+  const pickerSkills=useMemo(()=>{
+    const options=skillOptions(c,t,lang,unit,initial);
+    return shared ? options.filter(s=>artilleryUnits.every(id=>compatibleSkill(s,c.rules.units[id],c))) : options;
+  },[unit,c,t,lang,shared,initial]);
 
   function donated(pair){
     const officer=c.officerById[pair.adjutant.officer];
@@ -47,7 +52,10 @@ export default function Editor({c,t,lang,token,official=false}) {
   async function submit(e){
     e.preventDefault();setBusy(true);setError('');setResult(null);
     try {
-      const r=await writeApi(official?'/api/admin/builds':'/api/builds','POST',{unit:unitId,...roles,tasks,nickname,...(buildDescription.trim()?{description:buildDescription}:{})},token&&official?token:null);
+      const build={unit:shared?'artillery':unitId,...roles,tasks,nickname,description:buildDescription};
+      if(onSave)return await onSave(build);
+      if(!build.description.trim())delete build.description;
+      const r=await writeApi(official?'/api/admin/builds':'/api/builds','POST',build,token&&official?token:null);
       setResult(r);
     } catch(e){
       const field = e.message.split('.').map(key=>Object.hasOwn(t,key)&&typeof t[key]==='string'?t[key]:'').filter(Boolean);
@@ -57,7 +65,13 @@ export default function Editor({c,t,lang,token,official=false}) {
   }
   return <form className="build-form" onSubmit={submit}>
     <Select label={t.unit} required value={unitId} options={Object.keys(c.rules.units).map(id=>[id,t.units[id]])}
-      onChange={id=>{setUnit(id);setRoles({commander:blankRole(),adjutant:blankRole()});setResult(null);}}/>
+      onChange={id=>{setUnit(id);setBoth(false);if(!artilleryUnits.includes(id)||!artilleryUnits.includes(unitId))setRoles({commander:blankRole(),adjutant:blankRole()});setResult(null);}}/>
+    {artilleryUnits.includes(unitId)&&<label className="both-artillery">
+      <input type="checkbox" checked={both} onChange={e=>{setBoth(e.target.checked);setResult(null);}}
+        disabled={Object.values(roles).some(role=>role.skills.some(id=>id&&
+          !artilleryUnits.every(key=>compatibleSkill(c.skillById[id],c.rules.units[key],c))))}/>
+      {t.bothArtillery}
+    </label>}
     {unit && <div className="build-roles">{['commander','adjutant'].map(name=>{
       const role=roles[name],other=roles[name==='commander'?'adjutant':'commander'];
       return <fieldset key={name}><legend>{t[name]}</legend>
@@ -88,14 +102,15 @@ export default function Editor({c,t,lang,token,official=false}) {
       <textarea rows={3} dir="auto" value={buildDescription} onChange={e=>setBuildDescription(Array.from(e.target.value).slice(0,400).join(''))}/>
       <small><bdi>{Array.from(buildDescription).length} / 400</bdi></small>
     </label>
-    <p>{t.repeatNote}</p><button disabled={!unit||busy||Object.entries(roles).some(([name,r])=>!r.officer||!r.item||r.skills.filter(Boolean).length!==slots(name))}>{busy?t.loading:t.publish}</button>
+    {!onSave&&<p>{t.repeatNote}</p>}<button disabled={!unit||busy||Object.entries(roles).some(([name,r])=>!r.officer||!r.item||r.skills.filter(Boolean).length!==slots(name))}>{busy?t.loading:onSave?t.save:t.publish}</button>
     {error&&<p role="alert">{error}</p>}{result&&<div role="status"><strong>{result.code?t.duplicate:t.saved}</strong>{' '}
       <a className="build-action" href={pageUrl(lang,'builds')+'?id='+encodeURIComponent(result.id)}>{t.open}</a></div>}
     </section>
   </form>;
 }
 
-export function skillOptions(c,t,lang,unit){
+export function skillOptions(c,t,lang,unit,initial){
+    const existing=new Set([...(initial?.commander.skills??[]),...(initial?.adjutant.skills??[])]);
     const skillOwners=new Map(),enhancedVariants=new Set();
     for(const o of c.officers){
       for(const [slot,ids] of Object.entries(o.skills)){
@@ -105,7 +120,7 @@ export function skillOptions(c,t,lang,unit){
         }
       }
     }
-    const skills=c.skills.filter(s=>s.additionalEligible&&(!unit||compatibleSkill(s,unit,c))&&!enhancedVariants.has(s.id));
+    const skills=c.skills.filter(s=>s.additionalEligible&&(!unit||compatibleSkill(s,unit,c))&&(!enhancedVariants.has(s.id)||existing.has(s.id)));
     const counts=new Map();
     for(const s of skills){const n=c.descriptions[s.id].name;counts.set(n,(counts.get(n)??0)+1);}
     return skills.map(s=>{

@@ -56,6 +56,9 @@
   "close": "Fermer",
   "search": "Rechercher un nom",
   "repeatNote": "Après publication, le joueur ne peut plus modifier le pseudo ni supprimer la composition.",
+  "editBuild": "Modifier la configuration",
+  "staleBuild": "La configuration a changé. Actualisez la page et rouvrez-la.",
+  "bothArtillery": "Convient aux obusiers et aux lance-roquettes",
   "units": {
     "light-tank": "Char léger",
     "heavy-tank": "Char lourd",
@@ -66,6 +69,7 @@
     "military-helicopter": "Hélicoptère",
     "infantry": "Infanterie",
     "rocket-artillery": "Lance-roquettes",
+    "artillery": "Obusier / Lance-roquettes",
     "howitzer": "Obusier",
     "anti-tank-artillery": "Canon antichar",
     "fighter-aircraft": "Avion de chasse",

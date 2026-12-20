@@ -74,6 +74,31 @@ class BuildHttpTest {
         return request.exchange().returnResult(JsonNode.class);
     }
     EntityExchangeResult<JsonNode> post(ObjectNode b){return send(HttpMethod.POST,"/api/builds",b,null);}
+    @Test void fullEditPreservesIdentityAndRejectsStaleWrites() {
+        var id=post(build).getResponseBody().get("id").asString();
+        var path="/api/admin/builds/"+id;
+        var version=db.queryForObject("select data->>'updatedAt' from builds",String.class);
+        var request=json.createObjectNode().put("updatedAt",version);
+        request.set("build",build.put("nickname","Edited").put("unit","medium-tank"));
+        assertEquals(403,send(HttpMethod.PUT,path,request,"player").getStatus().value());
+        assertEquals(200,send(HttpMethod.PUT,path,request,"admin").getStatus().value());
+        assertEquals(422,send(HttpMethod.PUT,path,request,"admin").getStatus().value());
+        assertEquals(1,db.queryForObject("""
+            select count(*) from builds where id=?::uuid and data->>'status'='community'
+              and data->>'unit'='medium-tank' and data->>'nickname'='Edited'
+            """,Integer.class,id));
+    }
+
+    @Test void guideEditReplacesOnlySelectedVariant() {
+        var request=json.createObjectNode();
+        request.set("build",build);
+        request.set("source",json.createObjectNode().put("anchor","pair-test").put("variant","pair"));
+        var path="/api/admin/guide-variants/build";
+        assertEquals(200,send(HttpMethod.PUT,path,request,"admin").getStatus().value());
+        assertEquals(422,send(HttpMethod.PUT,path,request,"admin").getStatus().value());
+        assertEquals("deleted:pair",db.queryForObject("select variant from archived_guide_variants",String.class));
+    }
+
     @Test void textValidationBeforePublicationOrAdminEdits() {
         for (String field : List.of("nickname", "description")) {
             var invalid=build.deepCopy().put(field, "a\0b");

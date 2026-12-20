@@ -11,7 +11,7 @@ import PairCard from './PairCard';
 import {useDirectionBuilds} from './GuideBuildActions';
 import ImagePicker,{officerOption} from './ImagePicker';
 import Editor,{Select} from './Editor';
-import {copy,metadata,readBuilds,useAdmin,useCatalog} from './data';
+import {artilleryUnits,copy,metadata,readBuilds,useAdmin,useCatalog} from './data';
 import {pageUrl} from '../../siteRoutes';
 
 import './builds.css';
@@ -21,7 +21,7 @@ export const communityCopy=metadata('builds','introBuild'),recommendedCopy=metad
 const unitArt = {
   'light-tank':'light', 'super-heavy-tank':'superheavy', 'main-battle-tank':'mbt',
   'military-helicopter':'helicopter', infantry:'infantry', 'rocket-artillery':'rocket',
-  howitzer:'howitzer', 'anti-tank-artillery':'antitank', 'fighter-aircraft':'fighter',
+  artillery:'artillery', howitzer:'howitzer', 'anti-tank-artillery':'antitank', 'fighter-aircraft':'fighter',
   'strategic-bomber':'bomber-liberty', 'missile-destroyer':'missile', 'aircraft-carrier':'carrier',
   submarine:'submarine', 'anti-submarine-frigate':'antisub', 'anti-aircraft-destroyer':'antiair',
   'armored-destroyer':'armored'
@@ -44,7 +44,7 @@ function Card({row,c,t,lang,token,refresh,selector,guideUnit,reason}){
     author={b.nickname}
     description={<>{selector&&b.nickname&&<bdi className="variant-author">{b.nickname}</bdi>}
       {b.description&&<p className="published-description" dir="auto">{b.description}</p>}</>}
-    actions={token&&<BuildActions key={id} {...{id,b,t,token,refresh}} rules={c.rules}/>}>
+    actions={token&&<BuildActions key={id} {...{id,b,t,token,refresh,lang}} rules={c.rules}/>}>
     {(b.sourcePages??[]).map((source,index)=>{
       const [route,anchor]=source.split('#');
       return <a key={source} href={pageUrl(lang,route)+'#'+anchor}>{t.original}{b.sourcePages.length>1?' '+(index+1):''}</a>;
@@ -83,8 +83,8 @@ function Builds({lang,guides: routeGuides,recommended=false}){
   const [revision,refresh]=useState(0);
   const t=copy[lang],c=useCatalog(lang,revision),token=useAdmin();
   const directory=useDirectionBuilds();
-  const guideRevision=recommended?directory?.revision:0;
-  const updateRows=()=>recommended&&directory?directory.refresh():refresh(n=>n+1);
+  const guideRevision=directory?.revision;
+  const updateRows=()=>directory?directory.refresh():refresh(n=>n+1);
   const [filtersOpen,setFiltersOpen]=useState(false),[unit,setUnit]=useState(''),[officer,setOfficer]=useState(''),[tier,setTier]=useState(''),[task,setTask]=useState(''),[approved,setApproved]=useState(false);
   const [rows,setRows]=useState([]),[state,setState]=useState('loading');
   useEffect(()=>{const target=new URLSearchParams(location.search).get('id')||'';setId(target);},[]);
@@ -107,7 +107,7 @@ function Builds({lang,guides: routeGuides,recommended=false}){
     return ()=>controller.abort();
   },[id,recommended,revision,guideRevision,lang]);
   const archived=!recommended&&!id?archivedCards(directory?.variants,{unit,officer,tier,task,approved},lang):[];
-  const filtered=rows.filter(({data:b})=>(!unit||b.unit===unit)&&(!officer||[b.commander.officer,b.adjutant.officer].includes(officer))&&
+  const filtered=rows.filter(({data:b})=>(!unit||b.unit===unit||(b.unit==='artillery'&&artilleryUnits.includes(unit)))&&(!officer||[b.commander.officer,b.adjutant.officer].includes(officer))&&
     (!tier||b.tier===tier)&&(!task||[b.tasks.primary,...b.tasks.additional].includes(task))&&(!approved||b.status==='community_approved'));
   const pairVariants=new Map();
   const showGuides=recommended&&id===''&&!unit&&!officer&&!tier&&!task;
@@ -175,7 +175,7 @@ function unitDirection(unit){
   if(category==='naval')return 'naval';
   if(category==='air')return 'aircraft';
   if(unit==='infantry')return 'infantry';
-  return ['howitzer','rocket-artillery','anti-tank-artillery'].includes(unit)?'artillery':'tanks';
+  return [...artilleryUnits,'artillery','anti-tank-artillery'].includes(unit)?'artillery':'tanks';
 }
 function groupForBuild(b,groups) {
   const type=unitArt[b.unit], mode=b.tasks.primary==='siege'?'b2b':b.tasks.primary;
@@ -191,6 +191,8 @@ function groupForBuild(b,groups) {
 
 function addPairVariant(index,groups,groupId,row,card){
   const b=row.data;
+  // A single-unit build needs its own card inside a combined guide section.
+  if(artilleryUnits.includes(b.unit)&&cardContext(groupId).type==='artillery')return false;
   const pair=groups.find(g=>g.id===groupId)?.pairs.find(p=>p.includes(b.commander.officer)&&p.includes(b.adjutant.officer));
   if(!pair)return false;
   const key=groupId+':'+pair.join('+');

@@ -1,5 +1,6 @@
 import React,{createContext,useContext,useEffect,useState} from 'react';
 import {copy,readBuilds,useAdmin,readArchivedVariants,writeApi} from './data';
+import EditBuild from './EditBuild';
 import BuildActions from './BuildActions';
 import rules from '../../../public/catalog/build-rules.json';
 
@@ -41,11 +42,11 @@ export function GuideBuildActions({anchor,lang}){
   if(admin.failed)return <button type="button" onClick={admin.refresh}>{t.failed} · {t.retry}</button>;
   return admin.index?.get(anchor)?.map(({id,data:b})=><section className="guide-admin-actions" key={id}>
     <strong>{t.manageBuild} · {t.units[b.unit]}</strong><p>{t[b.status]} · {[b.tasks.primary,...b.tasks.additional].map(k=>t[k]).join(' · ')}</p>
-    <BuildActions id={id} b={b} t={t} rules={rules} token={admin.token} refresh={admin.refresh}/>
+    <BuildActions lang={lang} id={id} b={b} t={t} rules={rules} token={admin.token} refresh={admin.refresh}/>
   </section>)??null;
 }
 
-export function VariantAction({anchor,variant,lang}){
+export function VariantAction({anchor,variant,lang,draft}){
   const admin=useDirectionBuilds(),t=copy[lang];
   const [busy,setBusy]=useState(false),[error,setError]=useState(false);
   if(!admin?.token)return null;
@@ -58,7 +59,8 @@ export function VariantAction({anchor,variant,lang}){
     try{await writeApi('/api/admin/guide-variants/'+(remove?'deleted':'outdated'),remove||!retired?'PUT':'DELETE',{anchor,variant},admin.token);admin.refresh()}
     catch{setError(true)}finally{setBusy(false)}
   }
-  return <section className="guide-admin-actions"><strong>{t[retired?'official_outdated':'official']}</strong>
+  return <section className="guide-admin-actions"><EditBuild lang={lang} t={t} draft={draft} source={{anchor,variant}} token={admin.token} refresh={admin.refresh}/>
+    <strong>{t[retired?'official_outdated':'official']}</strong>
     <button type="button" disabled={busy} onClick={()=>change()}>{t[retired?'restore':'retire']}</button>
     <button type="button" disabled={busy} onClick={()=>change(true)}>{t.deleteBuild}</button>
     {error&&<p role="alert">{t.failed}</p>}</section>;

@@ -70,6 +70,8 @@
 .studio-back {color:var(--signal);text-decoration:underline;text-underline-offset:.2em}
 .build-studio .build-form {border:none;padding:0;gap:1.35rem}
 .build-studio .build-form>label,.studio-tasks,.studio-publish {background:#fffaf0;border:1px solid #c7bfae;border-radius:12px;padding:clamp(1rem,2vw,1.75rem)}
+.build-studio .build-form>label.both-artillery {display:flex;align-items:center;gap:.75rem;cursor:pointer;padding-block:1rem}
+.both-artillery input {flex:none;width:1.25rem;height:1.25rem;accent-color:#82512d}
 .build-studio .build-roles {gap:1.25rem}
 .build-studio .build-roles fieldset {border-top:4px solid #bc7651;padding:clamp(1rem,2vw,1.5rem);gap:1rem}
 .build-studio .build-roles fieldset:nth-child(2) {border-top-color:#6392a8}
@@ -155,3 +157,9 @@
 .guide-builds .build-results > div:not(:has([data-pair])) {display:none}
 
 .build-page .skill-text,.picker-grid button > span{white-space:pre-line}
+
+dialog.edit-build-dialog {width:min(68rem,96vw);max-width:96vw;max-height:94dvh;margin:auto;padding:clamp(.75rem,2vw,1.5rem);border:1px solid #c7bfae;border-radius:1rem;background:#f6f2e9;color:#26231f;overscroll-behavior:contain}
+.edit-build-dialog::backdrop {background:#171510aa}
+.edit-build-dialog>header {display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.edit-build-dialog>header h2 {margin:0;font-size:clamp(1.1rem,3vw,1.65rem)}
+.edit-build-dialog>header button {flex:none}
