@@ -257,7 +257,8 @@
       ]
     },
     "awakeningEnhances": "active",
-    "enhancedAwakeningEnhances": "active"
+    "enhancedAwakeningEnhances": "active",
+    "enhancedGeneration": 5
   },
   {
     "id": "haymaker",
@@ -1586,7 +1587,8 @@
       ]
     },
     "awakeningEnhances": "active",
-    "enhancedAwakeningEnhances": "active"
+    "enhancedAwakeningEnhances": "active",
+    "enhancedGeneration": 5
   },
   {
     "id": "odinokaya-zvezda",
@@ -2347,7 +2349,8 @@
       "ultimate": [
         "32851"
       ]
-    }
+    },
+    "enhancedGeneration": 5
   },
   {
     "id": "bladewing",
@@ -3347,7 +3350,10 @@
     "category": "ground",
     "specialization": "artillery",
     "specialBar": null,
-    "gameTags": [],
+    "gameTags": [
+      "garrison",
+      "attack"
+    ],
     "skills": {
       "active": [
         "black-judgement"
@@ -3363,6 +3369,24 @@
       ],
       "ultimate": [
         "final-verdict"
+      ]
+    },
+    "enhancedGeneration": 6,
+    "enhancedSkills": {
+      "active": [
+        "22911"
+      ],
+      "passive1": [
+        "22921"
+      ],
+      "passive2": [
+        "22931"
+      ],
+      "passive3": [
+        "22941"
+      ],
+      "ultimate": [
+        "22951"
       ]
     }
   },

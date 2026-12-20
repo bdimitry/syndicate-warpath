@@ -493,16 +493,6 @@
           0.2,
           0.25
         ]
-      },
-      "skill_preview_num_2": {
-        "unit": "number",
-        "values": [
-          540,
-          600,
-          720,
-          840,
-          960
-        ]
       }
     },
     "icon": "catalog/skill-icons/UI_Order_03_Skill_02.png"
@@ -618,16 +608,6 @@
           0.16,
           0.2,
           0.25
-        ]
-      },
-      "skill_preview_num_2": {
-        "unit": "number",
-        "values": [
-          30,
-          35,
-          40,
-          45,
-          50
         ]
       }
     },
@@ -3215,16 +3195,6 @@
           0.09,
           0.12,
           0.15
-        ]
-      },
-      "skill_preview_num_2": {
-        "unit": "number",
-        "values": [
-          540,
-          600,
-          720,
-          840,
-          960
         ]
       }
     },
@@ -10556,11 +10526,11 @@
       "skill_preview_num_2": {
         "unit": "number",
         "values": [
-          1.0,
+          1,
           1.25,
           1.5,
           1.75,
-          2.0
+          2
         ]
       }
     },
@@ -13201,7 +13171,7 @@
     ],
     "levelValues": {},
     "icon": "catalog/skill-icons/UI_Freedom_26_Skill_05.png"
-  },
+  },
   {
     "id": "black-judgement",
     "kind": "active",
@@ -13212,26 +13182,71 @@
       "howitzer",
       "anti-tank_artillery"
     ],
-    "constants": [],
-    "levelValues": {},
+    "constants": [
+      "8",
+      "6"
+    ],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "number",
+        "values": [
+          600,
+          750,
+          900,
+          1150,
+          1500
+        ]
+      }
+    },
     "icon": "catalog/skill-icons/black-judgement.png"
   },
   {
     "id": "zero-tolerance",
     "kind": "passive",
-    "additionalEligible": false,
-    "additionalGroup": null,
+    "additionalEligible": true,
+    "additionalGroup": "attack",
     "applicableUnits": [],
     "constants": [],
     "levelValues": {
       "skill_preview_num_1": {
         "unit": "fraction",
         "values": [
-          0.1,
-          0.13,
-          0.16,
-          0.2,
-          0.25
+          0.05,
+          0.07,
+          0.09,
+          0.12,
+          0.15
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "fraction",
+        "values": [
+          0.05,
+          0.07,
+          0.09,
+          0.12,
+          0.15
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/zero-tolerance.png"
+  },
+  {
+    "id": "maximum-alert",
+    "kind": "passive",
+    "additionalEligible": true,
+    "additionalGroup": "balance",
+    "applicableUnits": [],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "fraction",
+        "values": [
+          0.06,
+          0.09,
+          0.12,
+          0.15,
+          0.2
         ]
       },
       "skill_preview_num_2": {
@@ -13245,44 +13260,13 @@
         ]
       }
     },
-    "icon": "catalog/skill-icons/zero-tolerance.png"
-  },
-  {
-    "id": "maximum-alert",
-    "kind": "passive",
-    "additionalEligible": false,
-    "additionalGroup": null,
-    "applicableUnits": [],
-    "constants": [],
-    "levelValues": {
-      "skill_preview_num_1": {
-        "unit": "fraction",
-        "values": [
-          0.1,
-          0.14,
-          0.18,
-          0.24,
-          0.3
-        ]
-      },
-      "skill_preview_num_2": {
-        "unit": "fraction",
-        "values": [
-          0.1,
-          0.14,
-          0.18,
-          0.24,
-          0.3
-        ]
-      }
-    },
     "icon": "catalog/skill-icons/maximum-alert.png"
   },
   {
     "id": "artillery-punishment",
     "kind": "passive",
-    "additionalEligible": false,
-    "additionalGroup": null,
+    "additionalEligible": true,
+    "additionalGroup": "attack",
     "applicableUnits": [
       "rocket_artillery",
       "howitzer",
@@ -13293,21 +13277,21 @@
       "skill_preview_num_1": {
         "unit": "fraction",
         "values": [
+          0.07,
           0.1,
-          0.14,
-          0.18,
-          0.24,
-          0.3
+          0.13,
+          0.17,
+          0.22
         ]
       },
       "skill_preview_num_2": {
         "unit": "fraction",
         "values": [
-          0.06,
+          0.05,
+          0.07,
           0.09,
           0.12,
-          0.15,
-          0.2
+          0.15
         ]
       }
     },
@@ -13323,9 +13307,16 @@
       "howitzer",
       "anti-tank_artillery"
     ],
-    "constants": [],
+    "constants": [
+      "8",
+      "1500",
+      "3",
+      "500",
+      "50%",
+      "6"
+    ],
     "levelValues": {},
-    "icon": null
+    "icon": "catalog/skill-icons/final-verdict.png"
   },
   {
     "id": "rusty-scrap",
@@ -13341,7 +13332,11 @@
       "main_battle_tank",
       "military_helicopter"
     ],
-    "constants": [],
+    "constants": [
+      "8",
+      "15%",
+      "5"
+    ],
     "levelValues": {
       "skill_preview_num_1": {
         "unit": "number",
@@ -13442,7 +13437,10 @@
       "main_battle_tank",
       "military_helicopter"
     ],
-    "constants": [],
+    "constants": [
+      "8",
+      "4"
+    ],
     "levelValues": {
       "skill_preview_num_1": {
         "unit": "fraction",
@@ -13481,8 +13479,162 @@
       "main_battle_tank",
       "military_helicopter"
     ],
-    "constants": [],
+    "constants": [
+      "10%",
+      "0.5",
+      "5%",
+      "500",
+      "15%",
+      "5",
+      "30"
+    ],
     "levelValues": {},
     "icon": "catalog/skill-icons/rusty-zone.png"
+  },
+  {
+    "id": "22911",
+    "kind": "active",
+    "additionalEligible": false,
+    "additionalGroup": null,
+    "applicableUnits": [
+      "rocket_artillery",
+      "howitzer",
+      "anti-tank_artillery"
+    ],
+    "constants": [
+      "8",
+      "5"
+    ],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "number",
+        "values": [
+          900,
+          1150,
+          1400,
+          1700,
+          2250
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/black-judgement.png"
+  },
+  {
+    "id": "22921",
+    "kind": "passive",
+    "additionalEligible": true,
+    "additionalGroup": "attack",
+    "applicableUnits": [],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "fraction",
+        "values": [
+          0.1,
+          0.13,
+          0.16,
+          0.2,
+          0.25
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "fraction",
+        "values": [
+          0.06,
+          0.09,
+          0.12,
+          0.15,
+          0.2
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/zero-tolerance.png"
+  },
+  {
+    "id": "22931",
+    "kind": "passive",
+    "additionalEligible": true,
+    "additionalGroup": "balance",
+    "applicableUnits": [],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "fraction",
+        "values": [
+          0.1,
+          0.14,
+          0.18,
+          0.24,
+          0.3
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "fraction",
+        "values": [
+          0.1,
+          0.14,
+          0.18,
+          0.24,
+          0.3
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/maximum-alert.png"
+  },
+  {
+    "id": "22941",
+    "kind": "passive",
+    "additionalEligible": true,
+    "additionalGroup": "attack",
+    "applicableUnits": [
+      "rocket_artillery",
+      "howitzer",
+      "anti-tank_artillery"
+    ],
+    "constants": [],
+    "levelValues": {
+      "skill_preview_num_1": {
+        "unit": "fraction",
+        "values": [
+          0.1,
+          0.14,
+          0.18,
+          0.24,
+          0.3
+        ]
+      },
+      "skill_preview_num_2": {
+        "unit": "fraction",
+        "values": [
+          0.06,
+          0.09,
+          0.12,
+          0.15,
+          0.2
+        ]
+      }
+    },
+    "icon": "catalog/skill-icons/artillery-punishment.png"
+  },
+  {
+    "id": "22951",
+    "kind": "ultimate",
+    "additionalEligible": false,
+    "additionalGroup": null,
+    "applicableUnits": [
+      "rocket_artillery",
+      "howitzer",
+      "anti-tank_artillery"
+    ],
+    "constants": [
+      "8",
+      "2250",
+      "3",
+      "750",
+      "50%",
+      "5"
+    ],
+    "levelValues": {},
+    "icon": "catalog/skill-icons/final-verdict.png"
   }
 ]
