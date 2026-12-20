@@ -8,7 +8,7 @@ export default function ImagePicker({label,value,options,onChange,t,clearable=fa
   const selected=options.find(option=>option.id===value);
   const groups=[...new Set(options.map(option=>option.group))];
   const filtered=options.filter(option=>(!group||option.group===group)&&
-    [option.name,option.detail].join(' ').toLocaleLowerCase().includes(query.trim().toLocaleLowerCase()));
+    [option.name,option.detail,option.searchText].join(' ').toLocaleLowerCase().includes(query.trim().toLocaleLowerCase()));
   function pick(id){onChange(id);dialog.current.close();}
   return <div className="image-picker">
     <button type="button" className="picker-slot" aria-haspopup="dialog" onClick={()=>{
@@ -32,5 +32,5 @@ export function officerOption(o,c){
   const loc=c.names[o.id];
   const ambiguous=c.officers.some(other=>other.id!==o.id&&c.names[other.id].name===loc.name);
   const name=ambiguous&&loc.fullName ? loc.name+' · '+loc.fullName : loc.name;
-  return {id:o.id,name,image:o.portrait,group:o.specialBar==null?'':o.specialBar?'P2W':'F2P',detail:loc.labels.join(' · ')};
+  return {id:o.id,name,image:o.portrait,searchText:loc.fullName,group:o.specialBar==null?'':o.specialBar?'P2W':'F2P',detail:loc.labels.join(' · ')};
 }

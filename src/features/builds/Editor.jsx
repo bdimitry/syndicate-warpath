@@ -109,8 +109,11 @@ export function skillOptions(c,t,lang,unit){
     const counts=new Map();
     for(const s of skills){const n=c.descriptions[s.id].name;counts.set(n,(counts.get(n)??0)+1);}
     return skills.map(s=>{
-      let name=c.descriptions[s.id].name;
-      if(counts.get(name)>1&&skillOwners.has(s.id))name+=' · '+c.names[skillOwners.get(s.id)].name;
-      return {...s,name,image:s.icon,group:t[s.additionalGroup],detail:t.level+' 5 · '+skillText(c,s.id,5,lang)};
+      const owner=c.names[skillOwners.get(s.id)];
+      const name=c.descriptions[s.id].name;
+      const title=counts.get(name)>1&&owner ? name+' · '+owner.name : name;
+      const source=owner&&counts.get(name)===1 ? owner.name+' · ' : '';
+      return {...s,name:title,image:s.icon,group:t[s.additionalGroup],searchText:owner?.fullName,
+        detail:source+t.level+' 5 · '+skillText(c,s.id,5,lang)};
     });
 }
