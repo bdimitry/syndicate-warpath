@@ -76,20 +76,14 @@ class Catalog {
     }
 
     Map<String,Object> document(Publication p, String status) {
-        var unit = p.unit() == null ? null : rules.get("units").get(p.unit());
-        require(unit != null,"UNKNOWN_UNIT","unit");
-        var usedSkills = new HashSet<String>();
-        var commander = role("commander", p.commander(), unit, usedSkills, false);
-        var donor = p.adjutant() == null ? null : officers.get(p.adjutant().officer());
-        boolean donated = false;
-        if (donor != null) {
-            for (var key : List.of("skills", "enhancedSkills"))
-                for (var slot : donor.path(key)) for (var id : slot)
-                    if (usedSkills.contains(id.asString())) donated = true;
+        if ("artillery".equals(p.unit())) {
+            validateRoles(p, "rocket-artillery");
+            validateRoles(p, "howitzer");
+        } else {
+            validateRoles(p, p.unit());
         }
-        var adjutant = role("adjutant", p.adjutant(), unit, usedSkills, donated);
-        require(!p.commander().officer().equals(p.adjutant().officer()), "REPEATED_OFFICER","adjutant.officer");
-        require(!p.commander().item().equals(p.adjutant().item()), "REPEATED_ITEM","adjutant.item");
+        var commander = officers.get(p.commander().officer());
+        var adjutant = officers.get(p.adjutant().officer());
         var result = new LinkedHashMap<String,Object>();
         result.put("unit", p.unit());
         result.put("commander", p.commander()); result.put("adjutant", p.adjutant());
@@ -108,7 +102,24 @@ class Catalog {
         return result;
     }
 
-    private JsonNode role(String name, Role role, JsonNode unit, Set<String> usedSkills, boolean donated) {
+    private void validateRoles(Publication p, String unitId) {
+        var unit = unitId == null ? null : rules.get("units").get(unitId);
+        require(unit != null,"UNKNOWN_UNIT","unit");
+        var usedSkills = new HashSet<String>();
+        role("commander", p.commander(), unit, usedSkills, false);
+        var donor = p.adjutant() == null ? null : officers.get(p.adjutant().officer());
+        boolean donated = false;
+        if (donor != null) {
+            for (var key : List.of("skills", "enhancedSkills"))
+                for (var slot : donor.path(key)) for (var id : slot)
+                    if (usedSkills.contains(id.asString())) donated = true;
+        }
+        role("adjutant", p.adjutant(), unit, usedSkills, donated);
+        require(!p.commander().officer().equals(p.adjutant().officer()), "REPEATED_OFFICER","adjutant.officer");
+        require(!p.commander().item().equals(p.adjutant().item()), "REPEATED_ITEM","adjutant.item");
+    }
+
+    private void role(String name, Role role, JsonNode unit, Set<String> usedSkills, boolean donated) {
         require(role != null,"MISSING_ROLE",name);
         var category = unit.get("category").asString();
         var officer = officers.get(role.officer());
@@ -129,7 +140,6 @@ class Catalog {
             require(usedSkills.add(id),"REPEATED_SKILL",field);
             require(groups.add(group),"REPEATED_GROUP",field);
         }
-        return officer;
     }
 
     void validateAnalog(String a,String b) {

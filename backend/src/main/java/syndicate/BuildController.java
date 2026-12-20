@@ -76,6 +76,23 @@ class BuildController {
         admin.check(token);boolean mark=request.getMethod().equals("PUT");
         store.transition(id,mark?"official":"official_outdated",mark?"official_outdated":"official");
     }
+    record Edit(Catalog.Publication build, String updatedAt, GuideVariant source) {}
+    @PutMapping("/admin/builds/{id}")
+    BuildStore.Result edit(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token,
+                           @RequestBody Edit edit) {
+        admin.check(token);
+        Catalog.require(edit.build()!=null,"MISSING_BUILD","build");
+        return store.edit(id,catalog.document(edit.build(),"official"),edit.updatedAt());
+    }
+
+    @PutMapping("/admin/guide-variants/build")
+    BuildStore.Result editGuide(@RequestHeader(value="Authorization",required=false) String token,@RequestBody Edit edit) {
+        admin.check(token);
+        Catalog.require(edit.source()!=null && edit.build()!=null,"MISSING_BUILD","build");
+        validateVariant(edit.source());
+        return store.editGuide(edit.source().anchor(),edit.source().variant(),catalog.document(edit.build(),"official"));
+    }
+
     @DeleteMapping("/admin/builds/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     void delete(@PathVariable UUID id,@RequestHeader(value="Authorization",required=false) String token) {

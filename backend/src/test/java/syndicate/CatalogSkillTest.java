@@ -18,8 +18,11 @@ class CatalogSkillTest {
             new Catalog.Role("rusty", List.of("rusty-temper", "rusty-craft"), "tactical-knife"),
             new Catalog.Role("uncle-ivankov", List.of("rusty-armor", "zero-tolerance"), "tiger-knuckles"),
             tasks, null, null);
-        for (var build : List.of(artillery, tank)) {
+        var shared = new Catalog.Publication("artillery", artillery.commander(), artillery.adjutant(), tasks, null, null);
+        var rocket = new Catalog.Publication("rocket-artillery", artillery.commander(), artillery.adjutant(), tasks, null, null);
+        for (var build : List.of(artillery, rocket, shared, tank)) {
             var document = catalog.document(build, "community");
+            assertEquals(build.unit(), document.get("unit"));
             assertEquals(build.commander(), document.get("commander"));
             assertEquals(build.adjutant(), document.get("adjutant"));
         }
