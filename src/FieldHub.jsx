@@ -20,7 +20,8 @@ export default function FieldHub({lang, guides}) {
   const link = id => pageUrl(lang,id);
   const arrow = <span className="next" aria-hidden="true">→</span>;
   return <main className="edition">
-    <section className="cover scene">
+    <section className="family-cover">
+      <div className="family-art" role="img" aria-label="SyndiCate Family"/>
       <div>
         <h1>{t.title[0]} <em>{t.title[1]}</em></h1>
         <p>{words.intro}</p>
