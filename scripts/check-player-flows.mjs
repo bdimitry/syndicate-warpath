@@ -39,7 +39,7 @@ await withBrowser(async (browser,previewBase)=>{
     for (const lang of langs) {
       await page.goto(new URL(lang + '/', base).href);
       await ready(page,'');
-      await page.locator('.manual-directory a[href$="/quiz/"]').click();
+      await page.locator('#tools a[href$="/quiz/"]').click();
       await ready(page,'quiz');
       await page.locator('main select').waitFor();
       assert.equal(await page.locator('html').getAttribute('dir'), ['ar', 'fa'].includes(lang) ? 'rtl' : 'ltr');

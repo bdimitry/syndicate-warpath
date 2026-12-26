@@ -5,19 +5,15 @@ import {GuideAdminProvider} from './features/builds/GuideBuildActions';
 import SiteNavigation from './SiteNavigation';
 import FieldHub from './FieldHub';
 import {sponsors} from './Sponsors';
-import {Breadcrumbs, GuideLinks, LanguageLinks} from './SiteMap';
+import {edition} from "./edition";
+import {mapLabels,Breadcrumbs, GuideLinks, LanguageLinks} from './SiteMap';
 import {privatePages, pageUrl} from './siteRoutes';
 import {AccountAction, adminCopy} from './features/admin/Admin';
 
-const themeLabels={
-  ru:['Тема','Штаб','Тактика','Хроники'], en:['Theme','Command','Tactical','Chronicles'],
-  de:['Design','Zentrale','Taktik','Chronik'], fr:['Thème','Quartier général','Tactique','Chroniques'],
-  "fa":["موضوع","فرمان","تاکتیکی","تواریخ"],
-  ar:['المظهر','القيادة','التكتيك','السجلات'], vi:['Giao diện','Chỉ huy','Chiến thuật','Biên niên'],
-  pl:['Motyw','Sztab','Taktyka','Kroniki'], pt:['Tema','Comando','Tática','Crônicas']
-};
+const themeLabels={ru:'Тема',en:'Theme',de:'Design',fr:'Thème',fa:'موضوع',ar:'المظهر',vi:'Giao diện',pl:'Motyw',pt:'Tema'};
 function ThemePicker({lang}){
-  const [label,...names]=themeLabels[lang];
+  const label=themeLabels[lang];
+  const names=['Obsidian','Ivory','Midnight'];
   const [theme,setTheme]=useState(()=>typeof document==='undefined'?'command':document.documentElement.dataset.theme||'command');
   useEffect(()=>{
     document.documentElement.dataset.theme=theme;
@@ -25,7 +21,7 @@ function ThemePicker({lang}){
     try{localStorage.setItem('syndicate-theme',theme)}catch{}
   },[theme]);
   return <select className="theme-picker" aria-label={label} title={label} value={theme} onChange={event=>setTheme(event.target.value)}>
-    {['command','tactical','chronicles'].map((key,i)=><option key={key} value={key}>{names[i]}</option>)}
+    {['command','chronicles','tactical'].map((key,i)=><option key={key} value={key}>{names[i]}</option>)}
   </select>;
 }
 
@@ -50,6 +46,7 @@ export default function App({initialLanguage, page, Guide, summaries}) {
   const [lang,setLang] = useState(initialLanguage);
   const t = content[lang];
   const home = pageUrl(lang);
+  const menu = edition(lang);
   const guides = summaries[lang];
   const publicGuide = page && page !== "404" && !privatePages.includes(page);
 
@@ -90,7 +87,12 @@ export default function App({initialLanguage, page, Guide, summaries}) {
     <header className="header">
       <a className="brand" href={home} aria-label="SyndiCate"><span>SyndiCate<small>{t.allianceLabel}</small></span></a>
       <nav aria-label={t.nav[0]}>
-        {['manual','approach','alliance'].map((id,index) => <a key={id} href={`${home}#${id}`}>{t.nav[index]}</a>)}
+        <a href={home} aria-current={!page?'page':undefined}>{mapLabels[lang][1]}</a>
+        <a href={home+'#manual'}>{menu.development}</a>
+        <a href={pageUrl(lang,'officers')}>{menu.officers}</a>
+        <a href={pageUrl(lang,'builds')}>{menu.builds}</a>
+        <a href={home+'#tools'}>{menu.tools}</a>
+        <a href={home+'#alliance'}>{menu.alliance}</a>
       </nav>
       <SiteNavigation lang={lang} page={page} homeLabels={t.nav} guides={guides}/>
       <div className="preferences"><ThemePicker lang={lang}/><div className="language">
@@ -98,7 +100,7 @@ export default function App({initialLanguage, page, Guide, summaries}) {
           {Object.entries(languages).map(([code,name]) => <option key={code} value={code} lang={code}>{name}</option>)}
         </select>
       </div></div>
-      <a className="header-admin" href={pageUrl(lang,'admin')} aria-label={adminCopy[lang].menu} aria-current={page==='admin'?'page':undefined}>{adminCopy[lang].navAdmin}</a>
+
     </header>
     {publicGuide && <Breadcrumbs lang={lang} title={guides[page].title}/>}
     {['officers','builds','builder','admin','quiz','traffic','skill-analogs','official-builder'].includes(page) &&
@@ -108,6 +110,7 @@ export default function App({initialLanguage, page, Guide, summaries}) {
     {publicGuide && <GuideLinks lang={lang} page={page} guides={guides}/>}
     {publicGuide && <LanguageLinks lang={lang} page={page}/>}
     <footer>
+      <a className="header-admin" href={pageUrl(lang,"admin")} aria-label={adminCopy[lang].menu}>{adminCopy[lang].navAdmin}</a>
       <a className="footer-sponsors" href={pageUrl(lang,"sitemap")}>{guides.sitemap.title}</a>
       <a className="footer-brand" href={home}>SyndiCate<span>{t.brandLine}</span></a>
       <p>{t.footer}</p>

@@ -1,3 +1,4 @@
+import {edition} from "./edition";
 import {loadLocales} from './loadLocales';
 import {pageUrl} from './siteRoutes';
 import React, {useEffect, useRef, useState} from 'react';
@@ -57,7 +58,7 @@ export default function SiteNavigation({lang, page, guides, homeLabels}) {
   const matches = id => items[id].title.toLocaleLowerCase(lang).includes(query.trim().toLocaleLowerCase(lang));
   return <>
     <div className="site-nav-controls">
-      <button type="button" className="site-nav-open" aria-haspopup="dialog" aria-keyshortcuts="Control+k Meta+k" onClick={() => open('guides')}>{explore} <span aria-hidden="true">⌕</span></button>
+      <button type="button" className="site-nav-open" aria-haspopup="dialog" aria-keyshortcuts="Control+k Meta+k" onClick={() => open('guides')}>{edition(lang).search}</button>
       {sections.length > 0 && <button type="button" className="site-nav-toc" onClick={() => open('page')}>{onPage}</button>}
     </div>
     <dialog className="site-nav-dialog" ref={dialog} aria-labelledby="site-nav-title" onKeyDown={event => {if(event.key === 'Escape'){event.preventDefault();dialog.current.close();}}} onClick={event => {if(event.target === dialog.current) dialog.current.close();}}>

@@ -15,3 +15,5 @@ import './features/admin/admin.css';
 
 import './themes.css';
 import './siteMap.css';
+
+import './edition.css';
