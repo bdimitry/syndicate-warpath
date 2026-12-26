@@ -1,5 +1,5 @@
 const copy = {
-  ru:'Развитие|Офицеры|Сборки|Инструменты|Альянс|Поиск|Руководства|Исследования|Строительство|Развитие войск|Оснащение|Календарь событий|Читать|Сборки офицеров|Руководства по Warpath от альянса SyndiCate|Об альянсе|К руководствам',
+  ru:'Развитие|Офицеры|Сборки|Инструменты|Альянс|Поиск|Руководства|Исследования|Строительство|Развитие войск|Детали|Календарь событий|Читать|Сборки офицеров|Руководства по Warpath от альянса SyndiCate|Об альянсе|К руководствам',
   en:'Progression|Officers|Builds|Tools|Alliance|Search|Guides|Research|Construction|Unit development|Equipment|Event calendar|Read|Officer builds|Warpath guides by the SyndiCate alliance|About the alliance|Browse guides',
   de:'Entwicklung|Offiziere|Builds|Werkzeuge|Allianz|Suche|Leitfäden|Forschung|Bau|Truppenentwicklung|Ausrüstung|Eventkalender|Lesen|Offiziersbuilds|Warpath-Leitfäden der Allianz SyndiCate|Über die Allianz|Zu den Leitfäden',
   fr:'Progression|Officiers|Compositions|Outils|Alliance|Recherche|Guides|Recherche|Construction|Développement des troupes|Équipement|Calendrier des événements|Lire|Compositions d’officiers|Guides Warpath de l’alliance SyndiCate|Notre alliance|Voir les guides',
