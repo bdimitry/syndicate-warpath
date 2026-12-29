@@ -61,7 +61,7 @@
     "Wer oft kämpft, kehrt dank schnellerer Reserveerholung auf VIP 15 nach Verlusten früher zurück. Mehr Kapazität schafft Platz für Einheiten und Teile.",
     "Luftlieferungen, Belohnungen, Teleportationen, schnellere Produktion und Arenakämpfe lohnen sich bei regelmäßiger Nutzung. Wähle den nächsten passenden Bonus und behalte Gold für dringende Verbesserungen."
   ],
-  "lead": "Auf VIP 5 sind Preise offener Angebote sichtbar. Ihre Freischaltstufe ist unbekannt. Bei gesperrten Angeboten stehen die Anforderungen für VIP 6–15. Namen nach Symbol sind vorläufig. Prüfe Preise im Spiel.",
+  "lead": "Warpath-Client vom 29.12.2026. Das Limit zählt Pakete pro Zeitraum. Restbestand und Verfügbarkeit hängen von Server und Fortschritt ab. Ränge und Top 10 sind Empfehlungen von SyndiCate.",
   "purchases": [
     [
       "Notenergie · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Rechenkarte",
-      "Prüfe, ob ein verfügbares Upgrade den Artikel benötigt, damit er nicht ungenutzt bleibt."
+      "Kaufe für die aktuelle Datenverarbeitung. Vergleiche Militärmittel und Gold, um den Ausbau zu sichern."
     ],
     [
       "Rechenchip",
-      "Prüfe, ob ein verfügbares Upgrade den Artikel benötigt, damit er nicht ungenutzt bleibt."
+      "Kaufe für die aktuelle Datenverarbeitung. Vergleiche Militärmittel und Gold, um den Ausbau zu sichern."
     ],
     [
       "Simulationscoupon",
@@ -180,11 +180,11 @@
       "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
     ],
     [
-      "Kampf-EP · 10.000",
+      "Kampf-EP",
       "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
     ],
     [
-      "Flugzeug-EP · 10.000",
+      "Luftwaffen-​EP",
       "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
     ],
     [
@@ -212,7 +212,7 @@
       "Hilft beim Ausbau eingebauter Einheitenteile. Nutze zuerst das Ressourcenangebot, um Gold zu sparen."
     ],
     [
-      "EP für Bodeneinheiten · 100.000",
+      "Kampf-EP",
       "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
     ],
     [
@@ -228,7 +228,7 @@
       "Plane den Einsatz vor einem Kampf, sonst kann die Wirkung zu früh enden."
     ],
     [
-      "Flugzeug-EP · 50.000",
+      "Luftwaffen-​EP",
       "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
     ],
     [
@@ -305,22 +305,181 @@
     ],
     [
       "Verbessertes Ersatzteil",
-      "Prüfe Preis und Rabatt. Die 22.500 der alten Liste sind unbestätigt."
-    ],
-    [
-      "Universalbeschleuniger · 3 Std.",
-      "Nutze freie Beschleuniger und kaufe nur die fehlende Zeit."
-    ],
-    [
-      "Universalbeschleuniger · 12 Std.",
-      "Nutze freie Beschleuniger und kaufe nur die fehlende Zeit."
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
     ],
     [
       "Büchsenmacherschlüssel der Marine",
       "Für Flottenteile kaufen, wenn genug Stahl für die nächsten Aufgaben bleibt."
+    ],
+    [
+      "Marine EP",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Marinemunition",
+      "Kaufe für das nächste Marineziel, damit Vorräte nicht ungenutzt bleiben."
+    ],
+    [
+      "Marine-​Komponente",
+      "Kaufe für das nächste Marineziel, damit Vorräte nicht ungenutzt bleiben."
+    ],
+    [
+      "Marine-​Waffenschmiedeschlüssel",
+      "Kaufe für das nächste Marineziel, damit Vorräte nicht ungenutzt bleiben."
+    ],
+    [
+      "Veredelte Marine-​Komponente",
+      "Kaufe für das nächste Marineziel, damit Vorräte nicht ungenutzt bleiben."
+    ],
+    [
+      "Marine EP",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Marinemunition",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "Marine-​Waffenschmiedeschlüssel",
+      "Kaufe für das nächste Marineziel, damit Vorräte nicht ungenutzt bleiben."
+    ],
+    [
+      "Marine-​Komponente",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "Computerkarte",
+      "Kaufe für die aktuelle Datenverarbeitung. Vergleiche Militärmittel und Gold, um den Ausbau zu sichern."
+    ],
+    [
+      "Computerchip",
+      "Kaufe für die aktuelle Datenverarbeitung. Vergleiche Militärmittel und Gold, um den Ausbau zu sichern."
+    ],
+    [
+      "Legendäres Universal-​Ausrüstungsstück",
+      "Prüfe das Rezept für den nächsten Ausbau. Warte, wenn er noch gesperrt ist."
+    ],
+    [
+      "Hochreines-​Iridium-​Versorgungskarte · 3 Std.",
+      "Prüfe das Rezept für den nächsten Ausbau. Warte, wenn er noch gesperrt ist."
+    ],
+    [
+      "Kampf-EP",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Luftwaffen-​EP",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Marine EP",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Munition",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "Luftwaffenmunition",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "Marinemunition",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "Computerkarte",
+      "Kaufe für die aktuelle Datenverarbeitung. Vergleiche Militärmittel und Gold, um den Ausbau zu sichern."
+    ],
+    [
+      "Computerchip",
+      "Kaufe für die aktuelle Datenverarbeitung. Vergleiche Militärmittel und Gold, um den Ausbau zu sichern."
+    ],
+    [
+      "Veredelte Luftwaffe-​Komponente",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "Veredelte Marine-​Komponente",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "Premium-​Ressourcenwahl",
+      "Wähle vor dem Ausbau den fehlenden Rohstoff, um Überschüsse zu vermeiden."
+    ],
+    [
+      "Titanlegierung-​Versorgungskarte · 3 Std.",
+      "Prüfe das Rezept für den nächsten Ausbau. Warte, wenn er noch gesperrt ist."
+    ],
+    [
+      "Goldoffizier-​Statue",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "Kleines Verstärkermodul (30 T)",
+      "Kaufe vor einer aktiven Phase, um die ganze Laufzeit zu nutzen."
+    ],
+    [
+      "Universales 5-Sterne-​Luftwaffen-​Stück",
+      "Hilft beim Zusammenbau, wenn eigene Fragmente der Einheit selten sind."
+    ],
+    [
+      "Luftwaffen-​Komponente",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "Marine-​Komponente",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "3 Tage Beschleunigung",
+      "Prüfe die Restzeit. Unter drei Tagen passen kürzere Beschleuniger besser."
+    ],
+    [
+      "Premium-​Ressourcenwahl",
+      "Wähle vor dem Ausbau den fehlenden Rohstoff, um Überschüsse zu vermeiden."
+    ],
+    [
+      "Goldoffizier-​Statue",
+      "Vergleiche niedrigere VIP-Stufen. Nutze zuerst das günstigere Angebot, falls beide verfügbar sind."
+    ],
+    [
+      "Prachtvoller Drache (7 T)",
+      "Kaufe vor einer aktiven Phase, um die ganze Laufzeit zu nutzen."
+    ],
+    [
+      "Prachtvoller Drache – Verbesserungs-​Kit (7 T)",
+      "Prüfe Besitz und Restlaufzeit des Ziels, damit die Verbesserung nutzbar ist."
+    ],
+    [
+      "Goldener Löwe (7 T)",
+      "Kaufe vor einer aktiven Phase, um die ganze Laufzeit zu nutzen."
+    ],
+    [
+      "Unnachgiebige Feuerkraft (7 T)",
+      "Kaufe vor einer aktiven Phase, um die ganze Laufzeit zu nutzen."
+    ],
+    [
+      "Vernichtende Welle (Mittel)",
+      "Kaufe vor einer aktiven Phase, um die ganze Laufzeit zu nutzen."
+    ],
+    [
+      "Limitierter exekutiver Drillbefehl",
+      "Kaufe vor einer aktiven Phase, um die ganze Laufzeit zu nutzen."
+    ],
+    [
+      "Premium Getränke-​Marke",
+      "Kaufe erst beim Einsatz im passenden Modus, sonst spare die Münzen."
+    ],
+    [
+      "Weltübertragung",
+      "Prüfe die Zielgruppe des Kanals. Nutze Durchsagen nur für viele Spieler relevante Nachrichten."
+    ],
+    [
+      "Eroberungsübertragung",
+      "Prüfe die Zielgruppe des Kanals. Nutze Durchsagen nur für viele Spieler relevante Nachrichten."
     ]
   ],
-  "warning": "Die Preise stammen aus alten Aufnahmen. Der Restbestand zeigt übrige Pakete im Bild, kein Wochenlimit. Prüfe das Spiel. Die Ränge sind Einschätzungen von SyndiCate. Vergleiche Währungen getrennt. Die Top 10 behalten die ursprüngliche Reihenfolge.",
   "columns": [
     "Artikel",
     "Rang",
@@ -331,20 +490,29 @@
     "Alle",
     "Für Ressourcen",
     "Für Gold",
-    "Währung unbekannt"
+    "SVIP"
   ],
   "currency": {
     "oil": "Öl",
     "steel": "Stahl",
     "funds": "Militärmittel",
-    "gold": "Gold"
+    "gold": "Gold",
+    "svip": "SVIP-​Münze"
   },
-  "price": "Preis im Bild",
+  "price": "Paketpreis",
   "unit": "Pro Stück",
-  "stock": "Restbestand",
-  "seen": "Gesehen auf VIP",
-  "unknown": "Unbestätigt",
   "top": "Ursprüngliche Top 10",
   "search": "Artikel suchen",
-  "required": "Erfordert VIP"
+  "required": "Erfordert VIP",
+  "week": "Pakete pro Woche",
+  "month": "Pakete pro Monat",
+  "level": "Freischaltstufe",
+  "all": "Alle Stufen",
+  "condition": "Zusatzbedingung",
+  "navy": "Marine freigeschaltet",
+  "age": "Serveralter",
+  "days": "Tage",
+  "apex": "Apex-Ära",
+  "modern": "Moderne Waffen",
+  "tactics": "Taktik"
 }

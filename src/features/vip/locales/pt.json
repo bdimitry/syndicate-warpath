@@ -61,7 +61,7 @@
     "Se você luta muito, recuperar reservas no VIP 15 ajuda a voltar mais cedo após perdas. A capacidade extra dá espaço para unidades e peças.",
     "Entregas aéreas, recompensas, teletransportes, produção acelerada e desafios da arena valem mais se usados regularmente. Mire no próximo bônus útil e guarde ouro para melhorias urgentes."
   ],
-  "lead": "As capturas do VIP 5 mostram preços das ofertas abertas. O nível de desbloqueio é desconhecido. As bloqueadas indicam o VIP exigido de 6 a 15. Nomes identificados pelos ícones são provisórios. Confira os preços no jogo.",
+  "lead": "Dados do cliente Warpath de 29/12/2026. O limite conta pacotes por período. Estoque restante e disponibilidade dependem do servidor e do progresso. Classes e top 10 são recomendações da SyndiCate.",
   "purchases": [
     [
       "Energia de emergência · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Placa de computação",
-      "Confira se uma melhoria disponível exige o item para não deixá-lo sem uso."
+      "Compre para o processamento de dados atual. Compare fundos e ouro para preservar os recursos de melhoria."
     ],
     [
       "Chip de computação",
-      "Confira se uma melhoria disponível exige o item para não deixá-lo sem uso."
+      "Compre para o processamento de dados atual. Compare fundos e ouro para preservar os recursos de melhoria."
     ],
     [
       "Cupom de simulação",
@@ -180,11 +180,11 @@
       "Cubra apenas a falta atual para evitar gastar ouro com estoque."
     ],
     [
-      "EXP de combate · 10.000",
+      "EXP de combate",
       "Compare a EXP guardada com o próximo nível. O excesso pode esperar."
     ],
     [
-      "EXP da aviação · 10.000",
+      "Exp. da Força Aérea",
       "Compare a EXP guardada com o próximo nível. O excesso pode esperar."
     ],
     [
@@ -212,7 +212,7 @@
       "Ajuda a melhorar peças instaladas na unidade. Prefira o pacote por recursos para economizar ouro."
     ],
     [
-      "EXP terrestre · 100.000",
+      "EXP de combate",
       "Compare a EXP guardada com o próximo nível. O excesso pode esperar."
     ],
     [
@@ -228,7 +228,7 @@
       "Planeje a batalha para o efeito não expirar cedo demais."
     ],
     [
-      "EXP da aviação · 50.000",
+      "Exp. da Força Aérea",
       "Compare a EXP guardada com o próximo nível. O excesso pode esperar."
     ],
     [
@@ -305,22 +305,181 @@
     ],
     [
       "Peça de reposição aprimorada",
-      "Confira preço e desconto. Os 22.500 da lista antiga não foram confirmados."
-    ],
-    [
-      "Acelerador universal · 3 h",
-      "Use aceleradores gratuitos e compre só o tempo que faltar."
-    ],
-    [
-      "Acelerador universal · 12 h",
-      "Use aceleradores gratuitos e compre só o tempo que faltar."
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
     ],
     [
       "Chave de armeiro naval",
       "Compre para peças da frota se sobrar aço para as próximas tarefas."
+    ],
+    [
+      "EXP da Força Naval",
+      "Compare a EXP guardada com o próximo nível. O excesso pode esperar."
+    ],
+    [
+      "Munição da Força Naval",
+      "Compre para a próxima meta naval para evitar estoques sem uso."
+    ],
+    [
+      "Componente da Força Naval",
+      "Compre para a próxima meta naval para evitar estoques sem uso."
+    ],
+    [
+      "Chave do Armeiro Naval",
+      "Compre para a próxima meta naval para evitar estoques sem uso."
+    ],
+    [
+      "Componente Refinado da Força Naval",
+      "Compre para a próxima meta naval para evitar estoques sem uso."
+    ],
+    [
+      "EXP da Força Naval",
+      "Compare a EXP guardada com o próximo nível. O excesso pode esperar."
+    ],
+    [
+      "Munição da Força Naval",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Chave do Armeiro Naval",
+      "Compre para a próxima meta naval para evitar estoques sem uso."
+    ],
+    [
+      "Componente da Força Naval",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Cartão de Computação",
+      "Compre para o processamento de dados atual. Compare fundos e ouro para preservar os recursos de melhoria."
+    ],
+    [
+      "Chip de Computação",
+      "Compre para o processamento de dados atual. Compare fundos e ouro para preservar os recursos de melhoria."
+    ],
+    [
+      "Peça de Equipamento Lendário Universal",
+      "Confira a receita da próxima melhoria e espere se estiver bloqueada."
+    ],
+    [
+      "Cartão de Abastecimento de Irídio de Alta Pureza · 3 h",
+      "Confira a receita da próxima melhoria e espere se estiver bloqueada."
+    ],
+    [
+      "EXP de combate",
+      "Compare a EXP guardada com o próximo nível. O excesso pode esperar."
+    ],
+    [
+      "Exp. da Força Aérea",
+      "Compare a EXP guardada com o próximo nível. O excesso pode esperar."
+    ],
+    [
+      "EXP da Força Naval",
+      "Compare a EXP guardada com o próximo nível. O excesso pode esperar."
+    ],
+    [
+      "Munição",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Munição da Força Aérea",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Munição da Força Naval",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Cartão de Computação",
+      "Compre para o processamento de dados atual. Compare fundos e ouro para preservar os recursos de melhoria."
+    ],
+    [
+      "Chip de Computação",
+      "Compre para o processamento de dados atual. Compare fundos e ouro para preservar os recursos de melhoria."
+    ],
+    [
+      "Componente Refinado da Força Aérea",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Componente Refinado da Força Naval",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Seleção de Recursos Premium",
+      "Escolha o recurso em falta antes da melhoria para evitar sobras."
+    ],
+    [
+      "Cartão de Abastecimento de Liga de Titânio · 3 h",
+      "Confira a receita da próxima melhoria e espere se estiver bloqueada."
+    ],
+    [
+      "Estátua de Oficial Ouro",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Módulo Amplificador Pequeno (30d)",
+      "Compre antes de um período ativo para aproveitar toda a duração."
+    ],
+    [
+      "Peça Universal 5-estrelas da Força Aérea",
+      "Facilita montar unidades cujos fragmentos são difíceis de conseguir."
+    ],
+    [
+      "Componente da Força Aérea",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Componente da Força Naval",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Acelerador – 3d",
+      "Confira o tempo restante. Abaixo de três dias, prefira aceleradores menores."
+    ],
+    [
+      "Seleção de Recursos Premium",
+      "Escolha o recurso em falta antes da melhoria para evitar sobras."
+    ],
+    [
+      "Estátua de Oficial Ouro",
+      "Compare níveis VIP inferiores. Use a oferta mais barata primeiro se ambas estiverem disponíveis."
+    ],
+    [
+      "Dragão Glorioso (7d)",
+      "Compre antes de um período ativo para aproveitar toda a duração."
+    ],
+    [
+      "Kit de Aprimoramento do Dragão Glorioso (7d)",
+      "Verifique se possui o alvo e se resta tempo para aproveitar a melhoria."
+    ],
+    [
+      "Leão Dourado (7d)",
+      "Compre antes de um período ativo para aproveitar toda a duração."
+    ],
+    [
+      "Poder de Fogo Implacável (7d)",
+      "Compre antes de um período ativo para aproveitar toda a duração."
+    ],
+    [
+      "Onda Esmagadora (Médio)",
+      "Compre antes de um período ativo para aproveitar toda a duração."
+    ],
+    [
+      "Pedido de Treino Executivo Limitado",
+      "Compre antes de um período ativo para aproveitar toda a duração."
+    ],
+    [
+      "Vale-Bebida Premium",
+      "Compre quando for usar no modo indicado. Caso contrário, guarde as moedas."
+    ],
+    [
+      "Transmissão Mundial",
+      "Confira o público do canal. Reserve anúncios para mensagens úteis a muitos jogadores."
+    ],
+    [
+      "Transmissão da Conquista",
+      "Confira o público do canal. Reserve anúncios para mensagens úteis a muitos jogadores."
     ]
   ],
-  "warning": "Os preços vêm de capturas antigas. O estoque mostra pacotes restantes na tela e não define o limite semanal. Confira no jogo. As classes refletem a avaliação da SyndiCate. Compare cada moeda separadamente. O top 10 mantém a ordem original.",
   "columns": [
     "Item",
     "Classe",
@@ -331,20 +490,29 @@
     "Todos",
     "Com recursos",
     "Com ouro",
-    "Moeda desconhecida"
+    "SVIP"
   ],
   "currency": {
     "oil": "petróleo",
     "steel": "aço",
     "funds": "fundos",
-    "gold": "ouro"
+    "gold": "ouro",
+    "svip": "Moeda SVIP"
   },
-  "price": "Preço na captura",
+  "price": "Preço do pacote",
   "unit": "Por unidade",
-  "stock": "Estoque",
-  "seen": "Visto no VIP",
-  "unknown": "Sem confirmação",
   "top": "Top 10 original",
   "search": "Buscar item",
-  "required": "Requer VIP"
+  "required": "Requer VIP",
+  "week": "Pacotes por semana",
+  "month": "Pacotes por mês",
+  "level": "Nível de desbloqueio",
+  "all": "Todos os níveis",
+  "condition": "Condição adicional",
+  "navy": "Marinha desbloqueada",
+  "age": "Idade do servidor",
+  "days": "dias",
+  "apex": "Era Apex",
+  "modern": "Armas modernas",
+  "tactics": "Tática"
 }

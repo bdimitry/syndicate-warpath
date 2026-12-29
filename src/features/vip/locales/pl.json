@@ -61,7 +61,7 @@
     "Jeśli często walczysz, odnawianie rezerw na VIP 15 ułatwia powrót po stratach. Wyższe limity dają miejsce na jednostki i części.",
     "Zrzuty, nagrody, teleportacje, szybsza produkcja i wyzwania areny przydają się przy regularnym użyciu. Wybierz najbliższą przydatną premię i zachowaj złoto na pilne ulepszenia."
   ],
-  "lead": "Zdjęcia VIP 5 pokazują ceny dostępnych ofert. Próg odblokowania jest nieznany. Zablokowane oferty pokazują wymagany VIP 6–15. Nazwy ustalone po ikonach są wstępne. Sprawdź ceny w grze.",
+  "lead": "Dane klienta Warpath z 29.12.2026. Limit dotyczy pakietów na okres. Pozostała liczba i dostępność zależą od serwera i postępów. Rangi i top 10 to zalecenia SyndiCate.",
   "purchases": [
     [
       "Energia awaryjna · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Karta obliczeniowa",
-      "Sprawdź, czy dostępne ulepszenie wymaga przedmiotu, aby nie leżał bezczynnie."
+      "Kup na bieżący etap przetwarzania danych. Porównaj oferty za fundusze i złoto, aby zachować zasoby."
     ],
     [
       "Układ obliczeniowy",
-      "Sprawdź, czy dostępne ulepszenie wymaga przedmiotu, aby nie leżał bezczynnie."
+      "Kup na bieżący etap przetwarzania danych. Porównaj oferty za fundusze i złoto, aby zachować zasoby."
     ],
     [
       "Kupon symulacji",
@@ -180,11 +180,11 @@
       "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
     ],
     [
-      "PD bojowe · 10 000",
+      "PD bojowe",
       "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
     ],
     [
-      "PD lotnictwa · 10 000",
+      "PD lotnictwa",
       "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
     ],
     [
@@ -212,7 +212,7 @@
       "Pomaga ulepszyć części zamontowane w jednostce. Najpierw wybierz pakiet za surowce, by oszczędzić złoto."
     ],
     [
-      "PD jednostek lądowych · 100 000",
+      "PD bojowe",
       "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
     ],
     [
@@ -228,7 +228,7 @@
       "Zaplanuj walkę, aby efekt nie wygasł zbyt wcześnie."
     ],
     [
-      "PD lotnictwa · 50 000",
+      "PD lotnictwa",
       "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
     ],
     [
@@ -305,22 +305,181 @@
     ],
     [
       "Ulepszona część zamienna",
-      "Sprawdź cenę i rabat. Kwota 22 500 ze starego rankingu jest niepotwierdzona."
-    ],
-    [
-      "Uniwersalne przyspieszenie · 3 godz.",
-      "Wykorzystaj darmowe przyspieszenia i kup tylko brakujący czas."
-    ],
-    [
-      "Uniwersalne przyspieszenie · 12 godz.",
-      "Wykorzystaj darmowe przyspieszenia i kup tylko brakujący czas."
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
     ],
     [
       "Klucz rusznikarza marynarki",
       "Kup do części floty, jeśli zostanie dość stali na kolejne zadania."
+    ],
+    [
+      "PD sił morskich",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "Amunicja okrętowa",
+      "Kupuj pod najbliższy cel floty, by nie gromadzić zbędnych zapasów."
+    ],
+    [
+      "Komponent okrętowy",
+      "Kupuj pod najbliższy cel floty, by nie gromadzić zbędnych zapasów."
+    ],
+    [
+      "Klucz zbrojmistrza okrętowego",
+      "Kupuj pod najbliższy cel floty, by nie gromadzić zbędnych zapasów."
+    ],
+    [
+      "Okrętowy komponent precyzyjny",
+      "Kupuj pod najbliższy cel floty, by nie gromadzić zbędnych zapasów."
+    ],
+    [
+      "PD sił morskich",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "Amunicja okrętowa",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "Klucz zbrojmistrza okrętowego",
+      "Kupuj pod najbliższy cel floty, by nie gromadzić zbędnych zapasów."
+    ],
+    [
+      "Komponent okrętowy",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "Karta obliczeniowa",
+      "Kup na bieżący etap przetwarzania danych. Porównaj oferty za fundusze i złoto, aby zachować zasoby."
+    ],
+    [
+      "Procesor",
+      "Kup na bieżący etap przetwarzania danych. Porównaj oferty za fundusze i złoto, aby zachować zasoby."
+    ],
+    [
+      "Uniwersalny fragment legendarnego sprzętu",
+      "Sprawdź składniki najbliższego ulepszenia. Poczekaj, jeśli jest zablokowane."
+    ],
+    [
+      "Karta zaopatrzenia – czysty iryd · 3 godz.",
+      "Sprawdź składniki najbliższego ulepszenia. Poczekaj, jeśli jest zablokowane."
+    ],
+    [
+      "PD bojowe",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "PD lotnictwa",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "PD sił morskich",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "Amunicja",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "Amunicja lotnicza",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "Amunicja okrętowa",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "Karta obliczeniowa",
+      "Kup na bieżący etap przetwarzania danych. Porównaj oferty za fundusze i złoto, aby zachować zasoby."
+    ],
+    [
+      "Procesor",
+      "Kup na bieżący etap przetwarzania danych. Porównaj oferty za fundusze i złoto, aby zachować zasoby."
+    ],
+    [
+      "Lotniczy komponent precyzyjny",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "Okrętowy komponent precyzyjny",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "Luksusowa skrzynia zasobów",
+      "Przed ulepszeniem wybierz brakujący surowiec, aby uniknąć nadwyżek."
+    ],
+    [
+      "Karta zaopatrzenia w stop tytanowy · 3 godz.",
+      "Sprawdź składniki najbliższego ulepszenia. Poczekaj, jeśli jest zablokowane."
+    ],
+    [
+      "Złote popiersie oficera",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "Mały moduł wzmacniający (30 dni)",
+      "Kup przed okresem aktywności, aby wykorzystać cały czas działania."
+    ],
+    [
+      "Uniwersalny 5-gwiazdkowy fragment lotniczy",
+      "Pomaga złożyć jednostkę, której fragmenty trudno zdobyć."
+    ],
+    [
+      "Komponent lotniczy",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "Komponent okrętowy",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "3-dn. przysp.",
+      "Sprawdź licznik. Poniżej trzech dni lepiej pasują krótsze przyspieszenia."
+    ],
+    [
+      "Luksusowa skrzynia zasobów",
+      "Przed ulepszeniem wybierz brakujący surowiec, aby uniknąć nadwyżek."
+    ],
+    [
+      "Złote popiersie oficera",
+      "Porównaj niższe poziomy VIP. Najpierw wykorzystaj tańszą ofertę, jeśli obie są dostępne."
+    ],
+    [
+      "Cudny smok (7 d.)",
+      "Kup przed okresem aktywności, aby wykorzystać cały czas działania."
+    ],
+    [
+      "Zestaw ulepszający Cudny smok (7 d.)",
+      "Sprawdź, czy masz odpowiedni obiekt i dość czasu, aby skorzystać z ulepszenia."
+    ],
+    [
+      "Złoty lew (7 d.)",
+      "Kup przed okresem aktywności, aby wykorzystać cały czas działania."
+    ],
+    [
+      "Ogromna siła ognia (7 d.)",
+      "Kup przed okresem aktywności, aby wykorzystać cały czas działania."
+    ],
+    [
+      "Uderzenie fali (średnie)",
+      "Kup przed okresem aktywności, aby wykorzystać cały czas działania."
+    ],
+    [
+      "Limitowany rozkaz ćwiczeń od dowództwa",
+      "Kup przed okresem aktywności, aby wykorzystać cały czas działania."
+    ],
+    [
+      "Żeton napoju premium",
+      "Kup przed użyciem w odpowiednim trybie. W innym przypadku oszczędzaj monety."
+    ],
+    [
+      "Transmisja globalna",
+      "Sprawdź odbiorców kanału. Ogłoszenia zostaw na wiadomości ważne dla wielu graczy."
+    ],
+    [
+      "Transmisja podbojowa",
+      "Sprawdź odbiorców kanału. Ogłoszenia zostaw na wiadomości ważne dla wielu graczy."
     ]
   ],
-  "warning": "Ceny pochodzą ze starych zrzutów. Pozostałe pakiety na ekranie nie określają tygodniowego limitu. Sprawdź w grze. Rangi to oceny SyndiCate. Porównuj waluty oddzielnie. Top 10 zachowuje pierwotną kolejność.",
   "columns": [
     "Przedmiot",
     "Ranga",
@@ -331,20 +490,29 @@
     "Wszystkie",
     "Za surowce",
     "Za złoto",
-    "Nieznana waluta"
+    "SVIP"
   ],
   "currency": {
     "oil": "ropy",
     "steel": "stali",
     "funds": "funduszy",
-    "gold": "złota"
+    "gold": "złota",
+    "svip": "Moneta SVIP"
   },
-  "price": "Cena na zdjęciu",
+  "price": "Cena pakietu",
   "unit": "Za sztukę",
-  "stock": "Pozostało",
-  "seen": "Widziano na VIP",
-  "unknown": "Niepotwierdzone",
   "top": "Oryginalne top 10",
   "search": "Szukaj przedmiotu",
-  "required": "Wymagany VIP"
+  "required": "Wymagany VIP",
+  "week": "Pakiety tygodniowo",
+  "month": "Pakiety miesięcznie",
+  "level": "Poziom odblokowania",
+  "all": "Wszystkie poziomy",
+  "condition": "Dodatkowy warunek",
+  "navy": "Odblokowana flota",
+  "age": "Wiek serwera",
+  "days": "dni",
+  "apex": "Era Apex",
+  "modern": "Nowoczesna broń",
+  "tactics": "Taktyka"
 }

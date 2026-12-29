@@ -61,7 +61,7 @@
     "Frequent fighters benefit from reserve recovery at VIP 15 because they can return sooner after losses. Extra capacity makes room for units and parts.",
     "Airdrops, rewards, teleports, faster production and arena challenges matter if you use them. Aim for the next useful bonus and keep gold for urgent upgrades."
   ],
-  "lead": "VIP 5 screenshots show open offers with prices. Their unlock levels are unknown. Locked VIP 6–15 offers show level requirements, with provisional names based on icons. Check prices in game.",
+  "lead": "Warpath client data as of 29 Dec 2026. Limits count packs per period. Remaining stock and availability depend on your server and progress. Ranks and the top 10 reflect SyndiCate recommendations.",
   "purchases": [
     [
       "Emergency energy · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Computing card",
-      "Check whether an available upgrade needs this item so it does not sit unused."
+      "Buy for your current data processing step. Compare funds and gold offers to preserve upgrade resources."
     ],
     [
       "Computing chip",
-      "Check whether an available upgrade needs this item so it does not sit unused."
+      "Buy for your current data processing step. Compare funds and gold offers to preserve upgrade resources."
     ],
     [
       "Simulation coupon",
@@ -180,11 +180,11 @@
       "Cover current shortages to avoid spending gold on surplus."
     ],
     [
-      "Combat XP · 10,000",
+      "Combat XP",
       "Compare stored XP with the next level. Extra XP can wait."
     ],
     [
-      "Aircraft XP · 10,000",
+      "Air Force EXP",
       "Compare stored XP with the next level. Extra XP can wait."
     ],
     [
@@ -212,7 +212,7 @@
       "Helps improve parts fitted to a unit. Try the resource pack first to conserve gold."
     ],
     [
-      "Ground unit XP · 100,000",
+      "Combat XP",
       "Compare stored XP with the next level. Extra XP can wait."
     ],
     [
@@ -228,7 +228,7 @@
       "Time it for a planned battle or the effect could expire too soon."
     ],
     [
-      "Aircraft XP · 50,000",
+      "Air Force EXP",
       "Compare stored XP with the next level. Extra XP can wait."
     ],
     [
@@ -305,22 +305,181 @@
     ],
     [
       "Advanced spare part",
-      "Check the discount and price. The old shortlist’s 22,500 is unconfirmed."
-    ],
-    [
-      "Universal speedup · 3 hr",
-      "Use free speedups first and buy only the time still needed."
-    ],
-    [
-      "Universal speedup · 12 hr",
-      "Use free speedups first and buy only the time still needed."
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
     ],
     [
       "Naval gunsmith key",
       "Buy for fleet parts if enough steel remains for your next tasks."
+    ],
+    [
+      "Naval Force EXP",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Naval Force Ammo",
+      "Buy for the next naval task to avoid paying for idle supplies."
+    ],
+    [
+      "Naval Force Component",
+      "Buy for the next naval task to avoid paying for idle supplies."
+    ],
+    [
+      "Naval Armorer's Wrench",
+      "Buy for the next naval task to avoid paying for idle supplies."
+    ],
+    [
+      "Naval Force Refined Component",
+      "Buy for the next naval task to avoid paying for idle supplies."
+    ],
+    [
+      "Naval Force EXP",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Naval Force Ammo",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "Naval Armorer's Wrench",
+      "Buy for the next naval task to avoid paying for idle supplies."
+    ],
+    [
+      "Naval Force Component",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "Compute Card",
+      "Buy for your current data processing step. Compare funds and gold offers to preserve upgrade resources."
+    ],
+    [
+      "Compute Chip",
+      "Buy for your current data processing step. Compare funds and gold offers to preserve upgrade resources."
+    ],
+    [
+      "Legendary Universal Gear Piece",
+      "Match the material to your next recipe. Wait if the upgrade is unavailable."
+    ],
+    [
+      "High-Purity Iridium Supply Card · 3 hr",
+      "Match the material to your next recipe. Wait if the upgrade is unavailable."
+    ],
+    [
+      "Combat XP",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Air Force EXP",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Naval Force EXP",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Ammo",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "Air Force Ammo",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "Naval Force Ammo",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "Compute Card",
+      "Buy for your current data processing step. Compare funds and gold offers to preserve upgrade resources."
+    ],
+    [
+      "Compute Chip",
+      "Buy for your current data processing step. Compare funds and gold offers to preserve upgrade resources."
+    ],
+    [
+      "Air Force Refined Component",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "Naval Force Refined Component",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "Premium Resource Pick",
+      "Pick the missing resource just before upgrading to avoid surplus."
+    ],
+    [
+      "Titanium Alloy Supply Card · 3 hr",
+      "Match the material to your next recipe. Wait if the upgrade is unavailable."
+    ],
+    [
+      "Gold Officer Statue",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "Small Amplifier Module (30d)",
+      "Buy before an active period so you can use the full duration."
+    ],
+    [
+      "Universal 5-Star Air Force Piece",
+      "Build a unit even when its own fragments are hard to find."
+    ],
+    [
+      "Air Force Component",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "Naval Force Component",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "3 day Rush",
+      "Check the timer. Shorter speedups fit better when less than three days remain."
+    ],
+    [
+      "Premium Resource Pick",
+      "Pick the missing resource just before upgrading to avoid surplus."
+    ],
+    [
+      "Gold Officer Statue",
+      "Compare lower VIP tiers. Use the better price first if both offers are available."
+    ],
+    [
+      "Glorious Dragon (7d)",
+      "Buy before an active period so you can use the full duration."
+    ],
+    [
+      "Glorious Dragon Upgrade Kit (7d)",
+      "Check that you own the target and have enough time left to use the upgrade."
+    ],
+    [
+      "Golden Lion (7d)",
+      "Buy before an active period so you can use the full duration."
+    ],
+    [
+      "Relentless Firepower (7d)",
+      "Buy before an active period so you can use the full duration."
+    ],
+    [
+      "Crushing Wave (Medium)",
+      "Buy before an active period so you can use the full duration."
+    ],
+    [
+      "Limited Executive Drill Order",
+      "Buy before an active period so you can use the full duration."
+    ],
+    [
+      "Premium Drink Token",
+      "Buy when ready to use it in the relevant mode. Otherwise save the coins."
+    ],
+    [
+      "World Broadcast",
+      "Check the channel audience. Reserve broadcasts for messages many players need."
+    ],
+    [
+      "Conquest Broadcast",
+      "Check the channel audience. Reserve broadcasts for messages many players need."
     ]
   ],
-  "warning": "Prices come from older captures. Stock counts packs left on screen, not a weekly limit. Check in game. Ranks reflect SyndiCate’s judgment. Compare each currency separately. The top 10 keeps the original order.",
   "columns": [
     "Item",
     "Rank",
@@ -331,20 +490,29 @@
     "All",
     "For resources",
     "For gold",
-    "Unknown currency"
+    "SVIP"
   ],
   "currency": {
     "oil": "oil",
     "steel": "steel",
     "funds": "funds",
-    "gold": "gold"
+    "gold": "gold",
+    "svip": "SVIP Coin"
   },
-  "price": "Price shown",
+  "price": "Pack price",
   "unit": "Per item",
-  "stock": "Stock",
-  "seen": "Seen at VIP",
-  "unknown": "Unconfirmed",
   "top": "Original top 10",
   "search": "Search items",
-  "required": "Requires VIP"
+  "required": "Requires VIP",
+  "week": "Packs per week",
+  "month": "Packs per month",
+  "level": "Unlock level",
+  "all": "All levels",
+  "condition": "Additional requirement",
+  "navy": "Navy unlocked",
+  "age": "Server age",
+  "days": "days",
+  "apex": "Apex era",
+  "modern": "Modern weapons",
+  "tactics": "Tactics"
 }

@@ -61,7 +61,7 @@
     "Si tu combats souvent, la récupération des réserves au VIP 15 permet de revenir après des pertes plus vite. La capacité accrue laisse de la place aux unités et aux pièces.",
     "Largages, récompenses, téléportations, production accélérée et défis d’arène valent surtout si tu les utilises. Vise le prochain bonus utile et garde de l’or pour les urgences."
   ],
-  "lead": "Les captures VIP 5 montrent les prix des offres accessibles. Leur seuil reste inconnu. Les offres verrouillées indiquent le VIP requis de 6 à 15. Les noms déduits des icônes sont provisoires. Vérifie les prix en jeu.",
+  "lead": "Client Warpath du 29/12/2026. Le plafond compte les lots par période. Le stock restant et la disponibilité dépendent du serveur et de ta progression. Rangs et top 10 reflètent les conseils de SyndiCate.",
   "purchases": [
     [
       "Énergie d’urgence · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Carte de calcul",
-      "Vérifie qu’une amélioration disponible exige cet article pour éviter un achat inutile."
+      "Achète pour le traitement de données en cours. Compare fonds et or pour préserver tes ressources."
     ],
     [
       "Puce de calcul",
-      "Vérifie qu’une amélioration disponible exige cet article pour éviter un achat inutile."
+      "Achète pour le traitement de données en cours. Compare fonds et or pour préserver tes ressources."
     ],
     [
       "Coupon de simulation",
@@ -180,11 +180,11 @@
       "Comble un manque immédiat pour éviter d’immobiliser de l’or."
     ],
     [
-      "EXP de combat · 10 000",
+      "EXP de combat",
       "Compare ton EXP au prochain niveau. Le surplus peut attendre."
     ],
     [
-      "EXP aérienne · 10 000",
+      "EXP d'armée de l'air",
       "Compare ton EXP au prochain niveau. Le surplus peut attendre."
     ],
     [
@@ -212,7 +212,7 @@
       "Aide à améliorer les pièces installées sur une unité. Préfère d’abord le lot en ressources pour économiser l’or."
     ],
     [
-      "EXP terrestre · 100 000",
+      "EXP de combat",
       "Compare ton EXP au prochain niveau. Le surplus peut attendre."
     ],
     [
@@ -228,7 +228,7 @@
       "Prévois le combat pour éviter que l’effet expire trop tôt."
     ],
     [
-      "EXP aérienne · 50 000",
+      "EXP d'armée de l'air",
       "Compare ton EXP au prochain niveau. Le surplus peut attendre."
     ],
     [
@@ -305,22 +305,181 @@
     ],
     [
       "Pièce de rechange améliorée",
-      "Vérifie prix et remise. Les 22 500 de l’ancien classement restent à confirmer."
-    ],
-    [
-      "Accélération universelle · 3 h",
-      "Utilise les accélérations gratuites puis achète seulement le temps manquant."
-    ],
-    [
-      "Accélération universelle · 12 h",
-      "Utilise les accélérations gratuites puis achète seulement le temps manquant."
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
     ],
     [
       "Clé d’armurier naval",
       "Pour les pièces de flotte si tu gardes assez d’acier pour tes prochains objectifs."
+    ],
+    [
+      "EXP des forces navales",
+      "Compare ton EXP au prochain niveau. Le surplus peut attendre."
+    ],
+    [
+      "Munitions des forces navales",
+      "Achète pour ton prochain objectif naval afin d’éviter les réserves inutiles."
+    ],
+    [
+      "Composant des forces navales",
+      "Achète pour ton prochain objectif naval afin d’éviter les réserves inutiles."
+    ],
+    [
+      "Clé de l'armurier navale",
+      "Achète pour ton prochain objectif naval afin d’éviter les réserves inutiles."
+    ],
+    [
+      "Composant raffiné des forces navales",
+      "Achète pour ton prochain objectif naval afin d’éviter les réserves inutiles."
+    ],
+    [
+      "EXP des forces navales",
+      "Compare ton EXP au prochain niveau. Le surplus peut attendre."
+    ],
+    [
+      "Munitions des forces navales",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Clé de l'armurier navale",
+      "Achète pour ton prochain objectif naval afin d’éviter les réserves inutiles."
+    ],
+    [
+      "Composant des forces navales",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Carte informatique",
+      "Achète pour le traitement de données en cours. Compare fonds et or pour préserver tes ressources."
+    ],
+    [
+      "Puce informatique",
+      "Achète pour le traitement de données en cours. Compare fonds et or pour préserver tes ressources."
+    ],
+    [
+      "Fragment d'équipement universel légendaire",
+      "Vérifie la recette de la prochaine amélioration et attends si elle reste bloquée."
+    ],
+    [
+      "Carte de ravitaillement d'iridium de haute pureté · 3 h",
+      "Vérifie la recette de la prochaine amélioration et attends si elle reste bloquée."
+    ],
+    [
+      "EXP de combat",
+      "Compare ton EXP au prochain niveau. Le surplus peut attendre."
+    ],
+    [
+      "EXP d'armée de l'air",
+      "Compare ton EXP au prochain niveau. Le surplus peut attendre."
+    ],
+    [
+      "EXP des forces navales",
+      "Compare ton EXP au prochain niveau. Le surplus peut attendre."
+    ],
+    [
+      "Munitions",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Munitions de l'armée de l'air",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Munitions des forces navales",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Carte informatique",
+      "Achète pour le traitement de données en cours. Compare fonds et or pour préserver tes ressources."
+    ],
+    [
+      "Puce informatique",
+      "Achète pour le traitement de données en cours. Compare fonds et or pour préserver tes ressources."
+    ],
+    [
+      "Composant raffiné de l'armée de l'air",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Composant raffiné des forces navales",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Choix de ressources premium",
+      "Choisis la ressource manquante juste avant une amélioration pour éviter le surplus."
+    ],
+    [
+      "Carte de ravitaillement Alliage de titane · 3 h",
+      "Vérifie la recette de la prochaine amélioration et attends si elle reste bloquée."
+    ],
+    [
+      "Statue d'officier en or",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Petit module amplificateur (30 j)",
+      "Achète avant une période active pour profiter de toute la durée."
+    ],
+    [
+      "Fragment d'armée de l'air universel 5 étoiles",
+      "Facilite l’assemblage quand les fragments de l’unité sont rares."
+    ],
+    [
+      "Composant de l'armée de l'air",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Composant des forces navales",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Ruée 3 j",
+      "Vérifie le temps restant. Sous trois jours, préfère des accélérations plus courtes."
+    ],
+    [
+      "Choix de ressources premium",
+      "Choisis la ressource manquante juste avant une amélioration pour éviter le surplus."
+    ],
+    [
+      "Statue d'officier en or",
+      "Compare les niveaux VIP inférieurs. Profite du meilleur prix en premier si les deux offres sont accessibles."
+    ],
+    [
+      "Dragon glorieux (7 j)",
+      "Achète avant une période active pour profiter de toute la durée."
+    ],
+    [
+      "Kit d'amélioration Dragon glorieux (7 j)",
+      "Vérifie que tu possèdes la cible et que sa durée restante suffit pour profiter de l’amélioration."
+    ],
+    [
+      "Lion doré (7 j)",
+      "Achète avant une période active pour profiter de toute la durée."
+    ],
+    [
+      "Puissance de feu implacable (7 j)",
+      "Achète avant une période active pour profiter de toute la durée."
+    ],
+    [
+      "Vague déferlante (moyen)",
+      "Achète avant une période active pour profiter de toute la durée."
+    ],
+    [
+      "Ordre de manœuvre exécutif limité",
+      "Achète avant une période active pour profiter de toute la durée."
+    ],
+    [
+      "Jeton de boisson premium",
+      "Achète au moment de l’utiliser dans le mode correspondant. Sinon garde tes pièces."
+    ],
+    [
+      "Diffusion mondiale",
+      "Vérifie le public du canal. Réserve les annonces aux informations utiles à beaucoup de joueurs."
+    ],
+    [
+      "Diffusion de conquête",
+      "Vérifie le public du canal. Réserve les annonces aux informations utiles à beaucoup de joueurs."
     ]
   ],
-  "warning": "Les prix viennent d’anciennes captures. Le stock indique les lots restants à l’écran, sans établir de limite hebdomadaire. Vérifie en jeu. SyndiCate attribue les rangs. Compare chaque devise séparément. Le top 10 garde l’ordre d’origine.",
   "columns": [
     "Article",
     "Rang",
@@ -331,20 +490,29 @@
     "Tous",
     "En ressources",
     "En or",
-    "Devise inconnue"
+    "SVIP"
   ],
   "currency": {
     "oil": "pétrole",
     "steel": "acier",
     "funds": "fonds",
-    "gold": "or"
+    "gold": "or",
+    "svip": "Pièce SVIP"
   },
-  "price": "Prix affiché",
+  "price": "Prix du lot",
   "unit": "Prix unitaire",
-  "stock": "Stock restant",
-  "seen": "Vu au VIP",
-  "unknown": "Non confirmé",
   "top": "Top 10 d’origine",
   "search": "Rechercher un article",
-  "required": "VIP requis"
+  "required": "VIP requis",
+  "week": "Lots par semaine",
+  "month": "Lots par mois",
+  "level": "Niveau de déblocage",
+  "all": "Tous les niveaux",
+  "condition": "Condition supplémentaire",
+  "navy": "Marine débloquée",
+  "age": "Âge du serveur",
+  "days": "jours",
+  "apex": "Ère Apex",
+  "modern": "Armes modernes",
+  "tactics": "Tactique"
 }

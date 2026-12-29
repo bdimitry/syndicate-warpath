@@ -50,3 +50,6 @@
   background: linear-gradient(145deg,#41454a,#202328);
   border: 1px solid #887d67;
 }
+.vip-search label {display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;max-width:100%}
+.vip-search select {font:inherit;padding:.6rem;border-radius:5px;max-width:100%}
+.vip-search input {flex:1 1 13rem;max-width:100%}

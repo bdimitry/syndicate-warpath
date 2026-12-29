@@ -61,7 +61,7 @@
     "Nếu thường xuyên giao tranh, hồi quân dự bị ở VIP 15 giúp bạn sớm trở lại sau tổn thất. Sức chứa lớn hơn cho phép giữ thêm đơn vị và linh kiện.",
     "Tiếp tế, phần thưởng, dịch chuyển, sản xuất nhanh và lượt đấu trường có ích khi dùng thường xuyên. Nhắm tới mốc hữu ích gần nhất và giữ vàng cho nâng cấp cấp thiết."
   ],
-  "lead": "Ảnh VIP 5 cho thấy giá các món đã mở nhưng chưa rõ cấp mở khóa. Món bị khóa ghi yêu cầu VIP 6–15. Tên đoán theo biểu tượng chỉ là tạm thời. Kiểm tra giá trong trò chơi.",
+  "lead": "Dữ liệu trò chơi Warpath ngày 29/12/2026. Giới hạn tính theo số gói mỗi kỳ. Số còn lại và khả năng mua tùy máy chủ và tiến độ. Hạng và top 10 là đề xuất của SyndiCate.",
   "purchases": [
     [
       "Năng lượng khẩn cấp · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Thẻ tính toán",
-      "Kiểm tra nâng cấp đã mở có cần món này để tránh mua rồi bỏ không."
+      "Mua cho bước xử lý dữ liệu hiện tại. So sánh quân phí và vàng để giữ tài nguyên nâng cấp."
     ],
     [
       "Chip tính toán",
-      "Kiểm tra nâng cấp đã mở có cần món này để tránh mua rồi bỏ không."
+      "Mua cho bước xử lý dữ liệu hiện tại. So sánh quân phí và vàng để giữ tài nguyên nâng cấp."
     ],
     [
       "Phiếu mô phỏng",
@@ -180,11 +180,11 @@
       "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
     ],
     [
-      "EXP chiến đấu · 10.000",
+      "EXP chiến đấu",
       "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
     ],
     [
-      "EXP không quân · 10.000",
+      "ĐKN Không Quân",
       "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
     ],
     [
@@ -212,7 +212,7 @@
       "Giúp nâng cấp linh kiện đã lắp trên đơn vị. Ưu tiên gói đổi bằng tài nguyên để tiết kiệm vàng."
     ],
     [
-      "EXP lục quân · 100.000",
+      "EXP chiến đấu",
       "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
     ],
     [
@@ -228,7 +228,7 @@
       "Canh thời gian trận đánh để hiệu ứng không hết sớm."
     ],
     [
-      "EXP không quân · 50.000",
+      "ĐKN Không Quân",
       "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
     ],
     [
@@ -305,22 +305,181 @@
     ],
     [
       "Phụ tùng cải tiến",
-      "Kiểm tra giá và mức giảm. Giá 22.500 trong danh sách cũ chưa được xác nhận."
-    ],
-    [
-      "Tăng tốc đa năng · 3 giờ",
-      "Dùng tăng tốc miễn phí trước và chỉ mua thời gian còn thiếu."
-    ],
-    [
-      "Tăng tốc đa năng · 12 giờ",
-      "Dùng tăng tốc miễn phí trước và chỉ mua thời gian còn thiếu."
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
     ],
     [
       "Chìa khóa thợ súng hải quân",
       "Mua cho linh kiện hạm đội nếu còn đủ thép cho nhiệm vụ sắp tới."
+    ],
+    [
+      "ĐKN Hải Quân",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "Đạn Dược Hải Quân",
+      "Mua cho mục tiêu hải quân sắp tới để tránh tích trữ vô ích."
+    ],
+    [
+      "Cấu Kiện Hải Quân",
+      "Mua cho mục tiêu hải quân sắp tới để tránh tích trữ vô ích."
+    ],
+    [
+      "Cờ Lê Thợ Giáp Hàng Hải",
+      "Mua cho mục tiêu hải quân sắp tới để tránh tích trữ vô ích."
+    ],
+    [
+      "Cấu Kiện Tinh Chế Hải Quân",
+      "Mua cho mục tiêu hải quân sắp tới để tránh tích trữ vô ích."
+    ],
+    [
+      "ĐKN Hải Quân",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "Đạn Dược Hải Quân",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Cờ Lê Thợ Giáp Hàng Hải",
+      "Mua cho mục tiêu hải quân sắp tới để tránh tích trữ vô ích."
+    ],
+    [
+      "Cấu Kiện Hải Quân",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Thẻ Điện Toán",
+      "Mua cho bước xử lý dữ liệu hiện tại. So sánh quân phí và vàng để giữ tài nguyên nâng cấp."
+    ],
+    [
+      "Chip Điện Toán",
+      "Mua cho bước xử lý dữ liệu hiện tại. So sánh quân phí và vàng để giữ tài nguyên nâng cấp."
+    ],
+    [
+      "Mảnh Trang Bị Chuẩn Hóa Huyền Thoại",
+      "Kiểm tra nguyên liệu cho nâng cấp kế tiếp. Hãy chờ nếu chưa mở."
+    ],
+    [
+      "Thẻ Tiếp Tế Iridium Độ Tinh Khiết Cao · 3 giờ",
+      "Kiểm tra nguyên liệu cho nâng cấp kế tiếp. Hãy chờ nếu chưa mở."
+    ],
+    [
+      "EXP chiến đấu",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "ĐKN Không Quân",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "ĐKN Hải Quân",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "Đạn Dược",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Đạn Dược Không Quân",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Đạn Dược Hải Quân",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Thẻ Điện Toán",
+      "Mua cho bước xử lý dữ liệu hiện tại. So sánh quân phí và vàng để giữ tài nguyên nâng cấp."
+    ],
+    [
+      "Chip Điện Toán",
+      "Mua cho bước xử lý dữ liệu hiện tại. So sánh quân phí và vàng để giữ tài nguyên nâng cấp."
+    ],
+    [
+      "Cấu Kiện Tinh Chế Không Quân",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Cấu Kiện Tinh Chế Hải Quân",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Lựa Chọn Tài Nguyên Cao Cấp",
+      "Chọn tài nguyên còn thiếu ngay trước khi nâng cấp để tránh dư thừa."
+    ],
+    [
+      "Thẻ Tiếp Tế Hợp Kim Titan · 3 giờ",
+      "Kiểm tra nguyên liệu cho nâng cấp kế tiếp. Hãy chờ nếu chưa mở."
+    ],
+    [
+      "Tượng Tướng Vàng",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Mô Đun Tăng Cường Cỡ Nhỏ (30 Ngày)",
+      "Mua trước giai đoạn hoạt động để tận dụng hết thời hạn."
+    ],
+    [
+      "Mảnh Không Quân 5 Sao Chuẩn Hóa",
+      "Giúp ghép đơn vị khi khó kiếm mảnh riêng."
+    ],
+    [
+      "Cấu Kiện Không Quân",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Cấu Kiện Hải Quân",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Tăng Tốc 3 Ngày",
+      "Xem thời gian còn lại. Nếu dưới ba ngày, nên dùng tăng tốc ngắn hơn."
+    ],
+    [
+      "Lựa Chọn Tài Nguyên Cao Cấp",
+      "Chọn tài nguyên còn thiếu ngay trước khi nâng cấp để tránh dư thừa."
+    ],
+    [
+      "Tượng Tướng Vàng",
+      "So sánh cấp VIP thấp hơn. Ưu tiên gói rẻ hơn nếu có cả hai."
+    ],
+    [
+      "Chiến Long Vinh Quang (7 ngày)",
+      "Mua trước giai đoạn hoạt động để tận dụng hết thời hạn."
+    ],
+    [
+      "Bộ Dụng Cụ Nâng Cấp Chiến Long Vinh Quang (7 Ngày)",
+      "Kiểm tra bạn đã có đối tượng và còn đủ thời gian để dùng nâng cấp."
+    ],
+    [
+      "Sư Tử Hoàng Kim (7 ngày)",
+      "Mua trước giai đoạn hoạt động để tận dụng hết thời hạn."
+    ],
+    [
+      "Hỏa Lực Không Ngớt (7 ngày)",
+      "Mua trước giai đoạn hoạt động để tận dụng hết thời hạn."
+    ],
+    [
+      "Khí Thế Chẻ Tre (Trung Bình)",
+      "Mua trước giai đoạn hoạt động để tận dụng hết thời hạn."
+    ],
+    [
+      "Lệnh Diễn Tập Tối Cao Giới Hạn",
+      "Mua trước giai đoạn hoạt động để tận dụng hết thời hạn."
+    ],
+    [
+      "Xu Đồ Uống Thượng Hạng",
+      "Mua khi sẵn sàng dùng trong chế độ tương ứng. Nếu chưa cần hãy giữ xu."
+    ],
+    [
+      "Loa Thế Giới",
+      "Kiểm tra người nhận trên kênh. Chỉ phát thông báo có ích cho nhiều người chơi."
+    ],
+    [
+      "Loa Chinh Phục",
+      "Kiểm tra người nhận trên kênh. Chỉ phát thông báo có ích cho nhiều người chơi."
     ]
   ],
-  "warning": "Giá lấy từ ảnh cũ. Số gói còn lại trong ảnh không xác định giới hạn tuần. Kiểm tra trong trò chơi. Hạng do SyndiCate đánh giá. So sánh riêng từng loại tiền. Top 10 giữ thứ tự gốc.",
   "columns": [
     "Vật phẩm",
     "Hạng",
@@ -331,20 +490,29 @@
     "Tất cả",
     "Bằng tài nguyên",
     "Bằng vàng",
-    "Chưa rõ loại tiền"
+    "SVIP"
   ],
   "currency": {
     "oil": "dầu",
     "steel": "thép",
     "funds": "quân phí",
-    "gold": "vàng"
+    "gold": "vàng",
+    "svip": "Xu SVIP"
   },
-  "price": "Giá trong ảnh",
+  "price": "Giá gói",
   "unit": "Đơn giá",
-  "stock": "Còn lại",
-  "seen": "Đã thấy ở VIP",
-  "unknown": "Chưa xác nhận",
   "top": "Top 10 gốc",
   "search": "Tìm vật phẩm",
-  "required": "Cần VIP"
+  "required": "Cần VIP",
+  "week": "Gói mỗi tuần",
+  "month": "Gói mỗi tháng",
+  "level": "Cấp mở khóa",
+  "all": "Tất cả cấp",
+  "condition": "Điều kiện bổ sung",
+  "navy": "Mở hải quân",
+  "age": "Tuổi máy chủ",
+  "days": "ngày",
+  "apex": "Thời đại Apex",
+  "modern": "Vũ khí hiện đại",
+  "tactics": "Chiến thuật"
 }
