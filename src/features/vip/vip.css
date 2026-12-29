@@ -44,3 +44,9 @@
 .vip-search input::placeholder {color:inherit;opacity:.8}
 .vip-sources a {text-decoration:underline}
 #vip-shop tbody th span {min-width:0}
+#vip-shop img {
+  box-sizing: border-box;
+  padding: 2px;
+  background: linear-gradient(145deg,#41454a,#202328);
+  border: 1px solid #887d67;
+}
