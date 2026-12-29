@@ -9,10 +9,8 @@
   "changes": "Zmiany przywilejów",
   "note": "Różnica dotyczy całego poziomu. Odejmij swoje punkty od następnego progu. Nie sumuj tej samej premii z różnych poziomów.",
   "priority": [
-    "Wysoki",
-    "Dobry",
-    "Wysoki z rabatem",
-    "Średni, w razie potrzeby",
+    "Kup koniecznie",
+    "Jeśli wystarczy złota",
     "W razie potrzeby"
   ],
   "bonus": {
@@ -61,48 +59,110 @@
     "Jeśli często walczysz, odnawianie rezerw na VIP 15 ułatwia powrót po stratach. Wyższe limity dają miejsce na jednostki i części.",
     "Zrzuty, nagrody, teleportacje, szybsza produkcja i wyzwania areny przydają się przy regularnym użyciu. Wybierz najbliższą przydatną premię i zachowaj złoto na pilne ulepszenia."
   ],
-  "lead": "Dostosuj kolejność SyndiCate do swoich celów. Przed odświeżeniem sprawdź zapasy, ceny i limity. Pomijaj zbędne oferty nawet z rabatem.",
+  "lead": "Priorytety SyndiCate dla armii, części i oficerów. Ranga wskazuje wartość, a zalecenie uwzględnia zapas złota. Wymiany surowców porównuj osobno.",
   "purchases": [
     [
-      "Fundusze wojskowe, stal i ropa",
-      "Uzupełnij braki, aby od razu rozpocząć budowę lub badania."
+      "Energia awaryjna",
+      "Zachowaj na wydarzenia nagradzające zużycie energii."
     ],
     [
-      "Wymiana surowców",
-      "Wymieniaj nadwyżki na brakujące zasoby, zachowując zapas na kolejne ulepszenie."
+      "Przyspieszenie produkcji materiałów budowlanych (15 min)",
+      "Dokończ partię przed końcem zadania produkcyjnego."
+    ],
+    [
+      "Epicki uniwersalny fragment wyposażenia",
+      "Ułatwia ulepszanie, gdy brakuje fragmentów konkretnego sprzętu."
+    ],
+    [
+      "Przyspieszenie badań technologicznych (15 min)",
+      "Skróć ostatnie minuty badania przed końcem wydarzenia."
+    ],
+    [
+      "Klucz rusznikarza",
+      "Pomaga ulepszyć części zamontowane w jednostce."
+    ],
+    [
+      "Uniwersalny fragment 4-gwiazdkowy",
+      "Pomaga złożyć jednostkę, której fragmenty trudno zdobyć."
+    ],
+    [
+      "Karta zaopatrzenia w stop tytanu (3 godz.)",
+      "Zapewnia zapas rzadkiego materiału na późniejsze etapy."
+    ],
+    [
+      "Amunicja (100 szt.)",
+      "Podnosi limit poziomu. Dobierz typ dla wojsk lądowych, lotnictwa lub floty."
     ],
     [
       "Kupony uniwersalne",
-      "Do skrzyń z bronią, gdy zbierasz lub rozwijasz jednostki."
+      "Pozwalają zdobyć nowe jednostki ze skrzyń z bronią."
     ],
     [
-      "Kupony obozu",
-      "Zawęź wybór do jednostek potrzebnego obozu."
+      "Przyspieszenie badań (3 godz.)",
+      "Zachowaj na długie badanie, które trzeba ukończyć podczas wydarzenia."
     ],
     [
-      "Przyspieszenia",
-      "Skracają budowę, badania lub produkcję przed końcem wydarzenia."
+      "Karta obliczeniowa",
+      "Pomaga rozwijać lotnictwo na późnym etapie gry."
     ],
     [
-      "Uniwersalne materiały wysokiej jakości",
-      "Sprawdź jakość potrzebną do montażu i ulepszania części pojazdów."
+      "Układ obliczeniowy",
+      "Zbieraj na przyszłe zaawansowane ulepszenia lotnictwa."
     ],
     [
-      "Koła zębate",
-      "Poczekaj na dobrą cenę, jeśli planujesz ulepszać statystyki i atuty jednostek."
+      "Kupon symulacji",
+      "Pomaga ulepszać karty taktyczne."
     ],
     [
-      "Amunicja",
-      "Kup przed podniesieniem limitu poziomu jednostki."
+      "Kupon obozu (złoty)",
+      "Pozwala zdobyć jednostki wybranego obozu."
     ],
     [
-      "PD armii",
-      "Kup na konkretne ulepszenie statystyk armii. Zapasy wiążą złoto."
+      "Klucz wyposażenia",
+      "Kup, gdy brakuje fragmentów wyposażenia oficerów."
     ],
     [
-      "PD oficerów",
-      "Podnieś poziom oficera, którego obecnie rozwijasz."
+      "Części zamienne wojsk lądowych",
+      "Służą do modyfikacji jednostek lądowych. Najpierw zabezpiecz podstawowe zakupy."
+    ],
+    [
+      "Klucz rusznikarza",
+      "Dodatkowy pakiet do zamontowanych części, jeśli zostało złoto."
+    ],
+    [
+      "Ulepszona część zamienna",
+      "Szczególnie przydatna do rozwoju prototypów w środkowej fazie gry."
+    ],
+    [
+      "Surowce (500 tys., 1,5 mln, 5 mln)",
+      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+    ],
+    [
+      "Rozkaz migracji",
+      "Zbieraj bilety wcześniej, bo zmiana serwera może wymagać kilku."
+    ],
+    [
+      "Przyspieszenia (3, 8, 12 lub 24 godz.)",
+      "Dopasuj czas do licznika. Niektóre wydarzenia przyznają za to dodatkowe punkty i nagrody."
     ]
   ],
-  "warning": "Instrukcje transportu lotniczego zwykle znajdziesz gdzie indziej. Zachowaj złoto na rzadsze przedmioty."
+  "warning": "Ceny i rabaty to przykłady ze zrzutów. Otwarte oferty były dostępne na VIP 5. Zablokowane rozpoznano po ikonach i podano wymagany VIP. Sprawdź nazwę, walutę i cenę w grze.",
+  "columns": [
+    "Przedmiot",
+    "Ranga",
+    "Zalecenie",
+    "Dlaczego warto"
+  ],
+  "filters": [
+    "Wszystkie",
+    "Za surowce",
+    "Za złoto",
+    "Waluta niewidoczna"
+  ],
+  "open": "Dostępne na VIP 5",
+  "currency": {
+    "oil": "ropy",
+    "steel": "stali",
+    "funds": "funduszy"
+  }
 }

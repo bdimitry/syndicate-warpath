@@ -9,10 +9,8 @@
   "changes": "Thay đổi đặc quyền",
   "note": "Chênh lệch tính cho cả cấp. Lấy mốc tiếp theo trừ tổng điểm hiện tại để biết số còn thiếu. Đừng cộng dồn cùng một chỉ số qua các cấp.",
   "priority": [
-    "Cao",
-    "Tốt",
-    "Cao khi giảm giá",
-    "Trung bình, tùy nhu cầu",
+    "Nên mua trước",
+    "Khi còn vàng",
     "Khi cần"
   ],
   "bonus": {
@@ -61,48 +59,110 @@
     "Nếu thường xuyên giao tranh, hồi quân dự bị ở VIP 15 giúp bạn sớm trở lại sau tổn thất. Sức chứa lớn hơn cho phép giữ thêm đơn vị và linh kiện.",
     "Tiếp tế, phần thưởng, dịch chuyển, sản xuất nhanh và lượt đấu trường có ích khi dùng thường xuyên. Nhắm tới mốc hữu ích gần nhất và giữ vàng cho nâng cấp cấp thiết."
   ],
-  "lead": "Điều chỉnh thứ tự của SyndiCate theo mục tiêu. Kiểm tra kho, giá và giới hạn trước khi cửa hàng làm mới. Bỏ qua món chưa cần dù giảm giá.",
+  "lead": "Ưu tiên của SyndiCate cho quân đội, linh kiện và sĩ quan. Hạng thể hiện giá trị, đề xuất tính đến lượng vàng còn lại. So sánh riêng các giao dịch tài nguyên.",
   "purchases": [
     [
-      "Quân phí, thép và dầu",
-      "Mua phần còn thiếu để xây dựng hoặc nghiên cứu ngay."
+      "Năng lượng khẩn cấp",
+      "Dành cho sự kiện thưởng khi tiêu hao năng lượng."
     ],
     [
-      "Đổi tài nguyên",
-      "Đổi phần dư lấy thứ còn thiếu và giữ đủ cho lần nâng cấp tới."
+      "Tăng tốc sản xuất vật liệu xây dựng (15 phút)",
+      "Hoàn thành một lô trước hạn nhiệm vụ sản xuất."
+    ],
+    [
+      "Mảnh trang bị đa năng sử thi",
+      "Giúp nâng cấp khi thiếu mảnh riêng của trang bị."
+    ],
+    [
+      "Tăng tốc nghiên cứu công nghệ (15 phút)",
+      "Rút ngắn những phút cuối để kịp hoàn thành trước khi sự kiện kết thúc."
+    ],
+    [
+      "Chìa khóa thợ súng",
+      "Giúp nâng cấp linh kiện đã lắp trên đơn vị."
+    ],
+    [
+      "Mảnh đa năng 4 sao",
+      "Giúp ghép đơn vị khi khó kiếm mảnh riêng."
+    ],
+    [
+      "Thẻ tiếp tế hợp kim titan (3 giờ)",
+      "Dự trữ vật liệu hiếm cho giai đoạn sau."
+    ],
+    [
+      "Đạn dược (100 viên)",
+      "Tăng giới hạn cấp. Chọn đúng loại cho lục quân, không quân hoặc hải quân."
     ],
     [
       "Phiếu đa năng",
-      "Dùng cho rương vũ khí khi cần thu thập hoặc phát triển đơn vị."
+      "Nhận đơn vị mới từ rương vũ khí."
     ],
     [
-      "Phiếu phe",
-      "Giới hạn lựa chọn trong phe có đơn vị bạn cần."
+      "Tăng tốc nghiên cứu (3 giờ)",
+      "Dành cho nghiên cứu dài cần hoàn tất trong sự kiện."
     ],
     [
-      "Tăng tốc",
-      "Rút ngắn xây dựng, nghiên cứu hoặc sản xuất để kịp sự kiện."
+      "Thẻ tính toán",
+      "Hỗ trợ phát triển không quân ở giai đoạn cuối."
     ],
     [
-      "Vật liệu đa năng chất lượng cao",
-      "Kiểm tra phẩm chất cần thiết để lắp ráp hoặc nâng cấp linh kiện xe."
+      "Chip tính toán",
+      "Tích lũy cho các nâng cấp không quân về sau."
     ],
     [
-      "Bánh răng",
-      "Chờ giá tốt nếu định nâng chỉ số và đặc tính đơn vị."
+      "Phiếu mô phỏng",
+      "Giúp nâng cấp thẻ chiến thuật."
     ],
     [
-      "Đạn dược",
-      "Mua khi có kế hoạch nâng giới hạn cấp đơn vị."
+      "Phiếu phe (vàng)",
+      "Nhận đơn vị thuộc phe đã chọn."
     ],
     [
-      "EXP quân đội",
-      "Mua cho một nâng cấp chỉ số cụ thể. Tích trữ sẽ tốn vàng."
+      "Chìa khóa trang bị",
+      "Mua khi cần mảnh trang bị sĩ quan."
     ],
     [
-      "EXP sĩ quan",
-      "Tăng cấp cho sĩ quan bạn đang phát triển."
+      "Phụ tùng lục quân",
+      "Dùng để cải tiến đơn vị mặt đất. Ưu tiên mua các món thiết yếu trước."
+    ],
+    [
+      "Chìa khóa thợ súng",
+      "Gói bổ sung để nâng linh kiện đã lắp nếu còn vàng."
+    ],
+    [
+      "Phụ tùng cải tiến",
+      "Đặc biệt hữu ích để phát triển nguyên mẫu ở giai đoạn giữa."
+    ],
+    [
+      "Tài nguyên (500 nghìn, 1,5 triệu, 5 triệu)",
+      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+    ],
+    [
+      "Lệnh di cư",
+      "Gom vé sớm vì chuyển máy chủ có thể cần nhiều vé."
+    ],
+    [
+      "Tăng tốc (3, 8, 12 hoặc 24 giờ)",
+      "Chọn theo thời gian còn lại. Một số sự kiện có thể thưởng thêm điểm và quà khi sử dụng."
     ]
   ],
-  "warning": "Thường có thể nhận chỉ dẫn không vận từ nguồn khác. Hãy giữ vàng cho vật phẩm hiếm hơn."
+  "warning": "Giá và mức giảm là ví dụ từ ảnh chụp. Các món đã mở có ở VIP 5. Món bị khóa hiển thị cấp VIP yêu cầu và được nhận diện qua biểu tượng. Kiểm tra tên, loại tiền và giá trong trò chơi.",
+  "columns": [
+    "Vật phẩm",
+    "Hạng",
+    "Đề xuất",
+    "Lý do mua"
+  ],
+  "filters": [
+    "Tất cả",
+    "Bằng tài nguyên",
+    "Bằng vàng",
+    "Ẩn loại tiền"
+  ],
+  "open": "Đã mở ở VIP 5",
+  "currency": {
+    "oil": "dầu",
+    "steel": "thép",
+    "funds": "quân phí"
+  }
 }

@@ -9,10 +9,8 @@
   "changes": "Privilege changes",
   "note": "The gap covers a full level. Subtract your current total from the next threshold for the remaining points. Do not add the same bonus across levels.",
   "priority": [
-    "High",
-    "Good",
-    "High at a discount",
-    "Medium, as needed",
+    "Must buy",
+    "If gold permits",
     "As needed"
   ],
   "bonus": {
@@ -61,48 +59,110 @@
     "Frequent fighters benefit from reserve recovery at VIP 15 because they can return sooner after losses. Extra capacity makes room for units and parts.",
     "Airdrops, rewards, teleports, faster production and arena challenges matter if you use them. Aim for the next useful bonus and keep gold for urgent upgrades."
   ],
-  "lead": "Adjust the SyndiCate order to your goals. Check stock, prices and limits before the shop resets. Skip items you do not need even on sale.",
+  "lead": "SyndiCate priorities for units, parts and officers. Rank reflects item value. The recommendation accounts for your gold budget. Compare resource trades separately.",
   "purchases": [
     [
-      "Military funds, steel and oil",
-      "Cover a shortfall so construction or research can start now."
+      "Emergency energy",
+      "Save it for events that reward energy spending."
     ],
     [
-      "Resource exchange",
-      "Trade surplus for missing supplies while keeping enough for the next upgrade."
+      "Building material production speedup (15 min)",
+      "Finish a batch before a production task expires."
+    ],
+    [
+      "Epic universal equipment fragment",
+      "Helps upgrade gear when fragments for a specific item are scarce."
+    ],
+    [
+      "Technology research speedup (15 min)",
+      "Clear the last few minutes of research before an event ends."
+    ],
+    [
+      "Gunsmith key",
+      "Helps improve parts fitted to a unit."
+    ],
+    [
+      "Universal 4-star fragment",
+      "Build a unit even when its own fragments are hard to find."
+    ],
+    [
+      "Titanium alloy supply card (3 h)",
+      "Build a reserve of this rare material for late upgrades."
+    ],
+    [
+      "Ammunition (100)",
+      "Raises the level cap. Match the type to ground, air or naval units."
     ],
     [
       "Universal coupons",
-      "Use for arms chests when collecting or developing units."
+      "Obtain new units from arms chests."
     ],
     [
-      "Camp coupons",
-      "Target a specific camp to narrow the pool of units."
+      "Research speedup (3 h)",
+      "Save for a long project that needs to finish during an event."
     ],
     [
-      "Speedups",
-      "Shorten construction, research or production to meet an event deadline."
+      "Computing card",
+      "Useful for aircraft development in the late game."
     ],
     [
-      "High-quality universal materials",
-      "Check the grade required to assemble or upgrade vehicle parts."
+      "Computing chip",
+      "Stock up for future late-game aviation upgrades."
     ],
     [
-      "Gears",
-      "Wait for a good price when planning unit stat and perk upgrades."
+      "Simulation coupon",
+      "Helps upgrade tactical cards."
     ],
     [
-      "Ammunition",
-      "Buy for a planned increase to a unit’s level cap."
+      "Camp coupon (gold)",
+      "Obtain units from a chosen camp."
     ],
     [
-      "Army XP",
-      "Buy for a specific army stat upgrade. Stockpiling ties up gold."
+      "Equipment key",
+      "Buy when you need officer equipment fragments."
     ],
     [
-      "Officer XP",
-      "Level up an officer you are actively developing."
+      "Ground force spare parts",
+      "Used for ground unit modifications. Fund essentials first."
+    ],
+    [
+      "Gunsmith key",
+      "An extra pack for fitted parts if your budget allows."
+    ],
+    [
+      "Advanced spare part",
+      "Especially useful for developing prototypes in the midgame."
+    ],
+    [
+      "Resources (500K, 1.5M, 5M)",
+      "Cover current shortages to avoid spending gold on surplus."
+    ],
+    [
+      "Migration order",
+      "Collect tickets ahead of a server move as you may need several."
+    ],
+    [
+      "Speedups (3, 8, 12 or 24 h)",
+      "Match the timer. Eligible events may award extra points and rewards for speedups."
     ]
   ],
-  "warning": "Airlift instructions are usually available elsewhere. Save gold for harder-to-find items."
+  "warning": "Prices and discounts are examples from the screenshots. Open offers were visible at VIP 5. Locked offers show the required VIP and were matched by appearance. Check the name, currency and price in game.",
+  "columns": [
+    "Item",
+    "Rank",
+    "Recommendation",
+    "Why buy"
+  ],
+  "filters": [
+    "All",
+    "For resources",
+    "For gold",
+    "Currency hidden"
+  ],
+  "open": "Open at VIP 5",
+  "currency": {
+    "oil": "oil",
+    "steel": "steel",
+    "funds": "funds"
+  }
 }

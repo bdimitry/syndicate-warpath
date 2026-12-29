@@ -9,10 +9,8 @@
   "changes": "Geänderte Vorteile",
   "note": "Der Abstand gilt für eine ganze Stufe. Ziehe deine Gesamtpunkte von der nächsten Schwelle ab. Addiere denselben Bonus verschiedener Stufen nicht.",
   "priority": [
-    "Hoch",
-    "Gut",
-    "Hoch mit Rabatt",
-    "Mittel, bei Bedarf",
+    "Unbedingt kaufen",
+    "Bei genug Gold",
     "Bei Bedarf"
   ],
   "bonus": {
@@ -61,48 +59,110 @@
     "Wer oft kämpft, kehrt dank schnellerer Reserveerholung auf VIP 15 nach Verlusten früher zurück. Mehr Kapazität schafft Platz für Einheiten und Teile.",
     "Luftlieferungen, Belohnungen, Teleportationen, schnellere Produktion und Arenakämpfe lohnen sich bei regelmäßiger Nutzung. Wähle den nächsten passenden Bonus und behalte Gold für dringende Verbesserungen."
   ],
-  "lead": "Passe die Reihenfolge von SyndiCate deinem Ziel an. Prüfe vor dem Wechsel Bestände, Preise und Limits. Lass unnötige Angebote aus.",
+  "lead": "SyndiCate bewertet den Nutzen für Armee, Teile und Offiziere. Der Rang zeigt den Wert, die Empfehlung berücksichtigt dein Gold. Vergleiche Tauschangebote separat.",
   "purchases": [
     [
-      "Militärmittel, Stahl und Öl",
-      "Ergänze fehlende Vorräte, damit Bau oder Forschung sofort starten können."
+      "Notenergie",
+      "Für Events aufheben, die Energieverbrauch belohnen."
     ],
     [
-      "Ressourcentausch",
-      "Tausche Überschüsse gegen fehlende Vorräte und sichere den nächsten Ausbau."
+      "Baumaterialproduktion beschleunigen (15 Min.)",
+      "Schließe eine Charge rechtzeitig für die Produktionsaufgabe ab."
+    ],
+    [
+      "Episches universelles Ausrüstungsfragment",
+      "Erleichtert den Ausbau, wenn Fragmente eines bestimmten Gegenstands fehlen."
+    ],
+    [
+      "Technologieforschung beschleunigen (15 Min.)",
+      "Überbrücke die letzten Minuten vor dem Eventende."
+    ],
+    [
+      "Büchsenmacherschlüssel",
+      "Hilft beim Ausbau eingebauter Einheitenteile."
+    ],
+    [
+      "Universelles 4-Sterne-Fragment",
+      "Hilft beim Zusammenbau, wenn eigene Fragmente der Einheit selten sind."
+    ],
+    [
+      "Versorgungskarte für Titanlegierung (3 Std.)",
+      "Sichere den seltenen Werkstoff für späte Ausbaustufen."
+    ],
+    [
+      "Munition (100 Stück)",
+      "Erhöht das Stufenlimit. Prüfe den Typ für Heer, Luftwaffe oder Marine."
     ],
     [
       "Universalcoupons",
-      "Für Waffenkisten, wenn du Einheiten sammelst oder ausbaust."
+      "Erhalte neue Einheiten aus Waffenkisten."
     ],
     [
-      "Lagercoupons",
-      "Begrenze die Auswahl auf Einheiten des gewünschten Lagers."
+      "Forschung beschleunigen (3 Std.)",
+      "Für lange Projekte aufheben, die im Event fertig werden müssen."
     ],
     [
-      "Beschleuniger",
-      "Verkürze Bau, Forschung oder Produktion vor Ende eines Events."
+      "Rechenkarte",
+      "Hilft im späteren Spiel beim Ausbau der Luftwaffe."
     ],
     [
-      "Hochwertige Universalmaterialien",
-      "Prüfe die benötigte Qualität für Bau und Aufwertung von Fahrzeugteilen."
+      "Rechenchip",
+      "Lege einen Vorrat für spätere Flugzeugverbesserungen an."
     ],
     [
-      "Zahnräder",
-      "Warte auf gute Preise für geplante Verbesserungen der Einheitenwerte und Talente."
+      "Simulationscoupon",
+      "Hilft beim Verbessern taktischer Karten."
     ],
     [
-      "Munition",
-      "Kaufe sie für eine geplante Erhöhung des Stufenlimits einer Einheit."
+      "Lagercoupon (Gold)",
+      "Erhalte Einheiten des gewünschten Lagers."
     ],
     [
-      "Armee-EP",
-      "Für konkrete Armeeverbesserungen. Vorräte binden Gold."
+      "Ausrüstungsschlüssel",
+      "Kaufe bei Bedarf an Fragmenten für Offiziersausrüstung."
     ],
     [
-      "Offiziers-EP",
-      "Für den Stufenaufstieg eines Offiziers, den du gerade ausbaust."
+      "Ersatzteile für Bodentruppen",
+      "Für Modifikationen an Bodeneinheiten. Decke zuerst den Grundbedarf."
+    ],
+    [
+      "Büchsenmacherschlüssel",
+      "Zusatzpaket für eingebaute Teile, wenn Gold übrig ist."
+    ],
+    [
+      "Verbessertes Ersatzteil",
+      "Besonders für Prototypen in der mittleren Spielphase geeignet."
+    ],
+    [
+      "Ressourcen (500 Tsd., 1,5 Mio., 5 Mio.)",
+      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+    ],
+    [
+      "Migrationsbefehl",
+      "Sammle frühzeitig Tickets, da ein Serverwechsel mehrere erfordern kann."
+    ],
+    [
+      "Beschleuniger (3, 8, 12 oder 24 Std.)",
+      "Passe die Dauer der Restzeit an. Passende Events bringen dafür zusätzliche Punkte und Belohnungen."
     ]
   ],
-  "warning": "Anweisungen für Lufttransporte gibt es meist auch anderswo. Spare Gold für seltenere Waren."
+  "warning": "Preise und Rabatte sind Beispiele aus den Bildern. Offene Angebote waren auf VIP 5 verfügbar. Gesperrte zeigen die nötige Stufe und wurden anhand der Bilder zugeordnet. Prüfe Namen, Währung und Preis im Spiel.",
+  "columns": [
+    "Artikel",
+    "Rang",
+    "Empfehlung",
+    "Kaufgrund"
+  ],
+  "filters": [
+    "Alle",
+    "Für Ressourcen",
+    "Für Gold",
+    "Währung verdeckt"
+  ],
+  "open": "Auf VIP 5 verfügbar",
+  "currency": {
+    "oil": "Öl",
+    "steel": "Stahl",
+    "funds": "Militärmittel"
+  }
 }

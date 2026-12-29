@@ -26,4 +26,3 @@ export const levels = [
   [8000000, {energy:'+30%', units:'+250', queue:'+100', reduction:'+10%', recovery:'+150%', teleport:'+2'}],
   [12000000, {parts:'+350', mission:'+15%', drops:'+3', firepower:'+20%', durability:'+20%', training:'+20%'}],
 ];
-export const priorities = [0,0,0,0,1,0,2,3,4,4];

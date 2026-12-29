@@ -9,10 +9,8 @@
   "changes": "Évolution des avantages",
   "note": "L’écart couvre un niveau entier. Soustrais ton total du prochain seuil pour connaître le reste. Ne cumule pas les valeurs du même bonus entre niveaux.",
   "priority": [
-    "Élevée",
-    "Bonne",
-    "Élevée en promotion",
-    "Moyenne, selon les besoins",
+    "Achat prioritaire",
+    "Si tu as assez d’or",
     "Selon les besoins"
   ],
   "bonus": {
@@ -61,48 +59,110 @@
     "Si tu combats souvent, la récupération des réserves au VIP 15 permet de revenir après des pertes plus vite. La capacité accrue laisse de la place aux unités et aux pièces.",
     "Largages, récompenses, téléportations, production accélérée et défis d’arène valent surtout si tu les utilises. Vise le prochain bonus utile et garde de l’or pour les urgences."
   ],
-  "lead": "Adapte l’ordre de SyndiCate à tes objectifs. Vérifie stocks, prix et limites avant le renouvellement. Évite les achats inutiles même en promotion.",
+  "lead": "Priorités de SyndiCate pour l’armée, les pièces et les officiers. Le rang indique la valeur, le conseil tient compte de ton or. Compare les échanges de ressources séparément.",
   "purchases": [
     [
-      "Fonds militaires, acier et pétrole",
-      "Complète tes stocks pour lancer immédiatement un chantier ou une recherche."
+      "Énergie d’urgence",
+      "Garde-la pour les événements qui récompensent la dépense d’énergie."
     ],
     [
-      "Échange de ressources",
-      "Échange le surplus contre ce qui manque en gardant de quoi financer la prochaine amélioration."
+      "Accélération de production des matériaux de construction (15 min)",
+      "Termine un lot avant la fin d’une mission de production."
+    ],
+    [
+      "Fragment universel épique d’équipement",
+      "Facilite les améliorations quand les fragments propres à un objet manquent."
+    ],
+    [
+      "Accélération de recherche technologique (15 min)",
+      "Gagne les dernières minutes pour finir avant la clôture de l’événement."
+    ],
+    [
+      "Clé d’armurier",
+      "Aide à améliorer les pièces installées sur une unité."
+    ],
+    [
+      "Fragment universel 4 étoiles",
+      "Facilite l’assemblage quand les fragments de l’unité sont rares."
+    ],
+    [
+      "Carte de ravitaillement en alliage de titane (3 h)",
+      "Constitue une réserve de ce matériau rare pour les étapes avancées."
+    ],
+    [
+      "Munitions (100)",
+      "Relèvent le niveau maximal. Vérifie le type pour la terre, l’air ou la mer."
     ],
     [
       "Coupons universels",
-      "Pour les caisses d’armes si tu cherches à obtenir ou améliorer des unités."
+      "Obtiens de nouvelles unités dans les caisses d’armes."
     ],
     [
-      "Coupons de camp",
-      "Limite la sélection aux unités du camp recherché."
+      "Accélération de recherche (3 h)",
+      "À garder pour un long projet à terminer pendant un événement."
     ],
     [
-      "Accélérations",
-      "Raccourcis la construction, la recherche ou la production avant la fin d’un événement."
+      "Carte de calcul",
+      "Utile au développement de l’aviation en fin de progression."
     ],
     [
-      "Matériaux universels de haute qualité",
-      "Vérifie la qualité nécessaire pour assembler ou améliorer les pièces des véhicules."
+      "Puce de calcul",
+      "Prépare les futures améliorations aériennes de haut niveau."
     ],
     [
-      "Engrenages",
-      "Attends un bon prix pour améliorer les statistiques et aptitudes des unités."
+      "Coupon de simulation",
+      "Aide à améliorer les cartes tactiques."
     ],
     [
-      "Munitions",
-      "Prévois-les pour relever le niveau maximal d’une unité."
+      "Coupon de camp (or)",
+      "Obtiens des unités du camp choisi."
     ],
     [
-      "EXP de l’armée",
-      "Réserve-la à une amélioration précise de l’armée. En stocker immobilise ton or."
+      "Clé d’équipement",
+      "Achète-la si tu cherches des fragments d’équipement d’officier."
     ],
     [
-      "EXP d’officier",
-      "Fais monter de niveau un officier que tu développes actuellement."
+      "Pièces de rechange terrestres",
+      "Servent à modifier les unités terrestres. Finance d’abord les achats essentiels."
+    ],
+    [
+      "Clé d’armurier",
+      "Lot supplémentaire pour les pièces installées si ton budget le permet."
+    ],
+    [
+      "Pièce de rechange améliorée",
+      "Particulièrement utile aux prototypes en milieu de progression."
+    ],
+    [
+      "Ressources (500 k, 1,5 M, 5 M)",
+      "Comble un manque immédiat pour éviter d’immobiliser de l’or."
+    ],
+    [
+      "Ordre de migration",
+      "Prépare les tickets à l’avance car changer de serveur peut en exiger plusieurs."
+    ],
+    [
+      "Accélérations (3, 8, 12 ou 24 h)",
+      "Adapte la durée au temps restant. Certains événements accordent des points et des récompenses supplémentaires."
     ]
   ],
-  "warning": "Les instructions de transport aérien se trouvent généralement ailleurs. Garde ton or pour les articles plus rares."
+  "warning": "Prix et remises tirés des captures à titre indicatif. Les offres ouvertes étaient accessibles au VIP 5. Les offres verrouillées affichent le VIP requis et sont identifiées par leur icône. Vérifie nom, devise et prix en jeu.",
+  "columns": [
+    "Article",
+    "Rang",
+    "Conseil",
+    "Intérêt"
+  ],
+  "filters": [
+    "Tous",
+    "En ressources",
+    "En or",
+    "Devise masquée"
+  ],
+  "open": "Accessible au VIP 5",
+  "currency": {
+    "oil": "pétrole",
+    "steel": "acier",
+    "funds": "fonds"
+  }
 }

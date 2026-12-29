@@ -1,7 +1,8 @@
 import React from 'react';
 import {pageUrl} from '../../siteRoutes';
 import {construction} from '../../construction';
-import {vip, levels, priorities} from './data';
+import {vip, levels} from './data';
+import Shop from './Shop';
 import './vip.css';
 
 export default function VipGuide({lang}) {
@@ -35,13 +36,7 @@ export default function VipGuide({lang}) {
             </tr>)}</tbody>
           </table>
         </section>
-        <section id="vip-shop"><h2>{t.shop}</h2><p>{t.lead}</p>
-          <ol>{t.purchases.map(([item,reason],i)=><li key={item}>
-            <strong>{item}</strong> · {t.priority[priorities[i]]}
-            <p>{reason}</p>
-          </li>)}</ol>
-          <p className="vip-warning">{t.warning}</p>
-        </section>
+        <Shop t={t} lang={lang}/>
       </article>
     </div>
   </main>;

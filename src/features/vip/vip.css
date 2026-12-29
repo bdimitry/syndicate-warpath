@@ -1,17 +1,39 @@
-.vip-guide table {width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; line-height:1.55}
-.vip-guide :is(th,td) {padding:1rem .55rem; text-align:start; vertical-align:top; overflow-wrap:anywhere}
-.vip-guide tbody th {white-space:nowrap}
-.vip-guide tbody bdi, #vip-shop li::marker {font-weight:750}
-.vip-guide tr, #vip-shop li {border-bottom:1px solid color-mix(in srgb,currentColor 20%,transparent)}
-.vip-guide thead, .vip-guide tbody tr:nth-child(even), .vip-warning {background:color-mix(in srgb,currentColor 5%,transparent)}
-#vip-shop ol {padding-inline-start:1.8rem; list-style:decimal}
-#vip-shop li {padding:1rem .4rem}
-#vip-shop li p {margin:.4rem 0 0}
+#vip-levels table {width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; line-height:1.55}
+#vip-levels :is(th,td) {padding:1rem .55rem; text-align:start; vertical-align:top; overflow-wrap:anywhere}
+#vip-levels tbody th {white-space:nowrap}
+#vip-levels tbody bdi {font-weight:750}
+#vip-levels tr {border-bottom:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+#vip-levels thead, #vip-levels tbody tr:nth-child(even), .vip-warning {background:color-mix(in srgb,currentColor 5%,transparent)}
 .vip-warning {padding:1rem; border-inline-start:3px solid #c05946}
 @media(max-width:900px) {
-  .vip-guide table, .vip-guide thead, .vip-guide tbody {display:block}
-  .vip-guide tr {display:grid; grid-template-columns:26% 38% 36%}
-  .vip-guide :is(th,td) {padding:.7rem .35rem; font-size:.92rem}
-  .vip-guide tr > :last-child {grid-column:1/-1; padding-top:0}
-  .vip-guide tbody tr > :last-child {padding-inline-start:1rem}
+  #vip-levels table, #vip-levels thead, #vip-levels tbody {display:block}
+  #vip-levels tr {display:grid; grid-template-columns:26% 38% 36%}
+  #vip-levels :is(th,td) {padding:.7rem .35rem; font-size:.92rem}
+  #vip-levels tr > :last-child {grid-column:1/-1; padding-top:0}
+  #vip-levels tbody tr > :last-child {padding-inline-start:1rem}
+}
+#vip-shop {container-type:inline-size}
+.vip-filters {display:flex; flex-wrap:wrap; gap:.5rem; margin:1.25rem 0}
+.vip-filters button {font:inherit; color:inherit; background:transparent; border:1px solid currentColor; border-radius:5px; padding:.6rem .85rem; cursor:pointer}
+.vip-filters button[aria-pressed=true] {background:#98342b; color:white; border-color:#98342b}
+#vip-shop table {width:100%; border-collapse:collapse; line-height:1.5; font-size:1rem}
+#vip-shop :is(td,th) {padding:1rem .55rem; text-align:start; vertical-align:top; overflow-wrap:anywhere}
+#vip-shop tr {border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent)}
+#vip-shop thead, #vip-shop tbody tr:nth-child(even) {background:color-mix(in srgb,currentColor 5%,transparent)}
+#vip-shop tbody th {width:29%}
+#vip-shop td:nth-child(3) {width:27%}
+#vip-shop img {display:block; margin-bottom:.5rem; border-radius:4px}
+#vip-shop small {display:block; font-size:.89rem; margin-top:.35rem}
+.vip-rank {display:inline-grid; place-items:center; width:1.85rem; height:1.85rem; border-radius:4px; color:#211906}
+.rank-S {background:#ffbd86}
+.rank-A {background:#c4dfaf}
+@container (max-width:720px) {
+  #vip-shop table, #vip-shop tbody {display:block}
+  #vip-shop thead {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+  #vip-shop tbody tr {display:grid; grid-template-columns:minmax(0,1fr) auto; padding:.7rem 0}
+  #vip-shop tbody th, #vip-shop td:nth-child(3) {width:auto}
+  #vip-shop tbody th {display:flex; align-items:center; gap:.65rem}
+  #vip-shop img {flex:none; margin:0}
+  #vip-shop :is(td,th) {padding:.45rem}
+  #vip-shop td:nth-child(n+3) {grid-column:1/-1}
 }

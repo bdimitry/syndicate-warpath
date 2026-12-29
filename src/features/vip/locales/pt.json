@@ -9,11 +9,9 @@
   "changes": "Mudanças nos benefícios",
   "note": "A diferença cobre um nível inteiro. Subtraia seu total do próximo requisito. Não some o mesmo bônus de níveis diferentes.",
   "priority": [
-    "Alta",
-    "Boa",
-    "Alta com desconto",
-    "Média, se necessário",
-    "Se necessário"
+    "Compra essencial",
+    "Se houver ouro",
+    "Quando necessário"
   ],
   "bonus": {
     "funds": "Coleta de fundos militares",
@@ -61,48 +59,110 @@
     "Se você luta muito, recuperar reservas no VIP 15 ajuda a voltar mais cedo após perdas. A capacidade extra dá espaço para unidades e peças.",
     "Entregas aéreas, recompensas, teletransportes, produção acelerada e desafios da arena valem mais se usados regularmente. Mire no próximo bônus útil e guarde ouro para melhorias urgentes."
   ],
-  "lead": "Adapte a ordem da SyndiCate aos seus objetivos. Confira estoques, preços e limites antes da renovação. Pule ofertas desnecessárias mesmo com desconto.",
+  "lead": "Prioridades da SyndiCate para exército, peças e oficiais. A classe indica o valor do item e a recomendação considera seu ouro. Compare trocas de recursos separadamente.",
   "purchases": [
     [
-      "Fundos militares, aço e petróleo",
-      "Complete o que falta para começar uma obra ou pesquisa agora."
+      "Energia de emergência",
+      "Guarde para eventos que premiam o gasto de energia."
     ],
     [
-      "Troca de recursos",
-      "Troque sobras pelo que falta e reserve o necessário para a próxima melhoria."
+      "Aceleração da produção de materiais de construção (15 min)",
+      "Conclua um lote antes do prazo da tarefa de produção."
+    ],
+    [
+      "Fragmento universal épico de equipamento",
+      "Facilita melhorias quando faltam fragmentos do item específico."
+    ],
+    [
+      "Aceleração de pesquisa tecnológica (15 min)",
+      "Elimine os minutos finais da pesquisa antes de acabar o evento."
+    ],
+    [
+      "Chave de armeiro",
+      "Ajuda a melhorar peças instaladas na unidade."
+    ],
+    [
+      "Fragmento universal de 4 estrelas",
+      "Facilita montar unidades cujos fragmentos são difíceis de conseguir."
+    ],
+    [
+      "Cartão de suprimento de liga de titânio (3 h)",
+      "Garante reserva desse material raro para etapas avançadas."
+    ],
+    [
+      "Munição (100)",
+      "Eleva o limite de nível. Confira o tipo terrestre, aéreo ou naval."
     ],
     [
       "Cupons universais",
-      "Para caixas de armas ao obter ou desenvolver unidades."
+      "Permitem obter novas unidades nas caixas de armas."
     ],
     [
-      "Cupons de acampamento",
-      "Restrinja a seleção às unidades do acampamento desejado."
+      "Aceleração de pesquisa (3 h)",
+      "Guarde para um projeto longo que precisa terminar durante o evento."
     ],
     [
-      "Aceleradores",
-      "Encurtam obras, pesquisas ou produção antes do fim de um evento."
+      "Placa de computação",
+      "Ajuda no desenvolvimento da aviação em fases avançadas."
     ],
     [
-      "Materiais universais de alta qualidade",
-      "Confira a qualidade exigida para montar ou melhorar peças de veículos."
+      "Chip de computação",
+      "Acumule para futuras melhorias avançadas da aviação."
     ],
     [
-      "Engrenagens",
-      "Espere um bom preço se planeja melhorar atributos e vantagens das unidades."
+      "Cupom de simulação",
+      "Ajuda a melhorar cartas táticas."
     ],
     [
-      "Munição",
-      "Compre ao planejar aumentar o limite de nível de uma unidade."
+      "Cupom de acampamento (dourado)",
+      "Obtenha unidades do acampamento escolhido."
     ],
     [
-      "EXP do exército",
-      "Use para uma melhoria específica dos atributos do exército. Acumular consome ouro."
+      "Chave de equipamento",
+      "Compre quando precisar de fragmentos de equipamento de oficiais."
     ],
     [
-      "EXP de oficiais",
-      "Suba o nível de um oficial que está desenvolvendo."
+      "Peças de reposição terrestres",
+      "Servem para modificar unidades terrestres. Garanta primeiro as compras essenciais."
+    ],
+    [
+      "Chave de armeiro",
+      "Pacote extra para as peças instaladas se sobrar ouro."
+    ],
+    [
+      "Peça de reposição aprimorada",
+      "Especialmente útil para desenvolver protótipos na fase intermediária."
+    ],
+    [
+      "Recursos (500 mil, 1,5 milhão, 5 milhões)",
+      "Cubra apenas a falta atual para evitar gastar ouro com estoque."
+    ],
+    [
+      "Ordem de migração",
+      "Junte bilhetes com antecedência, pois mudar de servidor pode exigir vários."
+    ],
+    [
+      "Aceleradores (3, 8, 12 ou 24 h)",
+      "Ajuste a duração ao tempo restante. Alguns eventos oferecem pontos e prêmios extras pelo uso."
     ]
   ],
-  "warning": "Instruções de transporte aéreo costumam estar disponíveis em outras fontes. Guarde ouro para itens mais raros."
+  "warning": "Preços e descontos são exemplos das capturas. Ofertas abertas estavam disponíveis no VIP 5. As bloqueadas mostram o VIP exigido e foram identificadas pelo ícone. Confira nome, moeda e preço no jogo.",
+  "columns": [
+    "Item",
+    "Classe",
+    "Recomendação",
+    "Motivo"
+  ],
+  "filters": [
+    "Todos",
+    "Com recursos",
+    "Com ouro",
+    "Moeda oculta"
+  ],
+  "open": "Disponível no VIP 5",
+  "currency": {
+    "oil": "petróleo",
+    "steel": "aço",
+    "funds": "fundos"
+  }
 }
