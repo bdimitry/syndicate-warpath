@@ -9,9 +9,11 @@
   "changes": "Privilege changes",
   "note": "The gap covers a full level. Subtract your current total from the next threshold for the remaining points. Do not add the same bonus across levels.",
   "priority": [
-    "Must buy",
-    "If gold permits",
-    "As needed"
+    "High if needed",
+    "Verify first",
+    "As needed",
+    "Only if short",
+    "Usually skip"
   ],
   "bonus": {
     "funds": "Military funds gathering",
@@ -59,59 +61,59 @@
     "Frequent fighters benefit from reserve recovery at VIP 15 because they can return sooner after losses. Extra capacity makes room for units and parts.",
     "Airdrops, rewards, teleports, faster production and arena challenges matter if you use them. Aim for the next useful bonus and keep gold for urgent upgrades."
   ],
-  "lead": "SyndiCate priorities for units, parts and officers. Rank reflects item value. The recommendation accounts for your gold budget. Compare resource trades separately.",
+  "lead": "The shop opens at VIP 1. The full inventory for levels 1–16 is unknown. VIP labels show where items were seen. Offers seen at VIP 17 are unconfirmed for levels 1–16.",
   "purchases": [
     [
-      "Emergency energy",
-      "Save it for events that reward energy spending."
+      "Emergency energy · 20",
+      "Save it for events that reward energy spending. Reserve enough resources to start the upgrade or the purchase could delay it."
     ],
     [
       "Building material production speedup (15 min)",
-      "Finish a batch before a production task expires."
+      "Finish a batch before a production task expires. Use free speedups first and buy only the time still needed."
     ],
     [
       "Epic universal equipment fragment",
-      "Helps upgrade gear when fragments for a specific item are scarce."
+      "Helps upgrade gear when fragments for a specific item are scarce. Verify contents and price first to judge the value."
     ],
     [
       "Technology research speedup (15 min)",
-      "Clear the last few minutes of research before an event ends."
+      "Clear the last few minutes of research before an event ends. Reserve enough resources to start the upgrade or the purchase could delay it."
     ],
     [
       "Gunsmith key",
-      "Helps improve parts fitted to a unit."
+      "Helps improve parts fitted to a unit. Reserve enough resources to start the upgrade or the purchase could delay it."
     ],
     [
       "Universal 4-star fragment",
-      "Build a unit even when its own fragments are hard to find."
+      "Build a unit even when its own fragments are hard to find. Reserve enough resources to start the upgrade or the purchase could delay it."
     ],
     [
       "Titanium alloy supply card (3 h)",
-      "Build a reserve of this rare material for late upgrades."
+      "Build a reserve of this rare material for late upgrades. Verify contents and price first to judge the value."
     ],
     [
-      "Ammunition (100)",
-      "Raises the level cap. Match the type to ground, air or naval units."
+      "Ground ammunition",
+      "Raises the level cap. Match the type to ground, air or naval units. Reserve enough resources to start the upgrade or the purchase could delay it."
     ],
     [
       "Universal coupons",
-      "Obtain new units from arms chests."
+      "Obtain new units from arms chests. Try the resource pack first to conserve gold."
     ],
     [
       "Research speedup (3 h)",
-      "Save for a long project that needs to finish during an event."
+      "Save for a long project that needs to finish during an event. Use free speedups first and buy only the time still needed."
     ],
     [
       "Computing card",
-      "Useful for aircraft development in the late game."
+      "Useful for aircraft development in the late game. Verify contents and price first to judge the value."
     ],
     [
       "Computing chip",
-      "Stock up for future late-game aviation upgrades."
+      "Stock up for future late-game aviation upgrades. Verify contents and price first to judge the value."
     ],
     [
       "Simulation coupon",
-      "Helps upgrade tactical cards."
+      "Helps upgrade tactical cards. Check rewards and cost per attempt to judge the coupon."
     ],
     [
       "Camp coupon (gold)",
@@ -119,34 +121,202 @@
     ],
     [
       "Equipment key",
-      "Buy when you need officer equipment fragments."
+      "Buy when you need officer equipment fragments. Verify contents and price first to judge the value."
     ],
     [
       "Ground force spare parts",
       "Used for ground unit modifications. Fund essentials first."
     ],
     [
-      "Gunsmith key",
-      "An extra pack for fitted parts if your budget allows."
-    ],
-    [
       "Advanced spare part",
-      "Especially useful for developing prototypes in the midgame."
-    ],
-    [
-      "Resources (500K, 1.5M, 5M)",
-      "Cover current shortages to avoid spending gold on surplus."
+      "Especially useful for developing prototypes in the midgame. Expensive. Check free sources and buy only for a specific upgrade."
     ],
     [
       "Migration order",
       "Collect tickets ahead of a server move as you may need several."
     ],
     [
-      "Speedups (3, 8, 12 or 24 h)",
-      "Match the timer. Eligible events may award extra points and rewards for speedups."
+      "Universal speedup · 8 hr",
+      "Use free speedups first and buy only the time still needed."
+    ],
+    [
+      "Premium universal material",
+      "Check free sources to save gold for scarce items."
+    ],
+    [
+      "Steel · 500,000",
+      "Cover current shortages to avoid spending gold on surplus."
+    ],
+    [
+      "Oil · 500,000",
+      "Cover current shortages to avoid spending gold on surplus."
+    ],
+    [
+      "Military funds · 500,000",
+      "Cover current shortages to avoid spending gold on surplus."
+    ],
+    [
+      "Steel · 1,500,000",
+      "Cover current shortages to avoid spending gold on surplus."
+    ],
+    [
+      "Oil · 1,500,000",
+      "Cover current shortages to avoid spending gold on surplus."
+    ],
+    [
+      "Military funds · 1,500,000",
+      "Cover current shortages to avoid spending gold on surplus."
+    ],
+    [
+      "Steel · 5,000,000",
+      "Cover current shortages to avoid spending gold on surplus."
+    ],
+    [
+      "Oil · 5,000,000",
+      "Cover current shortages to avoid spending gold on surplus."
+    ],
+    [
+      "Military funds · 5,000,000",
+      "Cover current shortages to avoid spending gold on surplus."
+    ],
+    [
+      "Ground unit XP · 10,000",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Aircraft XP · 10,000",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Building material production speedup · 60 min",
+      "Use free speedups first and buy only the time still needed."
+    ],
+    [
+      "Airlift order",
+      "Only buy for an urgent transfer when out of orders."
+    ],
+    [
+      "Officer XP · 50,000",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Aircraft ammunition",
+      "Try the resource pack first to conserve gold."
+    ],
+    [
+      "Aircraft parts",
+      "Buy for the next aircraft upgrade to avoid tying up gold."
+    ],
+    [
+      "Gunsmith key",
+      "Helps improve parts fitted to a unit. Try the resource pack first to conserve gold."
+    ],
+    [
+      "Ground unit XP · 100,000",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Advanced aircraft part",
+      "Expensive. Check free sources and buy only for a specific upgrade."
+    ],
+    [
+      "Drink token",
+      "Check free sources to save gold for scarce items."
+    ],
+    [
+      "Basic troop expansion · 1 hr",
+      "Time it for a planned battle or the effect could expire too soon."
+    ],
+    [
+      "Aircraft XP · 50,000",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Ground ammunition",
+      "Try the resource pack first to conserve gold."
+    ],
+    [
+      "Officer XP · 200,000",
+      "Compare stored XP with the next level. Extra XP can wait."
+    ],
+    [
+      "Advanced troop health boost · 8 hr",
+      "Time it for a planned battle or the effect could expire too soon."
+    ],
+    [
+      "Advanced firepower boost · 8 hr",
+      "Time it for a planned battle or the effect could expire too soon."
+    ],
+    [
+      "Migration order",
+      "Collect tickets ahead of a server move as you may need several. Verify contents and price first to judge the value."
+    ],
+    [
+      "Aircraft ammunition",
+      "Try the resource pack first to conserve gold."
+    ],
+    [
+      "Gunsmith key",
+      "An extra pack for fitted parts if your budget allows."
+    ],
+    [
+      "Ground force spare parts",
+      "Start with the smaller pack. Each part costs less."
+    ],
+    [
+      "Gold officer statue",
+      "Expensive. Check free sources and buy only for a specific upgrade."
+    ],
+    [
+      "Advanced assault training · 10 min",
+      "Time it for a planned battle or the effect could expire too soon."
+    ],
+    [
+      "Superior universal material",
+      "Expensive. Check free sources and buy only for a specific upgrade."
+    ],
+    [
+      "Intermediate troop expansion · 1 hr",
+      "Time it for a planned battle or the effect could expire too soon."
+    ],
+    [
+      "Aircraft parts",
+      "Start with the smaller pack. Each part costs less."
+    ],
+    [
+      "Universal speedup · 24 hr",
+      "Use free speedups first and buy only the time still needed."
+    ],
+    [
+      "Universal 5★ unit fragments",
+      "Build a unit even when its own fragments are hard to find."
+    ],
+    [
+      "Advanced Together We Stand · 2 hr",
+      "Time it for a planned battle or the effect could expire too soon."
+    ],
+    [
+      "Entry permit",
+      "Compare the alliance store before moving along your alliance route."
+    ],
+    [
+      "Advanced Iron Bastion · 2 hr",
+      "Time it for a planned battle or the effect could expire too soon."
+    ],
+    [
+      "Advanced spare part",
+      "Verify price and discount before buying. This is a separate offer."
+    ],
+    [
+      "Universal speedup · 3 hr",
+      "Use free speedups first and buy only the time still needed."
+    ],
+    [
+      "Universal speedup · 12 hr",
+      "Use free speedups first and buy only the time still needed."
     ]
   ],
-  "warning": "Prices and discounts are examples from the screenshots. Open offers were visible at VIP 5. Locked offers show the required VIP and were matched by appearance. Check the name, currency and price in game.",
+  "warning": "Prices come from older captures. Stock counts packs left on screen, not a weekly limit. Check in game. Ranks reflect SyndiCate’s judgment. Compare each currency separately. The top 10 keeps the original order.",
   "columns": [
     "Item",
     "Rank",
@@ -157,12 +327,20 @@
     "All",
     "For resources",
     "For gold",
-    "Currency hidden"
+    "Unknown currency"
   ],
-  "open": "Open at VIP 5",
   "currency": {
     "oil": "oil",
     "steel": "steel",
-    "funds": "funds"
-  }
+    "funds": "funds",
+    "gold": "gold"
+  },
+  "price": "Historical price",
+  "unit": "Per item",
+  "stock": "Stock",
+  "seen": "Seen at VIP",
+  "unknown": "Unconfirmed",
+  "top": "Original top 10",
+  "search": "Search items",
+  "minimum": "Minimum in 2021"
 }

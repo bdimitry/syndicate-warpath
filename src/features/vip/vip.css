@@ -37,3 +37,10 @@
   #vip-shop :is(td,th) {padding:.45rem}
   #vip-shop td:nth-child(n+3) {grid-column:1/-1}
 }
+.rank-B {background:#b9dafa}
+.rank-C {background:#ddd8d2}
+.vip-search,.vip-sources {display:flex;align-items:center;gap:1rem;margin-block:1rem;flex-wrap:wrap}
+.vip-search input {min-width:0;flex:1;padding:.75rem;border-radius:5px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit}
+.vip-search input::placeholder {color:inherit;opacity:.8}
+.vip-sources a {text-decoration:underline}
+#vip-shop tbody th span {min-width:0}

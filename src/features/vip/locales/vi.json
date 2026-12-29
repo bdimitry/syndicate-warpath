@@ -9,9 +9,11 @@
   "changes": "Thay đổi đặc quyền",
   "note": "Chênh lệch tính cho cả cấp. Lấy mốc tiếp theo trừ tổng điểm hiện tại để biết số còn thiếu. Đừng cộng dồn cùng một chỉ số qua các cấp.",
   "priority": [
-    "Nên mua trước",
-    "Khi còn vàng",
-    "Khi cần"
+    "Ưu tiên cao khi cần",
+    "Kiểm tra trước",
+    "Khi cần",
+    "Khi thiếu",
+    "Thường nên bỏ qua"
   ],
   "bonus": {
     "funds": "Thu thập quân phí",
@@ -59,59 +61,59 @@
     "Nếu thường xuyên giao tranh, hồi quân dự bị ở VIP 15 giúp bạn sớm trở lại sau tổn thất. Sức chứa lớn hơn cho phép giữ thêm đơn vị và linh kiện.",
     "Tiếp tế, phần thưởng, dịch chuyển, sản xuất nhanh và lượt đấu trường có ích khi dùng thường xuyên. Nhắm tới mốc hữu ích gần nhất và giữ vàng cho nâng cấp cấp thiết."
   ],
-  "lead": "Ưu tiên của SyndiCate cho quân đội, linh kiện và sĩ quan. Hạng thể hiện giá trị, đề xuất tính đến lượng vàng còn lại. So sánh riêng các giao dịch tài nguyên.",
+  "lead": "Cửa hàng mở ở VIP 1. Chưa rõ toàn bộ danh mục cấp 1–16. VIP ghi cấp đã thấy món hàng. Các món thấy ở VIP 17 chưa được xác nhận ở cấp 1–16.",
   "purchases": [
     [
-      "Năng lượng khẩn cấp",
-      "Dành cho sự kiện thưởng khi tiêu hao năng lượng."
+      "Năng lượng khẩn cấp · 20",
+      "Dành cho sự kiện thưởng khi tiêu hao năng lượng. Giữ đủ tài nguyên để không chậm nâng cấp."
     ],
     [
       "Tăng tốc sản xuất vật liệu xây dựng (15 phút)",
-      "Hoàn thành một lô trước hạn nhiệm vụ sản xuất."
+      "Hoàn thành một lô trước hạn nhiệm vụ sản xuất. Dùng tăng tốc miễn phí trước và chỉ mua thời gian còn thiếu."
     ],
     [
       "Mảnh trang bị đa năng sử thi",
-      "Giúp nâng cấp khi thiếu mảnh riêng của trang bị."
+      "Giúp nâng cấp khi thiếu mảnh riêng của trang bị. Kiểm tra nội dung và giá để đánh giá lợi ích."
     ],
     [
       "Tăng tốc nghiên cứu công nghệ (15 phút)",
-      "Rút ngắn những phút cuối để kịp hoàn thành trước khi sự kiện kết thúc."
+      "Rút ngắn những phút cuối để kịp hoàn thành trước khi sự kiện kết thúc. Giữ đủ tài nguyên để không chậm nâng cấp."
     ],
     [
       "Chìa khóa thợ súng",
-      "Giúp nâng cấp linh kiện đã lắp trên đơn vị."
+      "Giúp nâng cấp linh kiện đã lắp trên đơn vị. Giữ đủ tài nguyên để không chậm nâng cấp."
     ],
     [
       "Mảnh đa năng 4 sao",
-      "Giúp ghép đơn vị khi khó kiếm mảnh riêng."
+      "Giúp ghép đơn vị khi khó kiếm mảnh riêng. Giữ đủ tài nguyên để không chậm nâng cấp."
     ],
     [
       "Thẻ tiếp tế hợp kim titan (3 giờ)",
-      "Dự trữ vật liệu hiếm cho giai đoạn sau."
+      "Dự trữ vật liệu hiếm cho giai đoạn sau. Kiểm tra nội dung và giá để đánh giá lợi ích."
     ],
     [
-      "Đạn dược (100 viên)",
-      "Tăng giới hạn cấp. Chọn đúng loại cho lục quân, không quân hoặc hải quân."
+      "Đạn lục quân",
+      "Tăng giới hạn cấp. Chọn đúng loại cho lục quân, không quân hoặc hải quân. Giữ đủ tài nguyên để không chậm nâng cấp."
     ],
     [
       "Phiếu đa năng",
-      "Nhận đơn vị mới từ rương vũ khí."
+      "Nhận đơn vị mới từ rương vũ khí. Ưu tiên gói đổi bằng tài nguyên để tiết kiệm vàng."
     ],
     [
       "Tăng tốc nghiên cứu (3 giờ)",
-      "Dành cho nghiên cứu dài cần hoàn tất trong sự kiện."
+      "Dành cho nghiên cứu dài cần hoàn tất trong sự kiện. Dùng tăng tốc miễn phí trước và chỉ mua thời gian còn thiếu."
     ],
     [
       "Thẻ tính toán",
-      "Hỗ trợ phát triển không quân ở giai đoạn cuối."
+      "Hỗ trợ phát triển không quân ở giai đoạn cuối. Kiểm tra nội dung và giá để đánh giá lợi ích."
     ],
     [
       "Chip tính toán",
-      "Tích lũy cho các nâng cấp không quân về sau."
+      "Tích lũy cho các nâng cấp không quân về sau. Kiểm tra nội dung và giá để đánh giá lợi ích."
     ],
     [
       "Phiếu mô phỏng",
-      "Giúp nâng cấp thẻ chiến thuật."
+      "Giúp nâng cấp thẻ chiến thuật. So sánh phần thưởng với chi phí mỗi lượt để đánh giá phiếu."
     ],
     [
       "Phiếu phe (vàng)",
@@ -119,34 +121,202 @@
     ],
     [
       "Chìa khóa trang bị",
-      "Mua khi cần mảnh trang bị sĩ quan."
+      "Mua khi cần mảnh trang bị sĩ quan. Kiểm tra nội dung và giá để đánh giá lợi ích."
     ],
     [
       "Phụ tùng lục quân",
       "Dùng để cải tiến đơn vị mặt đất. Ưu tiên mua các món thiết yếu trước."
     ],
     [
-      "Chìa khóa thợ súng",
-      "Gói bổ sung để nâng linh kiện đã lắp nếu còn vàng."
-    ],
-    [
       "Phụ tùng cải tiến",
-      "Đặc biệt hữu ích để phát triển nguyên mẫu ở giai đoạn giữa."
-    ],
-    [
-      "Tài nguyên (500 nghìn, 1,5 triệu, 5 triệu)",
-      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+      "Đặc biệt hữu ích để phát triển nguyên mẫu ở giai đoạn giữa. Giá cao. Kiểm tra nguồn miễn phí và chỉ mua cho nâng cấp cụ thể."
     ],
     [
       "Lệnh di cư",
       "Gom vé sớm vì chuyển máy chủ có thể cần nhiều vé."
     ],
     [
-      "Tăng tốc (3, 8, 12 hoặc 24 giờ)",
-      "Chọn theo thời gian còn lại. Một số sự kiện có thể thưởng thêm điểm và quà khi sử dụng."
+      "Tăng tốc đa năng · 8 giờ",
+      "Dùng tăng tốc miễn phí trước và chỉ mua thời gian còn thiếu."
+    ],
+    [
+      "Vật liệu đa năng cao cấp",
+      "Kiểm tra nguồn miễn phí để giữ vàng cho món hiếm."
+    ],
+    [
+      "Thép · 500.000",
+      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+    ],
+    [
+      "Dầu · 500.000",
+      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+    ],
+    [
+      "Quân phí · 500.000",
+      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+    ],
+    [
+      "Thép · 1.500.000",
+      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+    ],
+    [
+      "Dầu · 1.500.000",
+      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+    ],
+    [
+      "Quân phí · 1.500.000",
+      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+    ],
+    [
+      "Thép · 5.000.000",
+      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+    ],
+    [
+      "Dầu · 5.000.000",
+      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+    ],
+    [
+      "Quân phí · 5.000.000",
+      "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
+    ],
+    [
+      "EXP lục quân · 10.000",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "EXP không quân · 10.000",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "Tăng tốc sản xuất vật liệu xây dựng · 60 phút",
+      "Dùng tăng tốc miễn phí trước và chỉ mua thời gian còn thiếu."
+    ],
+    [
+      "Lệnh không vận",
+      "Chỉ mua khi cần di chuyển gấp mà hết lệnh."
+    ],
+    [
+      "EXP sĩ quan · 50.000",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "Đạn không quân",
+      "Ưu tiên gói đổi bằng tài nguyên để tiết kiệm vàng."
+    ],
+    [
+      "Phụ tùng không quân",
+      "Mua cho lần nâng cấp không quân gần nhất để tránh giữ vốn."
+    ],
+    [
+      "Chìa khóa thợ súng",
+      "Giúp nâng cấp linh kiện đã lắp trên đơn vị. Ưu tiên gói đổi bằng tài nguyên để tiết kiệm vàng."
+    ],
+    [
+      "EXP lục quân · 100.000",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "Phụ tùng không quân cải tiến",
+      "Giá cao. Kiểm tra nguồn miễn phí và chỉ mua cho nâng cấp cụ thể."
+    ],
+    [
+      "Xu đồ uống",
+      "Kiểm tra nguồn miễn phí để giữ vàng cho món hiếm."
+    ],
+    [
+      "Mở rộng quân cơ bản · 1 giờ",
+      "Canh thời gian trận đánh để hiệu ứng không hết sớm."
+    ],
+    [
+      "EXP không quân · 50.000",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "Đạn lục quân",
+      "Ưu tiên gói đổi bằng tài nguyên để tiết kiệm vàng."
+    ],
+    [
+      "EXP sĩ quan · 200.000",
+      "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
+    ],
+    [
+      "Tăng máu quân nâng cao · 8 giờ",
+      "Canh thời gian trận đánh để hiệu ứng không hết sớm."
+    ],
+    [
+      "Tăng hỏa lực nâng cao · 8 giờ",
+      "Canh thời gian trận đánh để hiệu ứng không hết sớm."
+    ],
+    [
+      "Lệnh di cư",
+      "Gom vé sớm vì chuyển máy chủ có thể cần nhiều vé. Kiểm tra nội dung và giá để đánh giá lợi ích."
+    ],
+    [
+      "Đạn không quân",
+      "Ưu tiên gói đổi bằng tài nguyên để tiết kiệm vàng."
+    ],
+    [
+      "Chìa khóa thợ súng",
+      "Gói bổ sung để nâng linh kiện đã lắp nếu còn vàng."
+    ],
+    [
+      "Phụ tùng lục quân",
+      "Mua gói nhỏ trước vì giá mỗi linh kiện thấp hơn."
+    ],
+    [
+      "Tượng sĩ quan vàng",
+      "Giá cao. Kiểm tra nguồn miễn phí và chỉ mua cho nâng cấp cụ thể."
+    ],
+    [
+      "Huấn luyện xung kích nâng cao · 10 phút",
+      "Canh thời gian trận đánh để hiệu ứng không hết sớm."
+    ],
+    [
+      "Vật liệu đa năng chất lượng cao nhất",
+      "Giá cao. Kiểm tra nguồn miễn phí và chỉ mua cho nâng cấp cụ thể."
+    ],
+    [
+      "Mở rộng quân trung cấp · 1 giờ",
+      "Canh thời gian trận đánh để hiệu ứng không hết sớm."
+    ],
+    [
+      "Phụ tùng không quân",
+      "Mua gói nhỏ trước vì giá mỗi linh kiện thấp hơn."
+    ],
+    [
+      "Tăng tốc đa năng · 24 giờ",
+      "Dùng tăng tốc miễn phí trước và chỉ mua thời gian còn thiếu."
+    ],
+    [
+      "Mảnh đơn vị đa năng 5★",
+      "Giúp ghép đơn vị khi khó kiếm mảnh riêng."
+    ],
+    [
+      "Đoàn kết là sức mạnh nâng cao · 2 giờ",
+      "Canh thời gian trận đánh để hiệu ứng không hết sớm."
+    ],
+    [
+      "Giấy phép nhập cảnh",
+      "So sánh cửa hàng liên minh trước khi đi theo lộ trình liên minh."
+    ],
+    [
+      "Pháo đài thép nâng cao · 2 giờ",
+      "Canh thời gian trận đánh để hiệu ứng không hết sớm."
+    ],
+    [
+      "Phụ tùng cải tiến",
+      "Kiểm tra giá và mức giảm trước khi mua. Đây là gói riêng."
+    ],
+    [
+      "Tăng tốc đa năng · 3 giờ",
+      "Dùng tăng tốc miễn phí trước và chỉ mua thời gian còn thiếu."
+    ],
+    [
+      "Tăng tốc đa năng · 12 giờ",
+      "Dùng tăng tốc miễn phí trước và chỉ mua thời gian còn thiếu."
     ]
   ],
-  "warning": "Giá và mức giảm là ví dụ từ ảnh chụp. Các món đã mở có ở VIP 5. Món bị khóa hiển thị cấp VIP yêu cầu và được nhận diện qua biểu tượng. Kiểm tra tên, loại tiền và giá trong trò chơi.",
+  "warning": "Giá lấy từ ảnh cũ. Số gói còn lại trong ảnh không xác định giới hạn tuần. Kiểm tra trong trò chơi. Hạng do SyndiCate đánh giá. So sánh riêng từng loại tiền. Top 10 giữ thứ tự gốc.",
   "columns": [
     "Vật phẩm",
     "Hạng",
@@ -157,12 +327,20 @@
     "Tất cả",
     "Bằng tài nguyên",
     "Bằng vàng",
-    "Ẩn loại tiền"
+    "Chưa rõ loại tiền"
   ],
-  "open": "Đã mở ở VIP 5",
   "currency": {
     "oil": "dầu",
     "steel": "thép",
-    "funds": "quân phí"
-  }
+    "funds": "quân phí",
+    "gold": "vàng"
+  },
+  "price": "Giá trước đây",
+  "unit": "Đơn giá",
+  "stock": "Còn lại",
+  "seen": "Đã thấy ở VIP",
+  "unknown": "Chưa xác nhận",
+  "top": "Top 10 gốc",
+  "search": "Tìm vật phẩm",
+  "minimum": "Mức tối thiểu năm 2021"
 }

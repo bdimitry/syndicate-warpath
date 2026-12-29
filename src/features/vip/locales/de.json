@@ -9,9 +9,11 @@
   "changes": "Geänderte Vorteile",
   "note": "Der Abstand gilt für eine ganze Stufe. Ziehe deine Gesamtpunkte von der nächsten Schwelle ab. Addiere denselben Bonus verschiedener Stufen nicht.",
   "priority": [
-    "Unbedingt kaufen",
-    "Bei genug Gold",
-    "Bei Bedarf"
+    "Hoch bei Bedarf",
+    "Erst prüfen",
+    "Bei Bedarf",
+    "Nur bei Mangel",
+    "Meist auslassen"
   ],
   "bonus": {
     "funds": "Militärmittel sammeln",
@@ -59,59 +61,59 @@
     "Wer oft kämpft, kehrt dank schnellerer Reserveerholung auf VIP 15 nach Verlusten früher zurück. Mehr Kapazität schafft Platz für Einheiten und Teile.",
     "Luftlieferungen, Belohnungen, Teleportationen, schnellere Produktion und Arenakämpfe lohnen sich bei regelmäßiger Nutzung. Wähle den nächsten passenden Bonus und behalte Gold für dringende Verbesserungen."
   ],
-  "lead": "SyndiCate bewertet den Nutzen für Armee, Teile und Offiziere. Der Rang zeigt den Wert, die Empfehlung berücksichtigt dein Gold. Vergleiche Tauschangebote separat.",
+  "lead": "Der Shop öffnet auf VIP 1. Das vollständige Sortiment für 1–16 ist unbekannt. VIP zeigt die beobachtete Stufe. Auf VIP 17 gesichtete Angebote sind für 1–16 unbestätigt.",
   "purchases": [
     [
-      "Notenergie",
-      "Für Events aufheben, die Energieverbrauch belohnen."
+      "Notenergie · 20",
+      "Für Events aufheben, die Energieverbrauch belohnen. Reserviere genug Ressourcen für den Ausbau, sonst verzögert er sich."
     ],
     [
       "Baumaterialproduktion beschleunigen (15 Min.)",
-      "Schließe eine Charge rechtzeitig für die Produktionsaufgabe ab."
+      "Schließe eine Charge rechtzeitig für die Produktionsaufgabe ab. Nutze freie Beschleuniger und kaufe nur die fehlende Zeit."
     ],
     [
       "Episches universelles Ausrüstungsfragment",
-      "Erleichtert den Ausbau, wenn Fragmente eines bestimmten Gegenstands fehlen."
+      "Erleichtert den Ausbau, wenn Fragmente eines bestimmten Gegenstands fehlen. Prüfe Inhalt und Preis, um den Nutzen abzuschätzen."
     ],
     [
       "Technologieforschung beschleunigen (15 Min.)",
-      "Überbrücke die letzten Minuten vor dem Eventende."
+      "Überbrücke die letzten Minuten vor dem Eventende. Reserviere genug Ressourcen für den Ausbau, sonst verzögert er sich."
     ],
     [
       "Büchsenmacherschlüssel",
-      "Hilft beim Ausbau eingebauter Einheitenteile."
+      "Hilft beim Ausbau eingebauter Einheitenteile. Reserviere genug Ressourcen für den Ausbau, sonst verzögert er sich."
     ],
     [
       "Universelles 4-Sterne-Fragment",
-      "Hilft beim Zusammenbau, wenn eigene Fragmente der Einheit selten sind."
+      "Hilft beim Zusammenbau, wenn eigene Fragmente der Einheit selten sind. Reserviere genug Ressourcen für den Ausbau, sonst verzögert er sich."
     ],
     [
       "Versorgungskarte für Titanlegierung (3 Std.)",
-      "Sichere den seltenen Werkstoff für späte Ausbaustufen."
+      "Sichere den seltenen Werkstoff für späte Ausbaustufen. Prüfe Inhalt und Preis, um den Nutzen abzuschätzen."
     ],
     [
-      "Munition (100 Stück)",
-      "Erhöht das Stufenlimit. Prüfe den Typ für Heer, Luftwaffe oder Marine."
+      "Bodenmunition",
+      "Erhöht das Stufenlimit. Prüfe den Typ für Heer, Luftwaffe oder Marine. Reserviere genug Ressourcen für den Ausbau, sonst verzögert er sich."
     ],
     [
       "Universalcoupons",
-      "Erhalte neue Einheiten aus Waffenkisten."
+      "Erhalte neue Einheiten aus Waffenkisten. Nutze zuerst das Ressourcenangebot, um Gold zu sparen."
     ],
     [
       "Forschung beschleunigen (3 Std.)",
-      "Für lange Projekte aufheben, die im Event fertig werden müssen."
+      "Für lange Projekte aufheben, die im Event fertig werden müssen. Nutze freie Beschleuniger und kaufe nur die fehlende Zeit."
     ],
     [
       "Rechenkarte",
-      "Hilft im späteren Spiel beim Ausbau der Luftwaffe."
+      "Hilft im späteren Spiel beim Ausbau der Luftwaffe. Prüfe Inhalt und Preis, um den Nutzen abzuschätzen."
     ],
     [
       "Rechenchip",
-      "Lege einen Vorrat für spätere Flugzeugverbesserungen an."
+      "Lege einen Vorrat für spätere Flugzeugverbesserungen an. Prüfe Inhalt und Preis, um den Nutzen abzuschätzen."
     ],
     [
       "Simulationscoupon",
-      "Hilft beim Verbessern taktischer Karten."
+      "Hilft beim Verbessern taktischer Karten. Prüfe Belohnungen und Kosten je Versuch, um den Coupon zu bewerten."
     ],
     [
       "Lagercoupon (Gold)",
@@ -119,34 +121,202 @@
     ],
     [
       "Ausrüstungsschlüssel",
-      "Kaufe bei Bedarf an Fragmenten für Offiziersausrüstung."
+      "Kaufe bei Bedarf an Fragmenten für Offiziersausrüstung. Prüfe Inhalt und Preis, um den Nutzen abzuschätzen."
     ],
     [
       "Ersatzteile für Bodentruppen",
       "Für Modifikationen an Bodeneinheiten. Decke zuerst den Grundbedarf."
     ],
     [
-      "Büchsenmacherschlüssel",
-      "Zusatzpaket für eingebaute Teile, wenn Gold übrig ist."
-    ],
-    [
       "Verbessertes Ersatzteil",
-      "Besonders für Prototypen in der mittleren Spielphase geeignet."
-    ],
-    [
-      "Ressourcen (500 Tsd., 1,5 Mio., 5 Mio.)",
-      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+      "Besonders für Prototypen in der mittleren Spielphase geeignet. Teuer. Prüfe kostenlose Quellen und kaufe nur für ein konkretes Ziel."
     ],
     [
       "Migrationsbefehl",
       "Sammle frühzeitig Tickets, da ein Serverwechsel mehrere erfordern kann."
     ],
     [
-      "Beschleuniger (3, 8, 12 oder 24 Std.)",
-      "Passe die Dauer der Restzeit an. Passende Events bringen dafür zusätzliche Punkte und Belohnungen."
+      "Universalbeschleuniger · 8 Std.",
+      "Nutze freie Beschleuniger und kaufe nur die fehlende Zeit."
+    ],
+    [
+      "Universelles Premiummaterial",
+      "Prüfe kostenlose Quellen, um Gold für seltene Waren zu sparen."
+    ],
+    [
+      "Stahl · 500.000",
+      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+    ],
+    [
+      "Öl · 500.000",
+      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+    ],
+    [
+      "Militärmittel · 500.000",
+      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+    ],
+    [
+      "Stahl · 1.500.000",
+      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+    ],
+    [
+      "Öl · 1.500.000",
+      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+    ],
+    [
+      "Militärmittel · 1.500.000",
+      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+    ],
+    [
+      "Stahl · 5.000.000",
+      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+    ],
+    [
+      "Öl · 5.000.000",
+      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+    ],
+    [
+      "Militärmittel · 5.000.000",
+      "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
+    ],
+    [
+      "EP für Bodeneinheiten · 10.000",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Flugzeug-EP · 10.000",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Baumaterialproduktion beschleunigen · 60 Min.",
+      "Nutze freie Beschleuniger und kaufe nur die fehlende Zeit."
+    ],
+    [
+      "Lufttransportbefehl",
+      "Nur bei dringendem Transport ohne übrige Befehle."
+    ],
+    [
+      "Offiziers-EP · 50.000",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Flugzeugmunition",
+      "Nutze zuerst das Ressourcenangebot, um Gold zu sparen."
+    ],
+    [
+      "Flugzeugersatzteile",
+      "Kaufe für die nächste Flugzeugverbesserung, damit kein Gold gebunden bleibt."
+    ],
+    [
+      "Büchsenmacherschlüssel",
+      "Hilft beim Ausbau eingebauter Einheitenteile. Nutze zuerst das Ressourcenangebot, um Gold zu sparen."
+    ],
+    [
+      "EP für Bodeneinheiten · 100.000",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Verbessertes Flugzeugersatzteil",
+      "Teuer. Prüfe kostenlose Quellen und kaufe nur für ein konkretes Ziel."
+    ],
+    [
+      "Getränkemarke",
+      "Prüfe kostenlose Quellen, um Gold für seltene Waren zu sparen."
+    ],
+    [
+      "Einfache Truppenerweiterung · 1 Std.",
+      "Plane den Einsatz vor einem Kampf, sonst kann die Wirkung zu früh enden."
+    ],
+    [
+      "Flugzeug-EP · 50.000",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Bodenmunition",
+      "Nutze zuerst das Ressourcenangebot, um Gold zu sparen."
+    ],
+    [
+      "Offiziers-EP · 200.000",
+      "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
+    ],
+    [
+      "Erweiterter Truppengesundheitsbonus · 8 Std.",
+      "Plane den Einsatz vor einem Kampf, sonst kann die Wirkung zu früh enden."
+    ],
+    [
+      "Erweiterter Feuerkraftbonus · 8 Std.",
+      "Plane den Einsatz vor einem Kampf, sonst kann die Wirkung zu früh enden."
+    ],
+    [
+      "Migrationsbefehl",
+      "Sammle frühzeitig Tickets, da ein Serverwechsel mehrere erfordern kann. Prüfe Inhalt und Preis, um den Nutzen abzuschätzen."
+    ],
+    [
+      "Flugzeugmunition",
+      "Nutze zuerst das Ressourcenangebot, um Gold zu sparen."
+    ],
+    [
+      "Büchsenmacherschlüssel",
+      "Zusatzpaket für eingebaute Teile, wenn Gold übrig ist."
+    ],
+    [
+      "Ersatzteile für Bodentruppen",
+      "Das kleine Paket hat den günstigeren Stückpreis. Beginne damit."
+    ],
+    [
+      "Goldene Offiziersstatue",
+      "Teuer. Prüfe kostenlose Quellen und kaufe nur für ein konkretes Ziel."
+    ],
+    [
+      "Fortgeschrittenes Sturmtraining · 10 Min.",
+      "Plane den Einsatz vor einem Kampf, sonst kann die Wirkung zu früh enden."
+    ],
+    [
+      "Universalmaterial höchster Qualität",
+      "Teuer. Prüfe kostenlose Quellen und kaufe nur für ein konkretes Ziel."
+    ],
+    [
+      "Mittlere Truppenerweiterung · 1 Std.",
+      "Plane den Einsatz vor einem Kampf, sonst kann die Wirkung zu früh enden."
+    ],
+    [
+      "Flugzeugersatzteile",
+      "Das kleine Paket hat den günstigeren Stückpreis. Beginne damit."
+    ],
+    [
+      "Universalbeschleuniger · 24 Std.",
+      "Nutze freie Beschleuniger und kaufe nur die fehlende Zeit."
+    ],
+    [
+      "Universelle 5★-Einheitenfragmente",
+      "Hilft beim Zusammenbau, wenn eigene Fragmente der Einheit selten sind."
+    ],
+    [
+      "Gemeinsam stark, fortgeschritten · 2 Std.",
+      "Plane den Einsatz vor einem Kampf, sonst kann die Wirkung zu früh enden."
+    ],
+    [
+      "Einreiseerlaubnis",
+      "Vergleiche vor dem Umzug auf der Allianzroute den Allianzshop."
+    ],
+    [
+      "Eiserne Bastion, fortgeschritten · 2 Std.",
+      "Plane den Einsatz vor einem Kampf, sonst kann die Wirkung zu früh enden."
+    ],
+    [
+      "Verbessertes Ersatzteil",
+      "Prüfe erst Preis und Rabatt. Dies ist ein separates Angebot."
+    ],
+    [
+      "Universalbeschleuniger · 3 Std.",
+      "Nutze freie Beschleuniger und kaufe nur die fehlende Zeit."
+    ],
+    [
+      "Universalbeschleuniger · 12 Std.",
+      "Nutze freie Beschleuniger und kaufe nur die fehlende Zeit."
     ]
   ],
-  "warning": "Preise und Rabatte sind Beispiele aus den Bildern. Offene Angebote waren auf VIP 5 verfügbar. Gesperrte zeigen die nötige Stufe und wurden anhand der Bilder zugeordnet. Prüfe Namen, Währung und Preis im Spiel.",
+  "warning": "Die Preise stammen aus alten Aufnahmen. Der Restbestand zeigt übrige Pakete im Bild, kein Wochenlimit. Prüfe das Spiel. Die Ränge sind Einschätzungen von SyndiCate. Vergleiche Währungen getrennt. Die Top 10 behalten die ursprüngliche Reihenfolge.",
   "columns": [
     "Artikel",
     "Rang",
@@ -157,12 +327,20 @@
     "Alle",
     "Für Ressourcen",
     "Für Gold",
-    "Währung verdeckt"
+    "Währung unbekannt"
   ],
-  "open": "Auf VIP 5 verfügbar",
   "currency": {
     "oil": "Öl",
     "steel": "Stahl",
-    "funds": "Militärmittel"
-  }
+    "funds": "Militärmittel",
+    "gold": "Gold"
+  },
+  "price": "Historischer Preis",
+  "unit": "Pro Stück",
+  "stock": "Restbestand",
+  "seen": "Gesehen auf VIP",
+  "unknown": "Unbestätigt",
+  "top": "Ursprüngliche Top 10",
+  "search": "Artikel suchen",
+  "minimum": "Minimum 2021"
 }

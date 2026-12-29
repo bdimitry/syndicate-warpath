@@ -9,9 +9,11 @@
   "changes": "Zmiany przywilejów",
   "note": "Różnica dotyczy całego poziomu. Odejmij swoje punkty od następnego progu. Nie sumuj tej samej premii z różnych poziomów.",
   "priority": [
-    "Kup koniecznie",
-    "Jeśli wystarczy złota",
-    "W razie potrzeby"
+    "Wysoki w razie potrzeby",
+    "Najpierw sprawdź",
+    "Według potrzeb",
+    "Przy niedoborze",
+    "Zwykle pomiń"
   ],
   "bonus": {
     "funds": "Zbieranie funduszy wojskowych",
@@ -59,59 +61,59 @@
     "Jeśli często walczysz, odnawianie rezerw na VIP 15 ułatwia powrót po stratach. Wyższe limity dają miejsce na jednostki i części.",
     "Zrzuty, nagrody, teleportacje, szybsza produkcja i wyzwania areny przydają się przy regularnym użyciu. Wybierz najbliższą przydatną premię i zachowaj złoto na pilne ulepszenia."
   ],
-  "lead": "Priorytety SyndiCate dla armii, części i oficerów. Ranga wskazuje wartość, a zalecenie uwzględnia zapas złota. Wymiany surowców porównuj osobno.",
+  "lead": "Sklep otwiera się na VIP 1. Pełny asortyment poziomów 1–16 jest nieznany. VIP wskazuje poziom obserwacji. Oferty widziane na VIP 17 nie są potwierdzone dla 1–16.",
   "purchases": [
     [
-      "Energia awaryjna",
-      "Zachowaj na wydarzenia nagradzające zużycie energii."
+      "Energia awaryjna · 20",
+      "Zachowaj na wydarzenia nagradzające zużycie energii. Zostaw zasoby na rozpoczęcie ulepszenia, aby go nie opóźnić."
     ],
     [
       "Przyspieszenie produkcji materiałów budowlanych (15 min)",
-      "Dokończ partię przed końcem zadania produkcyjnego."
+      "Dokończ partię przed końcem zadania produkcyjnego. Wykorzystaj darmowe przyspieszenia i kup tylko brakujący czas."
     ],
     [
       "Epicki uniwersalny fragment wyposażenia",
-      "Ułatwia ulepszanie, gdy brakuje fragmentów konkretnego sprzętu."
+      "Ułatwia ulepszanie, gdy brakuje fragmentów konkretnego sprzętu. Sprawdź zawartość i cenę, by ocenić wartość."
     ],
     [
       "Przyspieszenie badań technologicznych (15 min)",
-      "Skróć ostatnie minuty badania przed końcem wydarzenia."
+      "Skróć ostatnie minuty badania przed końcem wydarzenia. Zostaw zasoby na rozpoczęcie ulepszenia, aby go nie opóźnić."
     ],
     [
       "Klucz rusznikarza",
-      "Pomaga ulepszyć części zamontowane w jednostce."
+      "Pomaga ulepszyć części zamontowane w jednostce. Zostaw zasoby na rozpoczęcie ulepszenia, aby go nie opóźnić."
     ],
     [
       "Uniwersalny fragment 4-gwiazdkowy",
-      "Pomaga złożyć jednostkę, której fragmenty trudno zdobyć."
+      "Pomaga złożyć jednostkę, której fragmenty trudno zdobyć. Zostaw zasoby na rozpoczęcie ulepszenia, aby go nie opóźnić."
     ],
     [
       "Karta zaopatrzenia w stop tytanu (3 godz.)",
-      "Zapewnia zapas rzadkiego materiału na późniejsze etapy."
+      "Zapewnia zapas rzadkiego materiału na późniejsze etapy. Sprawdź zawartość i cenę, by ocenić wartość."
     ],
     [
-      "Amunicja (100 szt.)",
-      "Podnosi limit poziomu. Dobierz typ dla wojsk lądowych, lotnictwa lub floty."
+      "Amunicja lądowa",
+      "Podnosi limit poziomu. Dobierz typ dla wojsk lądowych, lotnictwa lub floty. Zostaw zasoby na rozpoczęcie ulepszenia, aby go nie opóźnić."
     ],
     [
       "Kupony uniwersalne",
-      "Pozwalają zdobyć nowe jednostki ze skrzyń z bronią."
+      "Pozwalają zdobyć nowe jednostki ze skrzyń z bronią. Najpierw wybierz pakiet za surowce, by oszczędzić złoto."
     ],
     [
       "Przyspieszenie badań (3 godz.)",
-      "Zachowaj na długie badanie, które trzeba ukończyć podczas wydarzenia."
+      "Zachowaj na długie badanie, które trzeba ukończyć podczas wydarzenia. Wykorzystaj darmowe przyspieszenia i kup tylko brakujący czas."
     ],
     [
       "Karta obliczeniowa",
-      "Pomaga rozwijać lotnictwo na późnym etapie gry."
+      "Pomaga rozwijać lotnictwo na późnym etapie gry. Sprawdź zawartość i cenę, by ocenić wartość."
     ],
     [
       "Układ obliczeniowy",
-      "Zbieraj na przyszłe zaawansowane ulepszenia lotnictwa."
+      "Zbieraj na przyszłe zaawansowane ulepszenia lotnictwa. Sprawdź zawartość i cenę, by ocenić wartość."
     ],
     [
       "Kupon symulacji",
-      "Pomaga ulepszać karty taktyczne."
+      "Pomaga ulepszać karty taktyczne. Oceń kupon, porównując nagrody z kosztem próby."
     ],
     [
       "Kupon obozu (złoty)",
@@ -119,34 +121,202 @@
     ],
     [
       "Klucz wyposażenia",
-      "Kup, gdy brakuje fragmentów wyposażenia oficerów."
+      "Kup, gdy brakuje fragmentów wyposażenia oficerów. Sprawdź zawartość i cenę, by ocenić wartość."
     ],
     [
       "Części zamienne wojsk lądowych",
       "Służą do modyfikacji jednostek lądowych. Najpierw zabezpiecz podstawowe zakupy."
     ],
     [
-      "Klucz rusznikarza",
-      "Dodatkowy pakiet do zamontowanych części, jeśli zostało złoto."
-    ],
-    [
       "Ulepszona część zamienna",
-      "Szczególnie przydatna do rozwoju prototypów w środkowej fazie gry."
-    ],
-    [
-      "Surowce (500 tys., 1,5 mln, 5 mln)",
-      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+      "Szczególnie przydatna do rozwoju prototypów w środkowej fazie gry. Drogi zakup. Sprawdź darmowe źródła i wybierz konkretne ulepszenie."
     ],
     [
       "Rozkaz migracji",
       "Zbieraj bilety wcześniej, bo zmiana serwera może wymagać kilku."
     ],
     [
-      "Przyspieszenia (3, 8, 12 lub 24 godz.)",
-      "Dopasuj czas do licznika. Niektóre wydarzenia przyznają za to dodatkowe punkty i nagrody."
+      "Uniwersalne przyspieszenie · 8 godz.",
+      "Wykorzystaj darmowe przyspieszenia i kup tylko brakujący czas."
+    ],
+    [
+      "Uniwersalny materiał premium",
+      "Sprawdź darmowe źródła, by zachować złoto na rzadkie towary."
+    ],
+    [
+      "Stal · 500 000",
+      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+    ],
+    [
+      "Ropa · 500 000",
+      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+    ],
+    [
+      "Fundusze wojskowe · 500 000",
+      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+    ],
+    [
+      "Stal · 1 500 000",
+      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+    ],
+    [
+      "Ropa · 1 500 000",
+      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+    ],
+    [
+      "Fundusze wojskowe · 1 500 000",
+      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+    ],
+    [
+      "Stal · 5 000 000",
+      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+    ],
+    [
+      "Ropa · 5 000 000",
+      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+    ],
+    [
+      "Fundusze wojskowe · 5 000 000",
+      "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
+    ],
+    [
+      "PD jednostek lądowych · 10 000",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "PD lotnictwa · 10 000",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "Przyspieszenie produkcji materiałów budowlanych · 60 min",
+      "Wykorzystaj darmowe przyspieszenia i kup tylko brakujący czas."
+    ],
+    [
+      "Rozkaz transportu lotniczego",
+      "Tylko do pilnego transportu, gdy zabrakło rozkazów."
+    ],
+    [
+      "PD oficera · 50 000",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "Amunicja lotnicza",
+      "Najpierw wybierz pakiet za surowce, by oszczędzić złoto."
+    ],
+    [
+      "Części lotnicze",
+      "Kup na najbliższe ulepszenie lotnictwa, by nie zamrażać złota."
+    ],
+    [
+      "Klucz rusznikarza",
+      "Pomaga ulepszyć części zamontowane w jednostce. Najpierw wybierz pakiet za surowce, by oszczędzić złoto."
+    ],
+    [
+      "PD jednostek lądowych · 100 000",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "Ulepszona część lotnicza",
+      "Drogi zakup. Sprawdź darmowe źródła i wybierz konkretne ulepszenie."
+    ],
+    [
+      "Żeton napoju",
+      "Sprawdź darmowe źródła, by zachować złoto na rzadkie towary."
+    ],
+    [
+      "Podstawowe zwiększenie wojsk · 1 godz.",
+      "Zaplanuj walkę, aby efekt nie wygasł zbyt wcześnie."
+    ],
+    [
+      "PD lotnictwa · 50 000",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "Amunicja lądowa",
+      "Najpierw wybierz pakiet za surowce, by oszczędzić złoto."
+    ],
+    [
+      "PD oficera · 200 000",
+      "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
+    ],
+    [
+      "Zaawansowana premia do zdrowia wojsk · 8 godz.",
+      "Zaplanuj walkę, aby efekt nie wygasł zbyt wcześnie."
+    ],
+    [
+      "Zaawansowana premia do siły ognia · 8 godz.",
+      "Zaplanuj walkę, aby efekt nie wygasł zbyt wcześnie."
+    ],
+    [
+      "Rozkaz migracji",
+      "Zbieraj bilety wcześniej, bo zmiana serwera może wymagać kilku. Sprawdź zawartość i cenę, by ocenić wartość."
+    ],
+    [
+      "Amunicja lotnicza",
+      "Najpierw wybierz pakiet za surowce, by oszczędzić złoto."
+    ],
+    [
+      "Klucz rusznikarza",
+      "Dodatkowy pakiet do zamontowanych części, jeśli zostało złoto."
+    ],
+    [
+      "Części zamienne wojsk lądowych",
+      "Zacznij od małego pakietu, w którym części są tańsze."
+    ],
+    [
+      "Złoty posąg oficera",
+      "Drogi zakup. Sprawdź darmowe źródła i wybierz konkretne ulepszenie."
+    ],
+    [
+      "Zaawansowane szkolenie szturmowe · 10 min",
+      "Zaplanuj walkę, aby efekt nie wygasł zbyt wcześnie."
+    ],
+    [
+      "Uniwersalny materiał najwyższej jakości",
+      "Drogi zakup. Sprawdź darmowe źródła i wybierz konkretne ulepszenie."
+    ],
+    [
+      "Średnie zwiększenie wojsk · 1 godz.",
+      "Zaplanuj walkę, aby efekt nie wygasł zbyt wcześnie."
+    ],
+    [
+      "Części lotnicze",
+      "Zacznij od małego pakietu, w którym części są tańsze."
+    ],
+    [
+      "Uniwersalne przyspieszenie · 24 godz.",
+      "Wykorzystaj darmowe przyspieszenia i kup tylko brakujący czas."
+    ],
+    [
+      "Uniwersalne fragmenty jednostek 5★",
+      "Pomaga złożyć jednostkę, której fragmenty trudno zdobyć."
+    ],
+    [
+      "Razem silniejsi, zaawansowane · 2 godz.",
+      "Zaplanuj walkę, aby efekt nie wygasł zbyt wcześnie."
+    ],
+    [
+      "Pozwolenie na wjazd",
+      "Porównaj sklep sojuszu przed podróżą trasą sojuszu."
+    ],
+    [
+      "Żelazny bastion, zaawansowany · 2 godz.",
+      "Zaplanuj walkę, aby efekt nie wygasł zbyt wcześnie."
+    ],
+    [
+      "Ulepszona część zamienna",
+      "Sprawdź cenę i rabat przed zakupem. To osobna oferta."
+    ],
+    [
+      "Uniwersalne przyspieszenie · 3 godz.",
+      "Wykorzystaj darmowe przyspieszenia i kup tylko brakujący czas."
+    ],
+    [
+      "Uniwersalne przyspieszenie · 12 godz.",
+      "Wykorzystaj darmowe przyspieszenia i kup tylko brakujący czas."
     ]
   ],
-  "warning": "Ceny i rabaty to przykłady ze zrzutów. Otwarte oferty były dostępne na VIP 5. Zablokowane rozpoznano po ikonach i podano wymagany VIP. Sprawdź nazwę, walutę i cenę w grze.",
+  "warning": "Ceny pochodzą ze starych zrzutów. Pozostałe pakiety na ekranie nie określają tygodniowego limitu. Sprawdź w grze. Rangi to oceny SyndiCate. Porównuj waluty oddzielnie. Top 10 zachowuje pierwotną kolejność.",
   "columns": [
     "Przedmiot",
     "Ranga",
@@ -157,12 +327,20 @@
     "Wszystkie",
     "Za surowce",
     "Za złoto",
-    "Waluta niewidoczna"
+    "Nieznana waluta"
   ],
-  "open": "Dostępne na VIP 5",
   "currency": {
     "oil": "ropy",
     "steel": "stali",
-    "funds": "funduszy"
-  }
+    "funds": "funduszy",
+    "gold": "złota"
+  },
+  "price": "Cena historyczna",
+  "unit": "Za sztukę",
+  "stock": "Pozostało",
+  "seen": "Widziano na VIP",
+  "unknown": "Niepotwierdzone",
+  "top": "Oryginalne top 10",
+  "search": "Szukaj przedmiotu",
+  "minimum": "Minimum w 2021 r."
 }
