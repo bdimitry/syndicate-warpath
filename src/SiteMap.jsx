@@ -15,7 +15,8 @@ export const mapLabels = {
 };
 
 const related = {
-  construction: ['research', 'units'], research: ['construction', 'units', 'events'],
+  vip: ['research', 'construction', 'units'],
+  construction: ['research', 'units', 'vip'], research: ['construction', 'units', 'events'],
   events: ['research', 'units'], units: ['research', 'parts', 'officers'],
   parts: ['units', 'damage', 'builds'], damage: ['combat', 'parts'],
   combat: ['damage', 'recommendations'], officers: ['recommendations', 'builds', 'parts'],

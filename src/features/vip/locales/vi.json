@@ -1,0 +1,108 @@
+{
+  "title": "VIP trong Warpath",
+  "intro": "VIP giúp phát triển kinh tế căn cứ và quân đội. Mở lợi ích càng sớm, bạn càng tận dụng được trong nhiều lần thu thập, nghiên cứu và chiến đấu.",
+  "benefits": "Vì sao nên nâng VIP?",
+  "levels": "Cấp VIP 0–20",
+  "shop": "Cửa hàng VIP",
+  "total": "Tổng điểm",
+  "gap": "Đến cấp sau",
+  "changes": "Thay đổi đặc quyền",
+  "note": "Chênh lệch tính cho cả cấp. Lấy mốc tiếp theo trừ tổng điểm hiện tại để biết số còn thiếu. Đừng cộng dồn cùng một chỉ số qua các cấp.",
+  "priority": [
+    "Cao",
+    "Tốt",
+    "Cao khi giảm giá",
+    "Trung bình, tùy nhu cầu",
+    "Khi cần"
+  ],
+  "bonus": {
+    "funds": "Thu thập quân phí",
+    "steel": "Thu thập thép",
+    "oil": "Thu thập dầu",
+    "zone": "Khu VIP",
+    "energy": "Hồi năng lượng",
+    "daily": "Thưởng đặc biệt hằng ngày",
+    "units": "Sức chứa đơn vị",
+    "parts": "Sức chứa linh kiện",
+    "production": "Tốc độ sản xuất",
+    "universal": "Phiếu đa năng",
+    "investments": "Đầu tư",
+    "quick": "Thưởng nhanh mỗi ngày",
+    "industry": "Nghiên cứu công nghiệp",
+    "queue": "Hàng đợi sản xuất",
+    "military": "Nghiên cứu quân sự",
+    "xp": "EXP sĩ quan và phe",
+    "speed": "Tốc độ đơn vị",
+    "drops": "Tiếp tế đường không",
+    "chest": "Rương linh kiện bạc",
+    "secret": "Nhiệm vụ bí mật",
+    "camp": "Phiếu phe",
+    "combat": "Thưởng chiến đấu",
+    "statue": "Tượng sĩ quan vàng",
+    "repair": "Hồi độ bền căn cứ",
+    "tap": "Sản xuất một chạm",
+    "durability": "Độ bền chung",
+    "damage": "Sát thương gây ra",
+    "reduction": "Giảm sát thương nhận vào",
+    "reserves": "Hồi quân dự bị",
+    "mission": "EXP sĩ quan và phe từ nhiệm vụ",
+    "power": "Sức mạnh chung",
+    "training": "Tốc độ huấn luyện",
+    "base": "Độ bền căn cứ",
+    "teleport": "Dịch chuyển",
+    "recovery": "Tốc độ hồi phục",
+    "firepower": "Hỏa lực chung",
+    "limit": "Giới hạn thưởng nhanh mỗi ngày",
+    "troops": "Quân dự bị"
+  },
+  "why": [
+    "Thu thập quân phí, thép và dầu nhanh hơn giúp sớm đủ tài nguyên xây dựng. Duy trì nghiên cứu công nghiệp và quân sự liên tục để mở công nghệ sớm hơn.",
+    "Hai đội quân cùng lực chiến vẫn có thể gây sát thương khác nhau. VIP 12 và 18 tăng sát thương gây ra, 14 và 19 giảm sát thương nhận vào. VIP 16 đẩy nhanh nghiên cứu quân sự, VIP 20 tăng hỏa lực và độ bền.",
+    "Nếu thường xuyên giao tranh, hồi quân dự bị ở VIP 15 giúp bạn sớm trở lại sau tổn thất. Sức chứa lớn hơn cho phép giữ thêm đơn vị và linh kiện.",
+    "Tiếp tế, phần thưởng, dịch chuyển, sản xuất nhanh và lượt đấu trường có ích khi dùng thường xuyên. Nhắm tới mốc hữu ích gần nhất và giữ vàng cho nâng cấp cấp thiết."
+  ],
+  "lead": "Điều chỉnh thứ tự của SyndiCate theo mục tiêu. Kiểm tra kho, giá và giới hạn trước khi cửa hàng làm mới. Bỏ qua món chưa cần dù giảm giá.",
+  "purchases": [
+    [
+      "Quân phí, thép và dầu",
+      "Mua phần còn thiếu để xây dựng hoặc nghiên cứu ngay."
+    ],
+    [
+      "Đổi tài nguyên",
+      "Đổi phần dư lấy thứ còn thiếu và giữ đủ cho lần nâng cấp tới."
+    ],
+    [
+      "Phiếu đa năng",
+      "Dùng cho rương vũ khí khi cần thu thập hoặc phát triển đơn vị."
+    ],
+    [
+      "Phiếu phe",
+      "Giới hạn lựa chọn trong phe có đơn vị bạn cần."
+    ],
+    [
+      "Tăng tốc",
+      "Rút ngắn xây dựng, nghiên cứu hoặc sản xuất để kịp sự kiện."
+    ],
+    [
+      "Vật liệu đa năng chất lượng cao",
+      "Kiểm tra phẩm chất cần thiết để lắp ráp hoặc nâng cấp linh kiện xe."
+    ],
+    [
+      "Bánh răng",
+      "Chờ giá tốt nếu định nâng chỉ số và đặc tính đơn vị."
+    ],
+    [
+      "Đạn dược",
+      "Mua khi có kế hoạch nâng giới hạn cấp đơn vị."
+    ],
+    [
+      "EXP quân đội",
+      "Mua cho một nâng cấp chỉ số cụ thể. Tích trữ sẽ tốn vàng."
+    ],
+    [
+      "EXP sĩ quan",
+      "Tăng cấp cho sĩ quan bạn đang phát triển."
+    ]
+  ],
+  "warning": "Thường có thể nhận chỉ dẫn không vận từ nguồn khác. Hãy giữ vàng cho vật phẩm hiếm hơn."
+}

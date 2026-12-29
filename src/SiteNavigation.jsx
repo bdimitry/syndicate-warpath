@@ -50,7 +50,7 @@ export default function SiteNavigation({lang, page, guides, homeLabels}) {
     return () => window.removeEventListener('keydown', onShortcut);
   }, []);
   const groups = [
-    [progression, ['construction','calculator','units','research','parts','events','combat','damage','quiz']],
+    [progression, ['construction','calculator','vip','units','research','parts','events','combat','damage','quiz']],
     [officers, ['officers','builds','recommendations','tanks','infantry','artillery','aircraft','naval']],
     [homeLabels[2], ['sponsors']],
   ];

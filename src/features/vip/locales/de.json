@@ -1,0 +1,108 @@
+{
+  "title": "VIP in Warpath",
+  "intro": "VIP stärkt Wirtschaft und Armee. Je früher du einen nützlichen Bonus freischaltest, desto öfter hilft er beim Sammeln, Forschen und Kämpfen.",
+  "benefits": "Warum VIP steigern?",
+  "levels": "VIP-Stufen 0–20",
+  "shop": "VIP-Shop",
+  "total": "Gesamtpunkte",
+  "gap": "Bis zur nächsten Stufe",
+  "changes": "Geänderte Vorteile",
+  "note": "Der Abstand gilt für eine ganze Stufe. Ziehe deine Gesamtpunkte von der nächsten Schwelle ab. Addiere denselben Bonus verschiedener Stufen nicht.",
+  "priority": [
+    "Hoch",
+    "Gut",
+    "Hoch mit Rabatt",
+    "Mittel, bei Bedarf",
+    "Bei Bedarf"
+  ],
+  "bonus": {
+    "funds": "Militärmittel sammeln",
+    "steel": "Stahl sammeln",
+    "oil": "Öl sammeln",
+    "zone": "VIP-Bereich",
+    "energy": "Energieregeneration",
+    "daily": "Tägliche Sonderbelohnung",
+    "units": "Einheitenkapazität",
+    "parts": "Teilekapazität",
+    "production": "Produktionsgeschwindigkeit",
+    "universal": "Universalcoupons",
+    "investments": "Investitionen",
+    "quick": "Schnellbelohnungen pro Tag",
+    "industry": "Industrieforschung",
+    "queue": "Produktionswarteschlange",
+    "military": "Militärforschung",
+    "xp": "Offiziers- und Lager-EP",
+    "speed": "Einheitentempo",
+    "drops": "Luftlieferungen",
+    "chest": "Silberne Teilekiste",
+    "secret": "Geheimmissionen",
+    "camp": "Lagercoupons",
+    "combat": "Kampfboni",
+    "statue": "Goldene Offiziersstatue",
+    "repair": "Regeneration der Basishaltbarkeit",
+    "tap": "Produktion per Fingertipp",
+    "durability": "Universelle Haltbarkeit",
+    "damage": "Verursachter Schaden",
+    "reduction": "Schadensreduktion",
+    "reserves": "Reserveerholung",
+    "mission": "Offiziers- und Lager-EP aus Missionen",
+    "power": "Universelle Stärke",
+    "training": "Ausbildungstempo",
+    "base": "Basishaltbarkeit",
+    "teleport": "Teleportationen",
+    "recovery": "Erholungstempo",
+    "firepower": "Universelle Feuerkraft",
+    "limit": "Tageslimit für Schnellbelohnungen",
+    "troops": "Truppenreserve"
+  },
+  "why": [
+    "Schnelleres Sammeln von Militärmitteln, Stahl und Öl füllt Bauvorräte früher auf. Laufende Industrie- und Militärforschung erschließt Technologien schneller.",
+    "Bei gleicher Stärke kann der Schaden variieren. VIP 12 und 18 erhöhen ihn, 14 und 19 verringern erlittenen Schaden. VIP 16 beschleunigt Militärforschung, VIP 20 stärkt Feuerkraft und Haltbarkeit.",
+    "Wer oft kämpft, kehrt dank schnellerer Reserveerholung auf VIP 15 nach Verlusten früher zurück. Mehr Kapazität schafft Platz für Einheiten und Teile.",
+    "Luftlieferungen, Belohnungen, Teleportationen, schnellere Produktion und Arenakämpfe lohnen sich bei regelmäßiger Nutzung. Wähle den nächsten passenden Bonus und behalte Gold für dringende Verbesserungen."
+  ],
+  "lead": "Passe die Reihenfolge von SyndiCate deinem Ziel an. Prüfe vor dem Wechsel Bestände, Preise und Limits. Lass unnötige Angebote aus.",
+  "purchases": [
+    [
+      "Militärmittel, Stahl und Öl",
+      "Ergänze fehlende Vorräte, damit Bau oder Forschung sofort starten können."
+    ],
+    [
+      "Ressourcentausch",
+      "Tausche Überschüsse gegen fehlende Vorräte und sichere den nächsten Ausbau."
+    ],
+    [
+      "Universalcoupons",
+      "Für Waffenkisten, wenn du Einheiten sammelst oder ausbaust."
+    ],
+    [
+      "Lagercoupons",
+      "Begrenze die Auswahl auf Einheiten des gewünschten Lagers."
+    ],
+    [
+      "Beschleuniger",
+      "Verkürze Bau, Forschung oder Produktion vor Ende eines Events."
+    ],
+    [
+      "Hochwertige Universalmaterialien",
+      "Prüfe die benötigte Qualität für Bau und Aufwertung von Fahrzeugteilen."
+    ],
+    [
+      "Zahnräder",
+      "Warte auf gute Preise für geplante Verbesserungen der Einheitenwerte und Talente."
+    ],
+    [
+      "Munition",
+      "Kaufe sie für eine geplante Erhöhung des Stufenlimits einer Einheit."
+    ],
+    [
+      "Armee-EP",
+      "Für konkrete Armeeverbesserungen. Vorräte binden Gold."
+    ],
+    [
+      "Offiziers-EP",
+      "Für den Stufenaufstieg eines Offiziers, den du gerade ausbaust."
+    ]
+  ],
+  "warning": "Anweisungen für Lufttransporte gibt es meist auch anderswo. Spare Gold für seltenere Waren."
+}

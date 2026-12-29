@@ -1,0 +1,108 @@
+{
+  "title": "Le VIP dans Warpath",
+  "intro": "Le VIP renforce ton économie et ton armée. Plus tu débloques un bonus tôt, plus il sert lors des collectes, recherches et combats.",
+  "benefits": "Pourquoi monter le VIP ?",
+  "levels": "Niveaux VIP 0 à 20",
+  "shop": "Boutique VIP",
+  "total": "Total des points",
+  "gap": "Écart au suivant",
+  "changes": "Évolution des avantages",
+  "note": "L’écart couvre un niveau entier. Soustrais ton total du prochain seuil pour connaître le reste. Ne cumule pas les valeurs du même bonus entre niveaux.",
+  "priority": [
+    "Élevée",
+    "Bonne",
+    "Élevée en promotion",
+    "Moyenne, selon les besoins",
+    "Selon les besoins"
+  ],
+  "bonus": {
+    "funds": "Collecte de fonds militaires",
+    "steel": "Collecte d’acier",
+    "oil": "Collecte de pétrole",
+    "zone": "Zone VIP",
+    "energy": "Récupération d’énergie",
+    "daily": "Récompense spéciale quotidienne",
+    "units": "Capacité en unités",
+    "parts": "Capacité en pièces",
+    "production": "Vitesse de production",
+    "universal": "Coupons universels",
+    "investments": "Investissements",
+    "quick": "Récompenses rapides par jour",
+    "industry": "Recherche industrielle",
+    "queue": "File de production",
+    "military": "Recherche militaire",
+    "xp": "EXP des officiers et du camp",
+    "speed": "Vitesse des unités",
+    "drops": "Largages",
+    "chest": "Caisse de pièces en argent",
+    "secret": "Missions secrètes",
+    "camp": "Coupons de camp",
+    "combat": "Bonus de combat",
+    "statue": "Statue d’officier en or",
+    "repair": "Restauration de la solidité de la base",
+    "tap": "Production en un geste",
+    "durability": "Solidité universelle",
+    "damage": "Dégâts infligés",
+    "reduction": "Réduction des dégâts subis",
+    "reserves": "Récupération des réserves",
+    "mission": "EXP de mission des officiers et du camp",
+    "power": "Puissance universelle",
+    "training": "Vitesse de formation",
+    "base": "Solidité de la base",
+    "teleport": "Téléportations",
+    "recovery": "Vitesse de récupération",
+    "firepower": "Puissance de feu universelle",
+    "limit": "Plafond quotidien de récompenses rapides",
+    "troops": "Réserve de troupes"
+  },
+  "why": [
+    "Collecter plus vite fonds, acier et pétrole permet de reprendre les chantiers plus tôt. En gardant la recherche industrielle et militaire active, tu accèdes plus vite aux technologies.",
+    "À puissance égale, les dégâts peuvent varier. Les VIP 12 et 18 augmentent les dégâts infligés, les 14 et 19 réduisent les dégâts subis. Le VIP 16 accélère la recherche militaire et le 20 renforce la puissance de feu et la solidité.",
+    "Si tu combats souvent, la récupération des réserves au VIP 15 permet de revenir après des pertes plus vite. La capacité accrue laisse de la place aux unités et aux pièces.",
+    "Largages, récompenses, téléportations, production accélérée et défis d’arène valent surtout si tu les utilises. Vise le prochain bonus utile et garde de l’or pour les urgences."
+  ],
+  "lead": "Adapte l’ordre de SyndiCate à tes objectifs. Vérifie stocks, prix et limites avant le renouvellement. Évite les achats inutiles même en promotion.",
+  "purchases": [
+    [
+      "Fonds militaires, acier et pétrole",
+      "Complète tes stocks pour lancer immédiatement un chantier ou une recherche."
+    ],
+    [
+      "Échange de ressources",
+      "Échange le surplus contre ce qui manque en gardant de quoi financer la prochaine amélioration."
+    ],
+    [
+      "Coupons universels",
+      "Pour les caisses d’armes si tu cherches à obtenir ou améliorer des unités."
+    ],
+    [
+      "Coupons de camp",
+      "Limite la sélection aux unités du camp recherché."
+    ],
+    [
+      "Accélérations",
+      "Raccourcis la construction, la recherche ou la production avant la fin d’un événement."
+    ],
+    [
+      "Matériaux universels de haute qualité",
+      "Vérifie la qualité nécessaire pour assembler ou améliorer les pièces des véhicules."
+    ],
+    [
+      "Engrenages",
+      "Attends un bon prix pour améliorer les statistiques et aptitudes des unités."
+    ],
+    [
+      "Munitions",
+      "Prévois-les pour relever le niveau maximal d’une unité."
+    ],
+    [
+      "EXP de l’armée",
+      "Réserve-la à une amélioration précise de l’armée. En stocker immobilise ton or."
+    ],
+    [
+      "EXP d’officier",
+      "Fais monter de niveau un officier que tu développes actuellement."
+    ]
+  ],
+  "warning": "Les instructions de transport aérien se trouvent généralement ailleurs. Garde ton or pour les articles plus rares."
+}

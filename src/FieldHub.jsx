@@ -9,7 +9,7 @@ import Why from './Why';
 
 const calculatorCopy = loadLocales(import.meta.glob('./features/building-calculator/locales/*.json', {eager:true, import:'default'}));
 const chapters = ['research','construction','units','parts','events'];
-const resources = ['officers','builds','builder','combat','damage','quiz'];
+const resources = ['vip','officers','builds','builder','combat','damage','quiz'];
 
 export default function FieldHub({lang, guides}) {
   const t = content[lang];

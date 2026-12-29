@@ -1,0 +1,108 @@
+{
+  "title": "VIP em Warpath",
+  "intro": "O VIP fortalece a economia da base e o exército. Quanto antes você liberar um bônus útil, mais coletas, pesquisas e batalhas aproveitarão o efeito.",
+  "benefits": "Por que aumentar o VIP?",
+  "levels": "Níveis VIP 0–20",
+  "shop": "Loja VIP",
+  "total": "Total de pontos",
+  "gap": "Até o próximo",
+  "changes": "Mudanças nos benefícios",
+  "note": "A diferença cobre um nível inteiro. Subtraia seu total do próximo requisito. Não some o mesmo bônus de níveis diferentes.",
+  "priority": [
+    "Alta",
+    "Boa",
+    "Alta com desconto",
+    "Média, se necessário",
+    "Se necessário"
+  ],
+  "bonus": {
+    "funds": "Coleta de fundos militares",
+    "steel": "Coleta de aço",
+    "oil": "Coleta de petróleo",
+    "zone": "Área VIP",
+    "energy": "Recuperação de energia",
+    "daily": "Recompensa especial diária",
+    "units": "Capacidade de unidades",
+    "parts": "Capacidade de peças",
+    "production": "Velocidade de produção",
+    "universal": "Cupons universais",
+    "investments": "Investimentos",
+    "quick": "Recompensas rápidas por dia",
+    "industry": "Pesquisa industrial",
+    "queue": "Fila de produção",
+    "military": "Pesquisa militar",
+    "xp": "EXP de oficiais e do acampamento",
+    "speed": "Velocidade das unidades",
+    "drops": "Entregas aéreas",
+    "chest": "Caixa de peças de prata",
+    "secret": "Missões secretas",
+    "camp": "Cupons de acampamento",
+    "combat": "Bônus de combate",
+    "statue": "Estátua de ouro de oficial",
+    "repair": "Recuperação da durabilidade da base",
+    "tap": "Produção com um toque",
+    "durability": "Durabilidade universal",
+    "damage": "Dano causado",
+    "reduction": "Redução de dano recebido",
+    "reserves": "Recuperação das reservas",
+    "mission": "EXP de oficiais e do acampamento em missões",
+    "power": "Poder universal",
+    "training": "Velocidade de treinamento",
+    "base": "Durabilidade da base",
+    "teleport": "Teletransportes",
+    "recovery": "Velocidade de recuperação",
+    "firepower": "Poder de fogo universal",
+    "limit": "Limite diário de recompensas rápidas",
+    "troops": "Reserva de tropas"
+  },
+  "why": [
+    "Coletar fundos, aço e petróleo mais rápido repõe os estoques para construir. Mantenha as pesquisas industriais e militares ativas para liberar tecnologias mais cedo.",
+    "Com o mesmo poder, exércitos podem causar danos diferentes. VIP 12 e 18 aumentam o dano causado, 14 e 19 reduzem o recebido. VIP 16 acelera a pesquisa militar e VIP 20 aumenta o poder de fogo e a durabilidade.",
+    "Se você luta muito, recuperar reservas no VIP 15 ajuda a voltar mais cedo após perdas. A capacidade extra dá espaço para unidades e peças.",
+    "Entregas aéreas, recompensas, teletransportes, produção acelerada e desafios da arena valem mais se usados regularmente. Mire no próximo bônus útil e guarde ouro para melhorias urgentes."
+  ],
+  "lead": "Adapte a ordem da SyndiCate aos seus objetivos. Confira estoques, preços e limites antes da renovação. Pule ofertas desnecessárias mesmo com desconto.",
+  "purchases": [
+    [
+      "Fundos militares, aço e petróleo",
+      "Complete o que falta para começar uma obra ou pesquisa agora."
+    ],
+    [
+      "Troca de recursos",
+      "Troque sobras pelo que falta e reserve o necessário para a próxima melhoria."
+    ],
+    [
+      "Cupons universais",
+      "Para caixas de armas ao obter ou desenvolver unidades."
+    ],
+    [
+      "Cupons de acampamento",
+      "Restrinja a seleção às unidades do acampamento desejado."
+    ],
+    [
+      "Aceleradores",
+      "Encurtam obras, pesquisas ou produção antes do fim de um evento."
+    ],
+    [
+      "Materiais universais de alta qualidade",
+      "Confira a qualidade exigida para montar ou melhorar peças de veículos."
+    ],
+    [
+      "Engrenagens",
+      "Espere um bom preço se planeja melhorar atributos e vantagens das unidades."
+    ],
+    [
+      "Munição",
+      "Compre ao planejar aumentar o limite de nível de uma unidade."
+    ],
+    [
+      "EXP do exército",
+      "Use para uma melhoria específica dos atributos do exército. Acumular consome ouro."
+    ],
+    [
+      "EXP de oficiais",
+      "Suba o nível de um oficial que está desenvolvendo."
+    ]
+  ],
+  "warning": "Instruções de transporte aéreo costumam estar disponíveis em outras fontes. Guarde ouro para itens mais raros."
+}

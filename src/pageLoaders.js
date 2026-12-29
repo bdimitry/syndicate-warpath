@@ -3,6 +3,7 @@
 const builds = () => import('./features/builds/BuildPages.jsx');
 export const loaders = {
   sitemap: () => import('./SiteMap.jsx'),
+  vip: () => import('./features/vip/VipGuide.jsx'),
   construction: () => import('./ConstructionGuide.jsx'),
   units: () => import('./UnitsGuide.jsx'),
   research: () => import('./ResearchGuide.jsx'),

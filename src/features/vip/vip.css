@@ -1,0 +1,17 @@
+.vip-guide table {width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; line-height:1.55}
+.vip-guide :is(th,td) {padding:1rem .55rem; text-align:start; vertical-align:top; overflow-wrap:anywhere}
+.vip-guide tbody th {white-space:nowrap}
+.vip-guide tbody bdi, #vip-shop li::marker {font-weight:750}
+.vip-guide tr, #vip-shop li {border-bottom:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+.vip-guide thead, .vip-guide tbody tr:nth-child(even), .vip-warning {background:color-mix(in srgb,currentColor 5%,transparent)}
+#vip-shop ol {padding-inline-start:1.8rem; list-style:decimal}
+#vip-shop li {padding:1rem .4rem}
+#vip-shop li p {margin:.4rem 0 0}
+.vip-warning {padding:1rem; border-inline-start:3px solid #c05946}
+@media(max-width:900px) {
+  .vip-guide table, .vip-guide thead, .vip-guide tbody {display:block}
+  .vip-guide tr {display:grid; grid-template-columns:26% 38% 36%}
+  .vip-guide :is(th,td) {padding:.7rem .35rem; font-size:.92rem}
+  .vip-guide tr > :last-child {grid-column:1/-1; padding-top:0}
+  .vip-guide tbody tr > :last-child {padding-inline-start:1rem}
+}
