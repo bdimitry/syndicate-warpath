@@ -10,7 +10,7 @@
   "note": "Chênh lệch tính cho cả cấp. Lấy mốc tiếp theo trừ tổng điểm hiện tại để biết số còn thiếu. Đừng cộng dồn cùng một chỉ số qua các cấp.",
   "priority": [
     "Ưu tiên cao khi cần",
-    "Kiểm tra trước",
+    "Ưu tiên cao",
     "Khi cần",
     "Khi thiếu",
     "Thường nên bỏ qua"
@@ -61,7 +61,7 @@
     "Nếu thường xuyên giao tranh, hồi quân dự bị ở VIP 15 giúp bạn sớm trở lại sau tổn thất. Sức chứa lớn hơn cho phép giữ thêm đơn vị và linh kiện.",
     "Tiếp tế, phần thưởng, dịch chuyển, sản xuất nhanh và lượt đấu trường có ích khi dùng thường xuyên. Nhắm tới mốc hữu ích gần nhất và giữ vàng cho nâng cấp cấp thiết."
   ],
-  "lead": "Cửa hàng mở ở VIP 1. Chưa rõ toàn bộ danh mục cấp 1–16. VIP ghi cấp đã thấy món hàng. Các món thấy ở VIP 17 chưa được xác nhận ở cấp 1–16.",
+  "lead": "Ảnh VIP 5 cho thấy giá các món đã mở nhưng chưa rõ cấp mở khóa. Món bị khóa ghi yêu cầu VIP 6–15. Tên đoán theo biểu tượng chỉ là tạm thời. Kiểm tra giá trong trò chơi.",
   "purchases": [
     [
       "Năng lượng khẩn cấp · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Thẻ tính toán",
-      "Hỗ trợ phát triển không quân ở giai đoạn cuối. Kiểm tra nội dung và giá để đánh giá lợi ích."
+      "Kiểm tra nâng cấp đã mở có cần món này để tránh mua rồi bỏ không."
     ],
     [
       "Chip tính toán",
-      "Tích lũy cho các nâng cấp không quân về sau. Kiểm tra nội dung và giá để đánh giá lợi ích."
+      "Kiểm tra nâng cấp đã mở có cần món này để tránh mua rồi bỏ không."
     ],
     [
       "Phiếu mô phỏng",
@@ -180,7 +180,7 @@
       "Chỉ bù phần thiếu hiện tại để tránh tốn vàng tích trữ."
     ],
     [
-      "EXP lục quân · 10.000",
+      "EXP chiến đấu · 10.000",
       "So sánh EXP hiện có với cấp tiếp theo. Chưa cần mua dư."
     ],
     [
@@ -261,7 +261,7 @@
     ],
     [
       "Phụ tùng lục quân",
-      "Mua gói nhỏ trước vì giá mỗi linh kiện thấp hơn."
+      "So sánh đơn giá với gói nhỏ. Chỉ mua gói lớn nếu vẫn thiếu."
     ],
     [
       "Tượng sĩ quan vàng",
@@ -281,7 +281,7 @@
     ],
     [
       "Phụ tùng không quân",
-      "Mua gói nhỏ trước vì giá mỗi linh kiện thấp hơn."
+      "So sánh đơn giá với gói nhỏ. Chỉ mua gói lớn nếu vẫn thiếu."
     ],
     [
       "Tăng tốc đa năng · 24 giờ",
@@ -305,7 +305,7 @@
     ],
     [
       "Phụ tùng cải tiến",
-      "Kiểm tra giá và mức giảm trước khi mua. Đây là gói riêng."
+      "Kiểm tra giá và mức giảm. Giá 22.500 trong danh sách cũ chưa được xác nhận."
     ],
     [
       "Tăng tốc đa năng · 3 giờ",
@@ -314,6 +314,10 @@
     [
       "Tăng tốc đa năng · 12 giờ",
       "Dùng tăng tốc miễn phí trước và chỉ mua thời gian còn thiếu."
+    ],
+    [
+      "Chìa khóa thợ súng hải quân",
+      "Mua cho linh kiện hạm đội nếu còn đủ thép cho nhiệm vụ sắp tới."
     ]
   ],
   "warning": "Giá lấy từ ảnh cũ. Số gói còn lại trong ảnh không xác định giới hạn tuần. Kiểm tra trong trò chơi. Hạng do SyndiCate đánh giá. So sánh riêng từng loại tiền. Top 10 giữ thứ tự gốc.",
@@ -335,12 +339,12 @@
     "funds": "quân phí",
     "gold": "vàng"
   },
-  "price": "Giá trước đây",
+  "price": "Giá trong ảnh",
   "unit": "Đơn giá",
   "stock": "Còn lại",
   "seen": "Đã thấy ở VIP",
   "unknown": "Chưa xác nhận",
   "top": "Top 10 gốc",
   "search": "Tìm vật phẩm",
-  "minimum": "Mức tối thiểu năm 2021"
+  "required": "Cần VIP"
 }

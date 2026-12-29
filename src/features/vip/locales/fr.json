@@ -10,7 +10,7 @@
   "note": "L’écart couvre un niveau entier. Soustrais ton total du prochain seuil pour connaître le reste. Ne cumule pas les valeurs du même bonus entre niveaux.",
   "priority": [
     "Prioritaire si utile",
-    "À vérifier",
+    "Priorité élevée",
     "Selon les besoins",
     "En cas de manque",
     "À éviter en général"
@@ -61,7 +61,7 @@
     "Si tu combats souvent, la récupération des réserves au VIP 15 permet de revenir après des pertes plus vite. La capacité accrue laisse de la place aux unités et aux pièces.",
     "Largages, récompenses, téléportations, production accélérée et défis d’arène valent surtout si tu les utilises. Vise le prochain bonus utile et garde de l’or pour les urgences."
   ],
-  "lead": "La boutique ouvre au VIP 1. Le catalogue complet des niveaux 1 à 16 reste inconnu. Le VIP indique le niveau observé. Les offres vues au VIP 17 restent à confirmer pour les niveaux 1 à 16.",
+  "lead": "Les captures VIP 5 montrent les prix des offres accessibles. Leur seuil reste inconnu. Les offres verrouillées indiquent le VIP requis de 6 à 15. Les noms déduits des icônes sont provisoires. Vérifie les prix en jeu.",
   "purchases": [
     [
       "Énergie d’urgence · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Carte de calcul",
-      "Utile au développement de l’aviation en fin de progression. Vérifie le contenu et le prix pour juger de la valeur."
+      "Vérifie qu’une amélioration disponible exige cet article pour éviter un achat inutile."
     ],
     [
       "Puce de calcul",
-      "Prépare les futures améliorations aériennes de haut niveau. Vérifie le contenu et le prix pour juger de la valeur."
+      "Vérifie qu’une amélioration disponible exige cet article pour éviter un achat inutile."
     ],
     [
       "Coupon de simulation",
@@ -180,7 +180,7 @@
       "Comble un manque immédiat pour éviter d’immobiliser de l’or."
     ],
     [
-      "EXP terrestre · 10 000",
+      "EXP de combat · 10 000",
       "Compare ton EXP au prochain niveau. Le surplus peut attendre."
     ],
     [
@@ -261,7 +261,7 @@
     ],
     [
       "Pièces de rechange terrestres",
-      "Commence par le petit lot, moins cher par pièce."
+      "Compare le prix unitaire avec le petit lot. Prends le grand si le manque persiste."
     ],
     [
       "Statue d’officier en or",
@@ -281,7 +281,7 @@
     ],
     [
       "Pièces d’aviation",
-      "Commence par le petit lot, moins cher par pièce."
+      "Compare le prix unitaire avec le petit lot. Prends le grand si le manque persiste."
     ],
     [
       "Accélération universelle · 24 h",
@@ -305,7 +305,7 @@
     ],
     [
       "Pièce de rechange améliorée",
-      "Vérifie prix et remise avant achat. Cette offre est distincte."
+      "Vérifie prix et remise. Les 22 500 de l’ancien classement restent à confirmer."
     ],
     [
       "Accélération universelle · 3 h",
@@ -314,6 +314,10 @@
     [
       "Accélération universelle · 12 h",
       "Utilise les accélérations gratuites puis achète seulement le temps manquant."
+    ],
+    [
+      "Clé d’armurier naval",
+      "Pour les pièces de flotte si tu gardes assez d’acier pour tes prochains objectifs."
     ]
   ],
   "warning": "Les prix viennent d’anciennes captures. Le stock indique les lots restants à l’écran, sans établir de limite hebdomadaire. Vérifie en jeu. SyndiCate attribue les rangs. Compare chaque devise séparément. Le top 10 garde l’ordre d’origine.",
@@ -335,12 +339,12 @@
     "funds": "fonds",
     "gold": "or"
   },
-  "price": "Ancien prix",
+  "price": "Prix affiché",
   "unit": "Prix unitaire",
   "stock": "Stock restant",
   "seen": "Vu au VIP",
   "unknown": "Non confirmé",
   "top": "Top 10 d’origine",
   "search": "Rechercher un article",
-  "minimum": "Minimum en 2021"
+  "required": "VIP requis"
 }

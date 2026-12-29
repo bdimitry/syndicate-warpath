@@ -29,7 +29,7 @@ export default function Shop({t,lang}) {
     <table aria-labelledby="shop-title">
       <thead><tr>{t.columns.map(label=><th scope="col" key={label}>{label}</th>)}</tr></thead>
       <tbody>{rows.map(o=>{
-        const {id,icon,rank,qty,discount,price,currency,seen,stock}=o;
+        const {id,icon,rank,qty,discount,price,currency,required,stock}=o;
         const [item,reason] = t.purchases[id-1];
         const payment = t.currency[currency];
         return <tr key={id}>
@@ -42,10 +42,11 @@ export default function Shop({t,lang}) {
           </th>
           <td><b className={'vip-rank rank-'+rank}>{rank}</b></td>
           <td><strong>{t.priority[o.advice]}</strong>
-            <small>{price && seen ? t.price : t.unknown} · {price && number(price)} {payment || t.filters[3]}</small>
+            <small>{price ? t.price : t.unknown} · {price && number(price)} {payment || t.filters[3]}</small>
             {qty>1 && price && <small>{t.unit} · {number(price/qty)} {payment}</small>}
             {stock && <small>{t.stock} · {number(stock)}</small>}
-            {seen && <small>{seen===16 ? t.minimum : t.seen} {seen===16 && 'VIP '}{seen}</small>}
+            {price && <small>{t.seen} 5</small>}
+            {required && <small>{t.required} {required}</small>}
           </td>
           <td>{reason}</td>
         </tr>;

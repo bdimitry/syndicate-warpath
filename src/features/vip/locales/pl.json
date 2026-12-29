@@ -10,7 +10,7 @@
   "note": "Różnica dotyczy całego poziomu. Odejmij swoje punkty od następnego progu. Nie sumuj tej samej premii z różnych poziomów.",
   "priority": [
     "Wysoki w razie potrzeby",
-    "Najpierw sprawdź",
+    "Wysoki priorytet",
     "Według potrzeb",
     "Przy niedoborze",
     "Zwykle pomiń"
@@ -61,7 +61,7 @@
     "Jeśli często walczysz, odnawianie rezerw na VIP 15 ułatwia powrót po stratach. Wyższe limity dają miejsce na jednostki i części.",
     "Zrzuty, nagrody, teleportacje, szybsza produkcja i wyzwania areny przydają się przy regularnym użyciu. Wybierz najbliższą przydatną premię i zachowaj złoto na pilne ulepszenia."
   ],
-  "lead": "Sklep otwiera się na VIP 1. Pełny asortyment poziomów 1–16 jest nieznany. VIP wskazuje poziom obserwacji. Oferty widziane na VIP 17 nie są potwierdzone dla 1–16.",
+  "lead": "Zdjęcia VIP 5 pokazują ceny dostępnych ofert. Próg odblokowania jest nieznany. Zablokowane oferty pokazują wymagany VIP 6–15. Nazwy ustalone po ikonach są wstępne. Sprawdź ceny w grze.",
   "purchases": [
     [
       "Energia awaryjna · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Karta obliczeniowa",
-      "Pomaga rozwijać lotnictwo na późnym etapie gry. Sprawdź zawartość i cenę, by ocenić wartość."
+      "Sprawdź, czy dostępne ulepszenie wymaga przedmiotu, aby nie leżał bezczynnie."
     ],
     [
       "Układ obliczeniowy",
-      "Zbieraj na przyszłe zaawansowane ulepszenia lotnictwa. Sprawdź zawartość i cenę, by ocenić wartość."
+      "Sprawdź, czy dostępne ulepszenie wymaga przedmiotu, aby nie leżał bezczynnie."
     ],
     [
       "Kupon symulacji",
@@ -180,7 +180,7 @@
       "Uzupełniaj bieżące braki, aby nie wydawać złota na zapasy."
     ],
     [
-      "PD jednostek lądowych · 10 000",
+      "PD bojowe · 10 000",
       "Porównaj PD z następnym poziomem. Nadwyżka może poczekać."
     ],
     [
@@ -261,7 +261,7 @@
     ],
     [
       "Części zamienne wojsk lądowych",
-      "Zacznij od małego pakietu, w którym części są tańsze."
+      "Porównaj cenę sztuki z małym pakietem. Kup duży tylko przy dalszym niedoborze."
     ],
     [
       "Złoty posąg oficera",
@@ -281,7 +281,7 @@
     ],
     [
       "Części lotnicze",
-      "Zacznij od małego pakietu, w którym części są tańsze."
+      "Porównaj cenę sztuki z małym pakietem. Kup duży tylko przy dalszym niedoborze."
     ],
     [
       "Uniwersalne przyspieszenie · 24 godz.",
@@ -305,7 +305,7 @@
     ],
     [
       "Ulepszona część zamienna",
-      "Sprawdź cenę i rabat przed zakupem. To osobna oferta."
+      "Sprawdź cenę i rabat. Kwota 22 500 ze starego rankingu jest niepotwierdzona."
     ],
     [
       "Uniwersalne przyspieszenie · 3 godz.",
@@ -314,6 +314,10 @@
     [
       "Uniwersalne przyspieszenie · 12 godz.",
       "Wykorzystaj darmowe przyspieszenia i kup tylko brakujący czas."
+    ],
+    [
+      "Klucz rusznikarza marynarki",
+      "Kup do części floty, jeśli zostanie dość stali na kolejne zadania."
     ]
   ],
   "warning": "Ceny pochodzą ze starych zrzutów. Pozostałe pakiety na ekranie nie określają tygodniowego limitu. Sprawdź w grze. Rangi to oceny SyndiCate. Porównuj waluty oddzielnie. Top 10 zachowuje pierwotną kolejność.",
@@ -335,12 +339,12 @@
     "funds": "funduszy",
     "gold": "złota"
   },
-  "price": "Cena historyczna",
+  "price": "Cena na zdjęciu",
   "unit": "Za sztukę",
   "stock": "Pozostało",
   "seen": "Widziano na VIP",
   "unknown": "Niepotwierdzone",
   "top": "Oryginalne top 10",
   "search": "Szukaj przedmiotu",
-  "minimum": "Minimum w 2021 r."
+  "required": "Wymagany VIP"
 }

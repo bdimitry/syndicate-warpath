@@ -10,7 +10,7 @@
   "note": "The gap covers a full level. Subtract your current total from the next threshold for the remaining points. Do not add the same bonus across levels.",
   "priority": [
     "High if needed",
-    "Verify first",
+    "High priority",
     "As needed",
     "Only if short",
     "Usually skip"
@@ -61,7 +61,7 @@
     "Frequent fighters benefit from reserve recovery at VIP 15 because they can return sooner after losses. Extra capacity makes room for units and parts.",
     "Airdrops, rewards, teleports, faster production and arena challenges matter if you use them. Aim for the next useful bonus and keep gold for urgent upgrades."
   ],
-  "lead": "The shop opens at VIP 1. The full inventory for levels 1–16 is unknown. VIP labels show where items were seen. Offers seen at VIP 17 are unconfirmed for levels 1–16.",
+  "lead": "VIP 5 screenshots show open offers with prices. Their unlock levels are unknown. Locked VIP 6–15 offers show level requirements, with provisional names based on icons. Check prices in game.",
   "purchases": [
     [
       "Emergency energy · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Computing card",
-      "Useful for aircraft development in the late game. Verify contents and price first to judge the value."
+      "Check whether an available upgrade needs this item so it does not sit unused."
     ],
     [
       "Computing chip",
-      "Stock up for future late-game aviation upgrades. Verify contents and price first to judge the value."
+      "Check whether an available upgrade needs this item so it does not sit unused."
     ],
     [
       "Simulation coupon",
@@ -180,7 +180,7 @@
       "Cover current shortages to avoid spending gold on surplus."
     ],
     [
-      "Ground unit XP · 10,000",
+      "Combat XP · 10,000",
       "Compare stored XP with the next level. Extra XP can wait."
     ],
     [
@@ -261,7 +261,7 @@
     ],
     [
       "Ground force spare parts",
-      "Start with the smaller pack. Each part costs less."
+      "Compare the unit price with the smaller pack. Choose the larger one only if still short."
     ],
     [
       "Gold officer statue",
@@ -281,7 +281,7 @@
     ],
     [
       "Aircraft parts",
-      "Start with the smaller pack. Each part costs less."
+      "Compare the unit price with the smaller pack. Choose the larger one only if still short."
     ],
     [
       "Universal speedup · 24 hr",
@@ -305,7 +305,7 @@
     ],
     [
       "Advanced spare part",
-      "Verify price and discount before buying. This is a separate offer."
+      "Check the discount and price. The old shortlist’s 22,500 is unconfirmed."
     ],
     [
       "Universal speedup · 3 hr",
@@ -314,6 +314,10 @@
     [
       "Universal speedup · 12 hr",
       "Use free speedups first and buy only the time still needed."
+    ],
+    [
+      "Naval gunsmith key",
+      "Buy for fleet parts if enough steel remains for your next tasks."
     ]
   ],
   "warning": "Prices come from older captures. Stock counts packs left on screen, not a weekly limit. Check in game. Ranks reflect SyndiCate’s judgment. Compare each currency separately. The top 10 keeps the original order.",
@@ -335,12 +339,12 @@
     "funds": "funds",
     "gold": "gold"
   },
-  "price": "Historical price",
+  "price": "Price shown",
   "unit": "Per item",
   "stock": "Stock",
   "seen": "Seen at VIP",
   "unknown": "Unconfirmed",
   "top": "Original top 10",
   "search": "Search items",
-  "minimum": "Minimum in 2021"
+  "required": "Requires VIP"
 }

@@ -10,7 +10,7 @@
   "note": "Der Abstand gilt für eine ganze Stufe. Ziehe deine Gesamtpunkte von der nächsten Schwelle ab. Addiere denselben Bonus verschiedener Stufen nicht.",
   "priority": [
     "Hoch bei Bedarf",
-    "Erst prüfen",
+    "Hohe Priorität",
     "Bei Bedarf",
     "Nur bei Mangel",
     "Meist auslassen"
@@ -61,7 +61,7 @@
     "Wer oft kämpft, kehrt dank schnellerer Reserveerholung auf VIP 15 nach Verlusten früher zurück. Mehr Kapazität schafft Platz für Einheiten und Teile.",
     "Luftlieferungen, Belohnungen, Teleportationen, schnellere Produktion und Arenakämpfe lohnen sich bei regelmäßiger Nutzung. Wähle den nächsten passenden Bonus und behalte Gold für dringende Verbesserungen."
   ],
-  "lead": "Der Shop öffnet auf VIP 1. Das vollständige Sortiment für 1–16 ist unbekannt. VIP zeigt die beobachtete Stufe. Auf VIP 17 gesichtete Angebote sind für 1–16 unbestätigt.",
+  "lead": "Auf VIP 5 sind Preise offener Angebote sichtbar. Ihre Freischaltstufe ist unbekannt. Bei gesperrten Angeboten stehen die Anforderungen für VIP 6–15. Namen nach Symbol sind vorläufig. Prüfe Preise im Spiel.",
   "purchases": [
     [
       "Notenergie · 20",
@@ -105,11 +105,11 @@
     ],
     [
       "Rechenkarte",
-      "Hilft im späteren Spiel beim Ausbau der Luftwaffe. Prüfe Inhalt und Preis, um den Nutzen abzuschätzen."
+      "Prüfe, ob ein verfügbares Upgrade den Artikel benötigt, damit er nicht ungenutzt bleibt."
     ],
     [
       "Rechenchip",
-      "Lege einen Vorrat für spätere Flugzeugverbesserungen an. Prüfe Inhalt und Preis, um den Nutzen abzuschätzen."
+      "Prüfe, ob ein verfügbares Upgrade den Artikel benötigt, damit er nicht ungenutzt bleibt."
     ],
     [
       "Simulationscoupon",
@@ -180,7 +180,7 @@
       "Decke nur akute Engpässe, damit kein Gold in Vorräten steckt."
     ],
     [
-      "EP für Bodeneinheiten · 10.000",
+      "Kampf-EP · 10.000",
       "Vergleiche vorhandene EP mit der nächsten Stufe. Überschüsse können warten."
     ],
     [
@@ -261,7 +261,7 @@
     ],
     [
       "Ersatzteile für Bodentruppen",
-      "Das kleine Paket hat den günstigeren Stückpreis. Beginne damit."
+      "Vergleiche den Stückpreis mit dem kleinen Paket. Kaufe das große nur bei weiterem Bedarf."
     ],
     [
       "Goldene Offiziersstatue",
@@ -281,7 +281,7 @@
     ],
     [
       "Flugzeugersatzteile",
-      "Das kleine Paket hat den günstigeren Stückpreis. Beginne damit."
+      "Vergleiche den Stückpreis mit dem kleinen Paket. Kaufe das große nur bei weiterem Bedarf."
     ],
     [
       "Universalbeschleuniger · 24 Std.",
@@ -305,7 +305,7 @@
     ],
     [
       "Verbessertes Ersatzteil",
-      "Prüfe erst Preis und Rabatt. Dies ist ein separates Angebot."
+      "Prüfe Preis und Rabatt. Die 22.500 der alten Liste sind unbestätigt."
     ],
     [
       "Universalbeschleuniger · 3 Std.",
@@ -314,6 +314,10 @@
     [
       "Universalbeschleuniger · 12 Std.",
       "Nutze freie Beschleuniger und kaufe nur die fehlende Zeit."
+    ],
+    [
+      "Büchsenmacherschlüssel der Marine",
+      "Für Flottenteile kaufen, wenn genug Stahl für die nächsten Aufgaben bleibt."
     ]
   ],
   "warning": "Die Preise stammen aus alten Aufnahmen. Der Restbestand zeigt übrige Pakete im Bild, kein Wochenlimit. Prüfe das Spiel. Die Ränge sind Einschätzungen von SyndiCate. Vergleiche Währungen getrennt. Die Top 10 behalten die ursprüngliche Reihenfolge.",
@@ -335,12 +339,12 @@
     "funds": "Militärmittel",
     "gold": "Gold"
   },
-  "price": "Historischer Preis",
+  "price": "Preis im Bild",
   "unit": "Pro Stück",
   "stock": "Restbestand",
   "seen": "Gesehen auf VIP",
   "unknown": "Unbestätigt",
   "top": "Ursprüngliche Top 10",
   "search": "Artikel suchen",
-  "minimum": "Minimum 2021"
+  "required": "Erfordert VIP"
 }
