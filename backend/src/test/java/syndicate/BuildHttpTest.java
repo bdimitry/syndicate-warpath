@@ -74,6 +74,34 @@ class BuildHttpTest {
         return request.exchange().returnResult(JsonNode.class);
     }
     EntityExchangeResult<JsonNode> post(ObjectNode b){return send(HttpMethod.POST,"/api/builds",b,null);}
+    @Test void publicKnowledgeTracksContentAndKeepsStatusesSeparate() {
+        var path="/api/v1/knowledge";
+        var before=send(HttpMethod.GET,path,null,null);
+        var id=post(build.put("nickname","PrivateName")).getResponseBody().get("id").asString();
+        var result=send(HttpMethod.GET,path,null,null);
+        var tag=result.getResponseHeaders().getETag();
+        assertNotNull(tag);
+        assertNotEquals(before.getResponseHeaders().getETag(),tag);
+        assertFalse(result.getResponseBody().toString().contains("PrivateName"));
+        assertEquals(id,result.getResponseBody().get("builds").get(0).get("id").asString());
+        client.get().uri(path).header("If-None-Match",tag).exchange().expectStatus().isEqualTo(304);
+        assertEquals(tag.replace("\"",""),send(HttpMethod.GET,path+"/version",null,null).getResponseBody().get("revision").asString());
+        assertEquals(200,send(HttpMethod.GET,"/api/v1/builds/"+id,null,null).getStatus().value());
+        assertEquals(1,send(HttpMethod.GET,"/api/v1/builds?unit=light-tank&task=field",null,null).getResponseBody().size());
+        assertEquals(0,send(HttpMethod.GET,"/api/v1/recommendations",null,null).getResponseBody().size());
+        db.update("update builds set data=jsonb_set(data,'{status}','\"official\"')");
+        assertEquals(1,send(HttpMethod.GET,"/api/v1/recommendations?task=field",null,null).getResponseBody().size());
+        assertEquals(0,send(HttpMethod.GET,"/api/v1/recommendations?task=missing",null,null).getResponseBody().size());
+        assertEquals(200,send(HttpMethod.GET,"/api/v1/skill-analogs",null,null).getStatus().value());
+        var official=send(HttpMethod.GET,path,null,null);
+        store.archiveVariant("pair-test","deleted:original",true);
+        var flagged=send(HttpMethod.GET,path,null,null);
+        assertNotEquals(official.getResponseHeaders().getETag(),flagged.getResponseHeaders().getETag());
+        assertEquals("deleted:original",flagged.getResponseBody().get("variantFlags").get(0).get("variant").asString());
+        db.update("update builds set data=jsonb_set(data,'{status}','\"official_outdated\"')");
+        assertEquals(0,send(HttpMethod.GET,"/api/v1/recommendations",null,null).getResponseBody().size());
+        assertEquals(1,send(HttpMethod.GET,"/api/v1/builds",null,null).getResponseBody().size());
+    }
     @Test void fullEditPreservesIdentityAndRejectsStaleWrites() {
         var id=post(build).getResponseBody().get("id").asString();
         var path="/api/admin/builds/"+id;
