@@ -53,3 +53,15 @@
 .vip-search label {display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;max-width:100%}
 .vip-search select {font:inherit;padding:.6rem;border-radius:5px;max-width:100%}
 .vip-search input {flex:1 1 13rem;max-width:100%}
+.level-options {display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-block:1rem}
+.level-options label {display:flex;align-items:center;gap:.55rem;cursor:pointer;min-height:44px}
+.level-options input {width:1.15rem;height:1.15rem;accent-color:#ad483b;flex:none}
+#vip-levels summary {cursor:pointer;font-weight:700;padding-block:.65rem}
+#vip-levels details {margin-top:.6rem;border-top:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+#vip-levels tr:last-child {border-top:2px solid #bd7850}
+#vip-levels tbody tr {scroll-margin-top:7rem}
+#vip-levels tbody td:last-child > div {margin-bottom:.2rem}
+@media(max-width:420px){
+  #vip-levels tr {grid-template-columns:22% 39% 39%}
+  #vip-levels tbody :is(th,td:not(:last-child)) {font-size:.83rem;padding-inline:.2rem}
+}

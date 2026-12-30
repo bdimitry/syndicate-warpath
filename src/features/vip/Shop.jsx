@@ -61,7 +61,7 @@ export default function Shop({t,lang}) {
           </th>
           <td>{rank ? <b className={'vip-rank rank-'+rank}>{rank}</b> : '—'}</td>
           <td><strong>{t.priority[o.advice]}</strong>
-            <small>{t.required} {required}</small>
+            <small>{currency==='svip' ? 'SVIP' : t.required+' '+required}</small>
             <small>{t.price} · {number(price)} {payment}</small>
             {qty>1 && <small>{t.unit} · {unit(price/qty)} {payment}</small>}
             <small>{currency==='svip' ? t.month : t.week} · {number(limit)}</small>

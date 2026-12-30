@@ -1,0 +1,859 @@
+[
+  {
+    "points": 0,
+    "changes": {
+      "gather_gold_speedup": "5%",
+      "gather_metal_speedup": "5%",
+      "gather_oil_speedup": "5%",
+      "cb_unlock_investment_purchase": ""
+    },
+    "chest": {
+      "gold_10000_card": 1,
+      "metal_10000_card": 1,
+      "oil_10000_card": 1,
+      "common_equipment_exp": 10000,
+      "airforce_equipment_exp": 5000
+    },
+    "navy": {
+      "gold_10000_card": 1,
+      "metal_10000_card": 1,
+      "oil_10000_card": 1,
+      "common_equipment_exp": 10000,
+      "airforce_equipment_exp": 5000,
+      "navy_equipment_exp": 10000
+    }
+  },
+  {
+    "points": 200,
+    "changes": {
+      "gather_gold_speedup": "10%",
+      "action_recovery_speed": "5%",
+      "cb_unlock_mechanical_panic": "",
+      "cb_unlock_daily_bundle": ""
+    },
+    "chest": {
+      "gold_10000_card": 2,
+      "metal_10000_card": 2,
+      "oil_10000_card": 2,
+      "common_equipment_exp": 20000,
+      "airforce_equipment_exp": 10000
+    },
+    "navy": {
+      "gold_10000_card": 2,
+      "metal_10000_card": 2,
+      "oil_10000_card": 2,
+      "common_equipment_exp": 20000,
+      "airforce_equipment_exp": 10000,
+      "navy_equipment_exp": 20000
+    }
+  },
+  {
+    "points": 1500,
+    "changes": {
+      "gather_metal_speedup": "10%",
+      "supplies_equipment_limit_v": 30,
+      "supplies_replacement_limit_v": 50
+    },
+    "chest": {
+      "gold_10000_card": 3,
+      "metal_10000_card": 3,
+      "oil_10000_card": 3,
+      "common_equipment_exp": 30000,
+      "airforce_equipment_exp": 15000
+    },
+    "navy": {
+      "gold_10000_card": 3,
+      "metal_10000_card": 3,
+      "oil_10000_card": 3,
+      "common_equipment_exp": 30000,
+      "airforce_equipment_exp": 15000,
+      "navy_equipment_exp": 30000
+    }
+  },
+  {
+    "points": 6000,
+    "changes": {
+      "gather_oil_speedup": "10%",
+      "cb_building_produce": "2%",
+      "cb_unlock_special_training": ""
+    },
+    "chest": {
+      "gold_10000_card": 4,
+      "metal_10000_card": 4,
+      "oil_10000_card": 4,
+      "common_equipment_exp": 40000,
+      "airforce_equipment_exp": 20000
+    },
+    "navy": {
+      "gold_10000_card": 4,
+      "metal_10000_card": 4,
+      "oil_10000_card": 4,
+      "common_equipment_exp": 40000,
+      "airforce_equipment_exp": 20000,
+      "navy_equipment_exp": 40000
+    }
+  },
+  {
+    "points": 20000,
+    "changes": {
+      "gather_gold_speedup": "15%",
+      "action_recovery_speed": "10%",
+      "techreseach_speed_economy": "5%",
+      "campaign_fast_supply_v": 2,
+      "unlock_officermission_get_reward": "",
+      "campaign_navy_fast_supply_v": 2
+    },
+    "chest": {
+      "top_key": 1,
+      "gold_10000_card": 5,
+      "metal_10000_card": 5,
+      "oil_10000_card": 5,
+      "common_equipment_exp": 50000,
+      "airforce_equipment_exp": 25000
+    },
+    "navy": {
+      "top_key": 1,
+      "gold_10000_card": 5,
+      "metal_10000_card": 5,
+      "oil_10000_card": 5,
+      "common_equipment_exp": 50000,
+      "airforce_equipment_exp": 25000,
+      "navy_equipment_exp": 50000
+    }
+  },
+  {
+    "points": 40000,
+    "changes": {
+      "gather_metal_speedup": "15%",
+      "cb_building_produce": "4%",
+      "techreseach_speed_military": "5%",
+      "cb_production_queue_length": 5,
+      "arena_daily_attack_num_add": 1,
+      "daily_bundle_chase_drawing_v5": ""
+    },
+    "chest": {
+      "top_key": 1,
+      "gold_10000_card": 6,
+      "metal_10000_card": 6,
+      "oil_10000_card": 6,
+      "common_equipment_exp": 60000,
+      "airforce_equipment_exp": 30000
+    },
+    "navy": {
+      "top_key": 1,
+      "gold_10000_card": 6,
+      "metal_10000_card": 6,
+      "oil_10000_card": 6,
+      "common_equipment_exp": 60000,
+      "airforce_equipment_exp": 30000,
+      "navy_equipment_exp": 60000
+    }
+  },
+  {
+    "points": 75000,
+    "changes": {
+      "gather_oil_speedup": "15%",
+      "supplies_equipment_limit_v": 50,
+      "supplies_replacement_limit_v": 100,
+      "techreseach_speed_economy": "7%",
+      "officer_tag_leader_all": "5%",
+      "officer_tag_campleader_all": "5%",
+      "unlock_officermission_auto_choice": ""
+    },
+    "chest": {
+      "top_key": 1,
+      "gold_10000_card": 7,
+      "metal_10000_card": 7,
+      "oil_10000_card": 7,
+      "common_equipment_exp": 70000,
+      "airforce_equipment_exp": 35000
+    },
+    "navy": {
+      "top_key": 1,
+      "gold_10000_card": 7,
+      "metal_10000_card": 7,
+      "oil_10000_card": 7,
+      "common_equipment_exp": 70000,
+      "airforce_equipment_exp": 35000,
+      "navy_equipment_exp": 70000
+    }
+  },
+  {
+    "points": 120000,
+    "changes": {
+      "gather_gold_speedup": "20%",
+      "cb_building_produce": "6%",
+      "techreseach_speed_military": "7%",
+      "cb_production_queue_length": 10,
+      "all_move_speed_b_p": "5%",
+      "cb_unlock_fast_level": "",
+      "cb_unlock_intelligent_composite": ""
+    },
+    "chest": {
+      "top_key": 2,
+      "gold_10000_card": 8,
+      "metal_10000_card": 8,
+      "oil_10000_card": 8,
+      "common_equipment_exp": 80000,
+      "airforce_equipment_exp": 40000
+    },
+    "navy": {
+      "top_key": 2,
+      "gold_10000_card": 8,
+      "metal_10000_card": 8,
+      "oil_10000_card": 8,
+      "common_equipment_exp": 80000,
+      "airforce_equipment_exp": 40000,
+      "navy_equipment_exp": 80000
+    }
+  },
+  {
+    "points": 180000,
+    "changes": {
+      "gather_metal_speedup": "20%",
+      "action_recovery_speed": "15%",
+      "campaign_fast_supply_v": 3,
+      "teleport_account": 1,
+      "cb_unlock_charge_month_plus": "",
+      "cb_unlock_fast_talent": "",
+      "unlock_officermission_auto_dispatch": "",
+      "campaign_navy_fast_supply_v": 3,
+      "unlock_advance_mine_search": ""
+    },
+    "chest": {
+      "top_key": 2,
+      "chest_select_replacement_silver": 6,
+      "gold_10000_card": 9,
+      "metal_10000_card": 9,
+      "oil_10000_card": 9,
+      "common_equipment_exp": 90000,
+      "airforce_equipment_exp": 45000
+    },
+    "navy": {
+      "top_key": 2,
+      "chest_select_replacement_silver": 6,
+      "gold_10000_card": 9,
+      "metal_10000_card": 9,
+      "oil_10000_card": 9,
+      "common_equipment_exp": 90000,
+      "airforce_equipment_exp": 45000,
+      "navy_equipment_exp": 90000
+    }
+  },
+  {
+    "points": 250000,
+    "changes": {
+      "gather_oil_speedup": "20%",
+      "techreseach_speed_economy": "10%",
+      "cb_building_produce": "8%",
+      "officer_tag_leader_all": "7%",
+      "officer_tag_campleader_all": "7%",
+      "all_power_b_p": "5%",
+      "arena_daily_attack_num_add": 2,
+      "unlock_gift_card_receive": "",
+      "unlock_gift_card_use": "",
+      "gift_card_receive_num_v": 10000
+    },
+    "chest": {
+      "camp_key": 3,
+      "chest_select_replacement_silver": 6,
+      "gold_10000_card": 10,
+      "metal_10000_card": 10,
+      "oil_10000_card": 10,
+      "common_equipment_exp": 100000,
+      "airforce_equipment_exp": 50000
+    },
+    "navy": {
+      "camp_key": 3,
+      "chest_select_replacement_silver": 6,
+      "gold_10000_card": 10,
+      "metal_10000_card": 10,
+      "oil_10000_card": 10,
+      "common_equipment_exp": 100000,
+      "airforce_equipment_exp": 50000,
+      "navy_equipment_exp": 100000
+    }
+  },
+  {
+    "points": 350000,
+    "changes": {
+      "gather_gold_speedup": "25%",
+      "supplies_equipment_limit_v": 80,
+      "supplies_replacement_limit_v": 150,
+      "techreseach_speed_military": "10%",
+      "cb_production_queue_length": 20,
+      "player_base_hp_recovery_speed_p": "10%",
+      "cb_unlock_blueprint_fast_level": "",
+      "unlock_claim_all_gift": "",
+      "cb_unlock_blueprint_one_upgrade": "",
+      "cb_unlock_army_preset": "",
+      "unlock_air_drop_pickup": "",
+      "air_drop_save_num_v": 1
+    },
+    "chest": {
+      "officer_skill_item_common": 1,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 6,
+      "gold_10000_card": 11,
+      "metal_10000_card": 11,
+      "oil_10000_card": 11,
+      "common_equipment_exp": 110000,
+      "airforce_equipment_exp": 55000
+    },
+    "navy": {
+      "officer_skill_item_common": 1,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 6,
+      "gold_10000_card": 11,
+      "metal_10000_card": 11,
+      "oil_10000_card": 11,
+      "common_equipment_exp": 110000,
+      "airforce_equipment_exp": 55000,
+      "navy_equipment_exp": 110000
+    }
+  },
+  {
+    "points": 500000,
+    "changes": {
+      "gather_metal_speedup": "25%",
+      "action_recovery_speed": "20%",
+      "cb_building_produce": "10%",
+      "all_move_speed_b_p": "7%",
+      "all_max_hp_b_p": "5%",
+      "cb_unlock_one_button_production": "",
+      "unlock_gift_card_send": "",
+      "gift_card_send_num_v": 10000
+    },
+    "chest": {
+      "officer_skill_item_common": 1,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 12,
+      "gold_10000_card": 12,
+      "metal_10000_card": 12,
+      "oil_10000_card": 12,
+      "common_equipment_exp": 120000,
+      "airforce_equipment_exp": 60000
+    },
+    "navy": {
+      "officer_skill_item_common": 1,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 12,
+      "gold_10000_card": 12,
+      "metal_10000_card": 12,
+      "oil_10000_card": 12,
+      "common_equipment_exp": 120000,
+      "airforce_equipment_exp": 60000,
+      "navy_equipment_exp": 120000
+    }
+  },
+  {
+    "points": 750000,
+    "changes": {
+      "gather_oil_speedup": "25%",
+      "techreseach_speed_economy": "15%",
+      "campaign_fast_supply_v": 4,
+      "officer_tag_leader_all": "10%",
+      "officer_tag_campleader_all": "10%",
+      "all_damage_b_p": "5%",
+      "campaign_navy_fast_supply_v": 4
+    },
+    "chest": {
+      "officer_skill_item_common": 2,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 12,
+      "gold_10000_card": 13,
+      "metal_10000_card": 13,
+      "oil_10000_card": 13,
+      "common_equipment_exp": 130000,
+      "airforce_equipment_exp": 65000
+    },
+    "navy": {
+      "officer_skill_item_common": 2,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 12,
+      "gold_10000_card": 13,
+      "metal_10000_card": 13,
+      "oil_10000_card": 13,
+      "common_equipment_exp": 130000,
+      "airforce_equipment_exp": 65000,
+      "navy_equipment_exp": 130000
+    }
+  },
+  {
+    "points": 1000000,
+    "changes": {
+      "gather_gold_speedup": "30%",
+      "supplies_equipment_limit_v": 100,
+      "techreseach_speed_military": "15%",
+      "cb_production_queue_length": 60,
+      "army_reserve_duty": 2000,
+      "arena_daily_attack_num_add": 3,
+      "gift_card_send_num_v": 20000
+    },
+    "chest": {
+      "officer_skill_item_common": 2,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 18,
+      "gold_10000_card": 14,
+      "metal_10000_card": 14,
+      "oil_10000_card": 14,
+      "common_equipment_exp": 140000,
+      "airforce_equipment_exp": 70000
+    },
+    "navy": {
+      "officer_skill_item_common": 2,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 18,
+      "gold_10000_card": 14,
+      "metal_10000_card": 14,
+      "oil_10000_card": 14,
+      "common_equipment_exp": 140000,
+      "airforce_equipment_exp": 70000,
+      "navy_equipment_exp": 140000
+    }
+  },
+  {
+    "points": 1500000,
+    "changes": {
+      "gather_metal_speedup": "30%",
+      "action_recovery_speed": "25%",
+      "supplies_replacement_limit_v": 200,
+      "all_move_speed_b_p": "10%",
+      "all_avoid_b_p": "5%",
+      "air_drop_save_num_v": 2,
+      "cb_unlock_paidredpack_send": ""
+    },
+    "chest": {
+      "officer_skill_item_common": 3,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 18,
+      "gold_10000_card": 15,
+      "metal_10000_card": 15,
+      "oil_10000_card": 15,
+      "common_equipment_exp": 150000,
+      "airforce_equipment_exp": 75000
+    },
+    "navy": {
+      "officer_skill_item_common": 3,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 18,
+      "gold_10000_card": 15,
+      "metal_10000_card": 15,
+      "oil_10000_card": 15,
+      "common_equipment_exp": 150000,
+      "airforce_equipment_exp": 75000,
+      "navy_equipment_exp": 150000
+    }
+  },
+  {
+    "points": 2000000,
+    "changes": {
+      "gather_oil_speedup": "30%",
+      "supplies_equipment_limit_v": 150,
+      "supplies_replacement_limit_v": 250,
+      "campaign_fast_supply_v": 5,
+      "teleport_account": 2,
+      "army_reserve_duty_recover": "100%",
+      "campaign_navy_fast_supply_v": 5,
+      "gift_card_send_num_v": 30000
+    },
+    "chest": {
+      "officer_skill_item_common": 3,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 24,
+      "gold_10000_card": 16,
+      "metal_10000_card": 16,
+      "oil_10000_card": 16,
+      "common_equipment_exp": 160000,
+      "airforce_equipment_exp": 80000
+    },
+    "navy": {
+      "officer_skill_item_common": 3,
+      "camp_key": 3,
+      "chest_select_replacement_silver": 24,
+      "gold_10000_card": 16,
+      "metal_10000_card": 16,
+      "oil_10000_card": 16,
+      "common_equipment_exp": 160000,
+      "airforce_equipment_exp": 80000,
+      "navy_equipment_exp": 160000
+    }
+  },
+  {
+    "points": 3000000,
+    "changes": {
+      "gather_gold_speedup": "35%",
+      "cb_production_queue_length": 80,
+      "officer_tag_leader_all": "12%",
+      "officer_tag_campleader_all": "12%",
+      "all_power_b_p": "10%",
+      "army_upgradespeed": "10%"
+    },
+    "chest": {
+      "chest_drawing_all_golden": 1,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 24,
+      "gold_10000_card": 17,
+      "metal_10000_card": 17,
+      "oil_10000_card": 17,
+      "common_equipment_exp": 170000,
+      "airforce_equipment_exp": 85000
+    },
+    "navy": {
+      "chest_drawing_all_golden": 1,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 24,
+      "gold_10000_card": 17,
+      "metal_10000_card": 17,
+      "oil_10000_card": 17,
+      "common_equipment_exp": 170000,
+      "airforce_equipment_exp": 85000,
+      "navy_equipment_exp": 170000
+    }
+  },
+  {
+    "points": 4000000,
+    "changes": {
+      "gather_metal_speedup": "35%",
+      "supplies_equipment_limit_v": 200,
+      "player_base_hp_recovery_speed_p": "15%",
+      "all_max_hp_b_p": "10%",
+      "city_transfer": 1,
+      "gift_card_send_num_v": 50000
+    },
+    "chest": {
+      "chest_drawing_all_golden": 1,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 30,
+      "gold_10000_card": 18,
+      "metal_10000_card": 18,
+      "oil_10000_card": 18,
+      "common_equipment_exp": 180000,
+      "airforce_equipment_exp": 90000
+    },
+    "navy": {
+      "chest_drawing_all_golden_all_force": 1,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 30,
+      "gold_10000_card": 18,
+      "metal_10000_card": 18,
+      "oil_10000_card": 18,
+      "common_equipment_exp": 180000,
+      "airforce_equipment_exp": 90000,
+      "navy_equipment_exp": 180000
+    }
+  },
+  {
+    "points": 6000000,
+    "changes": {
+      "gather_oil_speedup": "35%",
+      "supplies_replacement_limit_v": 300,
+      "campaign_fast_supply_v": 6,
+      "all_damage_b_p": "10%",
+      "army_upgradespeed": "15%",
+      "campaign_navy_fast_supply_v": 6,
+      "unlock_fast_supply_claim_multiple_time": "",
+      "air_drop_save_num_v": 3
+    },
+    "chest": {
+      "chest_drawing_all_golden": 2,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 30,
+      "gold_10000_card": 19,
+      "metal_10000_card": 19,
+      "oil_10000_card": 19,
+      "common_equipment_exp": 190000,
+      "airforce_equipment_exp": 95000
+    },
+    "navy": {
+      "chest_drawing_all_golden_all_force": 2,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 30,
+      "gold_10000_card": 19,
+      "metal_10000_card": 19,
+      "oil_10000_card": 19,
+      "common_equipment_exp": 190000,
+      "airforce_equipment_exp": 95000,
+      "navy_equipment_exp": 190000
+    }
+  },
+  {
+    "points": 8000000,
+    "changes": {
+      "action_recovery_speed": "30%",
+      "supplies_equipment_limit_v": 250,
+      "cb_production_queue_length": 100,
+      "all_avoid_b_p": "10%",
+      "army_reserve_duty_recover": "150%",
+      "city_transfer": 2,
+      "gift_card_send_num_v": 80000
+    },
+    "chest": {
+      "chest_drawing_all_golden": 2,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 20,
+      "metal_10000_card": 20,
+      "oil_10000_card": 20,
+      "common_equipment_exp": 200000,
+      "airforce_equipment_exp": 100000
+    },
+    "navy": {
+      "chest_drawing_all_golden_all_force": 2,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 20,
+      "metal_10000_card": 20,
+      "oil_10000_card": 20,
+      "common_equipment_exp": 200000,
+      "airforce_equipment_exp": 100000,
+      "navy_equipment_exp": 200000
+    }
+  },
+  {
+    "points": 12000000,
+    "changes": {
+      "supplies_replacement_limit_v": 350,
+      "officer_tag_leader_all": "15%",
+      "officer_tag_campleader_all": "15%",
+      "teleport_account": 3,
+      "all_power_b_p": "20%",
+      "all_max_hp_b_p": "20%",
+      "army_upgradespeed": "20%"
+    },
+    "chest": {
+      "chest_drawing_all_golden": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 21,
+      "metal_10000_card": 21,
+      "oil_10000_card": 21,
+      "common_equipment_exp": 210000,
+      "airforce_equipment_exp": 105000
+    },
+    "navy": {
+      "chest_drawing_all_golden_all_force": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 21,
+      "metal_10000_card": 21,
+      "oil_10000_card": 21,
+      "common_equipment_exp": 210000,
+      "airforce_equipment_exp": 105000,
+      "navy_equipment_exp": 210000
+    }
+  },
+  {
+    "points": 16000000,
+    "changes": {
+      "supplies_equipment_limit_v": 300,
+      "all_move_speed_b_p": "12%",
+      "all_power_b_p": "30%",
+      "army_reserve_duty": 3000,
+      "gift_card_send_num_v": 120000
+    },
+    "chest": {
+      "chest_drawing_all_golden": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 22,
+      "metal_10000_card": 22,
+      "oil_10000_card": 22,
+      "common_equipment_exp": 220000,
+      "airforce_equipment_exp": 110000
+    },
+    "navy": {
+      "chest_drawing_all_golden_all_force": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 22,
+      "metal_10000_card": 22,
+      "oil_10000_card": 22,
+      "common_equipment_exp": 220000,
+      "airforce_equipment_exp": 110000,
+      "navy_equipment_exp": 220000
+    }
+  },
+  {
+    "points": 24000000,
+    "changes": {
+      "supplies_replacement_limit_v": 400,
+      "cb_production_queue_length": 120,
+      "player_base_hp_recovery_speed_p": "20%",
+      "all_max_hp_b_p": "30%",
+      "army_upgradespeed": "25%",
+      "air_drop_save_num_v": 4
+    },
+    "chest": {
+      "chest_drawing_all_golden": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 23,
+      "metal_10000_card": 23,
+      "oil_10000_card": 23,
+      "common_equipment_exp": 230000,
+      "airforce_equipment_exp": 115000
+    },
+    "navy": {
+      "chest_drawing_all_golden_all_force": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 23,
+      "metal_10000_card": 23,
+      "oil_10000_card": 23,
+      "common_equipment_exp": 230000,
+      "airforce_equipment_exp": 115000,
+      "navy_equipment_exp": 230000
+    }
+  },
+  {
+    "points": 32000000,
+    "changes": {
+      "supplies_equipment_limit_v": 350,
+      "all_damage_b_p": "15%",
+      "army_reserve_duty_recover": "200%",
+      "city_transfer": 3,
+      "gift_card_send_num_v": 180000
+    },
+    "chest": {
+      "chest_drawing_all_golden": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 24,
+      "metal_10000_card": 24,
+      "oil_10000_card": 24,
+      "common_equipment_exp": 240000,
+      "airforce_equipment_exp": 120000
+    },
+    "navy": {
+      "chest_drawing_all_golden_all_force": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 24,
+      "metal_10000_card": 24,
+      "oil_10000_card": 24,
+      "common_equipment_exp": 240000,
+      "airforce_equipment_exp": 120000,
+      "navy_equipment_exp": 240000
+    }
+  },
+  {
+    "points": 48000000,
+    "changes": {
+      "supplies_replacement_limit_v": 450,
+      "all_avoid_b_p": "15%",
+      "army_upgradespeed": "30%"
+    },
+    "chest": {
+      "chest_drawing_all_golden": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 25,
+      "metal_10000_card": 25,
+      "oil_10000_card": 25,
+      "common_equipment_exp": 250000,
+      "airforce_equipment_exp": 125000
+    },
+    "navy": {
+      "chest_drawing_all_golden_all_force": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 25,
+      "metal_10000_card": 25,
+      "oil_10000_card": 25,
+      "common_equipment_exp": 250000,
+      "airforce_equipment_exp": 125000,
+      "navy_equipment_exp": 250000
+    }
+  },
+  {
+    "points": 64000000,
+    "changes": {
+      "supplies_equipment_limit_v": 400,
+      "cb_production_queue_length": 140,
+      "all_move_speed_b_p": "15%",
+      "teleport_account": 4,
+      "all_power_b_p": "40%",
+      "all_max_hp_b_p": "40%",
+      "gift_card_send_num_v": 220000
+    },
+    "chest": {
+      "chest_drawing_all_golden": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 26,
+      "metal_10000_card": 26,
+      "oil_10000_card": 26,
+      "common_equipment_exp": 260000,
+      "airforce_equipment_exp": 130000
+    },
+    "navy": {
+      "chest_drawing_all_golden_all_force": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 26,
+      "metal_10000_card": 26,
+      "oil_10000_card": 26,
+      "common_equipment_exp": 260000,
+      "airforce_equipment_exp": 130000,
+      "navy_equipment_exp": 260000
+    }
+  },
+  {
+    "points": 96000000,
+    "changes": {
+      "airforce_power_b_p": "10%",
+      "airforce_maxhp_b_p": "10%",
+      "supplies_replacement_limit_v": 500,
+      "all_damage_b_p": "20%",
+      "all_avoid_b_p": "20%",
+      "army_upgradespeed": "35%",
+      "air_drop_save_num_v": 5,
+      "gift_card_send_num_v": 250000,
+      "wheel": ""
+    },
+    "chest": {
+      "chest_drawing_all_golden": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 27,
+      "metal_10000_card": 27,
+      "oil_10000_card": 27,
+      "common_equipment_exp": 270000,
+      "airforce_equipment_exp": 135000
+    },
+    "navy": {
+      "chest_drawing_all_golden_all_force": 3,
+      "officer_skill_item_common": 3,
+      "camp_key": 4,
+      "chest_select_replacement_silver": 36,
+      "gold_10000_card": 27,
+      "metal_10000_card": 27,
+      "oil_10000_card": 27,
+      "common_equipment_exp": 270000,
+      "airforce_equipment_exp": 135000,
+      "navy_equipment_exp": 270000
+    }
+  }
+]
