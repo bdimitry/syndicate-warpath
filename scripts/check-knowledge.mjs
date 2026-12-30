@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {readFileSync,readdirSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {localeCodes,direction} from '../src/languages.js';
 
@@ -96,4 +96,55 @@ for(const lang of localeCodes){
   for(const x of [...data.vip.offers,...data.parts.sections,...data.events.days,...data.events.steps,
     ...data.research.stages,...data.research.stages.flatMap(s=>s.tracks)])assert.ok(x.why,lang);
 }
-console.log('Knowledge OK',localeCodes.length,'languages,',pages.size,'pages,',images.size,'images');
+function extension(meta){
+  const bytes=read(meta.path);
+  assert.equal(meta.sha256,hash(bytes));
+  assert.equal(meta.bytes,bytes.length);
+  const doc=JSON.parse(bytes);
+  assert.equal(doc.schemaVersion,1);
+  return doc;
+}
+const {assets,links:bindings}=extension(manifest.extensions.media).records;
+const known=ids(assets,'assetId');
+const originals=new Set(assets.map(a=>decodeURI(a.originalUrl.slice(manifest.siteUrl.length))));
+for(const name of readdirSync('public',{recursive:true})){
+  if(/\.(png|jpe?g|webp)$/i.test(name))assert.ok(originals.has(name.replaceAll('\\','/')),'Missing media: '+name);
+}
+const linked=new Set(bindings.flatMap(b=>b.assetIds));
+assert.deepEqual(linked,known);
+const artRefs=new Set(bindings.filter(b=>b.entityType==='variantSkill').map(b=>b.entityId));
+for(const a of assets){
+  assert.ok(a.width>0&&a.height>0&&a.width*a.height<=40000000&&a.bytes<=8000000&&['image/jpeg','image/png','image/webp'].includes(a.mime),a.originalUrl);
+  assert.ok(a.url.startsWith(manifest.siteUrl+'knowledge/v1/assets/'+a.sha256+'.'));
+  const bytes=readFileSync('dist/'+a.url.slice(manifest.siteUrl.length));
+  assert.equal(bytes.length,a.bytes);
+  assert.equal(hash(bytes),a.sha256);
+  assert.equal(hash(readFileSync('dist/'+decodeURI(a.originalUrl.slice(manifest.siteUrl.length)))),a.sha256);
+}
+for(const b of bindings){
+  for(const id of [b.entityType,b.entityId,b.role])assert.match(id,/^[A-Za-z0-9._:-]{1,160}$/);
+  assert.ok(b.assetIds.every(id=>known.has(id)));
+  if(['item','unitGroup'].includes(b.entityType))assert.ok(b.assetIds.length,b.entityId);
+  if(b.crop){
+    const a=assets.find(a=>a.assetId===b.assetIds[0]);
+    assert.ok(b.crop.x>=0&&b.crop.y>=0&&b.crop.x+b.crop.width<=a.width&&b.crop.y+b.crop.height<=a.height);
+  }
+}
+for(const lang of localeCodes){
+  const local=manifest.extensions;
+  for(const pair of JSON.parse(read(lang+'/pairs.json')).records)
+    for(const variant of pair.variants)for(const member of variant.members)for(const skill of member.skills)
+      if(skill.artRef)assert.ok(artRefs.has(skill.artRef),skill.artRef);
+  const {records:content,lang:contentLang}=extension(local.botContent[lang]);
+  const {records:schedule,lang:scheduleLang}=extension(local.schedule[lang]);
+  assert.equal(contentLang,lang);
+  assert.equal(scheduleLang,lang);
+  assert.deepEqual(schedule.stageHoursUtc,[0,4,8,12,16,20]);
+  assert.equal(schedule.days.length,7);
+  assert.equal(content.archive.length,6);
+  checkLinks(content);
+  const art=id=>content.groups.find(g=>g.id===id).assetIds;
+  assert.deepEqual(art('artillery'),[...art('howitzer'),...art('rocket')]);
+  for(const row of [...content.units,...content.groups])assert.ok(row.assetIds.every(id=>known.has(id)));
+}
+console.log('Knowledge OK',localeCodes.length,'languages,',pages.size,'pages,',images.size,'images,',assets.length,'media');

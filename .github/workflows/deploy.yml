@@ -38,6 +38,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+          retention-days: 14
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Deploy Pages using REST artifact metadata
         uses: actions/github-script@v7

@@ -1,4 +1,5 @@
 import {pageUrl} from './siteRoutes';
+import {stageHoursUtc} from './zoyaSources';
 import React from 'react';
 import { events, eventSources } from './events';
 import Why from './Why';
@@ -18,7 +19,7 @@ function StageTimes({ lang, text }) {
     <h3>{text.clock}</h3>
     <p className="time-zone">{Intl.DateTimeFormat().resolvedOptions().timeZone}</p>
     <div className="time-grid">
-      {[0, 4, 8, 12, 16, 20].map(hour => {
+      {stageHoursUtc.map(hour => {
         const date = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate(), hour));
         return <div key={hour}><bdi>{String(hour).padStart(2, '0')}:00 {text.utc}</bdi><span>{text.local}</span><strong><bdi>{formatter.format(date)}</bdi></strong></div>;
       })}

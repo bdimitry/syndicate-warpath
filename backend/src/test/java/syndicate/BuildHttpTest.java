@@ -25,6 +25,9 @@ import tools.jackson.databind.node.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 @SpringBootTest(webEnvironment=SpringBootTest.WebEnvironment.RANDOM_PORT, properties={
+    "ZOYA_SERVICE_KEY=local-integration-test-only-000000000",
+    "ZOYA_SHEET_KEY=local-integration-sheet-only-0000000","ZOYA_SHEET_ID=test-sheet",
+    "ZOYA_ALLIANCE=SC","ZOYA_PROVIDER=test","ZOYA_TAG=SC","ZOYA_GUILD_ID=42","ZOYA_SERVER=208",
     "server.address=127.0.0.1", "syndicate.import-recommendations=false",
     "syndicate.site-url=http://127.0.0.1:4795/"
 })
@@ -74,6 +77,132 @@ class BuildHttpTest {
         return request.exchange().returnResult(JsonNode.class);
     }
     EntityExchangeResult<JsonNode> post(ObjectNode b){return send(HttpMethod.POST,"/api/builds",b,null);}
+    private EntityExchangeResult<JsonNode> bot(String method,String path,String uid,String chat,String key,int rev,String body){
+        var request=client.method(HttpMethod.valueOf(method)).uri("/api/v1/bot/"+path)
+            .header("Authorization","Bearer local-integration-test-only-000000000")
+            .header("X-Telegram-User-Id",uid).header("X-Chat-Id",chat).header("X-Request-Id","test")
+            .header("Idempotency-Key",key).header("If-Match","\""+rev+"\"");
+        if(body!=null)request.contentType(MediaType.APPLICATION_JSON).body(body);
+        return request.exchange().returnResult(JsonNode.class);
+    }
+    private void members(){
+        db.execute("truncate zoya.members,zoya.documents,zoya.requests,zoya.chats,zoya.points,zoya.stats");
+        db.execute("insert into zoya.members values ('1','SC','alpha','R4',true),('2','SC','beta','member',true),('3','other','gamma','R4',true)");
+        db.execute("insert into zoya.chats values ('-1','SC',true,false),('-2','SC',true,true)");
+    }
+    @Test void importRehearsalRollsBackAndDuplicateFails() throws Exception {
+        db.execute("truncate zoya.members,zoya.documents,zoya.requests,zoya.chats,zoya.points,zoya.stats");
+        var file=java.nio.file.Path.of("local","zoya-import.sql").toAbsolutePath();
+        pg.copyFileToContainer(org.testcontainers.utility.MountableFile.forHostPath(file),"/tmp/import.sql");
+        String csv="members,\"{\"\"uid\"\":\"\"31\"\",\"\"player\"\":\"\"test\"\",\"\"alliance\"\":\"\"SC\"\",\"\"rank\"\":\"\"member\"\",\"\"active\"\":true}\"\n";
+        pg.copyFileToContainer(org.testcontainers.images.builder.Transferable.of(csv),"/tmp/zoya-transfer.csv");
+        for(int i=0;i<3;i++){
+            var result=pg.execInContainer("sh","-c","cd /tmp && psql -U "+pg.getUsername()+" -d "+pg.getDatabaseName()+
+                (i==0?"":" -v apply=true")+" -f import.sql");
+            assertEquals(i<2,result.getExitCode()==0,result.getStderr());
+            assertEquals(i==0?0:1,db.queryForObject("select count(*) from zoya.members",Integer.class));
+        }
+    }
+    @Test void botScopeVersionAndRetry(){
+        members();
+        client.get().uri("/api/v1/bot/capabilities").exchange().expectStatus().isEqualTo(401);
+        assertEquals(403,bot("GET","capabilities","3","-1","read",0,null).getStatus().value());
+        String body="{\"nickname\":\"Test\",\"shareAlliance\":false}";
+        for(int attempt=0;attempt<2;attempt++){
+            var write=bot("PATCH","me/profile","2","2","a",0,body);
+            assertEquals(200,write.getStatus().value());
+            assertEquals(1,write.getResponseBody().get("revision").asInt());
+        }
+        assertEquals(409,bot("PATCH","me/profile","2","2","a",0,"{}").getStatus().value());
+        assertEquals(412,bot("PATCH","me/profile","2","2","b",0,body).getStatus().value());
+        assertEquals(403,bot("GET","players/beta/card","1","-1","read",0,null).getStatus().value());
+        assertEquals(200,bot("PATCH","me/profile","2","2","c",1,"{\"shareAlliance\":true}").getStatus().value());
+        assertEquals("Test",bot("GET","players/beta/card","1","-1","read",0,null).getResponseBody().get("nickname").asString());
+        assertEquals("beta",bot("GET","players/cards?nickname=Test","1","-1","read",0,null).getResponseBody().path("items").path(0).asString());
+        assertEquals(404,bot("GET","players/beta/card","3","3","read",0,null).getStatus().value());
+        assertEquals(403,bot("GET","alliance/export","2","2","read",0,null).getStatus().value());
+        assertEquals(422,bot("PUT","me/loadouts","2","2","d",0,"{\"units\":[{\"unit\":\"invented\"}]}").getStatus().value());
+        db.update("update zoya.members set active=false where uid='2'");
+        assertEquals(403,bot("GET","me/profile","2","2","read",0,null).getStatus().value());
+    }
+    @Test void deliveryIsScopedAndNotRepeated(){
+        members();
+        String sub="{\"enabled\":true,\"topicId\":\"42\"}";
+        assertEquals(403,bot("PUT","subscriptions/jurisdiction","2","-1","a",0,sub).getStatus().value());
+        assertEquals(200,bot("PUT","subscriptions/jurisdiction","1","-1","a",0,sub).getStatus().value());
+        assertEquals(1,bot("GET","subscriptions","1","1","read",0,null).getResponseBody().get("items").size());
+        String delivery="{\"kind\":\"jurisdiction\",\"topicId\":\"42\",\"period\":\"2026-12-30T04:00:00Z\",\"subscriptionRevision\":1}";
+        var claim=bot("POST","deliveries/claim","1","-1","b",0,delivery).getResponseBody();
+        String path="deliveries/"+claim.get("id").asString()+"/result";
+        assertEquals(200,bot("POST",path,"1","-1","c",0,"{\"status\":\"unknown\",\"claimRevision\":1}").getStatus().value());
+        assertEquals(409,bot("POST","deliveries/claim","1","-1","d",0,delivery).getStatus().value());
+        assertEquals(200,bot("DELETE","subscriptions/jurisdiction","1","-1","e",1,null).getStatus().value());
+        assertEquals(409,bot("POST","deliveries/claim","1","-1","f",0,delivery).getStatus().value());
+    }
+    @Test void botActivityKeepsZeroDistinctFromUnknown(){
+        members();
+        db.execute("""
+            insert into zoya.stats values ('SC','test',(now() at time zone 'UTC')::date-7,'9','{"id":"9","kills":1}'),
+              ('SC','test',(now() at time zone 'UTC')::date,'9','{"id":"9","kills":1,"power":2}')
+            """);
+        var item=bot("GET","alliance/activity","2","-1","r",0,null).getResponseBody().get("items").get(0);
+        assertEquals(0,item.get("delta").get("kills").asInt());
+        assertFalse(item.get("delta").has("power"));
+    }
+    @Autowired BotStats botStats;
+    @Test void providerMappingAndSignedPreview() throws Exception {
+        members();
+        var players=botStats.normalize(json.readTree("[{\"id\":1234,\"name\":\"Pilot\",\"power\":0,\"alliance\":\"SC\"}]"),java.time.LocalDate.now(),false);
+        assertEquals(0,players.getFirst().get("power").asInt());
+        assertFalse(players.getFirst().has("kills"));
+        var af=botStats.normalize(json.readTree("""
+            [{"pid":1234,"nick":"Pilot","gnick":"SC","wid":208,"gid":42,"day":20261230,"sumkill":"32"}]
+            """),java.time.LocalDate.of(2026,12,30),true);
+        assertEquals(32,af.getFirst().path("kills").asInt());
+        String stamp=String.valueOf(java.time.Instant.now().getEpochSecond());
+        var sheet=json.createArrayNode();
+        sheet.add(json.valueToTree(BotSheetController.HEADERS.subList(0,8)));
+        var second=sheet.deepCopy();
+        sheet.addArray().add("Pilot").add("Наземные").add("Tank").add("7.2").add("").add("").add("").add("SC");
+        var payload=json.createObjectNode().put("sheet_id","test-sheet");
+        payload.putArray("sheets").add(sheet).add(second);
+        byte[] bytes=json.writeValueAsBytes(payload);
+        var mac=javax.crypto.Mac.getInstance("HmacSHA256");
+        mac.init(new javax.crypto.spec.SecretKeySpec("local-integration-sheet-only-0000000".getBytes(StandardCharsets.UTF_8),"HmacSHA256"));
+        mac.update((stamp+"\n").getBytes(StandardCharsets.US_ASCII));
+        String signature=HexFormat.of().formatHex(mac.doFinal(bytes));
+        var response=client.post().uri("/api/v1/unit-roster/sync").header("X-Roster-Timestamp",stamp)
+            .header("X-Roster-Signature",signature).contentType(MediaType.APPLICATION_JSON).body(bytes)
+            .exchange().expectStatus().isOk().returnResult(JsonNode.class).getResponseBody();
+        assertEquals(403,bot("GET","alliance/roster","2","-1","read",0,null).getStatus().value());
+        assertEquals(403,bot("GET","alliance/roster","1","-1","read",0,null).getStatus().value());
+        assertTrue(bot("GET","alliance/roster","1","-2","read",0,null).getResponseBody().get("data").isNull());
+        String accept=json.createObjectNode().put("revision",response.get("revision").asString()).toString();
+        assertEquals(403,bot("POST","alliance/import","2","2","a",0,accept).getStatus().value());
+        assertEquals(200,bot("POST","alliance/import","1","1","a",0,accept).getStatus().value());
+        assertEquals(1,bot("GET","alliance/roster","1","-2","read",0,null).getResponseBody().get("data").get("accounts").size());
+    }
+    @Test void exportRequiresConsent() throws Exception {
+        members();
+        assertEquals(200,bot("PUT","me/loadouts","2","2","l",0,"{\"units\":[{\"unit\":\"light-tank\",\"stars\":\"7.1\"}]}").getStatus().value());
+        for(boolean share:List.of(true,false)){
+            String data="{\"nickname\":\"Pilot\",\"shareRoster\":"+share+"}";
+            assertEquals(200,bot("PATCH","me/profile","2","2","p"+share,share?0:1,data).getStatus().value());
+            var bytes=client.get().uri("/api/v1/bot/alliance/export")
+                .header("Authorization","Bearer local-integration-test-only-000000000")
+                .header("X-Telegram-User-Id","1").header("X-Chat-Id","1").header("X-Request-Id","export")
+                .exchange().expectStatus().isOk().returnResult(byte[].class).getResponseBody();
+            try(var zip=new java.util.zip.ZipInputStream(new java.io.ByteArrayInputStream(bytes))){
+                int worksheets=0;
+                for(var entry=zip.getNextEntry();entry!=null;entry=zip.getNextEntry()){
+                    if(!entry.getName().endsWith("sheet1.xml"))continue;
+                    worksheets++;
+                    assertEquals(share,new String(zip.readAllBytes(),StandardCharsets.UTF_8).contains("Pilot"));
+                }
+                assertEquals(1,worksheets);
+            }
+        }
+    }
     @Test void publicKnowledgeTracksContentAndKeepsStatusesSeparate() {
         var path="/api/v1/knowledge";
         var before=send(HttpMethod.GET,path,null,null);

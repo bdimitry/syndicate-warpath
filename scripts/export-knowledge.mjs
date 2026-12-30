@@ -3,6 +3,8 @@ import {createHash} from 'node:crypto';
 import {createServer} from 'vite';
 import {localeCodes,direction} from '../src/languages.js';
 import {siteUrl} from '../site.config.js';
+import {extensions} from './zoya-export.mjs';
+const zoya=extensions();
 
 const root='dist/knowledge/v1/';
 const url=path=>new URL(path,siteUrl).href;
@@ -32,6 +34,7 @@ try {
         imageUrl:row.portrait||row.icon?url(row.portrait||row.icon):null}));
     }
     data.rules={...rules,labels:{units:copy.builds.units,tasks:Object.fromEntries(rules.tasks.map(k=>[k,copy.builds[k]]))}};
+    await zoya.locale(lang,data,copy);
     for(const [name,records] of Object.entries(data)) {
       const path=lang+'/'+name+'.json';
       const text=JSON.stringify({schemaVersion:1,lang,name,sourceUrl:url(lang+'/'+(pages[name]??name)+'/'),records},
@@ -47,7 +50,7 @@ try {
   const api=process.env.VITE_API_URL?new URL(process.env.VITE_API_URL):null;
   if(api&&(api.username||api.password||api.search||api.hash))throw Error('Expected public API base URL');
   const snapshotUrl=api?.protocol==='https:'?api.href.replace(/\/$/,'')+'/api/v1/knowledge':null;
-  const manifest={schemaVersion:1,siteUrl:siteUrl.href,snapshotUrl,languages};
+  const manifest={schemaVersion:1,siteUrl:siteUrl.href,snapshotUrl,languages,extensions:await zoya.finish()};
   await writeFile(root+'manifest.json',JSON.stringify({...manifest,revision:hash(JSON.stringify(manifest))},null,2));
   console.log('Knowledge v1:',Object.keys(languages).join(', '));
 } finally {await vite.close();}

@@ -1,0 +1,1243 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "SyndiCate bot API",
+    "version": "1.0.0"
+  },
+  "security": [
+    {
+      "service": []
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "service": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    },
+    "parameters": {
+      "X-Telegram-User-Id": {
+        "name": "X-Telegram-User-Id",
+        "in": "header",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      "X-Chat-Id": {
+        "name": "X-Chat-Id",
+        "in": "header",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      "X-Request-Id": {
+        "name": "X-Request-Id",
+        "in": "header",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      "Idempotency-Key": {
+        "name": "Idempotency-Key",
+        "in": "header",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      },
+      "If-Match": {
+        "name": "If-Match",
+        "in": "header",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    },
+    "schemas": {
+      "me_profile": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "nickname": {
+            "type": "string"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "style": {
+            "type": "string"
+          },
+          "tier": {
+            "type": "string"
+          },
+          "vip": {
+            "type": "integer"
+          },
+          "faction": {
+            "type": "string"
+          },
+          "shareRoster": {
+            "type": "boolean"
+          },
+          "shareAlliance": {
+            "type": "boolean"
+          }
+        }
+      },
+      "me_game_link": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "gameId"
+        ]
+      },
+      "me_loadouts": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "units": {
+            "type": "array",
+            "maxItems": 36,
+            "items": {
+              "type": "object",
+              "required": [
+                "unit"
+              ],
+              "properties": {
+                "unit": {
+                  "type": "string"
+                },
+                "id": {
+                  "type": "string"
+                },
+                "stars": {
+                  "type": "string"
+                },
+                "faction": {
+                  "type": "string"
+                },
+                "commander": {
+                  "type": "string"
+                },
+                "adjutant": {
+                  "type": "string"
+                },
+                "skills": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "required": [
+          "units"
+        ]
+      },
+      "alliance_c4_season": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "start": {
+            "type": "string"
+          },
+          "end": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "start",
+          "end"
+        ]
+      },
+      "alliance_roster_id_binding": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "gameId"
+        ]
+      },
+      "alliance_ratings": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "on",
+              "off",
+              "join",
+              "hide",
+              "message"
+            ]
+          }
+        },
+        "required": [
+          "action"
+        ]
+      },
+      "subscriptions_kind_": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "enabled": {
+            "type": "boolean"
+          },
+          "topicId": {
+            "type": "string"
+          },
+          "weekday": {
+            "type": "integer"
+          },
+          "hourMsk": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "enabled",
+          "topicId"
+        ]
+      },
+      "deliveries_claim": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "topicId": {
+            "type": "string"
+          },
+          "subscriptionRevision": {
+            "type": "integer"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "period": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "topicId",
+          "subscriptionRevision",
+          "kind",
+          "period"
+        ]
+      },
+      "deliveries_id_result": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "claimRevision": {
+            "type": "integer"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "unknown",
+              "sent",
+              "skipped",
+              "failed"
+            ]
+          }
+        },
+        "required": [
+          "claimRevision",
+          "status"
+        ]
+      },
+      "alliance_import": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "revision": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "revision"
+        ]
+      }
+    }
+  },
+  "paths": {
+    "/api/v1/bot/capabilities": {
+      "get": {
+        "summary": "Доступные возможности",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Доступные возможности",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/me/profile": {
+      "get": {
+        "summary": "Личный профиль и видимость",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Личный профиль и видимость",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      },
+      "patch": {
+        "summary": "Личный профиль и видимость",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"},
+          {"$ref": "#/components/parameters/If-Match"}
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/me_profile"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Личный профиль и видимость",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Личный профиль и видимость",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"},
+          {"$ref": "#/components/parameters/If-Match"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Личный профиль и видимость",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/me/game-link": {
+      "get": {
+        "summary": "Связь с игровым ID",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Связь с игровым ID",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      },
+      "put": {
+        "summary": "Связь с игровым ID",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"},
+          {"$ref": "#/components/parameters/If-Match"}
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/me_game_link"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Связь с игровым ID",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Связь с игровым ID",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"},
+          {"$ref": "#/components/parameters/If-Match"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Связь с игровым ID",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/me/loadouts": {
+      "get": {
+        "summary": "Состав игрока",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Состав игрока",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      },
+      "put": {
+        "summary": "Состав игрока",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"},
+          {"$ref": "#/components/parameters/If-Match"}
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/me_loadouts"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Состав игрока",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/players/cards": {
+      "get": {
+        "summary": "Доступные внутренние ID по точному нику",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"name":"nickname","in":"query","required":true,"schema":{"type":"string","maxLength":64}}
+        ],
+        "responses":{"200":{"description":"items с доступными внутренними ID"}}
+      }
+    },
+    "/api/v1/bot/players/{id}/card": {
+      "get": {
+        "summary": "Карточка по внутреннему ID",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Карточка по внутреннему ID",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/alliance/stats": {
+      "get": {
+        "summary": "Срез альянса",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {
+            "in": "query",
+            "name": "metric",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "q",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "cursor",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Срез альянса",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/alliance/players": {
+      "get": {
+        "summary": "Игроки и поиск",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {
+            "in": "query",
+            "name": "metric",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "q",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "cursor",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Игроки и поиск",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/alliance/activity": {
+      "get": {
+        "summary": "Динамика за период",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {
+            "in": "query",
+            "name": "metric",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "q",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "cursor",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Динамика за период",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/alliance/c4": {
+      "get": {
+        "summary": "Изменения за сезон",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {
+            "in": "query",
+            "name": "metric",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "q",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "in": "query",
+            "name": "cursor",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Изменения за сезон",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/alliance/c4/season": {
+      "get": {
+        "summary": "Даты сезона",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Даты сезона",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      },
+      "put": {
+        "summary": "Даты сезона",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"},
+          {"$ref": "#/components/parameters/If-Match"}
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/alliance_c4_season"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Даты сезона",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/alliance/roster": {
+      "get": {
+        "summary": "Состав из Sheets",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Состав из Sheets",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/alliance/roster/{id}/binding": {
+      "put": {
+        "summary": "Связь строки с игроком",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"},
+          {"$ref": "#/components/parameters/If-Match"},
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/alliance_roster_id_binding"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Связь строки с игроком",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/alliance/ratings": {
+      "get": {
+        "summary": "Рейтинг чата и его настройка",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {
+            "in": "query",
+            "name": "period",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "week",
+                "all"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Рейтинг чата и его настройка",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      },
+      "post": {
+        "summary": "Рейтинг чата и его настройка",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"}
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/alliance_ratings"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Рейтинг чата и его настройка",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/alliance/export": {
+      "get": {
+        "summary": "Экспорт доступных составов",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Экспорт доступных составов",
+            "content": {
+              "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/subscriptions/{kind}": {
+      "get": {
+        "summary": "Настройки уведомлений",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {
+            "name": "kind",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Настройки уведомлений",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      },
+      "put": {
+        "summary": "Настройки уведомлений",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"},
+          {"$ref": "#/components/parameters/If-Match"},
+          {
+            "name": "kind",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/subscriptions_kind_"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Настройки уведомлений",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      },
+      "delete": {
+        "summary": "Настройки уведомлений",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"},
+          {"$ref": "#/components/parameters/If-Match"},
+          {
+            "name": "kind",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Настройки уведомлений",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/deliveries/claim": {
+      "post": {
+        "summary": "Резервирование отправки",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"}
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/deliveries_claim"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Резервирование отправки",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/deliveries/{id}/result": {
+      "post": {
+        "summary": "Подтверждение результата",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"},
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/deliveries_id_result"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Подтверждение результата",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/alliance/import": {
+      "get": {
+        "summary": "Проверка и принятие импорта Sheets",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Проверка и принятие импорта Sheets",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      },
+      "post": {
+        "summary": "Проверка и принятие импорта Sheets",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {"$ref": "#/components/parameters/Idempotency-Key"}
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/alliance_import"}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Проверка и принятие импорта Sheets",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    },
+    "/api/v1/bot/subscriptions": {
+      "get": {
+        "summary": "Активные подписки альянса",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"}
+        ],
+        "responses": {
+          "200": {
+            "description": "Доступные возможности",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+name: Zoya API tests
+on:
+  pull_request:
+    paths: ['backend/**', 'public/catalog/**', 'specs/zoya-openapi.json', '.github/workflows/zoya-api.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  postgres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+          cache: maven
+          cache-dependency-path: backend/pom.xml
+      - run: mvn -B -ntp -f backend/pom.xml test

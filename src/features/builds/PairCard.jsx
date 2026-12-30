@@ -1,4 +1,5 @@
 import React from 'react';
+import {unitArt,unitPath} from '../../zoyaSources';
 import {unitExamples} from '../../officerCards';
 import Why from '../../Why';
 import GearIcon from '../../GearIcon';
@@ -11,8 +12,8 @@ function Unit({type,name,href}){
   const Heading=href?'h2':'h3';
   const combined=type==='artillery';
   return <div className={'build-unit'+(combined?' build-unit-combined':'')}>
-    {(combined?['howitzer','rocket']:[type]).filter(Boolean).map(key=>
-      <img key={key} src={base+'guides/officers/units/'+key+'.png'} alt="" width="300" height="300" loading="lazy"/>)}
+    {unitArt(type).map(key=>
+      <img key={key} src={base+unitPath(key)} alt="" width="300" height="300" loading="lazy"/>)}
     <div className="build-unit-label">
       <Heading className="build-pair-title">{href?<a href={href}>{name}</a>:name}</Heading>
       <span lang="en" dir="ltr">{unitExamples[type]}</span>

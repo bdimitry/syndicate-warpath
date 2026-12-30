@@ -132,3 +132,8 @@ Production builds prerender the home page and guides in each language, with cano
 ## Экспорт для Зои
 
 `npm run build` также формирует dist/knowledge/v1. Для повторного экспорта без пересборки страниц служит `npm run knowledge:export`. Команда `npm run check:knowledge` проверяет файлы, связи, ссылки и изображения после сборки и входит в `npm run check:static`. [Контракт и задание разработчику бота](ZOYA-CODEX-INTEGRATION.md).
+
+
+## Сайт как источник данных Зои
+
+[Задание для Codex в боте](ZOYA-BOT-TASK.md) · [Контракт Knowledge](ZOYA-CODEX-INTEGRATION.md) · [Настройка закрытого API](backend/README.md). Для сборки нужен обычный npm ci с платформенными зависимостями Sharp. При npm run build в dist/knowledge/v1 создаются также media.json, наборы bot-content.json, schedule.json и неизменяемые копии оригиналов. Команда npm run check:knowledge дополнительно сверяет все публичные растровые файлы, связи и хеши. В публикацию Pages не включать файлы переноса и приватные выгрузки.

@@ -17,6 +17,7 @@ import {rewindScreenshots,missionRewind} from '../src/missionRewind';
 import {eventSources} from '../src/events';
 import {partSources} from '../src/parts';
 import names from '../src/officialLoadoutNames.json';
+import {skillIcons} from '../src/skillIcons';
 import {loadoutName} from '../src/loadoutNames';
 import {description} from '../src/features/builds/data';
 
@@ -28,9 +29,13 @@ function variant({id,option},pair,lang,catalog) {
   const assigned=!!option&&option.rolesAssigned!==false;
   const members=pair.map((officer,i)=>{
     const row=option?.officers[i];
-    const skills=(row?.skills??[]).map(({name})=>{
+    const skills=(row?.skills??[]).map(({name,workbookIcon})=>{
       const key=names[name]?.key?.match(/^OfficerSkillDesc#skill_name#(\d+)$/)?.[1];
-      return {id:catalog.skills.has(key)?key:null,name:loadoutName(name,lang)};
+      const icon=skillIcons[name];
+      const file=workbookIcon??icon?.file;
+      const atlas={gameLand2:'skills/game-land2-atlas.png',normal:'references/normal-reference.jpg',superheavy:'references/superheavy-reference.jpg'};
+      return {id:catalog.skills.has(key)?key:null,name:loadoutName(name,lang),
+        ...(file?{art:'skills/'+file}:icon?.atlas?{art:atlas[icon.atlas],crop:{x:icon.x,y:icon.y,width:icon.size,height:icon.size}}:{})};
     });
     const gear=row?.gear?.name;
     return {officer,role:assigned?(i?'adjutant':'commander'):null,skills,
