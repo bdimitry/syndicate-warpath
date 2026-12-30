@@ -11,6 +11,14 @@ import {workbookGear,workbookGearCopy} from './workbookGear';
 import {cardCopy,cardContext,referenceLoadouts,noSkillsCopy} from './officerCards';
 import './officerCards.css';
 
+export function guideVariants(key,original=referenceLoadouts[key]) {
+  const choices=[...(original?[original]:[]),...(workbookLoadouts[key]||[])];
+  if(!choices.length)choices.push(null);
+  return choices.map(option=>({
+    option,
+    id:option===original?'original':option?'skills:'+JSON.stringify(option.officers.map(o=>[o.skills.map(s=>s.name),o.gear?.name??''])):'pair',
+  }));
+}
 export default function OfficerPair({ pair, officers, lang, label, reason, groupId, featured = false, extraVariants=[], archiveVariant }) {
   const t=cardCopy[lang], context=cardContext(groupId), key=`${groupId}:${pair.join('+')}`, original=referenceLoadouts[key];
   const stagedGear=workbookGear[key], gearCopy=workbookGearCopy[lang];
@@ -18,12 +26,7 @@ export default function OfficerPair({ pair, officers, lang, label, reason, group
   const anchor='pair-'+groupId+'-'+pair.join('-');
   const published=directory?.index?.get(anchor)??[];
   const archived=published.length>0&&published.every(row=>row.data.status==='official_outdated');
-  const choices=[...(original?[original]:[]),...(workbookLoadouts[key]||[])];
-  if(!choices.length)choices.push(null);
-  const variants=choices.map(option=>({
-    option,
-    id:option===original?'original':option?'skills:'+JSON.stringify(option.officers.map(o=>[o.skills.map(s=>s.name),o.gear?.name??''])):'pair',
-  }));
+  const variants=guideVariants(key,original);
   const retired=v=>v.option===original&&published.length?archived:directory?.variants?.get(anchor)?.has(v.id);
   const flags=directory?.variants?.get(anchor);
   const options=variants.filter(v=>!flags?.has('deleted:'+v.id)&&(archiveVariant?archiveVariant.includes(v.id):directory?.token||!retired(v))).concat(extraVariants);

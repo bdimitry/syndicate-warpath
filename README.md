@@ -128,3 +128,7 @@ Production builds prerender the home page and guides in each language, with cano
 Вывод матрицы и измерений хранится в `.work/audit/final/`. Базовую копию сборки можно положить в `.work/audit/before/` и выполнить `npm run measure -- --before`. Для матрицы доступен такой же флаг. Скриншоты сохраняются в `baseline/` или `final/`. Не запускайте новую сборку, пока проверяется текущая папка `dist`.
 
 Реестр маршрутов находится в `src/pageLoaders.js`. Добавляя страницу, внесите её данные в `src/pageData.js`, проверьте навигацию и укажите в `src/siteRoutes.js`, если маршрут служебный. При добавлении языка обновите `src/languages.js`, локали, каталоги и переводы в учебных материалах. Проверки автоматически перебирают все записи реестра.
+
+## Экспорт для Зои
+
+`npm run build` также формирует dist/knowledge/v1. Для повторного экспорта без пересборки страниц служит `npm run knowledge:export`. Команда `npm run check:knowledge` проверяет файлы, связи, ссылки и изображения после сборки и входит в `npm run check:static`. [Контракт и задание разработчику бота](ZOYA-CODEX-INTEGRATION.md).

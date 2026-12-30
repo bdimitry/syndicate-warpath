@@ -3,7 +3,7 @@ import records from './levels.json';
 
 // VipLevel points are cumulative. BuffInstance values replace the previous
 // value for the same Buff key. Drop_timer supplies the two chest variants.
-const levels = records.reduce((rows,entry,index)=>{
+export const levels = records.reduce((rows,entry,index)=>{
   const all = {...rows.at(-1)?.all,...entry.changes};
   rows.push({...entry,all,label:index===26 ? 'SVIP' : 'VIP '+index});
   return rows;

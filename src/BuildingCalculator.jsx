@@ -7,7 +7,7 @@ import './buildingCalculator.css';
 
 // Preserve existing saved plans for the first building using each cost ID.
 const seenCostIds = new Set();
-const buildings = buildingCosts.map(building => {
+export const buildings = buildingCosts.map(building => {
   if (seenCostIds.has(building.id)) return {...building, id: `${building.id}:${building.name}`};
   seenCostIds.add(building.id);
   return building;
