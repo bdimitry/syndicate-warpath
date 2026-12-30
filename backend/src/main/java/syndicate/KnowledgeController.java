@@ -36,7 +36,7 @@ class KnowledgeController {
 
     // One PostgreSQL statement gives all three collections the same MVCC snapshot.
     private JsonNode snapshot() {
-        return json.readTree(db.queryForObject("""
+        var result = (tools.jackson.databind.node.ObjectNode)json.readTree(db.queryForObject("""
             with entries as (%s)
             select jsonb_build_object('schemaVersion',1,
               'builds',(select coalesce(jsonb_agg(entry order by id),'[]') from entries),
@@ -45,6 +45,20 @@ class KnowledgeController {
                 'anchor',anchor,'variant',variant) order by anchor,variant),'[]') from archived_guide_variants)
             )::text
             """.formatted(ROWS, ANALOGS), String.class));
+        var required = new TreeMap<String,Set<String>>();
+        for (String type : List.of("units","officers","skills","items")) required.put(type,new TreeSet<>());
+        for (var build : result.path("builds")) {
+            required.get("units").add(build.path("unit").asString());
+            for (String role : List.of("commander","adjutant")) {
+                var member = build.path(role);
+                for (String key : List.of("officer","item"))
+                    if (member.path(key).isString()) required.get(key+"s").add(member.path(key).asString());
+                for (var skill : member.path("skills")) required.get("skills").add(skill.asString());
+            }
+        }
+        for (var pair : result.path("analogs")) for (var id : pair) required.get("skills").add(id.asString());
+        result.set("requiredIds",json.valueToTree(required));
+        return result;
     }
 
     private String revision(JsonNode data) {

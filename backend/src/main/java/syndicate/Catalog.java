@@ -39,6 +39,11 @@ class Catalog {
         }
     }
 
+    boolean hasUnit(String id) { return rules.path("units").has(id); }
+    String branch(String id) { return rules.path("units").get(id).get("category").asString(); }
+    boolean hasOfficer(String id) { return officers.containsKey(id); }
+    boolean hasSkill(String id) { return skills.containsKey(id); }
+
     private static boolean contains(JsonNode array, String value) {
         for (var n : array) if (n.asString().equals(value)) return true;
         return false;
