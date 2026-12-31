@@ -131,7 +131,12 @@
 .analog-fields .image-picker{flex:1 1 14rem;min-width:0}
 .analog-pairs{list-style:none;padding:0}
 .analog-pairs li{border-bottom:1px solid currentColor}
-.analog-pairs img{vertical-align:middle}
+.analog-selected{display:flex;flex-wrap:wrap;gap:.5rem;width:100%}
+.analog-links{flex:1 1 20rem;min-width:0}
+.analog-links>div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding-block:.35rem}
+.analog-fields,.analog-pairs li{min-width:0;overflow-wrap:anywhere}
+.analog-fields .picker-dialog header{position:sticky;top:0;background:#131b20;padding-block:.4rem;z-index:1}
+.analog-selected img,.analog-pairs img{vertical-align:middle}
 .build-description-field {display:grid;gap:.4rem;min-width:0}
 .build-description-field textarea {box-sizing:border-box;width:100%;resize:vertical;padding:.65rem;font:inherit}
 .build-description-field small {justify-self:end}

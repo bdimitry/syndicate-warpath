@@ -134,15 +134,21 @@ try{
   // Choose in reverse order to verify normalization when the pair is read back.
   await chooseImage(fields,'Первый навык',second);
   assert.ok(await link.isDisabled());
-  await chooseImage(fields,'Второй навык',first);
-  const labels=await fields.locator('.picker-slot strong').allTextContents();
+  await chooseImage(fields,'Аналоги',first);
+  const choices=fields.locator('dialog[open] [data-choice][aria-pressed=false]');
+  const extras=await choices.evaluateAll(nodes=>nodes.slice(0,5).map(n=>n.dataset.choice));
+  for(const id of extras)await fields.locator('[data-choice="'+id+'"]:visible').click();
+  assert.equal(await fields.locator('dialog[open] [aria-pressed=true]').count(),6);
+  for(const id of extras)await fields.locator('[data-choice="'+id+'"]:visible').click();
+  await page.keyboard.press('Escape');
+  const labels=[await fields.locator('.picker-slot strong').first().innerText(),(await fields.locator('.analog-selected span').innerText()).trim()];
   await changePair(link,'PUT',second,first);
   await pair.waitFor();
   await page.reload();
   await pair.waitFor();
   assert.deepEqual((await pair.locator('span').allTextContents()).map(s=>s.trim()),labels.reverse());
   await chooseImage(fields,'Первый навык',first);
-  await fields.locator('.picker-slot').filter({hasText:'Второй навык'}).click();
+  await fields.locator('.picker-slot').filter({hasText:'Аналоги'}).click();
   const dialog=fields.locator('dialog[open]');
   await dialog.locator('[data-choice]').first().waitFor();
   for(const id of [first,second])assert.equal(await dialog.locator('[data-choice="'+id+'"]').count(),0);
