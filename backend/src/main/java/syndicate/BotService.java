@@ -140,6 +140,7 @@ class BotService {
                 yield org.springframework.http.ResponseEntity.ok().header("Content-Disposition","attachment; filename=roster.xlsx")
                     .header("Content-Type","application/vnd.openxmlformats-officedocument.spreadsheetml.sheet").body(BotWorkbook.xlsx(rows));
             }
+            case "alliance/roster/cards" -> rosterCard(req,a);
             case "alliance/roster","alliance/import" -> {
                 boolean preview=path.endsWith("import");
                 if(preview)allowed(a.officer&&a.personal());else officerRoom(a);
@@ -172,6 +173,30 @@ class BotService {
             }
             default -> stats.read(a.alliance,path,req,doc(a,"season","c4").body);
         };
+    }
+    private ObjectNode rosterCard(HttpServletRequest req,Actor a) {
+        officerRoom(a);
+        String name=req.getParameter("nickname"), game=req.getParameter("gameId");
+        valid((name==null)!=(game==null));
+        valid(req.getParameterMap().size()==1 && req.getParameterValues(name==null?"gameId":"nickname").length==1);
+        if(name!=null)valid(!name.isBlank()&&name.length()<=200);
+        else valid(game.matches("[1-9][0-9]{3,14}"));
+        // Read the roster and its binding together, never a personal questionnaire.
+        var rows=db.query("""
+            select r.rev,kv.key,kv.value::text,b.body->>'gameId'
+            from zoya.documents r cross join lateral jsonb_each(r.body->'accounts') kv
+            left join zoya.documents b on b.alliance=r.alliance and b.kind='binding' and b.owner_id=kv.key
+            where r.alliance=? and r.kind='roster' and r.owner_id='sheet'
+            and (kv.key=? or b.body->>'gameId'=?) limit 2
+            """,(rs,i)->{
+                var result=mapper.createObjectNode().put("revision",rs.getLong(1)).put("account",rs.getString(2));
+                result.set("data",mapper.readTree(rs.getString(3)));
+                if(rs.getString(4)!=null)result.put("gameId",rs.getString(4));
+                return result;
+            },a.alliance,name==null?null:BotSheetController.accountKey(name),game);
+        require(!rows.isEmpty(),404,"NOT_FOUND");
+        require(rows.size()==1,409,"AMBIGUOUS_BINDING");
+        return rows.getFirst();
     }
     private ObjectNode card(Actor a,String id) {
         var profile=doc(a,"profile",id).body;
@@ -207,6 +232,14 @@ class BotService {
             }
             if(kind.equals("profile")){
                 fields(b,"nickname","vip","shareRoster","shareAlliance","unit","tier","faction","style");
+                var merged=old.body==null?mapper.createObjectNode():(ObjectNode)old.body.deepCopy();
+                b=b.deepCopy();
+                for(String key:List.of("nickname","vip","unit","tier","faction","style")){
+                    if(b.path(key).isNull()){
+                        ((ObjectNode)b).remove(key);
+                        merged.remove(key);
+                    }
+                }
                 if(b.has("nickname"))valid(str(b,"nickname").matches("[^\\p{Cntrl}]{1,64}"));
                 if(b.has("vip"))valid(b.path("vip").isInt()&&b.get("vip").asInt()>=1&&b.get("vip").asInt()<=25);
                 if(b.has("style"))valid(Set.of("field","base","garrison","turtle_land","turtle_water").contains(str(b,"style")));
@@ -214,7 +247,6 @@ class BotService {
                 if(b.has("tier"))valid(Set.of("F2P","P2W").contains(str(b,"tier")));
                 if(b.has("unit"))valid(catalog.hasUnit(str(b,"unit"))||"artillery".equals(str(b,"unit")));
                 faction(b);
-                var merged=old.body==null?mapper.createObjectNode():(ObjectNode)old.body.deepCopy();
                 merged.setAll((ObjectNode)b);
                 return save(a,kind,a.player,merged);
             }
@@ -255,7 +287,13 @@ class BotService {
                 var current=doc(a,"roster","sheet");
                 if(current.body!=null&&current.body.path("revision").equals(preview.body.path("revision")))
                     return mapper.createObjectNode().put("revision",current.revision);
-                return save(a,"roster","sheet",preview.body);
+                require(db.queryForList("""
+                    select 1 from zoya.documents where alliance=? and kind='binding' and body is not null
+                    group by body->>'gameId' having count(*)>1
+                    """,a.alliance).isEmpty(),409,"AMBIGUOUS_BINDING");
+                var accepted=(ObjectNode)preview.body.deepCopy();
+                accepted.remove("reviewReason");
+                return save(a,"roster","sheet",accepted);
             }
             case "alliance/roster/{id}/binding" -> {
                 officerRoom(a);
@@ -264,6 +302,8 @@ class BotService {
                 valid(roster!=null&&roster.path("accounts").has(id));
                 valid(str(b,"gameId").matches("[1-9][0-9]{3,14}"));
                 check(req,doc(a,"binding",id));
+                require(db.queryForList("select 1 from zoya.documents where alliance=? and kind='binding' and owner_id<>? and body->>'gameId'=?",
+                    a.alliance,id,str(b,"gameId")).isEmpty(),409,"AMBIGUOUS_BINDING");
                 return save(a,"binding",id,b);
             }
             case "alliance/c4/season" -> {

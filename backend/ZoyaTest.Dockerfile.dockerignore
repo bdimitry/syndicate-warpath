@@ -1,0 +1,13 @@
+**
+!backend/
+!backend/pom.xml
+!backend/src/
+!backend/src/main/
+!backend/src/main/**
+!public/
+!public/catalog/
+!public/catalog/*.json
+!backend/supabase-prod-ca.crt
+
+!backend/local/
+!backend/local/zoya-render.sql

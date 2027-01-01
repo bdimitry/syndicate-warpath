@@ -182,6 +182,75 @@ class BuildHttpTest {
         assertEquals(200,bot("POST","alliance/import","1","1","a",0,accept).getStatus().value());
         assertEquals(1,bot("GET","alliance/roster","1","-2","read",0,null).getResponseBody().get("data").get("accounts").size());
     }
+    @Test void clearOnlyRequestedProfileFields(){
+        members();
+        assertEquals(200,bot("PATCH","me/profile","2","2","initial",0,
+            "{\"nickname\":\"Pilot\",\"vip\":12,\"tier\":\"F2P\",\"shareRoster\":true}").getStatus().value());
+        assertEquals(422,bot("PATCH","me/profile","2","2","privacy",1,"{\"shareRoster\":null}").getStatus().value());
+        String patch="{\"vip\":null,\"tier\":null}";
+        for(int i=0;i<2;i++)
+            assertEquals(2,bot("PATCH","me/profile","2","2","clear",1,patch).getResponseBody().get("revision").asInt());
+        assertEquals(412,bot("PATCH","me/profile","2","2","stale",1,patch).getStatus().value());
+        var profile=bot("GET","me/profile","2","2","read",0,null).getResponseBody().get("data");
+        assertFalse(profile.has("vip")||profile.has("tier"));
+        assertTrue(profile.get("shareRoster").asBoolean());
+        assertEquals("Pilot",profile.get("nickname").asString());
+    }
+
+    private JsonNode upload(long stamp,int status,String... names) throws Exception {
+        var payload=json.createObjectNode().put("sheet_id","test-sheet");
+        var sheets=payload.putArray("sheets");
+        var rows=sheets.addArray();
+        rows.add(json.valueToTree(BotSheetController.HEADERS));
+        sheets.addArray().add(json.valueToTree(BotSheetController.HEADERS));
+        for(String name:names)rows.addArray().add(name).add("Наземные").add("Tank").add(8)
+            .add(100).add("X").add(2).add("SC").add("Commander").add("Aide");
+        byte[] bytes=json.writeValueAsBytes(payload);
+        var mac=javax.crypto.Mac.getInstance("HmacSHA256");
+        mac.init(new javax.crypto.spec.SecretKeySpec("local-integration-sheet-only-0000000".getBytes(StandardCharsets.UTF_8),"HmacSHA256"));
+        mac.update((stamp+"\n").getBytes(StandardCharsets.US_ASCII));
+        return client.post().uri("/api/v1/unit-roster/sync").header("X-Roster-Timestamp",String.valueOf(stamp))
+            .header("X-Roster-Signature",HexFormat.of().formatHex(mac.doFinal(bytes)))
+            .contentType(MediaType.APPLICATION_JSON).body(bytes).exchange().expectStatus().isEqualTo(status)
+            .returnResult(JsonNode.class).getResponseBody();
+    }
+
+    @Test void rosterSyncAndOfficerCards() throws Exception {
+        members();
+        long t=java.time.Instant.now().getEpochSecond()-40;
+        String a="Straße",b="Pilot";
+        var first=upload(t,200,a);
+        assertEquals("preview",first.get("status").asString());
+        String accept="{\"revision\":\""+first.get("revision").asString()+"\"}";
+        assertEquals(200,bot("POST","alliance/import","1","1","accept",0,accept).getStatus().value());
+        assertEquals("updated",upload(t+1,200,a,b).get("status").asString());
+        assertEquals("unchanged",upload(t+2,200,a,b).get("status").asString());
+        upload(t+1,409,a);
+        upload(t+3,422,a,"STRASSE");
+        String path="alliance/roster/cards?",lookup=path+"nickname=STRASSE";
+        for(var ctx:List.of("1:1","1:-1","2:-2","3:-2")){
+            var parts=ctx.split(":");
+            assertEquals(403,bot("GET",lookup,parts[0],parts[1],"read",0,null).getStatus().value());
+        }
+        var found=bot("GET",lookup,"1","-2","read",0,null).getResponseBody();
+        assertEquals(2,found.get("revision").asInt());
+        assertEquals(a,found.path("data").path("nickname").asString());
+        String binding="alliance/roster/"+BotService.hash("strasse")+"/binding";
+        String game="{\"gameId\":\"98765\"}";
+        assertEquals(200,bot("PUT",binding,"1","-2","bind",0,game).getStatus().value());
+        assertEquals(409,bot("PUT","alliance/roster/"+BotService.hash("pilot")+"/binding","1","-2","dup",0,game).getStatus().value());
+        assertEquals(a,bot("GET",path+"gameId=98765","1","-2","read",0,null).getResponseBody().path("data").path("nickname").asString());
+        assertEquals(422,bot("GET",lookup+"&gameId=98765","1","-2","read",0,null).getStatus().value());
+        assertEquals("ACCOUNT_REMOVED",upload(t+4,200,b).get("reviewReason").asString());
+        assertEquals(200,bot("GET",lookup,"1","-2","read",0,null).getStatus().value());
+        assertEquals(409,bot("POST","alliance/import","1","1","old",0,accept).getStatus().value());
+        assertEquals(404,bot("GET",path+"gameId=12345","1","-2","read",0,null).getStatus().value());
+        assertEquals("updated",upload(t+5,200,a,b,b,b).get("status").asString());
+        assertEquals("UNIT_LOSS",upload(t+6,200,a,b).get("reviewReason").asString());
+        assertEquals("NAME_CHANGED",upload(t+7,200,"STRASSE",b,b,b).get("reviewReason").asString());
+        assertEquals(3,bot("GET",lookup,"1","-2","read",0,null).getResponseBody().get("revision").asInt());
+    }
+
     @Test void exportRequiresConsent() throws Exception {
         members();
         assertEquals(200,bot("PUT","me/loadouts","2","2","l",0,"{\"units\":[{\"unit\":\"light-tank\",\"stars\":\"7.1\"}]}").getStatus().value());

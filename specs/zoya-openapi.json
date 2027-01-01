@@ -2,7 +2,7 @@
   "openapi": "3.0.3",
   "info": {
     "title": "SyndiCate bot API",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "security": [
     {
@@ -64,22 +64,28 @@
         "additionalProperties": false,
         "properties": {
           "nickname": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "unit": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "style": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "tier": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "vip": {
-            "type": "integer"
+            "type": "integer",
+            "nullable": true
           },
           "faction": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "shareRoster": {
             "type": "boolean"
@@ -338,7 +344,9 @@
           "required": true,
           "content": {
             "application/json": {
-              "schema": {"$ref": "#/components/schemas/me_profile"}
+              "schema": {
+                "$ref": "#/components/schemas/me_profile"
+              }
             }
           }
         },
@@ -356,7 +364,8 @@
           "default": {
             "description": "code, requestId"
           }
-        }
+        },
+        "description": "Omit unchanged properties. Null removes an optional field. Consent flags require true or false. Loadouts are preserved."
       },
       "delete": {
         "summary": "Личный профиль и видимость",
@@ -421,7 +430,9 @@
           "required": true,
           "content": {
             "application/json": {
-              "schema": {"$ref": "#/components/schemas/me_game_link"}
+              "schema": {
+                "$ref": "#/components/schemas/me_game_link"
+              }
             }
           }
         },
@@ -504,7 +515,9 @@
           "required": true,
           "content": {
             "application/json": {
-              "schema": {"$ref": "#/components/schemas/me_loadouts"}
+              "schema": {
+                "$ref": "#/components/schemas/me_loadouts"
+              }
             }
           }
         },
@@ -532,9 +545,21 @@
           {"$ref": "#/components/parameters/X-Telegram-User-Id"},
           {"$ref": "#/components/parameters/X-Chat-Id"},
           {"$ref": "#/components/parameters/X-Request-Id"},
-          {"name":"nickname","in":"query","required":true,"schema":{"type":"string","maxLength":64}}
+          {
+            "name": "nickname",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 64
+            }
+          }
         ],
-        "responses":{"200":{"description":"items с доступными внутренними ID"}}
+        "responses": {
+          "200": {
+            "description": "items с доступными внутренними ID"
+          }
+        }
       }
     },
     "/api/v1/bot/players/{id}/card": {
@@ -791,7 +816,9 @@
           "required": true,
           "content": {
             "application/json": {
-              "schema": {"$ref": "#/components/schemas/alliance_c4_season"}
+              "schema": {
+                "$ref": "#/components/schemas/alliance_c4_season"
+              }
             }
           }
         },
@@ -859,7 +886,9 @@
           "required": true,
           "content": {
             "application/json": {
-              "schema": {"$ref": "#/components/schemas/alliance_roster_id_binding"}
+              "schema": {
+                "$ref": "#/components/schemas/alliance_roster_id_binding"
+              }
             }
           }
         },
@@ -927,7 +956,9 @@
           "required": true,
           "content": {
             "application/json": {
-              "schema": {"$ref": "#/components/schemas/alliance_ratings"}
+              "schema": {
+                "$ref": "#/components/schemas/alliance_ratings"
+              }
             }
           }
         },
@@ -1027,7 +1058,9 @@
           "required": true,
           "content": {
             "application/json": {
-              "schema": {"$ref": "#/components/schemas/subscriptions_kind_"}
+              "schema": {
+                "$ref": "#/components/schemas/subscriptions_kind_"
+              }
             }
           }
         },
@@ -1094,7 +1127,9 @@
           "required": true,
           "content": {
             "application/json": {
-              "schema": {"$ref": "#/components/schemas/deliveries_claim"}
+              "schema": {
+                "$ref": "#/components/schemas/deliveries_claim"
+              }
             }
           }
         },
@@ -1136,7 +1171,9 @@
           "required": true,
           "content": {
             "application/json": {
-              "schema": {"$ref": "#/components/schemas/deliveries_id_result"}
+              "schema": {
+                "$ref": "#/components/schemas/deliveries_id_result"
+              }
             }
           }
         },
@@ -1193,7 +1230,9 @@
           "required": true,
           "content": {
             "application/json": {
-              "schema": {"$ref": "#/components/schemas/alliance_import"}
+              "schema": {
+                "$ref": "#/components/schemas/alliance_import"
+              }
             }
           }
         },
@@ -1237,6 +1276,99 @@
             "description": "code, requestId"
           }
         }
+      }
+    },
+    "/api/v1/bot/alliance/roster/cards": {
+      "get": {
+        "summary": "Карточка Sheets для R4/R5 только в офицерской группе",
+        "parameters": [
+          {"$ref": "#/components/parameters/X-Telegram-User-Id"},
+          {"$ref": "#/components/parameters/X-Chat-Id"},
+          {"$ref": "#/components/parameters/X-Request-Id"},
+          {
+            "name": "nickname",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          },
+          {
+            "name": "gameId",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[1-9][0-9]{3,14}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Одна запись реестра",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "revision",
+                    "account",
+                    "data"
+                  ],
+                  "properties": {
+                    "revision": {
+                      "type": "integer",
+                      "format": "int64"
+                    },
+                    "account": {
+                      "type": "string"
+                    },
+                    "gameId": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "nickname",
+                        "units"
+                      ],
+                      "properties": {
+                        "nickname": {
+                          "type": "string"
+                        },
+                        "units": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "additionalProperties": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "DENIED"
+          },
+          "404": {
+            "description": "NOT_FOUND"
+          },
+          "409": {
+            "description": "AMBIGUOUS_BINDING"
+          },
+          "422": {
+            "description": "INVALID_INPUT"
+          },
+          "default": {
+            "description": "code, requestId"
+          }
+        },
+        "description": "Exactly one of nickname or gameId. No personal profile fallback."
       }
     }
   }

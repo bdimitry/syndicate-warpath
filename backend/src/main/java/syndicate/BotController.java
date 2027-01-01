@@ -26,6 +26,11 @@ class BotController {
         return ResponseEntity.status(failure.status).body(Map.of("code",failure.getMessage(),"requestId",BotService.requestId(request)));
     }
 
+    @GetMapping("/v1/bot/alliance/roster/cards")
+    Object rosterCard(HttpServletRequest req) {
+        return service.handle(req,"alliance/roster/cards","",null);
+    }
+
     @GetMapping("/v1/bot/capabilities")
     Object getCapabilities(HttpServletRequest req) {
         return service.handle(req,"capabilities","",null);
