@@ -19,7 +19,8 @@ const url = new URL(location.href);
 const route = readRoute(url);
 const legacyGermanCatalog = route.page === "officers" && url.searchParams.get("catalog") === "de";
 const lang = (legacyGermanCatalog ? "de" : route.lang) ?? preferredLanguage();
-if (route.page !== '404' && (legacyGermanCatalog || url.searchParams.has('page') || url.searchParams.has('lang'))) {
+const siteRoot = url.pathname === import.meta.env.BASE_URL;
+if (route.page !== '404' && (siteRoot || legacyGermanCatalog || url.searchParams.has('page') || url.searchParams.has('lang'))) {
   if (legacyGermanCatalog) url.searchParams.delete('catalog');
   url.pathname = pageUrl(lang,route.page);
   url.searchParams.delete('page');

@@ -17,10 +17,10 @@ try {
   const sitemap = [];
   async function writePage(lang,page,path) {
     const {title,description,body} = await renderPage(lang,page);
-    const canonical = absolute(path || 'en/');
+    const canonical = absolute(path);
     const hidden = privatePages.includes(page) || page === '404';
     const alternates = locales.map(code => `<link rel="alternate" hreflang="${code}" href="${absolute(localizedPath(code,page))}">`);
-    alternates.push(`<link rel="alternate" hreflang="x-default" href="${absolute(page ? localizedPath('en',page) : '')}">`);
+    alternates.push(`<link rel="alternate" hreflang="x-default" href="${absolute(localizedPath('en',page))}">`);
     const schema = JSON.stringify({
       '@context':'https://schema.org', '@type':'WebPage', url:canonical,
       name:title, description, inLanguage:lang,
@@ -48,7 +48,13 @@ try {
     await writeFile(join(dir,'index.html'),html);
     if (path && !hidden) sitemap.push(canonical);
   }
-  await writePage('en','','');
+  // main.jsx resolves saved preferences and legacy queries. Keep the fallback on this host for mirrors.
+  const home = escape(absolute('en/'));
+  const entry = template
+    .replace('<html lang="ru"', '<html lang="en"')
+    .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="SyndiCate Warpath"><link rel="canonical" href="${home}"><noscript><meta http-equiv="refresh" content="0;url=./en/"></noscript>`)
+    .replace('<div id="root"></div>', '<div id="root"><a href="./en/">SyndiCate Warpath</a></div>');
+  await writeFile('dist/index.html',entry);
   for (const lang of locales) {
     for (const [oldPage,target] of Object.entries(redirects)) {
       const dir = join('dist',localizedPath(lang,oldPage));

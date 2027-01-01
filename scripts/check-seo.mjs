@@ -38,6 +38,15 @@ for (const [path,{lang,page}] of paths) {
   const isPrivate = privatePages.includes(page) || page === '404';
   if (!isPrivate) expected.add(canonical);
   const html = read(page === '404' ? path : path+'index.html');
+  if (!path) {
+    const canonicals = tags(html,'link').filter(tag=>tag.rel==='canonical');
+    const fallback = tags(html,'a')[0]?.href;
+    check(canonicals.length===1 && canonicals[0].href===canonical &&
+      fallback==='./en/' && html.includes('<noscript><meta http-equiv="refresh" content="0;url=./en/"></noscript>') &&
+      !html.includes('<main'),path,'invalid language redirect');
+    outgoing.set(url,[fallback]);
+    continue;
+  }
   const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] ?? '';
   const [root] = tags(html,'html');
   check(root?.lang === lang && root?.dir === direction(lang), path, 'wrong lang or dir');
@@ -71,7 +80,7 @@ for (const [path,{lang,page}] of paths) {
   const alternates = headLinks.filter(tag => tag.rel === 'alternate' && tag.hreflang);
   check(alternates.length === (isPrivate ? 0 : localeCodes.length+1),path,'alternate count');
   for (const code of isPrivate ? [] : [...localeCodes,'x-default']) {
-    const target = code === 'x-default' ? (page ? route('en',page) : '') : route(code,page);
+    const target = route(code === 'x-default' ? 'en' : code,page);
     check(alternates.some(link => link.hreflang === code && link.href === absolute(target)),path,'hreflang '+code);
   }
   check(meta('og:type') === 'website' && meta('og:url') === canonical,path,'Open Graph type or URL');
