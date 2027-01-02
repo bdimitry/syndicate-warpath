@@ -56,9 +56,15 @@ class BotService {
             "select chat from zoya.chats where chat=? and alliance=? and active and (not officers_only or ?) for share",chat,a.alliance,a.officer).isEmpty());
         return a;
     }
+    private boolean inOfficerRoom(Actor a){
+        return a.officer&&!a.personal()&&!db.queryForList(
+            "select chat from zoya.chats where chat=? and alliance=? and active and officers_only",a.chat,a.alliance).isEmpty();
+    }
+    private boolean canReadOfficerProfiles(Actor a){
+        return (a.officer&&a.personal())||inOfficerRoom(a);
+    }
     private void officerRoom(Actor a){
-        allowed(a.officer&&!a.personal()&&!db.queryForList(
-            "select chat from zoya.chats where chat=? and alliance=? and active and officers_only",a.chat,a.alliance).isEmpty());
+        allowed(inOfficerRoom(a));
     }
     private Doc doc(Actor a,String kind,String owner) {
         return db.query("select body::text,rev from zoya.documents where alliance=? and kind=? and owner_id=?",
@@ -108,7 +114,7 @@ class BotService {
         }
         return switch(path) {
             case "capabilities" -> Map.of("playerId",a.player,"allianceId",a.alliance,"officer",a.officer,"personal",a.personal(),"schemaVersion",1,
-                "roster",a.officer&&!a.personal()&&!db.queryForList("select chat from zoya.chats where chat=? and alliance=? and active and officers_only",a.chat,a.alliance).isEmpty(),
+                "roster",inOfficerRoom(a),
                 "statistics",!db.queryForList("select 1 from zoya.stats where alliance=? limit 1",a.alliance).isEmpty());
             case "players/{id}/card" -> card(a,id);
             case "players/cards" -> {
@@ -119,7 +125,7 @@ class BotService {
                     where m.active and m.alliance=? and d.kind='profile' and lower(d.body->>'nickname')=lower(?)
                     and (d.body->>'shareAlliance'='true' or (? and d.body->>'shareRoster'='true') or m.player=?)
                     order by m.player limit 100
-                    """,String.class,a.alliance,nickname.strip(),a.officer&&a.personal(),a.personal()?a.player:"");
+                    """,String.class,a.alliance,nickname.strip(),canReadOfficerProfiles(a),a.personal()?a.player:"");
                 yield Map.of("items",results);
             }
             case "alliance/export" -> {
@@ -203,7 +209,7 @@ class BotService {
         var loadouts=doc(a,"loadouts",id).body;
         require(profile!=null&&!db.queryForList("select player from zoya.members where player=? and active and alliance=?",id,a.alliance).isEmpty(),404,"NOT_FOUND");
         allowed((a.personal()&&a.player.equals(id))||profile.path("shareAlliance").asBoolean(false)||
-            (a.personal()&&a.officer&&profile.path("shareRoster").asBoolean(false)));
+            (canReadOfficerProfiles(a)&&profile.path("shareRoster").asBoolean(false)));
         var result=mapper.createObjectNode().put("playerId",id);
         for(var field:List.of("nickname","vip"))if(profile.has(field))result.set(field,profile.get(field));
         result.set("loadouts",loadouts);

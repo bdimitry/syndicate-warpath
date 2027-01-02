@@ -251,6 +251,18 @@ class BuildHttpTest {
         assertEquals(3,bot("GET",lookup,"1","-2","read",0,null).getResponseBody().get("revision").asInt());
     }
 
+    @Test void officerProfileSearchAndReadRespectConsentAndRoom() throws Exception {
+        members();
+        for(boolean share:List.of(true,false)){
+            String data="{\"nickname\":\"Pilot\",\"shareAlliance\":false,\"shareRoster\":"+share+"}";
+            assertEquals(200,bot("PATCH","me/profile","2","2","consent"+share,share?0:1,data).getStatus().value());
+            for(String chat:List.of("1","-2","-1")){
+                boolean visible=share&&!chat.equals("-1");
+                assertEquals(visible?1:0,bot("GET","players/cards?nickname=Pilot","1",chat,"read",0,null).getResponseBody().path("items").size());
+                assertEquals(visible?200:403,bot("GET","players/beta/card","1",chat,"read",0,null).getStatus().value());
+            }
+        }
+    }
     @Test void exportRequiresConsent() throws Exception {
         members();
         assertEquals(200,bot("PUT","me/loadouts","2","2","l",0,"{\"units\":[{\"unit\":\"light-tank\",\"stars\":\"7.1\"}]}").getStatus().value());

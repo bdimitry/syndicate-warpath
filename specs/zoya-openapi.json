@@ -539,6 +539,7 @@
       }
     },
     "/api/v1/bot/players/cards": {
+      "description": "Search uses the same visibility as individual cards. With shareRoster alone, R4/R5 may search in private or in an active officers-only chat of the same alliance.",
       "get": {
         "summary": "Доступные внутренние ID по точному нику",
         "parameters": [
@@ -563,6 +564,7 @@
       }
     },
     "/api/v1/bot/players/{id}/card": {
+      "description": "Owner in private, alliance with shareAlliance, or R4/R5 with shareRoster in private or an active officers-only chat of the same alliance.",
       "get": {
         "summary": "Карточка по внутреннему ID",
         "parameters": [
