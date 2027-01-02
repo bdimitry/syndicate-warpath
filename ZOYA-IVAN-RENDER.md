@@ -6,48 +6,21 @@
 
 1. Откройте [проверку готовности](https://zoya-acceptance-fxla.onrender.com/api/ready). Ожидается HTTP 204 без текста. После 15 минут простоя [бесплатный сервис Render](https://render.com/docs/free) может засыпать. Сначала дождитесь пробуждения, затем запустите клиент.
 2. Получите у Дмитрия **отдельный тестовый** файл `ZOYA_SERVICE_KEY.env` по защищённому каналу. Храните его вне репозитория бота. Не заменяйте рабочий .env. Для запросов Зои ключ подписания Sheets не нужен.
-3. Используйте [ветку RC1](https://github.com/vetoskoivan-arch/synapse-bot/tree/zoya-site-v2-rc1). В [клиенте 2290cb7](https://github.com/vetoskoivan-arch/synapse-bot/blob/2290cb779c3025c07de3e849c16b7e966c462818/site_player_client.py) адрес задан в коде. Одной замены ключа недостаточно. Пример ниже переопределяет адрес и список разрешённых маршрутов только в отдельном тестовом процессе.
+3. В [ветке приёмки Зои](https://github.com/vetoskoivan-arch/synapse-bot/tree/zoya-site-v2-acceptance) с установленными зависимостями запустите [штатную проверку](https://github.com/vetoskoivan-arch/synapse-bot/blob/zoya-site-v2-acceptance/check_render_acceptance.py) из корня бота. В аргументе передайте только путь к файлу.
 
-**Базовый URL** — `https://zoya-acceptance-fxla.onrender.com/api/v1/bot`. [Схема OpenAPI](https://github.com/bdimitry/syndicate-warpath/blob/2741d50db25d751fe38920f117b17537140260dd/specs/zoya-openapi.json). В обычном браузере без авторизации [capabilities](https://zoya-acceptance-fxla.onrender.com/api/v1/bot/capabilities) вернёт 401. Это ожидаемо.
-
-## Проверка без запуска Telegram
-
-Сохраните код в `check_render.py` рядом с site_player_client.py и site_gateway.py в тестовой копии RC1. Нужен Python с установленным aiohttp. Выполните `python check_render.py /путь/к/ZOYA_SERVICE_KEY.env`. В аргументе передавайте только путь.
-
-```python
-import asyncio
-import sys
-from pathlib import Path
-import site_player_client as api
-from site_gateway import Gateway
-
-api.HOST = "https://zoya-acceptance-fxla.onrender.com"
-api.BASE = api.HOST + "/api/v1/bot"
-api.ROUTES["alliance/roster/cards"] = {"GET"}
-
-async def main():
-    line = Path(sys.argv[1]).read_text(encoding="utf-8-sig").strip()
-    field, _, key = line.partition("=")
-    if field != "ZOYA_SERVICE_KEY" or not key:
-        raise ValueError("Нужен тестовый файл ZOYA_SERVICE_KEY.env")
-    client = api.SitePlayerClient(key)
-    gateway = Gateway(client)
-    room = api.RequestContext(90002, -90002)
-    try:
-        caps = await gateway.capabilities(room)
-        assert caps["roster"] and caps["officer"] and not caps["personal"]
-        cards = []
-        for query in ({"nickname": "STRASSE"}, {"gameId": "98765"}):
-            cards.append(await gateway.read(
-                room, "alliance/roster/cards", params=query, cap="roster"))
-        assert cards[0]["account"] == cards[1]["account"]
-        assert cards[0]["data"]["nickname"] == "Straße"
-        print("OK: R4, ник и подтверждённый игровой ID")
-    finally:
-        await client.close()
-
-asyncio.run(main())
+```bash
+python check_render_acceptance.py /private/ZOYA_SERVICE_KEY.env
 ```
+
+Ожидаемая строка — `R4-only self-report: private=True group=True`. Режим чтения достаточен. Если видите `NOT TESTED`, проверьте согласие тестового игрока. Сообщение скрипта о непроверенном Sheets относится к самому скрипту. Подписанные обновления проверены отдельно на сервере.
+
+**Базовый URL** — `https://zoya-acceptance-fxla.onrender.com/api/v1/bot`. [Схема OpenAPI](https://github.com/bdimitry/syndicate-warpath/blob/7c2ac11662054c83b8fd6e425d96760efa22bd6d/specs/zoya-openapi.json). В обычном браузере без авторизации [capabilities](https://zoya-acceptance-fxla.onrender.com/api/v1/bot/capabilities) вернёт 401. Это ожидаемо.
+
+## Результаты проверки 2 января 2027 · Render 7c2ac11
+
+**Личные анкеты.** У игрока 90001 включено `shareRoster=true` и выключено `shareAlliance=false`. R4 и R5 в группе -90002 видят [Test Pilot в поиске](https://zoya-acceptance-fxla.onrender.com/api/v1/bot/players/cards?nickname=Test%20Pilot) и [карточку test-member](https://zoya-acceptance-fxla.onrender.com/api/v1/bot/players/test-member/card). Используйте `Gateway.card` с реальным контекстом отправителя и чата. Не подставляйте личный чат офицера. В общем чате -90001 поиск возвращает пустой список, прямой запрос даёт 403. После отзыва согласия так же закрываются оба пути для офицеров. Не кешируйте разрешение. Проверяйте, что в офицерской группе действительно только офицеры, поскольку сообщение видят все участники. Экспорт остаётся в личке.
+
+**Синхронизация Sheets.** После первичного принятия подписанный снимок с уровнем 102 вместо 101 дал `updated` без вызова alliance/import. R4 и R5 увидели 102 по обоим ключам поиска. Повтор дал `unchanged`. При очистке всех назначений ответ был `preview` с причиной `OFFICERS_CLEARED`, в карточке остался уровень 102. Анкета и снимок восстановлены, сейчас ожидается уровень 101. Не подтверждайте preview ради проверки. Проверен приём HTTP-снимков на стенде. Запуск триггера в Google и доставка Telegram в эту проверку не входили.
 
 ## Тестовые участники
 
